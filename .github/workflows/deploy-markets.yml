@@ -4,10 +4,10 @@ on:
   push:
     branches:
       - main
-  schedule:
-    # Nightly rebuild so the build-time calendar snapshot (first page = races on or
-    # after the build day) never goes stale. 01:23 UTC = 03:23 Stockholm (CEST).
-    - cron: "23 1 * * *"
+  # No nightly schedule. The build-time calendar first page (races on or after
+  # the build day) is kept current by enrich-daily.sh, which includes every
+  # enabled market that had no data change in the same daily push via
+  # data/countries/<cc>/calendar-snapshot-date.
   workflow_dispatch:
     inputs:
       marketCode:
@@ -45,9 +45,9 @@ jobs:
 
       # Pushes that only touch data/countries/<market>/ (except index.yaml and
       # merged_index_int.yaml) and market-tagged entries in config/redirects/*.json
-      # deploy just those markets. Code, other config, shared data,
-      # the nightly schedule and manual runs without a market deploy every enabled
-      # market. If the diff cannot be computed the script deploys every market.
+      # deploy just those markets. Code, other config, shared data, and manual
+      # runs without a market deploy every enabled market. If the diff cannot
+      # be computed the script deploys every market.
       - name: Resolve enabled markets
         id: resolve
         env:
