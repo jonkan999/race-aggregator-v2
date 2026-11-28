@@ -362,6 +362,42 @@
       "destination": "/en/race-calendar/",
       "permanent": true,
       "market": "no"
+    },
+    {
+      "source": "/lopssider/klubbmesterskap_5k",
+      "destination": "/terminliste/byer/oslo/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/lopssider/klubbmesterskap_5k/",
+      "destination": "/terminliste/byer/oslo/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/lopssider/klubbmesterskap_5k/:path*",
+      "destination": "/terminliste/byer/oslo/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-pages/klubbmesterskap_5k",
+      "destination": "/en/race-calendar/cities/oslo/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-pages/klubbmesterskap_5k/",
+      "destination": "/en/race-calendar/cities/oslo/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-pages/klubbmesterskap_5k/:path*",
+      "destination": "/en/race-calendar/cities/oslo/",
+      "permanent": true,
+      "market": "no"
     }
   ]
 }
