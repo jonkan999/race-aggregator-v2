@@ -2615,27 +2615,33 @@
       "3000 metri"
     ],
     "distance_verbose": "10 km, 5 km, 3000 metri",
-    "organizer": null,
+    "organizer": "AMiCUS România",
     "contact": null,
-    "website": null,
+    "website": "https://amicus.ro/eveniment/crosul-amicus-alerg-pentru-mama",
     "fb_link": null,
-    "ig_link": null,
+    "ig_link": "https://www.instagram.com/amicusromania/",
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://amicus.ro/eveniment/crosul-amicus-alerg-pentru-mama",
+    "presumed_organizer_email": "hello@amicus.ro",
+    "website_emails_found": [
+      "hello@amicus.ro"
+    ],
+    "description": "The “I Run for Mom” charity run is an event dedicated to supporting people affected by abuse, offering a safe and welcoming environment through Casa Adra. The event takes place in several cities, including Bucharest, and brings together runners of all ages to support this noble cause. Participants can choose to run on local courses or on a route of their own, helping bring about positive change in the community. The event promotes solidarity and social involvement through sport and donations.",
+    "course_highlights": [
+      "Charity event with local courses in 13 cities",
+      "Supporting Casa Adra in providing a safe environment for people affected by abuse",
+      "Open to all ages, including special packages for children"
+    ],
+    "additional": "Donations can be made through the EuPlatesc platform or by bank transfer to Adra România’s account. Promotional packages for children that include a T-shirt are available until February 11. Proof of donation is processed manually within a maximum of 48 hours. There is a Strava training club for participants. Donations support the work of Casa ADRA.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.78,
     "sources": [
       "https://calendar.sportic.ro/events/view?hash=ce7e2d67285939f24c00e889ca6b6084712538cd"
     ],
@@ -7502,8 +7508,8 @@
   {
     "domain_name": "maraton_scaunul_domnului_bistra_muresului_ms",
     "name": "Maraton Scaunul Domnului",
-    "type": "other",
-    "type_local": "Altele",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270508",
@@ -7513,45 +7519,118 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Bistra Mureșului, Deda, Mureș County, Romania",
-    "latitude": 46.9662363,
-    "longitude": 24.8996952,
+    "start_time": "09:00",
+    "location": "Ritual Chalet, Bistra Mureșului, Mureș County, Romania",
+    "latitude": 46.9843686,
+    "longitude": 24.8841981,
     "county": "MURES",
     "nearest_city": "Bistriţa",
     "nearby_cities": [],
-    "distances": "[\"42\", \"21\", \"15\"]",
+    "distances": "[\"42\", \"21\", \"10\"]",
     "distance_m": [
       42000,
       21000,
-      15000
+      10000
     ],
     "distance_keywords": [
       "Maraton",
-      "Semimaraton"
+      "Semimaraton",
+      "10 km"
     ],
-    "distance_verbose": "Maraton, Semimaraton, 15 km",
+    "distance_verbose": "Maraton, Semimaraton, 10 km",
     "organizer": null,
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://maratonscaunuldomnului.ro",
+    "fb_link": "https://www.facebook.com/maratonscaunuldomnului/",
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "MSD 42K",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "120 lei",
+            "deadline": "20270331",
+            "description": "Taxă înscriere până la 31 martie"
+          },
+          {
+            "label": "tier_2",
+            "price": "150 lei",
+            "deadline": "20270430",
+            "description": "Taxă înscriere până la 30 aprilie"
+          }
+        ],
+        "late_fee": {
+          "price": "180 lei",
+          "deadline": "20270507"
+        }
+      },
+      {
+        "distance": "MSD 21K",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "90 lei",
+            "deadline": "20270331",
+            "description": "Taxă înscriere până la 31 martie"
+          },
+          {
+            "label": "tier_2",
+            "price": "120 lei",
+            "deadline": "20270430",
+            "description": "Taxă înscriere până la 30 aprilie"
+          }
+        ],
+        "late_fee": {
+          "price": "150 lei",
+          "deadline": "20270507"
+        }
+      },
+      {
+        "distance": "MSD 10K",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "60 lei",
+            "deadline": "20270331",
+            "description": "Taxă înscriere până la 31 martie"
+          },
+          {
+            "label": "tier_2",
+            "price": "80 lei",
+            "deadline": "20270430",
+            "description": "Taxă înscriere până la 30 aprilie"
+          }
+        ],
+        "late_fee": {
+          "price": "100 lei",
+          "deadline": "20270507"
+        }
+      }
+    ],
+    "registration_close_date": "20270507",
+    "registration_url": "https://maratonscaunuldomnului.ro/event_registration",
+    "race_info_url": "https://maratonscaunuldomnului.ro/desfasurare-eveniment",
+    "presumed_organizer_email": "info@maratonscaunuldomnului.ro",
+    "website_emails_found": [
+      "Asset-1@4x.png",
+      "info@maratonscaunuldomnului.ro",
+      "ecoreghin@gmail.com"
+    ],
+    "description": "The Scaunul Domnului Marathon is a mountain running competition held in the Scaunul Domnului Nature Reserve, offering 42 km, 21 km, and 10 km courses, as well as races for children. The event focuses on discovering spectacular volcanic landscapes and promoting outdoor sport in safe conditions and with respect for the environment. The courses are marked and include sections with significant elevation changes, making them suitable for runners with mountain experience. Organizers provide aid stations, checkpoints, and on-course support, as well as a friendly, festive atmosphere at the finish.",
+    "course_highlights": [
+      "42 km course with 2,130 m of positive elevation gain",
+      "Spectacular views of the Călimani Ridge and areas with risky viewpoints",
+      "Tourist-marked routes with multiple checkpoints and hydration stations"
+    ],
+    "additional": "Race kits can be collected on Friday between 17:00 and 23:00, and on Saturday morning before the start. Mandatory equipment checks are conducted for safety. The awards ceremony takes place on Saturday evening, followed by a campfire. Competitor parking is arranged in a designated area near the Blidăreasa forest road, with access indicated on the map.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.94,
     "sources": [
       "https://www.maratonscaunuldomnului.ro/",
       "https://calendar.sportic.ro/events/view?hash=0fd3c9f3-46f2-417d-9c14-26e1f7e5a4d7"
@@ -23937,8 +24016,8 @@
   {
     "domain_name": "ultramaraton_galati_24_2026",
     "name": "Ultramaraton Galați 24 2026",
-    "type": "other",
-    "type_local": "Altele",
+    "type": "time",
+    "type_local": "Pe timp",
     "race_dates": [
       [
         "20261003",
@@ -23961,31 +24040,41 @@
     "nearby_cities": [
       "Galaţi"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Distanțe mixte",
-    "organizer": null,
+    "distances": "[\"50\"]",
+    "distance_m": [
+      50000
+    ],
+    "distance_keywords": [
+      "50 km"
+    ],
+    "distance_verbose": "50 km",
+    "organizer": "APCA Galați – Asociația de Sprijin pentru Părinții și Copiii cu Autism",
     "contact": null,
-    "website": null,
+    "website": "https://runmap.ro/events/ultramaraton-galati-24-2026",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://runmap.ro/register",
+    "race_info_url": "https://runmap.ro/events/ultramaraton-galati-24-2026",
+    "presumed_organizer_email": "runmap.ro@gmail.com",
+    "website_emails_found": [
+      "runmap.ro@gmail.com"
+    ],
+    "description": "Ultramarathon Galați 24 2026 is a charity endurance running event held at the Zătun Recreation Complex, near Galați, bringing together sport, community, and solidarity to support children and young people with autism. The event includes 24-hour individual and team running, fixed-distance races from 3 to 50 km, a Family Run and children’s races, as well as a symbolic 24-hour challenge on the water. Each team runs for a child or young person with autism, giving the kilometres accumulated a strong social significance. The 2026 edition takes place in a natural setting near the Danube, offering a unique sporting and humanitarian experience.",
+    "course_highlights": [
+      "24-hour endurance running, individually and in teams",
+      "A range of routes from 3 km to 50 km, including a Family Run and children’s races",
+      "Natural setting at the Zătun Recreation Complex, near the Danube"
+    ],
+    "additional": "The event includes a symbolic 24-hour kayaking event, and each team runs for a child or young person with autism from the APCA Galați family. Participants receive finisher medals and support an important social cause. Organized in partnership with the Galați County Council. Registration: https://my-run.ro/race-pay/?contestId=322.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.66,
     "sources": [
       "https://321start.run/eveniment/ultramaraton-galati-24-2026"
     ],
@@ -25111,8 +25200,8 @@
   {
     "domain_name": "sun_challenge",
     "name": "Sun Challenge",
-    "type": "other",
-    "type_local": "Altele",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20261004",
@@ -25127,9 +25216,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "București, Romania",
-    "latitude": 44.4267674,
-    "longitude": 26.1025384,
+    "location": "Parcul Natural Văcărești, București, Romania",
+    "latitude": 44.3993528,
+    "longitude": 26.1331956,
     "county": "BUCURESTI",
     "nearest_city": "Bucharest",
     "nearby_cities": [
@@ -25147,27 +25236,33 @@
       "5 km"
     ],
     "distance_verbose": "20 km, 10 km, 5 km",
-    "organizer": null,
+    "organizer": "Sun Plaza – Societatea Dezvoltare Comercial Sudului (SDCS) SRL",
     "contact": null,
-    "website": null,
+    "website": "https://www.sun-plaza.ro/sun-challenge-2026/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://www.sun-plaza.ro/formular-inscriere-sun-challenge-2026/",
+    "race_info_url": "https://www.sun-plaza.ro/sun-challenge-2026/",
+    "presumed_organizer_email": "sunchallenge2026@gmail.com",
+    "website_emails_found": [
+      "sunchallenge2026@gmail.com"
+    ],
+    "description": "Sun Challenge Văcărești is the most eco-friendly running race in Bucharest, held in Văcărești Natural Park. The event offers three race distances—5 km, 10 km, and 20 km—and promotes responsibility toward nature and the community. Participants contribute to rebuilding the little house in the heart of the park, supporting a project with a direct impact on the environment. It’s a unique opportunity to discover urban biodiversity and turn sport into an act of ecological conservation.",
+    "course_highlights": [
+      "Course through Văcărești Natural Park, a protected area with urban biodiversity",
+      "Three distances available: 5 km, 10 km, and 20 km",
+      "Support for rebuilding the little house in the heart of the park, a community and environmental project"
+    ],
+    "additional": "Payment is exclusively online by card for individuals; legal entities must contact the organizer by email. Registration and race-kit pickup are not available on race day. The event is supported by Sector 4 City Hall. Events are open to participants aged 18 and over and feature electronic timing.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.78,
     "sources": [
       "https://calendar.sportic.ro/events/view?hash=6be43743-a9e3-44a7-8bc5-dde8e9376b5e",
       "https://www.sun-plaza.ro/sun-challenge-2026/"
