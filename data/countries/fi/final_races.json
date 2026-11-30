@@ -1,91 +1,5 @@
 [
   {
-    "domain_name": "rantasaunan_lenkki",
-    "name": "Rantasaunan Lenkki",
-    "type": "other",
-    "type_local": "Muu",
-    "race_dates": [
-      [
-        "20261129",
-        "20261129"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": null,
-    "latitude": 64.8489833,
-    "longitude": 25.4637392,
-    "county": "Pohjois-Pohjanmaa",
-    "nearest_city": "Oulu",
-    "nearby_cities": [
-      "Oulu"
-    ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Sekoitettu matka",
-    "organizer": null,
-    "contact": "veikot@kp-v.fi",
-    "website": "https://www.teivostayers.fi/stayers/matti/holkat.htm",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Rantasaunan Lenkki ja Osmojuoksut juostaan perjantaina 8.6. Osmo-juoksut alkavat klo 18.00, ja juoksijat sijoitetaan sarjoihin iän mukaan. Ilmoittautumisen jälkeen juoksijat jaetaan sopiviin eriin, ja numerot jaetaan noin klo 18.00. Hintrekin lenkki starttaa klo 19.30, ja palkinnot jaetaan juoksujen jälkeen, mukaan lukien Avain Säästöpankin lahjoittama palkinto ja jäätelö kaikille osallistujille.",
-    "course_highlights": [],
-    "additional": null,
-    "images": [
-      {
-        "number": 1,
-        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Ffi%2Frantasaunan_lenkki%2Frantasaunan_lenkki_1.webp?alt=media",
-        "alt_text": "Juoksija maalissa kohottaa nyrkkiä ja hymyilee."
-      },
-      {
-        "number": 2,
-        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Ffi%2Frantasaunan_lenkki%2Frantasaunan_lenkki_2.webp?alt=media",
-        "alt_text": "Rantasaunan lenkki -juoksutapahtuman logo t-paidassa."
-      }
-    ],
-    "supplied_images": false,
-    "organizer_submitted": true,
-    "supplied_fields": [
-      "type",
-      "latitude",
-      "name",
-      "longitude",
-      "contact",
-      "county",
-      "description",
-      "race_dates",
-      "website"
-    ],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "ranking_bridge",
-      "https://juoksija.fi/tapahtumat/38-rantasaunan-lenkki/"
-    ],
-    "consolidated_ids": [
-      "f09749e0-2e4c-48cf-a995-114b95e6165b"
-    ],
-    "supplied_ids": [
-      "b9ed4ce5-4170-40bc-be43-fca1ccaefd3c"
-    ],
-    "supplied_at": "20260908",
-    "created_date": "20260908",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
     "domain_name": "jarvenpaan_maraton",
     "name": "Järvenpään Maraton",
     "type": "road",
@@ -767,52 +681,42 @@
     "nearby_cities": [
       "Tampere"
     ],
-    "distances": "[\"7.1\"]",
+    "distances": "[\"42.195\", \"21.098\", \"7.1\"]",
     "distance_m": [
+      42195,
+      21098,
       7100
     ],
-    "distance_keywords": [],
-    "distance_verbose": "7.1 km",
+    "distance_keywords": [
+      "Maraton",
+      "Puolimaraton"
+    ],
+    "distance_verbose": "Maraton, Puolimaraton, 7.1 km",
     "organizer": "Tampereen Maratonklubi ry",
     "contact": null,
     "website": "https://www.tampereenmaratonklubi.com/uutiset/joulumaraton-su-13-12-2026-ilmoitta/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "25 € klubilaisille",
-    "price_tiers": [
-      {
-        "distance": "Joulumaraton",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "25 €",
-            "deadline": "20261206",
-            "description": "Kaikki tämä klubilaisille vain hintaan 25 €."
-          }
-        ],
-        "late_fee": null
-      }
-    ],
+    "price_range": "25 € (klubin jäsenet)",
+    "price_tiers": [],
     "registration_close_date": "20261206",
-    "registration_url": "https://tamperemaraton.tapahtumiin.fi/fi/",
-    "race_info_url": "https://www.tampereenmaratonklubi.com/uutiset/joulumaraton-su-13-12-2026-ilmoitta/#start-of-content",
-    "presumed_organizer_email": "info@tremk.com",
-    "website_emails_found": [
-      "info@tremk.com"
-    ],
-    "description": "Joulumaraton Nokialla järjestetään sunnuntaina 13.12.2026. Tapahtumassa voi juosta maratonin, puolimaratonin tai omavalintaisen lyhyemmän matkan, jossa yksi kierros on 7,1 km. Osallistujille on luvassa myös kylpyläkäynti ja maittava joululounas. Tapahtuma on suunnattu Tampereen Maratonklubin jäsenille, ja osallistumismaksu on edullinen. Ilmoittautuminen on avoinna 6.12. asti.",
+    "registration_url": null,
+    "race_info_url": "https://www.tampereenmaratonklubi.com/uutiset/joulumaraton-su-13-12-2026-ilmoitta/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Joulumaraton juostaan Nokialla sunnuntaina 13.12.2026, ja sen järjestää Tampereen Maratonklubi. Matkoina ovat maraton, puolimaraton ja omavalintainen lyhyempi matka, ja yksi kierros on 7,1 km. Juoksun lisäksi luvassa on kylpyläkäynti ja joululounas. Klubin jäsenille koko paketti maksaa 25 euroa.",
     "course_highlights": [
-      "Juoksu maratonilla, puolimaratonilla tai lyhyemmällä omavalintaisella matkalla",
-      "Yksi kierros on 7,1 km",
-      "Tapahtuma pidetään Nokialla joulun alla"
+      "Maraton, puolimaraton tai omavalintainen matka",
+      "Kierroksen pituus 7,1 km",
+      "Kylpyläkäynti ja joululounas juoksun jälkeen"
     ],
-    "additional": "Tapahtumaan kuuluu myös kylpyläkäynti ja joululounas. Osallistuminen on tarkoitettu klubin jäsenille. Ilmoittautumista ei voi perua eikä maksuja palauteta, mutta osallistumisoikeuden voi siirtää toiselle henkilölle ilmoittamalla järjestäjälle. Osallistumiseen sisältyvät kylpyläkäynti ja joululounas.",
+    "additional": "Ilmoittautuminen on auki 6.12.2026 klo 23.59 asti klubin ilmoittautumissivulla, jossa klubin jäsenet ilmoittautuvat jäsenhinnalla. Ilmoittautumista ei voi perua eikä maksuja palauteta, mutta osallistumisoikeuden voi siirtää toiselle henkilölle ilmoittamalla siitä järjestäjälle.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.96,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://juoksija.fi/tapahtumat/joulumaraton-nokialla-su-13-12-2026/"
     ],
@@ -12712,6 +12616,92 @@
     ],
     "supplied_ids": [
       "b527f857-0af9-43b8-a932-6bcfbff6519c"
+    ],
+    "supplied_at": "20260908",
+    "created_date": "20260908",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null
+  },
+  {
+    "domain_name": "rantasaunan_lenkki",
+    "name": "Rantasaunan Lenkki",
+    "type": "other",
+    "type_local": "Muu",
+    "race_dates": [
+      [
+        "20261129",
+        "20261129"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": null,
+    "location": null,
+    "latitude": 64.8489833,
+    "longitude": 25.4637392,
+    "county": "Pohjois-Pohjanmaa",
+    "nearest_city": "Oulu",
+    "nearby_cities": [
+      "Oulu"
+    ],
+    "distances": "[]",
+    "distance_m": [],
+    "distance_keywords": [],
+    "distance_verbose": "Sekoitettu matka",
+    "organizer": null,
+    "contact": "veikot@kp-v.fi",
+    "website": "https://www.teivostayers.fi/stayers/matti/holkat.htm",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Rantasaunan Lenkki ja Osmojuoksut juostaan perjantaina 8.6. Osmo-juoksut alkavat klo 18.00, ja juoksijat sijoitetaan sarjoihin iän mukaan. Ilmoittautumisen jälkeen juoksijat jaetaan sopiviin eriin, ja numerot jaetaan noin klo 18.00. Hintrekin lenkki starttaa klo 19.30, ja palkinnot jaetaan juoksujen jälkeen, mukaan lukien Avain Säästöpankin lahjoittama palkinto ja jäätelö kaikille osallistujille.",
+    "course_highlights": [],
+    "additional": null,
+    "images": [
+      {
+        "number": 1,
+        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Ffi%2Frantasaunan_lenkki%2Frantasaunan_lenkki_1.webp?alt=media",
+        "alt_text": "Juoksija maalissa kohottaa nyrkkiä ja hymyilee."
+      },
+      {
+        "number": 2,
+        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Ffi%2Frantasaunan_lenkki%2Frantasaunan_lenkki_2.webp?alt=media",
+        "alt_text": "Rantasaunan lenkki -juoksutapahtuman logo t-paidassa."
+      }
+    ],
+    "supplied_images": false,
+    "organizer_submitted": true,
+    "supplied_fields": [
+      "type",
+      "latitude",
+      "name",
+      "longitude",
+      "contact",
+      "county",
+      "description",
+      "race_dates",
+      "website"
+    ],
+    "is_series": false,
+    "max_description_relevance": 0.0,
+    "sources": [
+      "ranking_bridge",
+      "https://juoksija.fi/tapahtumat/38-rantasaunan-lenkki/"
+    ],
+    "consolidated_ids": [
+      "f09749e0-2e4c-48cf-a995-114b95e6165b"
+    ],
+    "supplied_ids": [
+      "b9ed4ce5-4170-40bc-be43-fca1ccaefd3c"
     ],
     "supplied_at": "20260908",
     "created_date": "20260908",
