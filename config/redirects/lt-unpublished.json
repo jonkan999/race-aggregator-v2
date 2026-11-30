@@ -758,6 +758,42 @@
       "destination": "/en/race-calendar/",
       "permanent": true,
       "market": "lt"
+    },
+    {
+      "source": "/begimo_puslapiai/hel_rysy",
+      "destination": "/begimo-kalendorius/",
+      "permanent": true,
+      "market": "lt"
+    },
+    {
+      "source": "/begimo_puslapiai/hel_rysy/",
+      "destination": "/begimo-kalendorius/",
+      "permanent": true,
+      "market": "lt"
+    },
+    {
+      "source": "/begimo_puslapiai/hel_rysy/:path*",
+      "destination": "/begimo-kalendorius/",
+      "permanent": true,
+      "market": "lt"
+    },
+    {
+      "source": "/en/race-pages/hel_rysy",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "lt"
+    },
+    {
+      "source": "/en/race-pages/hel_rysy/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "lt"
+    },
+    {
+      "source": "/en/race-pages/hel_rysy/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "lt"
     }
   ]
 }

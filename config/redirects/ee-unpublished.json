@@ -542,6 +542,42 @@
       "destination": "/en/race-calendar/",
       "permanent": true,
       "market": "ee"
+    },
+    {
+      "source": "/jooksulehed/hel_rysy",
+      "destination": "/jooksuvoistlused/",
+      "permanent": true,
+      "market": "ee"
+    },
+    {
+      "source": "/jooksulehed/hel_rysy/",
+      "destination": "/jooksuvoistlused/",
+      "permanent": true,
+      "market": "ee"
+    },
+    {
+      "source": "/jooksulehed/hel_rysy/:path*",
+      "destination": "/jooksuvoistlused/",
+      "permanent": true,
+      "market": "ee"
+    },
+    {
+      "source": "/en/race-pages/hel_rysy",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "ee"
+    },
+    {
+      "source": "/en/race-pages/hel_rysy/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "ee"
+    },
+    {
+      "source": "/en/race-pages/hel_rysy/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "ee"
     }
   ]
 }

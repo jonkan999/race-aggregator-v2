@@ -1010,6 +1010,42 @@
       "destination": "/en/race-calendar/",
       "permanent": true,
       "market": "cz"
+    },
+    {
+      "source": "/stranky-zavodu/hel_rysy",
+      "destination": "/bezecky-kalendar/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/stranky-zavodu/hel_rysy/",
+      "destination": "/bezecky-kalendar/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/stranky-zavodu/hel_rysy/:path*",
+      "destination": "/bezecky-kalendar/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-pages/hel_rysy",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-pages/hel_rysy/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-pages/hel_rysy/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "cz"
     }
   ]
 }
