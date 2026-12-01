@@ -5,7 +5,10 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import {
+  compactRedirects,
+  filterConfigsForMarket,
   loadRedirectConfigs,
+  vercelRedirectsFromConfigs,
   mergeVercelConfig,
   mergeVercelRedirects,
   redirectToRoute,
@@ -227,5 +230,86 @@ test('real redirect config has no self-loops, cycles or two-hop chains for any m
       assert.notEqual(base(redirect.source), base(redirect.destination), `${marketCode}: self-loop ${redirect.source}`);
       assert.ok(!sources.has(base(redirect.destination)), `${marketCode}: chain ${redirect.source} -> ${redirect.destination}`);
     }
+  }
+});
+
+/** Location of the first pre-filesystem 308 route matching `urlPath`, or null (Vercel would serve or 404). */
+function resolveRoute(routes, urlPath) {
+  for (const route of routes) {
+    if (route.handle === 'filesystem') break;
+    if (!route.headers?.Location || ![301, 307, 308].includes(route.status)) continue;
+    const match = new RegExp(route.src).exec(urlPath);
+    if (match) return route.headers.Location.replace(/\$(\d)/g, (_, i) => match[Number(i)] ?? '');
+  }
+  return null;
+}
+
+function probePaths(redirect) {
+  const base = redirect.source.replace(/\/:path\*$/, '').replace(/\/+$/, '');
+  const paths = [base, `${base}/`];
+  if (redirect.source.endsWith('/:path*')) paths.push(`${base}/sub/page/`);
+  return paths;
+}
+
+test('compactRedirects drops covered exact entries and groups fixed-destination path-star redirects', () => {
+  const out = compactRedirects([
+    { source: '/p/a', destination: '/cal/x/', permanent: true },
+    { source: '/p/a/', destination: '/cal/x/', permanent: true },
+    { source: '/p/a/:path*', destination: '/cal/x/', permanent: true },
+    { source: '/p/m/:path*', destination: '/p/n/:path*', permanent: true },
+    { source: '/p/b/:path*', destination: '/cal/x/', permanent: true },
+    { source: '/p/c', destination: '/cal/y/', permanent: true },
+    { source: '/p/d/:path*', destination: '/cal/y/', permanent: true },
+    { source: '/en/p/a/:path*', destination: '/en/cal/x/', permanent: true },
+  ]);
+  assert.deepEqual(out, [
+    { source: '/p/:slug(a|b)/:path*', destination: '/cal/x/', permanent: true },
+    { source: '/p/m/:path*', destination: '/p/n/:path*', permanent: true },
+    { source: '/p/c', destination: '/cal/y/', permanent: true },
+    { source: '/p/d/:path*', destination: '/cal/y/', permanent: true },
+    { source: '/en/p/a/:path*', destination: '/en/cal/x/', permanent: true },
+  ]);
+  const route = redirectToRoute(out[0]);
+  assert.equal(route.src, '^/p/(?:a|b)(?:/(.*))?$');
+  for (const probe of ['/p/a', '/p/a/', '/p/b/x/y', '/p/b/']) {
+    assert.equal(resolveRoute([route], probe), '/cal/x/', probe);
+  }
+  assert.equal(resolveRoute([route], '/p/ab/'), null);
+  assert.equal(resolveRoute([route], '/p/'), null);
+});
+
+test('compacted real config 308s every unpublished and merged URL exactly like the full list, per market', () => {
+  const vercelJson = JSON.parse(fs.readFileSync(path.join(repoRoot, 'vercel.json'), 'utf8'));
+  const all = loadRedirectConfigs(path.join(repoRoot, 'config/redirects'));
+  const markets = JSON.parse(fs.readFileSync(path.join(repoRoot, 'config/deploy-markets.json'), 'utf8')).markets;
+  let checked = 0;
+  for (const { marketCode } of markets) {
+    const configs = filterConfigsForMarket(all, marketCode);
+    const full = vercelRedirectsFromConfigs(configs);
+    const fullRoutes = full.map(redirectToRoute);
+    const merged = mergeVercelConfig(vercelJson, configs);
+    for (const redirect of full) {
+      for (const probe of probePaths(redirect)) {
+        const expected = resolveRoute(fullRoutes, probe);
+        assert.ok(expected, `${marketCode}: reference does not redirect ${probe}`);
+        assert.equal(resolveRoute(merged.routes, probe), expected, `${marketCode}: ${probe}`);
+        checked += 1;
+      }
+    }
+  }
+  assert.ok(checked > 1000, `only ${checked} probes`);
+});
+
+test('every PL unpublished race keeps a native and /en/ 308 after compaction', () => {
+  const vercelJson = JSON.parse(fs.readFileSync(path.join(repoRoot, 'vercel.json'), 'utf8'));
+  const all = loadRedirectConfigs(path.join(repoRoot, 'config/redirects'));
+  const pl = all.find((config) => config.id === 'pl-unpublished');
+  const merged = mergeVercelConfig(vercelJson, filterConfigsForMarket(all, 'pl'));
+  const sources = pl.redirects.filter((redirect) => redirect.source.endsWith('/:path*'));
+  assert.ok(sources.some((redirect) => redirect.source.startsWith('/en/race-pages/')));
+  assert.ok(sources.some((redirect) => redirect.source.startsWith('/strony_biegow/')));
+  for (const redirect of sources) {
+    const base = redirect.source.replace(/\/:path\*$/, '');
+    assert.ok(resolveRoute(merged.routes, `${base}/`), `no 308 for ${base}/`);
   }
 });

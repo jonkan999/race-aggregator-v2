@@ -114,6 +114,77 @@ export function sanitizeRedirects(redirects) {
   return resolved;
 }
 
+// A slug that can sit inside a regex alternation and a path-to-regexp `:slug(a|b)` group unescaped.
+const GROUPABLE_SLUG = /^[A-Za-z0-9_-]+$/;
+// Keep each grouped source well below Vercel's 4096-character limit on a route `src` / redirect `source`.
+const MAX_GROUP_SOURCE_LENGTH = 2000;
+const GROUPED_SOURCE = /^(.*)\/:slug\(([A-Za-z0-9_|-]+)\)\/:path\*$/;
+
+/**
+ * Shrink a sanitized redirect list without changing where any URL ends up, so a market with many
+ * unpublished or merged races stays far below Vercel's 2048-route limit:
+ *  - `/x` and `/x/` entries are dropped when `/x/:path*` already sends them to the same destination
+ *    (the path-star route matches the bare path and the trailing slash too);
+ *  - path-star redirects with one fixed destination (an unpublished race 308ing to its city calendar)
+ *    are grouped per folder and destination into one `/folder/:slug(a|b|c)/:path*` redirect, which
+ *    becomes one regex route `^/folder/(?:a|b|c)(?:/(.*))?$`.
+ * Path-star to path-star redirects (merged duplicates) keep one entry each because their destinations
+ * differ. A group sits at the position of its first member. The real-config equivalence test checks
+ * that every original source still resolves to the same Location.
+ */
+export function compactRedirects(redirects) {
+  const starByBase = new Map();
+  for (const redirect of redirects) {
+    if (!redirect.source.endsWith(PATH_STAR)) continue;
+    const base = redirectBase(redirect.source);
+    if (!starByBase.has(base)) starByBase.set(base, redirect);
+  }
+  const kept = redirects.filter((redirect) => {
+    if (redirect.source.endsWith(PATH_STAR)) return true;
+    const star = starByBase.get(redirectBase(redirect.source));
+    return !(
+      star &&
+      !star.destination.endsWith(PATH_STAR) &&
+      star.destination === redirect.destination &&
+      star.permanent === redirect.permanent
+    );
+  });
+
+  const out = [];
+  const openGroups = new Map();
+  for (const redirect of kept) {
+    if (redirect.source.endsWith(PATH_STAR) && !redirect.destination.endsWith(PATH_STAR)) {
+      const base = redirectBase(redirect.source);
+      const cut = base.lastIndexOf('/');
+      const prefix = base.slice(0, cut);
+      const slug = base.slice(cut + 1);
+      if (cut > 0 && GROUPABLE_SLUG.test(slug)) {
+        const key = `${prefix}\u0000${redirect.destination}\u0000${redirect.permanent}`;
+        let group = openGroups.get(key);
+        if (group && group.slugs.includes(slug)) continue;
+        if (!group || group.length + slug.length + 1 > MAX_GROUP_SOURCE_LENGTH) {
+          group = { prefix, destination: redirect.destination, permanent: redirect.permanent, slugs: [], length: prefix.length + 20 };
+          openGroups.set(key, group);
+          out.push(group);
+        }
+        group.slugs.push(slug);
+        group.length += slug.length + 1;
+        continue;
+      }
+    }
+    out.push(redirect);
+  }
+
+  return out.map((entry) => {
+    if (!entry.slugs) return entry;
+    const source =
+      entry.slugs.length === 1
+        ? `${entry.prefix}/${entry.slugs[0]}${PATH_STAR}`
+        : `${entry.prefix}/:slug(${entry.slugs.join('|')})${PATH_STAR}`;
+    return { source, destination: entry.destination, permanent: entry.permanent };
+  });
+}
+
 export function vercelRedirectsFromConfigs(configs) {
   return sanitizeRedirects(
     configs.flatMap((config) =>
@@ -135,6 +206,16 @@ export function redirectToRoute(redirect) {
   const destination = String(redirect.destination ?? '');
   const status = redirect.permanent === false ? 307 : 308;
   const pathStar = '/:path*';
+
+  const grouped = GROUPED_SOURCE.exec(source);
+  if (grouped && !destination.endsWith(pathStar)) {
+    const [, prefix, alternatives] = grouped;
+    return {
+      src: `^${escapeRegex(prefix)}/(?:${alternatives})(?:/(.*))?$`,
+      headers: { Location: destination },
+      status,
+    };
+  }
 
   if (source.endsWith(pathStar) && destination.endsWith(pathStar)) {
     const sourceBase = source.slice(0, -pathStar.length);
@@ -183,7 +264,7 @@ export function fallbackRoutesFromConfigs(configs) {
 }
 
 export function mergeVercelConfig(vercelJson, configs) {
-  const redirects = vercelRedirectsFromConfigs(configs);
+  const redirects = compactRedirects(vercelRedirectsFromConfigs(configs));
   const redirectRoutes = redirects.map(redirectToRoute);
   const existingRoutes = Array.isArray(vercelJson.routes) ? vercelJson.routes : [];
   const fsIndex = existingRoutes.findIndex((route) => route && route.handle === 'filesystem');
