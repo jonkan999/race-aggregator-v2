@@ -3309,7 +3309,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
+    "start_time": "10:00",
     "location": "Kolárovo, Okres Komárno, Nitriansky kraj, Slovensko",
     "latitude": 47.9179992,
     "longitude": 17.9946853,
@@ -3318,42 +3318,75 @@
     "nearby_cities": [
       "Komárno"
     ],
-    "distances": "[\"42.195\", \"21.1\", \"10\", \"5\", \"1\"]",
+    "distances": "[\"42.2\", \"21.1\"]",
     "distance_m": [
-      42195,
-      21100,
-      10000,
-      5000,
-      1000
+      42200,
+      21100
     ],
     "distance_keywords": [
       "Maratón",
-      "Polmaratón",
-      "10 km",
-      "5 km"
+      "Polmaratón"
     ],
-    "distance_verbose": "Maratón, Polmaratón, 10 km, 5 km, 1 km",
-    "organizer": null,
+    "distance_verbose": "Maratón, Polmaratón",
+    "organizer": "Maratón klub Kolárovo - Maraton klub Gúta",
     "contact": null,
-    "website": null,
+    "website": "https://kolarovomaraton.wbl.sk/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
+    "price_range": "25-35 €",
+    "price_tiers": [
+      {
+        "distance": "maratón",
+        "tiers": [
+          {
+            "label": "tier_2",
+            "price": "25 €",
+            "deadline": "20261231",
+            "description": "do 31.12.2026 maratón a polmaratón 25.- € / osoba"
+          }
+        ],
+        "late_fee": {
+          "price": "35 €",
+          "deadline": "20270109"
+        }
+      },
+      {
+        "distance": "polmaratón",
+        "tiers": [
+          {
+            "label": "tier_2",
+            "price": "25 €",
+            "deadline": "20261231",
+            "description": "do 31.12.2026 maratón a polmaratón 25.- € / osoba"
+          }
+        ],
+        "late_fee": {
+          "price": "35 €",
+          "deadline": "20270109"
+        }
+      }
+    ],
+    "registration_close_date": "20270109",
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://kolarovomaraton.wbl.sk/15Kolarovsky-maraton---propozicia-2027.html",
+    "presumed_organizer_email": "zselyizoltan@post.sk",
+    "website_emails_found": [
+      "zselyizoltan@post.sk",
+      "mokatka@post.sk"
+    ],
+    "description": "Kolárovský trojkráľový maratón a polmaratón je tradičný bežecký závod organizovaný Maratón klubom Kolárovo - Maratón klubom Gúta. Preteky sa konajú v Kolárove, okres Komárno, a štartuje sa výstrelom z dela na Kostolnom námestí. Trať vedie mestom a okolitou krajinou, pričom cieľ je rovnaký ako štart - na Kostolnom námestí. Pretekárov čaká limitovaný počet štartujúcich, čo zaručuje kvalitnú organizáciu a príjemnú atmosféru. Registrácia prebieha platbou štartovného bankovým prevodom, pričom nie je možná online registrácia.",
+    "course_highlights": [
+      "Štart a cieľ na Kostolnom námestí v Kolárove",
+      "Bežci prechádzajú mestom a okolitou krajinou",
+      "Štart výstrelom z dela, čo je tradičný a originálny spôsob štartu"
+    ],
+    "additional": "Prezentácia a vyzdvihnutie štartových čísel prebieha v deň preteku od 07:30 do 09:20 v ZŠ Mateja Korvína v Kolárove. Počet štartujúcich je limitovaný na 200 pre maratón aj polmaratón, organizátor môže limit zvýšiť podľa záujmu. Štart je výstrelom z dela, čo je tradičný a originálny spôsob štartu. Spoločný limit je 200 účastníkov. Maratón má časový limit 6 hodín. Prezentácia a vyhodnotenie sa konajú v jedálni ZŠ Mateja Korvína s VJM; k dispozícii sú šatne a sprchy v športovej hale. Po dobehu je pre účastníkov pripravená medaila a pri vyhodnotení obed.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://beh.sk/pretek/kolarovsky-trojkralovy-maraton-a-polmaraton-13/",
       "https://www.bezeckypretek.sk/kolarovsky-trojkralovy-kolarovo-2027/"
@@ -3372,8 +3405,8 @@
   {
     "domain_name": "zimna_bezecka_seria_vysoke_tatry",
     "name": "Zimná bežecká séria Vysoké Tatry",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270109",
@@ -3383,7 +3416,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
+    "start_time": "11:30",
     "location": "Reštaurácia SPITZ, Starý Smokovec, Vysoké Tatry, Slovensko",
     "latitude": 49.1411811,
     "longitude": 20.2250054,
@@ -3405,27 +3438,34 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 7 km, 5 km, 4 km, 1 km",
-    "organizer": null,
+    "organizer": "Sport club 1896 Štrbské pleso",
     "contact": null,
-    "website": null,
+    "website": "https://pretekaj.sk/zbs2026",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://pretekaj.sk/sk/podujatia/zbs2026/registration",
+    "race_info_url": "https://pretekaj.sk/sk/podujatia/zbs2026/info/contact",
+    "presumed_organizer_email": "info@pretekaj.sk",
+    "website_emails_found": [
+      "info@pretekaj.sk",
+      "nieco@domena.sk"
+    ],
+    "description": "Zimná bežecká séria Vysoké Tatry je tradičná bežecká súťaž pozostávajúca zo štyroch samostatných pretekov v rôznych lokalitách Vysokých Tatier. Trasa vedie cez malebné horské prostredie s rôznorodým povrchom vrátane asfaltových ciest a trávnatých okruhov s prekážkami. Bežci môžu očakávať náročné prevýšenia a možnosť používania bežeckých paličiek. Seriál je vhodný pre širokú verejnosť vrátane detí a dospelých, ktorí si môžu vybrať z rôznych kategórií a vzdialeností.",
+    "course_highlights": [
+      "Trasy vedú cez rôzne lokality Vysokých Tatier s horským terénom",
+      "Prevýšenie cca 640 metrov na záverečnom kole s asfaltovým povrchom",
+      "Trávnatý povrch a pevné prekážky na úvodných pretekoch v Tatranskej Lomnici"
+    ],
+    "additional": "Používanie bežeckých paličiek je povolené na záverečnom kole. Preteky detí sa konajú v rámci úvodného kola v jazdeckom areáli Tatranskej Lomnice. Partnerské kluby môžu ponúkať vernostné alebo členské karty pre rýchlu registráciu.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": true,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.68,
     "sources": [
       "https://beh.sk/pretek/zimna-bezecka-seria-3-kolo-3/",
       "https://www.bezeckypretek.sk/zimna-bezecka-seria-vysoke-tatry-2027/"
@@ -3444,8 +3484,8 @@
   {
     "domain_name": "bajkservis_stupava_zimny_maraton_2027_run_25_km",
     "name": "BAJKSERVIS Stupava ZIMNÝ maratón 2027- run 25 km",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270116",
@@ -3456,9 +3496,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Penzión INTENZÍVA/BAJKSERVIS, Nová ulica 66, Stupava, Slovensko",
-    "latitude": 48.2797115,
-    "longitude": 17.049145,
+    "location": "BAJKSERVIS, Nová ulica, Stupava, Slovensko",
+    "latitude": 48.2797845,
+    "longitude": 17.0483128,
     "county": "Region of Bratislava",
     "nearest_city": "Bratislava",
     "nearby_cities": [
@@ -3470,27 +3510,34 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "25 km",
-    "organizer": null,
+    "organizer": "OZ Maratón",
     "contact": null,
-    "website": null,
+    "website": "https://www.stupavskymaraton.sk/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.stupavskymaraton.sk/inpage/stupava-winter-maraton-2025/",
+    "presumed_organizer_email": "info@stupavskymaraton.sk",
+    "website_emails_found": [
+      "info@stupavskymaraton.sk",
+      "lucia@stupavskymaraton.sk"
+    ],
+    "description": "BAJKSERVIS Stupava Zimný maratón 2027 je bežecký a horský cyklistický pretek v oblasti Malých Karpát, ktorý ponúka náročné trate v krásnej prírode. Podujatie je súčasťou seriálu pretekov na Slovensku a koná sa pod záštitou primátora mesta Stupava s podporou partnerov. Pretekári si môžu vybrať z viacerých disciplín vrátane horských bicyklov a behu, pričom štartuje sa v intervaloch na rôznych trasách. Organizátorom je občianske združenie Maratón Štúrova 50 a podujatie je finančne podporené Ministerstvom cestovného ruchu a športu Slovenskej republiky.",
+    "course_highlights": [
+      "Preteky vedú cez Malé Karpaty s lesnými cestami a singletrackmi",
+      "Časovky na horských a cestných bicykloch s intervalovým štartom",
+      "Kombinácia horského behu a cyklistiky s rôznymi dĺžkami tratí"
+    ],
+    "additional": "Podujatie je realizované s finančnou podporou Ministerstva cestovného ruchu a športu Slovenskej republiky a pod záštitou primátora mesta Stupava. Riaditeľ pretekov je Juraj Jánošík (+421 903 760 537). Súčasťou podujatia sú aj juniorský a detský cyklomaratónik a samostatný alebo kombinačný beh. Štartovné zahŕňa štartové číslo, čip, teplé jedlo v cieli, úschovňu a sprchy. Preteky sa konajú za každého počasia a účastníci štartujú na vlastnú zodpovednosť.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://beh.sk/pretek/stupava-winter-trophy-beh-25km-5/"
     ],
@@ -3508,8 +3555,8 @@
   {
     "domain_name": "winter_stupava_maraton_run_10_km",
     "name": "Winter Stupava maraton – run 10 km",
-    "type": "road",
-    "type_local": "Cestný beh",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270116",
@@ -3538,25 +3585,32 @@
     "distance_verbose": "10 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.stupavskymaraton.sk/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.stupavskymaraton.sk/inpage/stupava-winter-maraton-2025/",
+    "presumed_organizer_email": "info@stupavskymaraton.sk",
+    "website_emails_found": [
+      "info@stupavskymaraton.sk",
+      "lucia@stupavskymaraton.sk"
+    ],
+    "description": "Stupava Winter maratón je bežecký a horský cyklistický pretek v oblasti Malých Karpát, ktorý sa koná v Stupave. Podujatie ponúka samostatné alebo kombinované behy a cyklomaratóny pre rôzne vekové kategórie vrátane juniorov a detí. Pretek je súčasťou seriálu pretekov na Slovensku a je organizovaný s podporou mesta Stupava a Ministerstva cestovného ruchu a športu Slovenskej republiky. Miestom štartu je Penzión INTENZÍVA/BAJKSERVIS na Novej ulici 66.",
+    "course_highlights": [
+      "Preteky v oblasti Malých Karpát s horským terénom",
+      "Časovky na horských a cestných bicykloch po lesných cestách a asfaltových cestách",
+      "Samostatné a kombinačné behy a cyklomaratóny pre dospelých, juniorov a deti"
+    ],
+    "additional": "Podujatie je realizované s finančnou podporou Ministerstva cestovného ruchu a športu Slovenskej republiky a pod záštitou primátora mesta Stupava. Riaditeľ pretekov je Juraj Jánošík (+421 903 760 537). Súčasťou podujatia sú aj preteky na horských bicykloch a časovky s intervalovým štartom. Riaditeľ pretekov: Juraj Jánošík, +421 903 760 537, info@stupavskymaraton.sk.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.78,
     "sources": [
       "https://beh.sk/pretek/stupava-winter-trophy-beh-5/"
     ],
@@ -3574,8 +3628,8 @@
   {
     "domain_name": "winter_stupava_maraton",
     "name": "Winter Stupava Maraton",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270116",
@@ -3594,39 +3648,43 @@
     "nearby_cities": [
       "Bratislava"
     ],
-    "distances": "[\"286\", \"25\", \"10\", \"5\"]",
+    "distances": "[\"25\", \"10\"]",
     "distance_m": [
-      286000,
       25000,
-      10000,
-      5000
+      10000
     ],
     "distance_keywords": [
-      "10 km",
-      "5 km"
+      "10 km"
     ],
-    "distance_verbose": "286 km, 25 km, 10 km, 5 km",
+    "distance_verbose": "25 km, 10 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.stupavskymaraton.sk/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.stupavskymaraton.sk/inpage/stupava-winter-maraton-2025/",
+    "presumed_organizer_email": "info@stupavskymaraton.sk",
+    "website_emails_found": [
+      "info@stupavskymaraton.sk",
+      "lucia@stupavskymaraton.sk"
+    ],
+    "description": "Winter Stupava Maraton je pretek horských bicyklov a bežecký závod v oblasti Malých Karpát, ktorý sa koná v Stupave. Podujatie ponúka rôzne disciplíny vrátane MTB maratónu, behu a časoviek na horských a cestných bicykloch. Preteky sú súčasťou seriálu pretekov na Slovensku a organizované pod záštitou primátora mesta Stupava s podporou Ministerstva cestovného ruchu a športu SR. Pretekári môžu očakávať náročné trate v prírodnom prostredí Malých Karpát s rôznorodým terénom.",
+    "course_highlights": [
+      "Preteky v oblasti Malých Karpát s horským terénom",
+      "Časovky na cestných a horských bicykloch s intervalovým štartom",
+      "Kombinácia MTB maratónu a bežeckých disciplín"
+    ],
+    "additional": "Štartuje sa v intervaloch (30 sekúnd pre cestné bicykle, 1 minúta pre horské bicykle). Podujatie zahŕňa samostatné a kombinačné behy, juniorský a detský cyklomaratónik. Organizátorom je Občianske združenie Maratón Štúrova 50, Marianka. Podujatie je realizované s finančnou podporou Ministerstva cestovného ruchu a športu SR a pod záštitou primátora mesta Stupava. Riaditeľ pretekov: Juraj Jánošík.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.93,
     "sources": [
       "https://www.bezeckypretek.sk/winter-stupava-maraton-2027/"
     ],
@@ -3656,7 +3714,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Aupark Tower, Bratislava I, Bratislava, Slovensko",
+    "location": "Aupark Tower, Bratislava, Slovensko",
     "latitude": 48.1341732,
     "longitude": 17.1054215,
     "county": "Region of Bratislava",
@@ -3689,27 +3747,55 @@
       "5 km"
     ],
     "distance_verbose": "534 km, 50 km, Maratón, Polmaratón, 16 km, 11.6 km, 11.5 km, 11 km, 10 km, 7 km, 6 km, 5 km, 3.2 km, 1 km",
-    "organizer": null,
+    "organizer": "Športová nadácia Kotrmelec",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://www.vysledkovyservis.sk/aupark-tower-run-propozicie",
+    "fb_link": "https://www.facebook.com/ZZSBA/posts/i-ro%C4%8Dn%C3%ADk-aupark-tower-run-%EF%B8%8F%EF%B8%8F20-poschod%C3%AD-470-schodov-a-77-m-prev%C3%BD%C5%A1enie-adam-a-mar/1243885303900202/",
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "AUPARK TOWER RUN",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "28 €",
+            "deadline": "20270323",
+            "description": "Pri online registrácií do 23. marca (23:59) - 28 €"
+          },
+          {
+            "label": "tier_2",
+            "price": "38 €",
+            "deadline": "20270327",
+            "description": "následne, do ukončenia online registrácie - 38 €"
+          }
+        ],
+        "late_fee": {
+          "price": "45 €",
+          "deadline": "20270123"
+        }
+      }
+    ],
+    "registration_close_date": "20270327",
+    "registration_url": "https://www.vysledkovyservis.sk/aupark-tower-run-prihlaska",
+    "race_info_url": "https://www.vysledkovyservis.sk/aupark-tower-run-propozicie",
+    "presumed_organizer_email": "prihlaska@vysledkovyservis.sk",
+    "website_emails_found": [
+      "prihlaska@vysledkovyservis.sk"
+    ],
+    "description": "Aupark Tower Run je unikátny beh do výšky, ktorý sa koná v Aupark Tower v Bratislave. Pretekári zdolávajú 20 poschodí a 470 schodov, pričom cieľom je prekonať výškový rozdiel vlastnými silami bez použitia výťahu. Štartuje sa jednotlivo v 30 sekundových intervaloch a čas sa meria elektronickou časomiery. Každý účastník po úspešnom zdolaní trate získa medailu finisher a štartovný balíček s občerstvením a fotografiou z cieľa.",
+    "course_highlights": [
+      "20 poschodí a 470 schodov v Aupark Tower",
+      "Individuálny štart v 30 sekundových intervaloch",
+      "Elektronická časomiera spustená vybehnutím zo štartu"
+    ],
+    "additional": "Prezentácia pretekárov prebieha na recepcii Aupark Tower v deň pretekov od 9:30 do 10:45. Štartovný balíček obsahuje proteinový sendvič, proteinovú tyčinku, vodu a fotografiu z cieľa do 24 hodín. Možnosť zakúpenia limitovaných funkčných tričiek Slovak Towerrunning Cup do 15.3.2027 pri online registrácii. V predchádzajúcich ročníkoch sa štartovalo jednotlivo v 30-sekundových intervaloch a čas sa meral elektronicky.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.79,
     "sources": [
       "https://www.bezeckypretek.sk/aupark-tower-run-bratislava-i-2027/"
     ],
@@ -3803,8 +3889,8 @@
   {
     "domain_name": "zimna_bezecka_seria_4_kolo",
     "name": "Zimná bežecká séria 4. kolo",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20270206",
@@ -3829,27 +3915,34 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "6.7 km",
-    "organizer": null,
+    "organizer": "Sport club 1896 Štrbské Pleso",
     "contact": null,
-    "website": null,
+    "website": "https://pretekaj.sk/zbs2026",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
+    "registration_url": "https://pretekaj.sk/sk/podujatia/zbs2026/preteky/3282/registration/competitors",
+    "race_info_url": "https://pretekaj.sk/zbs2026/preteky/3282",
+    "presumed_organizer_email": "info@pretekaj.sk",
+    "website_emails_found": [
+      "info@pretekaj.sk",
+      "nieco@domena.sk"
+    ],
+    "description": "Zimná bežecká séria Vysoké Tatry 2026-2027 je 13. ročník série štyroch samostatných pretekov v rôznych lokalitách Vysokých Tatier. Záverečné 4. kolo štartuje v Tatranskej Polianke a končí pri Horskom hoteli Sliezsky dom. Trasa má približne 6,7 km, vedie asfaltovou cestou a má prevýšenie okolo 640 metrov. Používanie bežeckých paličiek je povolené, čo umožňuje lepší výkon v horskom teréne.",
+    "course_highlights": [
+      "Trasa vedie asfaltovou cestou",
+      "Dĺžka trate cca 6,7 km",
+      "Prevýšenie cca 640 metrov"
+    ],
     "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://beh.sk/pretek/zimna-bezecka-seria-4-kolo-3/"
     ],
@@ -3942,8 +4035,8 @@
   {
     "domain_name": "zarnovicky_beh",
     "name": "Žarnovický beh",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270220",
@@ -3954,44 +4047,52 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Žarnovica, Okres Žarnovica, Banskobystrický kraj, Slovensko",
-    "latitude": 48.4484045,
-    "longitude": 18.6555953,
+    "location": "Mestské trhovisko, Májová ulica, Žarnovica, Slovensko",
+    "latitude": 48.4850068,
+    "longitude": 18.7136102,
     "county": "Region of Banská Bystrica",
-    "nearest_city": "Nitra",
+    "nearest_city": "Banská Bystrica",
     "nearby_cities": [],
-    "distances": "[\"10\", \"8\", \"5\"]",
+    "distances": "[\"10\"]",
     "distance_m": [
-      10000,
-      8000,
-      5000
+      10000
     ],
     "distance_keywords": [
-      "10 km",
-      "5 km"
+      "10 km"
     ],
-    "distance_verbose": "10 km, 8 km, 5 km",
-    "organizer": null,
+    "distance_verbose": "10 km",
+    "organizer": "Mesto Žarnovica a Bežci ZC RUN",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://www.zarnovica.sk",
+    "fb_link": "https://www.facebook.com/profile.php?id=100080817456290",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://www.zarnovica.sk/registracia-na-portal.html",
+    "race_info_url": "https://www.zarnovica.sk",
+    "presumed_organizer_email": "info@zarnovica.eu",
+    "website_emails_found": [
+      "info@zarnovica.eu",
+      "podatelna@zarnovica.eu",
+      "webmaster@zarnovica.eu",
+      "webyportal@webygroup.sk",
+      "20podatelna@zarnovica.eu",
+      "20webmaster@zarnovica.eu"
+    ],
+    "description": "Žarnovický beh je tradičné zimné bežecké podujatie v Žarnovici, ktoré pozýva hobby aj výkonnostných bežcov na trailovú trať v meste a jeho okolí. Hlavná trasa meria približne 10 km a vedie z centra smerom do lesov nad mestom. Kombinácia asfaltu a terénu spolu s výraznejším prevýšením ponúka aktívnu bežeckú výzvu v zimnej atmosfére.",
+    "course_highlights": [
+      "Približne 10 km dlhá trailová trať",
+      "Okruh zo Žarnovice do lesov nad mestom",
+      "Zmiešaný povrch: približne 15 % asfalt a 85 % terén, s prevýšením okolo 400 m"
+    ],
+    "additional": "Štart aj cieľ bývajú pri Mestskom trhovisku na Májovej ulici. Časový limit trate je 120 minút.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.87,
     "sources": [
       "https://www.bezeckypretek.sk/zarnovicky-beh-zarnovica-2027/"
     ],
@@ -4280,12 +4381,6 @@
         "distance": "Detské behy 30 m - 1000 m",
         "tiers": [
           {
-            "label": "tier_1",
-            "price": "2 €",
-            "deadline": "20261130",
-            "description": "Od 01.11.2026 do 30. novembra 2026 2 €"
-          },
-          {
             "label": "tier_2",
             "price": "3 €",
             "deadline": "20261231",
@@ -4309,12 +4404,6 @@
       {
         "distance": "Numiron štafety 5,1 km",
         "tiers": [
-          {
-            "label": "tier_1",
-            "price": "60 €",
-            "deadline": "20261130",
-            "description": "Od 13.10.2026 do 30. novembra 2026 60 €"
-          },
           {
             "label": "tier_2",
             "price": "63 €",
@@ -4346,12 +4435,6 @@
         "distance": "Nordic Walking 5,1 km",
         "tiers": [
           {
-            "label": "tier_1",
-            "price": "16 €",
-            "deadline": "20261130",
-            "description": "Od 13.10.2026 do 30. novembra 2026 16 €"
-          },
-          {
             "label": "tier_2",
             "price": "18 €",
             "deadline": "20261231",
@@ -4381,12 +4464,6 @@
       {
         "distance": "ALS 21 km · Trail",
         "tiers": [
-          {
-            "label": "tier_1",
-            "price": "25 €",
-            "deadline": "20261130",
-            "description": "Od 13.10.2026 do 30. novembra 2026 25 €"
-          },
           {
             "label": "tier_2",
             "price": "28 €",
@@ -10834,12 +10911,6 @@
         "distance": "Beh Márie Marcibálovej 21,5 km",
         "tiers": [
           {
-            "label": "tier_1",
-            "price": "20€",
-            "deadline": "20261130",
-            "description": "od 01.11.2026 - 20€"
-          },
-          {
             "label": "tier_2",
             "price": "25€",
             "deadline": "20270430",
@@ -10861,12 +10932,6 @@
         "distance": "KERICross 10 km",
         "tiers": [
           {
-            "label": "tier_1",
-            "price": "10€",
-            "deadline": "20261130",
-            "description": "od 01.11.2026 - 10€"
-          },
-          {
             "label": "tier_2",
             "price": "15€",
             "deadline": "20270430",
@@ -10887,12 +10952,6 @@
       {
         "distance": "Beh mestom 4,5 km",
         "tiers": [
-          {
-            "label": "tier_1",
-            "price": "10€",
-            "deadline": "20261130",
-            "description": "od 01.11.2026 - 10€"
-          },
           {
             "label": "tier_2",
             "price": "15€",
