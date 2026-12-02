@@ -4,6 +4,7 @@
 // JSON instead of downloading the same payload back from Supabase.
 import crypto from 'node:crypto';
 import util from 'node:util';
+import { slimPagePayload } from '../../src/lib/raceListRpcContract.js';
 
 function textOrNull(value) {
   return typeof value === 'string' ? value : null;
@@ -94,18 +95,26 @@ export function snapshotRowFromJson(race, intRace, nativeLocale, dbRow) {
     longitude: dbRow.longitude ?? null,
     distance_m: cols.distance_m,
     website: cols.website,
-    payload: race,
+    payload: slimPagePayload(race),
     race_translations: raceTranslations(race, intRace, nativeLocale),
   };
 }
 
 const TRANSLATION_COMPARE_FIELDS = ['name', 'description', 'type_local', 'distance_verbose', 'additional'];
 
+function payloadForCompare(value) {
+  if (value == null) return null;
+  return slimPagePayload(value);
+}
+
 /** Returns a list of differences between a full Supabase row and a JSON-rebuilt row. */
 export function diffSnapshotRows(dbRow, jsonRow) {
   const diffs = [];
-  for (const key of ['domain_name', 'county', 'race_type', 'origin_country', 'race_dates', 'distance_m', 'website', 'payload']) {
+  for (const key of ['domain_name', 'county', 'race_type', 'origin_country', 'race_dates', 'distance_m', 'website']) {
     if (!util.isDeepStrictEqual(dbRow?.[key] ?? null, jsonRow?.[key] ?? null)) diffs.push(key);
+  }
+  if (!util.isDeepStrictEqual(payloadForCompare(dbRow?.payload), payloadForCompare(jsonRow?.payload))) {
+    diffs.push('payload');
   }
   const dbTranslations = new Map((dbRow?.race_translations ?? []).map((entry) => [entry.locale, entry]));
   const jsonTranslations = new Map((jsonRow?.race_translations ?? []).map((entry) => [entry.locale, entry]));

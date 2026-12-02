@@ -4,6 +4,11 @@
   "installCommand": "npm install",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "functions": {
+    "api/race-list.js": {
+      "regions": ["arn1"]
+    }
+  },
   "routes": [
     {
       "src": "^/Rennseiten(?:/(.*))?$",

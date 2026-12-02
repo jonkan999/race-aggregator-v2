@@ -23,6 +23,7 @@ const backupPath = path.join(root, 'supabase/backups/get_races_list_page_2026-11
 const listIslandPath = path.join(root, 'src/components/RaceListPageIsland.tsx');
 const cardDisplayPath = path.join(root, 'src/lib/raceCardDisplay.ts');
 const fetchPath = path.join(root, 'src/lib/fetchRaceListPage.ts');
+const cachedFetchPath = path.join(root, 'src/lib/fetchRaceListFromCachedApi.ts');
 const apiPath = path.join(root, 'api/race-list.js');
 
 test('freezes the get_races_list_page used-field contract', () => {
@@ -131,14 +132,22 @@ test('list cards and filters only read contracted payload keys', () => {
 
 test('the list island prefers the cached same-origin API', () => {
   const island = fs.readFileSync(listIslandPath, 'utf8');
-  const fetchSource = fs.readFileSync(fetchPath, 'utf8');
+  const fetchSource = `${fs.readFileSync(fetchPath, 'utf8')}\n${fs.readFileSync(cachedFetchPath, 'utf8')}`;
   const api = fs.readFileSync(apiPath, 'utf8');
+  const vercel = JSON.parse(fs.readFileSync(path.join(root, 'vercel.json'), 'utf8'));
   assert.match(island, /fetchRaceListPage\(rpcParams\)/);
   assert.doesNotMatch(island, /getSupabaseBrowserClient/);
   assert.match(fetchSource, /\/api\/race-list\?/);
   assert.match(fetchSource, /get_races_list_page/);
+  assert.match(fetchSource, /reason === 'failed'/);
+  assert.match(fetchSource, /reason: 'missing'/);
   assert.match(api, /s-maxage=1800/);
   assert.match(api, /stale-while-revalidate=86400/);
+  // Cache headers belong only on the successful response, not on 502s.
+  const failedIndex = api.indexOf("list_rpc_failed");
+  const successCacheIndex = api.lastIndexOf("Cache-Control");
+  assert.ok(successCacheIndex > failedIndex, 'Cache-Control must be set only after a successful RPC');
+  assert.deepEqual(vercel.functions?.['api/race-list.js']?.regions, ['arn1']);
 });
 
 test('pickUsedRaceListRow keeps contracted values and drops the rest of the payload', () => {

@@ -68,11 +68,34 @@ function rpcBody(query) {
   };
 }
 
-export default async function handler(req, res) {
-  res.setHeader('Cache-Control', CACHE_CONTROL);
-  res.setHeader('CDN-Cache-Control', CACHE_CONTROL);
-  res.setHeader('Vercel-CDN-Cache-Control', CACHE_CONTROL);
+export async function fetchListRpc(url, key, body, fetchImpl = fetch) {
+  const endpoint = `${String(url).replace(/\/$/, '')}/rest/v1/rpc/get_races_list_page`;
+  const request = {
+    method: 'POST',
+    headers: {
+      'content-type': 'application/json',
+      accept: 'application/json',
+      apikey: key,
+      authorization: `Bearer ${key}`,
+    },
+    body: JSON.stringify(body),
+  };
 
+  let lastFailure = null;
+  for (let attempt = 1; attempt <= 2; attempt += 1) {
+    try {
+      const response = await fetchImpl(endpoint, request);
+      const text = await response.text();
+      if (response.ok) return { ok: true, text };
+      lastFailure = { status: response.status };
+    } catch (error) {
+      lastFailure = { error };
+    }
+  }
+  return { ok: false, lastFailure };
+}
+
+export default async function handler(req, res) {
   if (req.method !== 'GET') {
     res.setHeader('Allow', 'GET');
     return res.status(405).json({ error: 'method_not_allowed' });
@@ -89,22 +112,14 @@ export default async function handler(req, res) {
     return res.status(400).json({ error: 'missing_country' });
   }
 
-  const response = await fetch(`${String(url).replace(/\/$/, '')}/rest/v1/rpc/get_races_list_page`, {
-    method: 'POST',
-    headers: {
-      'content-type': 'application/json',
-      accept: 'application/json',
-      apikey: key,
-      authorization: `Bearer ${key}`,
-    },
-    body: JSON.stringify(body),
-  });
-
-  const text = await response.text();
-  if (!response.ok) {
+  const result = await fetchListRpc(url, key, body);
+  if (!result.ok) {
     return res.status(502).json({ error: 'list_rpc_failed' });
   }
 
+  res.setHeader('Cache-Control', CACHE_CONTROL);
+  res.setHeader('CDN-Cache-Control', CACHE_CONTROL);
+  res.setHeader('Vercel-CDN-Cache-Control', CACHE_CONTROL);
   res.setHeader('content-type', 'application/json; charset=utf-8');
-  return res.status(200).send(text);
+  return res.status(200).send(result.text);
 }

@@ -84,6 +84,46 @@ test('snapshot row rebuilt from JSON matches the equivalent Supabase row', () =>
   assert.deepEqual(diffSnapshotRows(noEn, rebuilt), ['translation:en:only-json']);
 });
 
+test('hybrid compare ignores bulky payload keys dropped by races_for_pages', () => {
+  const fullRace = {
+    ...race,
+    sources: [{ url: 'https://example.no/source' }],
+    nearby_foreign_cities: [{ name: 'Bergen' }],
+    website_emails_found: ['x@example.com'],
+    pipeline_log: 'secret',
+  };
+  const viewPayload = {
+    name: 'Fjordløpet',
+    description: 'Flat og rask.',
+    additional_info: 'Start 12:00',
+    course_highlights: ['Fjord', 7, 'Bro'],
+    type_local: 'Gateløp',
+    distance_verbose: '10 km',
+    website: 'https://example.no',
+    distance_m: [10000],
+  };
+  const dbRow = {
+    id: 'uuid-1',
+    domain_name: 'fjordlopet',
+    county: 'Vestland',
+    race_type: 'road',
+    origin_country: null,
+    race_dates: [['20270501', '20270501']],
+    latitude: 60.4711503,
+    longitude: 5.3273573,
+    distance_m: [10000],
+    website: 'https://example.no',
+    payload: viewPayload,
+    race_translations: raceTranslations(fullRace, intRace, 'no'),
+  };
+  const rebuilt = snapshotRowFromJson(fullRace, intRace, 'no', dbRow);
+  assert.equal(rebuilt.payload.sources, undefined);
+  assert.equal(rebuilt.payload.nearby_foreign_cities, undefined);
+  assert.deepEqual(diffSnapshotRows(dbRow, rebuilt), []);
+  const drifted = { ...dbRow, payload: { ...viewPayload, description: 'Ny tekst' } };
+  assert.deepEqual(diffSnapshotRows(drifted, rebuilt), ['payload']);
+});
+
 test('dedupeByDomain keeps the last occurrence like sequential upserts', () => {
   const out = dedupeByDomain([{ domain_name: 'a', v: 1 }, { domain_name: 'b' }, { domain_name: 'a', v: 2 }]);
   assert.deepEqual(out.map((r) => r.domain_name).sort(), ['a', 'b']);

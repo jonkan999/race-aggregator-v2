@@ -158,6 +158,16 @@ test('fallbackRoutes go after the filesystem handle and collapse :path* sources'
   assert.deepEqual(mergeVercelConfig(merged, cfg), merged);
 });
 
+test('merge keeps the race-list function region pin', async () => {
+  const { mergeVercelConfig } = await import('../scripts/merge-vercel-redirects.mjs');
+  const base = {
+    functions: { 'api/race-list.js': { regions: ['arn1'] } },
+    routes: [{ handle: 'filesystem' }],
+  };
+  const merged = mergeVercelConfig(base, [{ id: 'x', redirects: [{ source: '/old', destination: '/new' }], fallbackRoutes: [] }]);
+  assert.deepEqual(merged.functions, { 'api/race-list.js': { regions: ['arn1'] } });
+});
+
 test('market filter keeps only that market redirects plus unscoped ones', async () => {
   const { filterConfigsForMarket } = await import('../scripts/merge-vercel-redirects.mjs');
   const configs = [
