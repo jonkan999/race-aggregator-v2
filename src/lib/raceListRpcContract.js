@@ -113,7 +113,24 @@ export function slimListPayload(payload = {}) {
   return Object.fromEntries(RACE_LIST_RPC_PAYLOAD_KEYS.map((key) => [key, source[key] ?? null]));
 }
 
+/** Mirrors jsonb_strip_nulls: drop object nulls recursively, keep null array elements. */
+function stripJsonbNulls(value) {
+  if (Array.isArray(value)) return value.map((entry) => stripJsonbNulls(entry));
+  if (value && typeof value === 'object') {
+    const out = {};
+    for (const [key, child] of Object.entries(value)) {
+      if (child === null) continue;
+      out[key] = stripJsonbNulls(child);
+    }
+    return out;
+  }
+  return value;
+}
+
 export function slimPagePayload(payload = {}) {
   const source = payload && typeof payload === 'object' ? payload : {};
-  return Object.fromEntries(RACE_PAGE_PAYLOAD_KEYS.map((key) => [key, source[key]]).filter(([, value]) => value != null));
+  const slim = Object.fromEntries(
+    RACE_PAGE_PAYLOAD_KEYS.map((key) => [key, source[key]]).filter(([, value]) => value != null),
+  );
+  return stripJsonbNulls(slim);
 }

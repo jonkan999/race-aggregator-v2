@@ -196,4 +196,10 @@ test('pickUsedRaceListRow keeps contracted values and drops the rest of the payl
   assert.equal(slimListPayload({ nearest_city: 'Oslo' }).nearest_city, 'Oslo');
   assert.equal(slimPagePayload({ nearest_city: 'Oslo', nearby_foreign_cities: [] }).nearby_foreign_cities, undefined);
   assert.equal(slimPagePayload({ nearest_city: 'Oslo', organizer: 'Club' }).organizer, 'Club');
+  assert.deepEqual(
+    slimPagePayload({
+      price_tiers: [{ late_fee: null, tiers: [{ deadline: null, price: '10' }, null] }],
+    }).price_tiers,
+    [{ tiers: [{ price: '10' }, null] }],
+  );
 });

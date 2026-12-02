@@ -91,6 +91,18 @@ test('hybrid compare ignores bulky payload keys dropped by races_for_pages', () 
     nearby_foreign_cities: [{ name: 'Bergen' }],
     website_emails_found: ['x@example.com'],
     pipeline_log: 'secret',
+    price_tiers: [
+      {
+        distance: '10 km',
+        tiers: [{ label: 'tier_1', price: '100', deadline: null }],
+        late_fee: null,
+      },
+      {
+        distance: '21 km',
+        tiers: [null, { label: 'tier_1', price: '200', deadline: '20270101' }],
+        late_fee: { amount: '20', deadline: null },
+      },
+    ],
   };
   const viewPayload = {
     name: 'Fjordløpet',
@@ -101,6 +113,17 @@ test('hybrid compare ignores bulky payload keys dropped by races_for_pages', () 
     distance_verbose: '10 km',
     website: 'https://example.no',
     distance_m: [10000],
+    price_tiers: [
+      {
+        distance: '10 km',
+        tiers: [{ label: 'tier_1', price: '100' }],
+      },
+      {
+        distance: '21 km',
+        tiers: [null, { label: 'tier_1', price: '200', deadline: '20270101' }],
+        late_fee: { amount: '20' },
+      },
+    ],
   };
   const dbRow = {
     id: 'uuid-1',
@@ -119,6 +142,9 @@ test('hybrid compare ignores bulky payload keys dropped by races_for_pages', () 
   const rebuilt = snapshotRowFromJson(fullRace, intRace, 'no', dbRow);
   assert.equal(rebuilt.payload.sources, undefined);
   assert.equal(rebuilt.payload.nearby_foreign_cities, undefined);
+  assert.equal(rebuilt.payload.price_tiers[0].late_fee, undefined);
+  assert.equal(rebuilt.payload.price_tiers[0].tiers[0].deadline, undefined);
+  assert.equal(rebuilt.payload.price_tiers[1].tiers[0], null);
   assert.deepEqual(diffSnapshotRows(dbRow, rebuilt), []);
   const drifted = { ...dbRow, payload: { ...viewPayload, description: 'Ny tekst' } };
   assert.deepEqual(diffSnapshotRows(drifted, rebuilt), ['payload']);
