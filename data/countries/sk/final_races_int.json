@@ -1768,52 +1768,49 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Petržalka, Bratislava, Slovakia",
-    "latitude": 48.11087000000001,
-    "longitude": 17.1115426,
+    "location": "PUMP fitness centre, Petržalka, Bratislava, Slovakia",
+    "latitude": 48.1232583,
+    "longitude": 17.133738,
     "county": "Region of Bratislava",
     "nearest_city": "Bratislava",
     "nearby_cities": [
       "Bratislava"
     ],
-    "distances": "[\"50\", \"42.2\", \"16\", \"11.6\", \"10\", \"5\", \"3.2\"]",
+    "distances": "[\"5\"]",
     "distance_m": [
-      50000,
-      42200,
-      16000,
-      11600,
-      10000,
-      5000,
-      3200
+      5000
     ],
     "distance_keywords": [
-      "50 km",
-      "Maratón",
-      "10 km",
       "5 km"
     ],
-    "distance_verbose": "50 km, Maratón, 16 km, 11.6 km, 10 km, 5 km, 3.2 km",
-    "organizer": null,
+    "distance_verbose": "5 km",
+    "organizer": "Športová nadácia Kotrmelec",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://www.nadaciakotrmelec.sk/tony-treadmill-run",
+    "fb_link": "https://www.facebook.com/sportovanadacia.kotrmelec/posts/-kalend%C3%A1r-podujat%C3%AD-2026-priprav-sa-na-poriadnu-d%C3%A1vku-v%C3%BDziev-v-roku-2026-%EF%B8%8F-%C4%8Dakaj%C3%BA/1222721693258770/",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.nadaciakotrmelec.sk/tony-treadmill-run#obsah",
+    "presumed_organizer_email": "nadaciakotrmelec@gmail.com",
+    "website_emails_found": [
+      "nadaciakotrmelec@gmail.com"
+    ],
+    "description": "Tony Treadmill Run is a competitive event where runners complete 5 kilometres on a treadmill in separate waves, competing for the best time. The event is intended for both competitive and recreational runners who want to test their abilities in an unconventional setting. It is organised by the Kotrmelec Sports Foundation under the auspices of the Slovak Treadmill Running Association, which verifies the results. Tony Treadmill Run has become an important part of the development of treadmill running in Slovakia, and in 2023 it hosted the first Slovak Championships in this discipline.",
+    "course_highlights": [
+      "5-kilometre treadmill race",
+      "Wave starts",
+      "Official verification of results by the Slovak Treadmill Running Association"
+    ],
+    "additional": "Runners start in separate waves. The event welcomes both competitive and recreational runners. Tony Treadmill Run is part of the charitable activities of the Kotrmelec Sports Foundation, which supports children and sports projects. Results are verified by the Slovak Treadmill Running Association (SABBP).",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.71,
     "sources": [
       "https://www.bezeckypretek.sk/tony-treadmill-run-bratislava-petrzalka-2026/"
     ],
@@ -1918,7 +1915,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "10:50",
+    "start_time": "11:00",
     "location": "Vitamín Pub Gallery, Fajgalská 2, Pezinok, Slovakia",
     "latitude": 48.29086,
     "longitude": 17.2557349,
@@ -4121,10 +4118,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Lakeside Park Run, Bratislava, Slovakia",
-    "latitude": 48.1727119,
-    "longitude": 17.1430374,
+    "start_time": "11:00",
+    "location": "Lakeside Park, Tomášikova ulica, Bratislava, Slovakia",
+    "latitude": 48.17260640000001,
+    "longitude": 17.143013,
     "county": "Region of Bratislava",
     "nearest_city": "Bratislava",
     "nearby_cities": [
@@ -4155,27 +4152,55 @@
       "5 km"
     ],
     "distance_verbose": "534 km, 50 km, Maratón, Polmaratón, 16 km, 11.6 km, 11.5 km, 11 km, 10 km, 7 km, 6 km, 5 km, 3.2 km, 1 km",
-    "organizer": null,
+    "organizer": "Športová Nadácia Kotrmelec",
     "contact": null,
-    "website": null,
+    "website": "https://www.vysledkovyservis.sk/lakeside-park-run-propozicie",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "Lakeside Park Run",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "28 €",
+            "deadline": "20270406",
+            "description": "Pri online registrácií do 6. apríla (23:59) - 28 €"
+          },
+          {
+            "label": "tier_2",
+            "price": "38 €",
+            "deadline": "20270410",
+            "description": "následne, do ukončenia online registrácie - 38 €"
+          }
+        ],
+        "late_fee": {
+          "price": "45 €",
+          "deadline": "20270410"
+        }
+      }
+    ],
+    "registration_close_date": "20270410",
+    "registration_url": "https://www.vysledkovyservis.sk/lakeside-park-run-prihlaska",
+    "race_info_url": "https://www.vysledkovyservis.sk/lakeside-park-run-propozicie",
+    "presumed_organizer_email": "prihlaska@vysledkovyservis.sk",
+    "website_emails_found": [
+      "prihlaska@vysledkovyservis.sk"
+    ],
+    "description": "Lakeside Park Run is a unique race in Bratislava, held in the beautiful surroundings of Lakeside Park on Tomášikova Street. Competitors start individually at 30-second intervals and overcome the elevation using their own strength, without using the elevator. Time is measured electronically from start to finish. After successfully completing the course, each participant receives a unique finisher medal and a race pack with refreshments and a photo.",
+    "course_highlights": [
+      "Start and finish at Lakeside Park, Bratislava",
+      "Individual starts at 30-second intervals",
+      "Overcome the elevation by running, walking or crawling, without using the elevator"
+    ],
+    "additional": "Race-day registration is from 9:30 to 10:45 at the Lakeside Park reception. The race pack contains a protein sandwich, a protein bar, water, and a photo of the participant, provided within 24 hours after the race. Competitors must be at least 16 years old on race day. Use of the elevator is prohibited during the race.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.68,
     "sources": [
       "https://www.bezeckypretek.sk/lakeside-park-run-bratislava-2027/"
     ],
@@ -4763,8 +4788,8 @@
   {
     "domain_name": "pavucikova_hodinovka_a_12_minutovka",
     "name": "Pavúčikova hodinovka a 12 minútovka",
-    "type": "time",
-    "type_local": "Časový pretek",
+    "type": "track",
+    "type_local": "Dráha",
     "race_dates": [
       [
         "20270327",
@@ -4775,9 +4800,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Levice, Okres Levice, Nitriansky kraj, Slovakia",
-    "latitude": 48.0701309,
-    "longitude": 18.6988918,
+    "location": "FK Slovan Levice Football Stadium, Levice, Slovakia",
+    "latitude": 48.2196355,
+    "longitude": 18.5953999,
     "county": "Region of Nitra",
     "nearest_city": "Nitra",
     "nearby_cities": [],
@@ -4791,27 +4816,49 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "FK Slovan Levice",
     "contact": null,
-    "website": null,
+    "website": "https://pobehni.sk/pavucik-hodinovka27/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "Pavúčik hodinovka a 12 minútovka",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "5 €",
+            "deadline": "20270326",
+            "description": "Štartovné pre bežcov na 1 hodinu a 12 minút"
+          }
+        ],
+        "late_fee": {
+          "price": "25 €",
+          "deadline": "20270327"
+        }
+      }
+    ],
+    "registration_close_date": "20270327",
+    "registration_url": "https://pobehni.sk/o-nas/",
+    "race_info_url": "https://pobehni.sk/o-nas/",
+    "presumed_organizer_email": "pavuciksportteam@gmail.com",
+    "website_emails_found": [
+      "pavuciksportteam@gmail.com"
+    ],
+    "description": "Pavúčikova Hour Run and 12-Minute Run is a running event held at the FK Slovan Levice football stadium, offering 1-hour and 12-minute competitions. The event is suitable for runners of various levels who want to take on a challenge in time-limited events. The organizers emphasize community, a healthy lifestyle, and inspiration to stay active outdoors and on the road. The atmosphere is friendly and motivating, making it suitable for anyone who wants to push their limits and enjoy unforgettable moments.",
+    "course_highlights": [
+      "1-hour and 12-minute runs at the FK Slovan Levice football stadium",
+      "Option to choose a road or nature route",
+      "The event supports community and a healthy lifestyle"
+    ],
+    "additional": "The event is part of a series of running and sporting experiences organized to inspire people to lead an active lifestyle and push beyond their own limits.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.89,
     "sources": [
       "https://www.bezeckypretek.sk/pavucikova-hodinovka-levice-2027/"
     ],
@@ -4849,40 +4896,43 @@
     "nearby_cities": [
       "Košice"
     ],
-    "distances": "[\"51\", \"50\", \"10\", \"5\"]",
+    "distances": "[\"50\", \"10\"]",
     "distance_m": [
-      51000,
       50000,
-      10000,
-      5000
+      10000
     ],
     "distance_keywords": [
       "50 km",
-      "10 km",
-      "5 km"
+      "10 km"
     ],
-    "distance_verbose": "51 km, 50 km, 10 km, 5 km",
-    "organizer": null,
+    "distance_verbose": "50 km, 10 km",
+    "organizer": "Spartan Race",
     "contact": null,
-    "website": null,
+    "website": "https://sk.spartan.com/sk/race/detail/10912/overview",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://sk.spartan.com/sk/race/detail/10912/overview",
+    "presumed_organizer_email": "dobrovolnici.sk@spartan-ceu.com",
+    "website_emails_found": [
+      "dobrovolnici.sk@spartan-ceu.com"
+    ],
+    "description": "Kojšovská hoľa Spartan Trail 2027 offers an unforgettable challenge in the heart of the Volovské Hills, with varied terrain ranging from forest roads and meadows to breathtaking views. Runners can choose between a 10 km course and a challenging 50 km Ultra course that will test their endurance, legs, and resolve. This obstacle-free trail run delivers the pure essence of trail running and is suitable for everyone who loves nature and a challenge. The organizers offer the option to give the race as a gift and the flexibility to transfer a registration until the Tuesday before race day.",
+    "course_highlights": [
+      "Varied terrain including forest roads and meadows",
+      "Breathtaking views in the heart of the Volovské Hills",
+      "An obstacle-free course where the runner’s endurance and strength are what count"
+    ],
+    "additional": "You can give the race as a gift with a printed voucher. You can transfer your registration to another person in your profile until the Tuesday before race day. Mandatory equipment is required for the 50 km Ultra, as specified in the race rules.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://www.bezeckypretek.sk/kojsovska-hola-spartan-2027/"
     ],
@@ -4900,8 +4950,8 @@
   {
     "domain_name": "modry_kamen_trails",
     "name": "Modrý Kameň Trails",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270403",
@@ -4911,10 +4961,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Modrý Kameň, Veľký Krtíš District, Slovakia",
-    "latitude": 48.24054899999999,
-    "longitude": 19.3340554,
+    "start_time": "10:00",
+    "location": "Lipové námestie, Modrý Kameň, Slovakia",
+    "latitude": 48.2396569,
+    "longitude": 19.3339407,
     "county": "Region of Banská Bystrica",
     "nearest_city": "Banská Bystrica",
     "nearby_cities": [],
@@ -4927,27 +4977,34 @@
       "5 km"
     ],
     "distance_verbose": "15 km, 5.5 km",
-    "organizer": null,
+    "organizer": "Občianske združenie MK Trail Runners",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://vsetkybehy.sk/podujatie/modry-kamen-trails-2027",
+    "fb_link": "https://www.facebook.com/p/Modr%C3%BD-Kame%C5%88-Trails-61582426619799/",
     "ig_link": null,
-    "price_range": null,
+    "price_range": "19-30 €",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://vsetkybehy.sk/podujatie/modry-kamen-trails-2027#main-content",
+    "presumed_organizer_email": "kontakt@vsetkybehy.sk",
+    "website_emails_found": [
+      "kontakt@vsetkybehy.sk",
+      "privacy@vsetkybehy.sk"
+    ],
+    "description": "Modrý Kameň Trails is a running event organized by the MK Trail Runners civic association, held in Modrý Kameň at Lipové námestie. Runners can choose from several courses measuring 5.5 km, 6 km, and 15 km. They run mainly through nature and along trail paths, with varying elevation gain. The routes are suitable for runners, including those running with a dog. Every participant receives a souvenir and a medal. The event is known for its varied terrain, challenging climbs, and beautiful natural scenery.",
+    "course_highlights": [
+      "The routes run through the countryside of Modrý Kameň and the Pršianska Valley",
+      "The 15 km course has 700 m of elevation gain and includes two challenging climbs",
+      "90% of the course is trail: hiking paths, singletrack, logging roads, and forest roads"
+    ],
+    "additional": "The race bib must be clearly visible on the front of the body throughout the race. A running harness is required when running with a dog. There is one refreshment station on the shorter courses and two on the 15 km course. Age categories are divided by sex and by age: up to 39 and over 39. Every participant receives a souvenir bearing the event logo and a finisher’s medal. On-site check-in and registration take place at Lipové námestie. The entry fee includes refreshments on the course and at the finish, as well as a meal after finishing.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://www.terminovka.sk/podujatie/modry-kamen-trails",
       "https://www.bezeckypretek.sk/modry-kamen-trails-2027/"
@@ -9726,8 +9783,8 @@
   {
     "domain_name": "sregom_nocnym_zvolenom_zvolen",
     "name": "Šrégom nočným Zvolenom",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20270504",
@@ -9737,47 +9794,48 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Zvolen, Okres Zvolen, Banskobystrický kraj, Slovakia",
-    "latitude": 48.5226786,
-    "longitude": 19.193113,
+    "start_time": "20:30",
+    "location": "Aula of the Technical University in Zvolen, Zvolen, Slovakia",
+    "latitude": 48.5711921,
+    "longitude": 19.11815,
     "county": "Region of Banská Bystrica",
     "nearest_city": "Banská Bystrica",
     "nearby_cities": [
       "Banská Bystrica"
     ],
-    "distances": "[\"10\", \"7\", \"5\"]",
+    "distances": "[\"7\"]",
     "distance_m": [
-      10000,
-      7000,
-      5000
+      7000
     ],
-    "distance_keywords": [
-      "10 km",
-      "5 km"
-    ],
-    "distance_verbose": "10 km, 7 km, 5 km",
+    "distance_keywords": [],
+    "distance_verbose": "7 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://misosport.sk/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://misosport.sk/pretek/sregom-nocnym-zvolenom-2027",
+    "presumed_organizer_email": "info@misosport.sk",
+    "website_emails_found": [
+      "info@misosport.sk"
+    ],
+    "description": "Šrégom nočným Zvolenom is a popular evening run through the streets of Zvolen, offering a 7 km course with 40 metres of elevation gain. The race starts at the Technical University in Zvolen and is professionally organised, with electronic timing. The event is part of the running league in the city of Zvolen and its surroundings. It is organised by Mišo Timing, which has ensured smooth race operations for more than ten years. Runners can look forward to a pleasant atmosphere and quality organisation.",
+    "course_highlights": [
+      "7 km course with 40 m of elevation gain",
+      "Evening run through the streets of Zvolen",
+      "Start at the Technical University, T. G. Masaryka 24"
+    ],
+    "additional": "Timing provided by Mišo Sport.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.75,
     "sources": [
       "https://www.bezeckypretek.sk/sregom-nocnym-zvolenom-2027/"
     ],
@@ -22247,8 +22305,8 @@
   {
     "domain_name": "beh_vdaky_senica_prietrz_pamatnik_snp_u_rehusov",
     "name": "Beh vďaky Senica – Prietrž – pamätník SNP u Rehušov",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20270828",
@@ -22258,46 +22316,47 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Pamätník SNP u Rehušov, Prietrž, Senica District, Trnava Region, Slovakia",
+    "start_time": "10:00",
+    "location": "Pamätník SNP u Rehušov, Prietrž, Slovakia",
     "latitude": 48.6616665,
     "longitude": 17.4845545,
     "county": "Region of Trnava",
     "nearest_city": "Trenčín",
     "nearby_cities": [],
-    "distances": "[\"11.1\", \"10\", \"8\", \"5\"]",
+    "distances": "[\"11.1\", \"2.6\"]",
     "distance_m": [
       11100,
-      10000,
-      8000,
-      5000
+      2600
     ],
-    "distance_keywords": [
-      "10 km",
-      "5 km"
-    ],
-    "distance_verbose": "11.1 km, 10 km, 8 km, 5 km",
-    "organizer": null,
+    "distance_keywords": [],
+    "distance_verbose": "11.1 km, 2.6 km",
+    "organizer": "Miestna organizácia SZPB Prietrž; Dobrovoľný hasičský zbor Prietrž",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://behvdaky.eu/",
+    "fb_link": "https://www.facebook.com/senicainfo/posts/beh-vdaky-xxi-ro%C4%8Dn%C3%ADk-behu-v%C4%8Faky-2026-pr%C3%AD%C4%8Fte-si-zabehn%C3%BA%C5%A5-jedine%C4%8Dn%C3%A9-podujatie-ktor/1559223212907158/",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://www.terminovka.sk",
+    "race_info_url": "https://behvdaky.eu/#propozicie",
+    "presumed_organizer_email": "behvdaky.eu@gmail.com",
+    "website_emails_found": [
+      "behvdaky.eu@gmail.com"
+    ],
+    "description": "The Run of Gratitude is a traditional running race connecting Senica, Prietrž, and the SNP Memorial at Rehušov. The event has a long history and is open to the general public, including children in various categories. The course leads from the town of Senica to the SNP Memorial, where the finish straight is located. The organizers welcome all runners and sports enthusiasts to the next edition, which will take place on 28 August 2027.",
+    "course_highlights": [
+      "The route runs from the FK Senica football stadium through Prietrž to the SNP Memorial at Rehušov",
+      "A finish straight by the SNP Memorial, where spectators can cheer on the runners",
+      "The race includes categories for children and adults"
+    ],
+    "additional": "The race starts at the FK Senica football stadium, Sadová 22. The main course has approximately 300 m of elevation gain and three aid stations.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.87,
     "sources": [
       "https://www.bezeckypretek.sk/beh-vdaky-senica--2027/"
     ],
@@ -25816,45 +25875,59 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Malokarpatské námestie 1, Bratislava, Slovakia",
-    "latitude": 48.1952345,
-    "longitude": 17.0513848,
+    "start_time": "09:00",
+    "location": "Malokarpatské námestie, Lamač, Bratislava, Slovakia",
+    "latitude": 48.1948495,
+    "longitude": 17.0531676,
     "county": "Region of Bratislava",
     "nearest_city": "Bratislava",
     "nearby_cities": [
       "Bratislava"
     ],
-    "distances": "[\"47\", \"28\"]",
+    "distances": "[\"50\", \"30\", \"20\", \"15\", \"10\", \"5\"]",
     "distance_m": [
-      47000,
-      28000
+      50000,
+      30000,
+      20000,
+      15000,
+      10000,
+      5000
     ],
     "distance_keywords": [
-      "50 km"
+      "50 km",
+      "Polmaratón",
+      "10 km",
+      "5 km"
     ],
-    "distance_verbose": "47 km, 28 km",
-    "organizer": null,
+    "distance_verbose": "50 km, 30 km, 20 km, 15 km, 10 km, 5 km",
+    "organizer": "Hojta o.z.",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://www.bratislavatrailrun.sk/",
+    "fb_link": "https://www.facebook.com/karpatyrun/",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_close_date": "20271002",
+    "registration_url": "https://www.bratislavatrailrun.sk/pravidla/",
+    "race_info_url": "https://www.bratislavatrailrun.sk/opreteku/",
+    "presumed_organizer_email": "info@bratislavatrailrun.sk",
+    "website_emails_found": [
+      "info@karpatyrun.sk",
+      "info@bratislavatrailrun.sk"
+    ],
+    "description": "Bratislava Trail Run Festival offers six different routes in the Small Carpathians, ranging from 5 to 50 km, passing iconic places such as Kačín, Malý Slavín and Biely Kríž. The start and finish are at Malokarpatské Square in Lamač, and the routes are marked and supported by refreshments and medical services. The event is suitable for runners of all levels who want to experience the beauty of nature and forest trails around Bratislava. The organizers emphasize nature conservation and the sustainability of the event. Registration is available online and on site; the entry fee includes refreshments on the course and at the finish.",
+    "course_highlights": [
+      "Routes through the Small Carpathians with elevation gains ranging from 80 to 876 m",
+      "Routes marked with arrows and ribbons, with a contact number for emergencies",
+      "Refreshments on the course and at the finish, bag storage and medical services"
+    ],
+    "additional": "The start is shared and is 700 m from registration; participants head to the start 15 minutes before the starting gun. There is an age limit for participation, and registration can be transferred to another person or to the following year for a fee. Free parking is available near the start, and bicycles can be stored using your own lock. Public transport runs directly to Lamač, a 1-minute walk from the start. Timing is provided by Terminovka.sk. Participants must wear their race number visibly on their chest, with the timing chip. The start and finish are at Malokarpatské Square in Bratislava’s Lamač district.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://itra.run/Races/RaceDetails/BRATISLAVA.TRAIL.RUN.FESTIVAL.Bratislava.Trail.Run.50.km/2027/125234"
     ],
@@ -35609,6 +35682,76 @@
     "nearby_foreign_cities": null
   },
   {
+    "domain_name": "katarinsky_beneficny_beh",
+    "name": "Katarínsky benefičný beh",
+    "type": "other",
+    "type_local": "Ostatné",
+    "race_dates": [
+      [
+        "20261125",
+        "20261125"
+      ],
+      [
+        "20271124",
+        "20271124"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "estimated",
+    "estimated_dates": true,
+    "start_time": null,
+    "location": "OC Promenada Nitra, Nitra, Slovakia",
+    "latitude": 48.3186907,
+    "longitude": 18.0934263,
+    "county": "Region of Nitra",
+    "nearest_city": "Nitra",
+    "nearby_cities": [
+      "Nitra"
+    ],
+    "distances": "[\"5\"]",
+    "distance_m": [
+      5000
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "5 km",
+    "organizer": null,
+    "contact": null,
+    "website": null,
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": null,
+    "course_highlights": [],
+    "additional": null,
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.0,
+    "sources": [
+      "https://beh.sk/pretek/katarinsky-beneficny-beh-2/"
+    ],
+    "consolidated_ids": [
+      "1c37bda7-31ca-4c6a-a60b-ed33240bb066"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261202",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null
+  },
+  {
     "domain_name": "bathory_cross_cachticky_krvak",
     "name": "Bathory Cross (Čachtický krvák)",
     "type": "trail",
@@ -35868,72 +36011,6 @@
     ],
     "supplied_at": "20260615",
     "created_date": "20261023",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
-    "domain_name": "katarinsky_beneficny_beh",
-    "name": "Katarínsky benefičný beh",
-    "type": "other",
-    "type_local": "Ostatné",
-    "race_dates": [
-      [
-        "20261125",
-        "20261125"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "OC Promenada Nitra, Nitra, Slovakia",
-    "latitude": 48.3186907,
-    "longitude": 18.0934263,
-    "county": "Region of Nitra",
-    "nearest_city": "Nitra",
-    "nearby_cities": [
-      "Nitra"
-    ],
-    "distances": "[\"5\"]",
-    "distance_m": [
-      5000
-    ],
-    "distance_keywords": [
-      "5 km"
-    ],
-    "distance_verbose": "5 km",
-    "organizer": null,
-    "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://beh.sk/pretek/katarinsky-beneficny-beh-2/"
-    ],
-    "consolidated_ids": [
-      "24105d3c-392e-41ec-b514-084131e4f464"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261114",
     "editors_uid": [],
     "pipeline_log": [],
     "origin_country": null,
