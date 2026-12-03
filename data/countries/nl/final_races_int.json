@@ -40057,27 +40057,31 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Amstelveen",
-    "latitude": 52.2942064,
-    "longitude": 4.841993599999999,
+    "start_time": "20:00",
+    "location": "Stadshart, Amstelveen, Netherlands",
+    "latitude": 52.3027246,
+    "longitude": 4.8616968,
     "county": "Noord-Holland",
     "nearest_city": "Amsterdam",
     "nearby_cities": [
       "Amsterdam",
       "Haarlem",
-      "Leiden",
       "Almere",
+      "Leiden",
       "Utrecht",
-      "Alkmaar"
+      "Alkmaar",
+      "Amersfoort"
     ],
-    "distances": "[\"42.2\", \"42\", \"21.1\", \"10\", \"5\"]",
+    "distances": "[\"42.2\", \"42\", \"21.1\", \"10\", \"5\", \"1\", \"0.5\", \"0.3\"]",
     "distance_m": [
       42200,
       42000,
       21100,
       10000,
-      5000
+      5000,
+      1000,
+      500,
+      300
     ],
     "distance_keywords": [
       "Marathon",
@@ -40085,28 +40089,108 @@
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "Marathon, Halve marathon, 10 km, 5 km",
+    "distance_verbose": "Marathon, Halve marathon, 10 km, 5 km, 1 km, 0.5 km, 0.3 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.lentemarathon.nl/",
     "fb_link": null,
-    "ig_link": null,
+    "ig_link": "https://www.instagram.com/lentemarathon/",
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "Marathon",
+        "tiers": [],
+        "late_fee": {
+          "price": "64 euro",
+          "deadline": null
+        }
+      },
+      {
+        "distance": "Halve marathon",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "49 euro",
+            "deadline": null,
+            "description": "Halve marathon: het laatste tarief is ingegaan. De eerdere tarieffases zijn uitverkocht; je schrijft je nu in voor €49."
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "10 kilometer",
+        "tiers": [],
+        "late_fee": {
+          "price": "32 euro",
+          "deadline": null
+        }
+      },
+      {
+        "distance": "5 km Night Run",
+        "tiers": [],
+        "late_fee": {
+          "price": "26 euro",
+          "deadline": null
+        }
+      },
+      {
+        "distance": "Kids Run",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "8 euro",
+            "deadline": null,
+            "description": "300 m · 500 m · 1 km · €8 · per kind"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "Marathon Estafette",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "110 euro",
+            "deadline": null,
+            "description": "42,195 km samen · €110 · per team van vier"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "Lentewandeling",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "vanaf 8,50 euro",
+            "deadline": null,
+            "description": "5 · 10 · 21 km · Vanaf €8,50 · kies 5, 10 of 21 km"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20270321",
+    "registration_url": "https://www.lentemarathon.nl/inschrijven/",
+    "race_info_url": "https://www.lentemarathon.nl/meer-info/",
+    "presumed_organizer_email": "info@lentemarathon.nl",
+    "website_emails_found": [
+      "logo@2x-r757bggg0dghhai078qvmyagtq5vx3lk9eyazojre6.png",
+      "info@lentemarathon.nl"
+    ],
+    "description": "The KPMG Lentemarathon Amstelveen is an atmospheric running event held in the heart of Amstelveen. On 20 and 21 March 2027, participants can choose from a range of distances, including the marathon, half marathon, 10 km, 5 km Night Run, Kids Run, relay and spring walk. The event offers something for every level, from achieving a first finish to setting personal records. The start and finish are in Stadshart Amstelveen, where spring is celebrated together.",
+    "course_highlights": [
+      "Start and finish in Stadshart Amstelveen",
+      "A range of distances: marathon, half marathon, 10 km, 5 km Night Run, Kids Run, relay and spring walk",
+      "Night Run with lighting, plus fast and fun waves"
+    ],
+    "additional": "The 5 km Night Run starts on Saturday evening, with a fast wave at 20:00 and fun waves from 20:30. For the Night Run, visible or reflective clothing and a headlamp are recommended because lighting varies along the course. A P+R ticket is available for parking with a shuttle bus service. Facilities such as lockers and a cloakroom are available. The Kids Run is divided into 300 m, 500 m and 1 km distances for children aged 2 to 12. The spring walk offers distances of 5, 10 and 21 km.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.94,
     "sources": [
       "https://www.hardlopen.nl/evenementen/49549-kpmg-lentemarathon-amstelveen/",
       "https://runphy.nl/events/lentemarathon/2027-03-20",
@@ -40137,8 +40221,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Venlo",
+    "start_time": "10:00",
+    "location": "Venlo, Limburg, Netherlands",
     "latitude": 51.3703748,
     "longitude": 6.172403099999999,
     "county": "Limburg",
@@ -40163,27 +40247,80 @@
       "5 km"
     ],
     "distance_verbose": "Halve marathon, 10 km, 5 km, 1 km, 0.5 km",
-    "organizer": null,
+    "organizer": "Stichting Venloop",
     "contact": null,
-    "website": null,
+    "website": "https://venloop.nl/hardlopen/arrow-venloop/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "Halve Marathon",
+        "tiers": [
+          {
+            "label": "tier_2",
+            "price": "€ 34,50",
+            "deadline": "20270131",
+            "description": "Normaal tarief tot 31 januari 2027"
+          }
+        ],
+        "late_fee": {
+          "price": "€ 39,50",
+          "deadline": "20270317"
+        }
+      },
+      {
+        "distance": "10 km",
+        "tiers": [
+          {
+            "label": "tier_2",
+            "price": "€ 24,50",
+            "deadline": "20270131",
+            "description": "Normaal tarief tot 31 januari 2027"
+          }
+        ],
+        "late_fee": {
+          "price": "€ 29,50",
+          "deadline": "20270317"
+        }
+      },
+      {
+        "distance": "5 km",
+        "tiers": [
+          {
+            "label": "tier_2",
+            "price": "€ 17,50",
+            "deadline": "20270131",
+            "description": "Normaal tarief tot 31 januari 2027"
+          }
+        ],
+        "late_fee": {
+          "price": "€ 20,50",
+          "deadline": "20270317"
+        }
+      }
+    ],
+    "registration_close_date": "20270317",
+    "registration_url": "https://venloop.nl/hardlopen/arrow-venloop/#menu",
+    "race_info_url": "https://venloop.nl/hardlopen/arrow-venloop/#menu",
+    "presumed_organizer_email": "inschrijven@venloop.nl",
+    "website_emails_found": [
+      "racedirector@venloop.nl",
+      "inschrijven@venloop.nl"
+    ],
+    "description": "The Arrow Venloop is an atmospheric and sporting running event in Venlo that attracts thousands of participants from the Netherlands and abroad each year. With a wide range of distances, including a half marathon, 10 km and 5 km, there is a suitable challenge for every runner. The course is certified by World Athletics and takes runners through beautiful Venlo and the surrounding area. The 20th edition takes place on Sunday, 21 March 2027, and is known for its lively atmosphere and professional organisation.",
+    "course_highlights": [
+      "Course certified by World Athletics",
+      "Routes through the centre of Venlo and the surrounding area",
+      "Starting waves for fast runners and an elite field in the half marathon"
+    ],
+    "additional": "Lockers in three sizes are available during the event. After the finish, participants can have their medals engraved for a small fee. Physiotherapists offer massages in the Ewals Cargo Care Pavilion. A large screen along the course lets supporters show personal videos to encourage runners. Cut-off times apply for the half marathon (180 min), 10 km (90 min) and 5 km (45 min). Fast starting waves are available on request. Refreshments are provided on the course for the 10 km and half marathon. Participants receive a personalised race bib with timing, and can download their action photos for free. Through KWF, you can link your participation to fundraising for cancer research and better care.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.95,
     "sources": [
       "https://www.hardlopen.nl/evenementen/48186-arrow-venloop/",
       "https://runphy.nl/events/arrow-venloop/2027-03-21",
@@ -42313,10 +42450,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Hengelo",
-    "latitude": 52.2574121,
-    "longitude": 6.7927725,
+    "start_time": "10:30",
+    "location": "F.B.K.-stadion, Hengelo, Netherlands",
+    "latitude": 52.2531649,
+    "longitude": 6.8066301,
     "county": "Overijssel",
     "nearest_city": "Enschede",
     "nearby_cities": [
@@ -42338,27 +42475,31 @@
       "1500 meter"
     ],
     "distance_verbose": "Halve marathon, 15 km, 10 km, 5 km, 1500 meter, 0.5 km",
-    "organizer": null,
+    "organizer": "Organisatie Halve van Hengelo",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://www.halvevanhengelo.nl/",
+    "fb_link": "https://www.facebook.com/halvevanhengelo/?locale=nl_NL",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
+    "registration_close_date": "20270329",
+    "registration_url": "https://www.halvevanhengelo.nl/inschrijven",
+    "race_info_url": "https://www.halvevanhengelo.nl/informatie",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "The Halve van Hengelo is an annual running event with a rich tradition, held for the 53rd time this year on Monday, 29 March 2027. The start and finish are at the iconic F.B.K. Stadium in Hengelo, with a course that runs through the beautiful natural surroundings of Twekkelo. There are six different distances, ranging from 500 metres for the youngest participants to the half marathon of 21.1 kilometres. The event welcomes runners of all levels and offers a sporting, sociable atmosphere, as well as a special team challenge for companies. All participants receive a medal, and various prizes are up for grabs.",
+    "course_highlights": [
+      "Start and finish at the F.B.K. Stadium",
+      "Course through Hengelo’s southern outskirts (Twekkelo)",
+      "Water stations with water and sports drinks every 5 kilometres"
+    ],
+    "additional": "Pre-registration closes on 14 March. Late registration is available on 27 March from 15:00 to 17:00 and on 29 March from 9:00 until half an hour before the start. Electronic chip timing is provided via the race number. Pacers are available for the half marathon. Shower and changing facilities are available at the F.B.K. Stadium and sports hall. Prizes are awarded in various categories, with an additional €250 bonus for breaking the course record. There is a sporting team challenge for companies on a unique 10 km route. Water and sports drink stations are located along the course every 5 km; pacers are available for the half marathon. Changing rooms are available in the stadium and sports hall. Spectators have free admission.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.94,
     "sources": [
       "https://www.hardlopen.nl/evenementen/52154-halve-van-hengelo/",
       "https://runphy.nl/events/halve-marathon-van-hengelo/2027-03-29"
@@ -43818,8 +43959,8 @@
   {
     "domain_name": "bredase_singelloop_2027",
     "name": "Bredase Singelloop 2027",
-    "type": "trail",
-    "type_local": "Trail",
+    "type": "road",
+    "type_local": "Wegwedstrijd",
     "race_dates": [
       [
         "20270404",
@@ -43830,15 +43971,15 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Breda",
-    "latitude": 51.5719149,
-    "longitude": 4.768323,
+    "location": "Grote Markt, Breda, Netherlands",
+    "latitude": 51.5883313,
+    "longitude": 4.7763947,
     "county": "Noord-Brabant",
     "nearest_city": "Breda",
     "nearby_cities": [
       "Breda",
-      "Roosendaal",
       "Tilburg",
+      "Roosendaal",
       "Dordrecht",
       "'s-Hertogenbosch"
     ],
@@ -43857,27 +43998,33 @@
       "5 km"
     ],
     "distance_verbose": "Halve marathon, 10 km, 5 km, 1.9 km, 0.8 km",
-    "organizer": null,
+    "organizer": "Le Champion",
     "contact": null,
-    "website": null,
+    "website": "https://www.amgensingelloopbreda.nl/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://www.amgensingelloopbreda.nl/inschrijven",
+    "race_info_url": "https://www.amgensingelloopbreda.nl/",
+    "presumed_organizer_email": "business@lechampion.nl",
+    "website_emails_found": [
+      "business@lechampion.nl"
+    ],
+    "description": "The Amgen Singelloop Breda takes place on Sunday, 4 April 2027, and offers an unforgettable running experience through Breda’s historic city centre. The course follows the city’s distinctive canals and passes through atmospheric streets, with music and enthusiastic spectators along the route. The finish is in the vibrant heart of the city, letting you experience Breda at its best. Distances include 5 km, 10 km and a challenging half marathon, known as the toughest in the Netherlands.",
+    "course_highlights": [
+      "Course along Breda’s distinctive canals",
+      "Through the historic city centre and its atmospheric streets",
+      "Finish in the vibrant heart of the city, with plenty of spectators and music"
+    ],
+    "additional": "An app provides participant information and LiveTracking. Refreshment stations are available along the course and at the finish. Massage is available before and after the race. There is also a Moore DRV Business Run for teams, with special business packages and discounts for multiple teams. Race numbers are sent by post; participants with addresses outside the Netherlands must collect theirs from the helpdesk. Distances include 5 km, 10 km and a half marathon, as well as a Kids Run, Family Run and Business Run. A Singel Walking Tour also takes place the day before.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.94,
     "sources": [
       "https://www.runinfo.nl/loopagenda.htm",
       "https://runphy.nl/events/singelloop-breda/2027-04-04"
@@ -46024,10 +46171,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Hilversum",
-    "latitude": 52.2291696,
-    "longitude": 5.166897400000001,
+    "start_time": "11:15",
+    "location": "Marktplein, Hilversum, Netherlands",
+    "latitude": 52.2281015,
+    "longitude": 5.1775754,
     "county": "Noord-Holland",
     "nearest_city": "Almere",
     "nearby_cities": [
@@ -46037,40 +46184,120 @@
       "Amsterdam",
       "Harderwijk",
       "Lelystad",
-      "Haarlem",
       "Ede"
     ],
-    "distances": "[\"10\", \"5\"]",
+    "distances": "[\"20\", \"14\", \"10\", \"8\", \"5\"]",
     "distance_m": [
+      20000,
+      14000,
       10000,
+      8000,
       5000
     ],
     "distance_keywords": [
+      "Halve marathon",
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "distance_verbose": "20 km, 14 km, 10 km, 8 km, 5 km",
+    "organizer": "Le Champion",
     "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
+    "website": "https://www.kikahilversumcityrun.nl/",
+    "fb_link": "https://www.facebook.com/kikahilversumcityrun",
+    "ig_link": "https://www.instagram.com/kikahilversumcityrun/",
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
+    "price_tiers": [
+      {
+        "distance": "10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "€ 17,50",
+            "deadline": "20261231",
+            "description": "Early bird tarief tot 31 december 2026"
+          },
+          {
+            "label": "tier_2",
+            "price": "€ 20,00",
+            "deadline": "20270417",
+            "description": "Normaal tarief tot 17 april 2027"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "5 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "€ 15,00",
+            "deadline": "20261231",
+            "description": "Early bird tarief tot 31 december 2026"
+          },
+          {
+            "label": "tier_2",
+            "price": "€ 17,50",
+            "deadline": "20270417",
+            "description": "Normaal tarief tot 17 april 2027"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "Bink Kids Run",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "€ 7,00",
+            "deadline": "20270417",
+            "description": "Inschrijving Bink Kids Run"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "Hilversum Walk",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "€ 12,50",
+            "deadline": "20270417",
+            "description": "Inschrijving 8 km Hilversum Walk"
+          },
+          {
+            "label": "tier_2",
+            "price": "€ 15,00",
+            "deadline": "20270417",
+            "description": "Inschrijving 14 km Hilversum Walk"
+          },
+          {
+            "label": "tier_3",
+            "price": "€ 17,50",
+            "deadline": "20270417",
+            "description": "Inschrijving 20 km Hilversum Walk"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20270417",
+    "registration_url": "https://www.kikahilversumcityrun.nl/inschrijven",
+    "race_info_url": "https://www.kikahilversumcityrun.nl/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "The KiKa Hilversum City Run is the largest one-day running event in the Gooi region and takes place on Sunday, 18 April 2027. The start and finish are on the lively Marktplein in the centre of Hilversum. The routes pass through the atmospheric city centre, by the Mediapark and the iconic Dudok City Hall, and through the green Gooische neighbourhoods, with their wide avenues and stately villas. In addition to running, there is also a Hilversum Walk and special runs for children and families, making the event suitable for all ages and levels.",
+    "course_highlights": [
+      "Route through the centre of Hilversum, with atmospheric squares lined with cafés and restaurants",
+      "Past the Mediapark and the iconic Dudok City Hall",
+      "Routes through the green Gooische neighbourhoods, with wide avenues and stately villas"
+    ],
+    "additional": "Starting corrals are assigned based on the estimated finish time provided and colour codes. There is a bag drop at the Marktplein from 11:00 to 17:00, but no shower or changing facilities. Water stations are available along the course. After the event, there is a free massage at the Marktplein, provided by OREC, with an optional donation to KiKa. The Hilversum Walk has stamp and refreshment stations along the route. Parents may accompany children aged 4 to 6 using a free coach number. The Hilversum Walk offers distances of 8, 14 and 20 km. The Family Run is accessible to wheelchairs, other wheeled mobility aids and strollers.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.98,
     "sources": [
       "https://www.hardlopen.nl/evenementen/48260-kika-hilversum-city-run-2027/",
       "https://runphy.nl/events/kika-hilversum-city-run/2027-04-11",
@@ -46090,8 +46317,8 @@
   {
     "domain_name": "kranenbroeker_bosloop_goede_doelen",
     "name": "Kranenbroeker Bosloop GOEDE DOELEN!!",
-    "type": "road",
-    "type_local": "Wegwedstrijd",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270411",
@@ -46101,15 +46328,15 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Echt",
-    "latitude": 51.1034765,
-    "longitude": 5.874584,
+    "start_time": "10:15",
+    "location": "Leenderstraat 1, Echt, Netherlands",
+    "latitude": 51.1018489,
+    "longitude": 5.9124645,
     "county": "Limburg",
-    "nearest_city": "Sittard-Geleen",
+    "nearest_city": "Roermond",
     "nearby_cities": [
-      "Sittard-Geleen",
       "Roermond",
+      "Sittard-Geleen",
       "Weert",
       "Maastricht",
       "Venlo"
@@ -46128,27 +46355,44 @@
       "5 km"
     ],
     "distance_verbose": "10.5 km, 8.5 km, 6.5 km, 4.5 km, 2.5 km, 1 km",
-    "organizer": null,
+    "organizer": "Recreatiesport Vereniging Kranenbroek",
     "contact": null,
-    "website": null,
+    "website": "https://kranenbroek-echt.nl/index.php/wedstrijden/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
+    "price_range": "Niet-leden: €2",
+    "price_tiers": [
+      {
+        "distance": "alle afstanden",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "2,00 €",
+            "deadline": "20270411",
+            "description": "Niet-leden: €2,00"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20270411",
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://kranenbroek-echt.nl/index.php/wedstrijden/#content",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "The Kranenbroeker Bosloop is an annual running series organized by Recreatiesport Vereniging Kranenbroek in the Kranenbroek nature area in Echt. The series consists of several races from September to April, held on the second Sunday of each month. The April edition, the Goede Doelenloop, supports a different charity each year and provides a fitting end to the season. The courses follow well-maintained forest paths and country roads and are suitable for runners of all levels, from beginner joggers to competitive athletes.",
+    "course_highlights": [
+      "Course on well-maintained forest paths and country roads",
+      "Various distances of approximately 2.5 km to 10.5 km, marked with arrows in different colors for each distance",
+      "Start and finish at the shelter near the entrance to the Kranenbroek nature area"
+    ],
+    "additional": "Registration is open until 10:00 at the shelter near the entrance to the nature area. There is a warm-up at 10:00. Race numbers and course arrows are in different colors for each distance. The 1 km kids’ run starts at 10:15; the other distances (approx. 2.5 km to approx. 10.5 km) start at 10:30. The start and finish are at the shelter near the entrance to the nature area, at Leenderstraat 1. On-site registration is available.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://www.hardlopen.nl/evenementen/52095-kranenbroeker-bosloop-goede-doelen/"
     ],
@@ -46177,10 +46421,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Beek Montferland",
-    "latitude": 51.90906469999999,
-    "longitude": 6.190771,
+    "start_time": "09:30",
+    "location": "Uitspanning ’t Peeske, Beek, Gelderland, Netherlands",
+    "latitude": 51.9021974,
+    "longitude": 6.1981968,
     "county": "Gelderland",
     "nearest_city": "Doetinchem",
     "nearby_cities": [
@@ -46200,27 +46444,62 @@
       "10 km"
     ],
     "distance_verbose": "20 km, 10 km",
-    "organizer": null,
+    "organizer": "Stichting Ontspanning Beek (SOB Beek)",
     "contact": null,
-    "website": null,
+    "website": "https://sob-beek.nl/424270697/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
+    "price_tiers": [
+      {
+        "distance": "10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "12,50 €",
+            "deadline": null,
+            "description": "Voorinschrijving 10 km €12,50"
+          }
+        ],
+        "late_fee": {
+          "price": "15,00 €",
+          "deadline": null
+        }
+      },
+      {
+        "distance": "20 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "15,00 €",
+            "deadline": null,
+            "description": "Voorinschrijving 20 km €15,00"
+          }
+        ],
+        "late_fee": {
+          "price": "17,50 €",
+          "deadline": null
+        }
+      }
+    ],
+    "registration_close_date": "20270411",
+    "registration_url": "https://inschrijven.nl/form/2023040250338-nl",
+    "race_info_url": "https://sob-beek.nl/189019922",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "The Beekse Trailrun Montferland is a challenging trail run through the beautiful Montferland forests, with an adventurous course full of elevation changes. Participants can choose between two distances: 10 kilometres with over 300 metres of elevation gain and 20 kilometres with more than 600 metres. The course follows winding forest trails, steep climbs, historic trenches and the Sprung stream, with the climb up the Hulzenberg as its highlight. This trail run is suitable for both experienced trail runners and those looking for something different from running on asphalt. The start is at 9:30 a.m. at Uitspanning ’t Peeske in Beek.",
+    "course_highlights": [
+      "Over 300 metres of elevation gain per lap",
+      "Winding course through the Montferland forests, with steep climbs and challenging descents",
+      "Passage by historic trenches and the Sprung stream"
+    ],
+    "additional": "There are cash prizes for seniors: vouchers worth €30, €20 and €10 for the top three finishers in both the 10 km and 20 km races. The trail run is organised at Uitspanning ’t Peeske in Beek. The start and finish are at Uitspanning ’t Peeske in Beek. The 10 km consists of one lap; the 20 km consists of two laps.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.94,
     "sources": [
       "https://uitslagen.nl/evenement.php?id=2027041150338",
       "https://www.hardlopen.nl/evenementen/52137-beekse-trailrun-montferland/"
@@ -47660,10 +47939,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Callantsoog",
-    "latitude": 52.835097,
-    "longitude": 4.694376500000001,
+    "start_time": "13:00",
+    "location": "Camping De Nollen, Callantsoog, Netherlands",
+    "latitude": 52.8406198,
+    "longitude": 4.7194375,
     "county": "Noord-Holland",
     "nearest_city": "Den Helder",
     "nearby_cities": [
@@ -47671,34 +47950,53 @@
       "Alkmaar",
       "Hoorn"
     ],
-    "distances": "[\"15\", \"8\"]",
+    "distances": "[\"15\", \"7.5\"]",
     "distance_m": [
       15000,
-      8000
+      7500
     ],
     "distance_keywords": [],
-    "distance_verbose": "15 km, 8 km",
-    "organizer": null,
+    "distance_verbose": "15 km, 7.5 km",
+    "organizer": "Stichting Bloeiend Zijpe",
     "contact": null,
-    "website": null,
+    "website": "https://bloeiendzijpe.nl/tulpen-trailrun/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
+    "price_tiers": [
+      {
+        "distance": "7,5 km & 15 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "€10",
+            "deadline": null,
+            "description": "Prijs: €10"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://bloeiendzijpe.nl/tickets-bestellen/",
+    "race_info_url": "https://bloeiendzijpe.nl/tulpen-trailrun/#content",
+    "presumed_organizer_email": "info@bloeiendzijpe.nl",
+    "website_emails_found": [
+      "info@bloeiendzijpe.nl"
+    ],
+    "description": "The Tulpen Trailrun Bloeiend Zijpe is a recreational trail run through the colourful flower-bulb fields of Callantsoog. Participants can choose between two distances, 7.5 km or 15 km, and run through areas where running is normally not allowed. The start and finish are at Camping De Nollen, where facilities such as free showers and parking are also available. The event is relaxed, with no timing, and every participant receives a souvenir.",
+    "course_highlights": [
+      "Route through blooming flower-bulb fields",
+      "Run along the wide headlands of the bulb fields",
+      "Start and finish at Camping De Nollen, with facilities"
+    ],
+    "additional": "Start time is flexible between 13:00 and 15:00. Participants can shower for free after the event. Parking is available at the start/finish location, Camping De Nollen. There is no timing during the run. Fees are non-refundable if you are unable to attend. Free showers and parking are available at the start location.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.94,
     "sources": [
       "https://www.hardlopen.nl/evenementen/52148-tulpen-trailrun-bloeiend-zijpe/"
     ],

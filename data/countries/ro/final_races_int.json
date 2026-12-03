@@ -256,8 +256,8 @@
   {
     "domain_name": "4_run_4_fun_2026_etapa_4_alergarea_de_mos_nicolae",
     "name": "4 Run 4 Fun 2026 – Etapa 4 (Alergarea de Moș Nicolae)",
-    "type": "other",
-    "type_local": "Altele",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20261205",
@@ -268,9 +268,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Târgu Mureș, Romania",
-    "latitude": 46.5385862,
-    "longitude": 24.5514392,
+    "location": "Platoul Cornești, Târgu Mureș, Romania",
+    "latitude": 46.5480373,
+    "longitude": 24.5873024,
     "county": "MURES",
     "nearest_city": "Târgu Mureş",
     "nearby_cities": [
@@ -286,27 +286,46 @@
       "5 km"
     ],
     "distance_verbose": "12 km, 6 km, 2 km",
-    "organizer": null,
+    "organizer": "Clubul Sportiv Master Ski & Bike",
     "contact": null,
-    "website": null,
+    "website": "https://4run4fun.ro/races/etapa-4-2026/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
+    "price_tiers": [
+      {
+        "distance": "all",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "110 lei",
+            "deadline": null,
+            "description": "Taxa de participare este de 110 lei pe cursă."
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://4run4fun.ro/registration-2026/",
+    "race_info_url": "https://4run4fun.ro/races/etapa-4-2026/",
+    "presumed_organizer_email": "office@masterskibikeclub.ro",
+    "website_emails_found": [
+      "office@masterskibikeclub.ro"
+    ],
+    "description": "4 Run 4 Fun is an annual running competition organized by the Master Ski & Bike Sports Club, held in four stages each autumn on the Cornești Plateau in Târgu Mureș. The 4th stage, St. Nicholas Run, takes place on December 5, 2026, and offers two distances for adults, a sprint and a long distance, on cross-country courses. The event is suitable for runners of all levels, with prizes for the top finishers in each category and an overall season ranking. Participants must be physically and medically fit and comply with the competition rules.",
+    "course_highlights": [
+      "Cross-country course on the Cornești Plateau, Târgu Mureș",
+      "Two distances for adults: sprint (4 - 6 km) and long distance (8 - 12 km)",
+      "The course and GPX file are published before the competition"
+    ],
+    "additional": "Participants sign a declaration of personal responsibility regarding their physical and medical fitness. At each race, prizes are awarded to the top three finishers in each category, as well as in the overall season ranking. Personal data is protected in accordance with GDPR and used exclusively to manage registrations and payments. Races for children are also organized.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.96,
     "sources": [
       "https://calendar.sportic.ro/events/view?hash=60eda4fe-d5e8-4877-863d-15435c0052bf"
     ],
@@ -386,8 +405,8 @@
   {
     "domain_name": "medias_coffee_run_2026",
     "name": "Mediaș Coffee Run 2026",
-    "type": "other",
-    "type_local": "Altele",
+    "type": "road",
+    "type_local": "Șosea",
     "race_dates": [
       [
         "20261206",
@@ -397,18 +416,19 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Mediaș, Sibiu County, Romania",
-    "latitude": 46.1572828,
-    "longitude": 24.3471665,
+    "start_time": "13:00",
+    "location": "ATERM, Mediaș, Romania",
+    "latitude": 46.16153680000001,
+    "longitude": 24.3266971,
     "county": "SIBIU",
     "nearest_city": "Mediaş",
     "nearby_cities": [
       "Mediaş"
     ],
-    "distances": "[\"10\", \"4\", \"0.5\"]",
+    "distances": "[\"10\", \"5\", \"4\", \"0.5\"]",
     "distance_m": [
       10000,
+      5000,
       4000,
       500
     ],
@@ -416,28 +436,71 @@
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "10 km, 4 km, 0.5 km",
-    "organizer": null,
+    "distance_verbose": "10 km, 5 km, 4 km, 0.5 km",
+    "organizer": "Asociația Binderbubi Run & Hike și Bean Roasters Mediaș",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://medias.run/coffeerun",
+    "fb_link": "https://www.facebook.com/events/aterm-medias/media%C8%99-coffee-run/1233597435651902/",
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
+    "price_range": "Gratuit pentru copiii sub 10 ani; 20 lei pentru 10–16 ani; 30 lei pentru participanții de 16 ani și peste",
+    "price_tiers": [
+      {
+        "distance": "all",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "20 lei",
+            "deadline": "20261205",
+            "description": "10–16 ani 20 lei"
+          },
+          {
+            "label": "tier_2",
+            "price": "30 lei",
+            "deadline": "20261205",
+            "description": "16+ ani 30 lei"
+          }
+        ],
+        "late_fee": {
+          "price": "10 lei suplimentar",
+          "deadline": "20261206"
+        }
+      },
+      {
+        "distance": "Cursa Copiilor",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "Gratuit",
+            "deadline": "20261205",
+            "description": "Sub 10 ani Gratuit"
+          }
+        ],
+        "late_fee": {
+          "price": "10 lei suplimentar",
+          "deadline": "20261206"
+        }
+      }
+    ],
+    "registration_close_date": "20261206",
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://medias.run/coffeerun",
+    "presumed_organizer_email": "medias.run@gmail.com",
+    "website_emails_found": [
+      "medias.run@gmail.com"
+    ],
+    "description": "Mediaș Coffee Run is an event dedicated to sport and solidarity, organized by the Binderbubi Run & Hike Association and Bean Roasters Mediaș, with support from Aterm and Mediaș City Hall. The event takes place on December 6, 2026, starting at 13:00, at Aterm Mediaș. Participants can choose from three routes: the 10 km Long Black Run, the 5 km Espresso Run, and the 500 m Children's Race, each suited to different experience levels and ages. This is not a competition, but a run at your own pace, with proceeds supporting local rehabilitation centres and associations. Registration is available in person at locations in Mediaș, and participation is open to everyone, with clear recommendations on equipment and safety.",
+    "course_highlights": [
+      "The 10 km Long Black Run route has approximately 100 m of elevation gain and varied terrain",
+      "The 5 km Espresso Run route is accessible to everyone, including beginners",
+      "The 500 m Children's Race is for children under 10"
+    ],
+    "additional": "In-person registration is available until December 5 at The Bean Centru, The Bean Avram Iancu, and The Bean Kaufland. On-site registration incurs an additional fee of 10 lei. Children aged 10 to 14 must be accompanied on the route by a responsible adult. Pets are not allowed. Recommended equipment includes trail running shoes, a charged mobile phone, a personal water container, gels or energy bars, a windbreaker, and valid medical insurance. This is not a competition, and there are no rankings or official times. The start is at ATERM, Mediaș. Participants under 18 need parental consent; trail running shoes and a personal water container are recommended. Pets are not allowed.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.92,
     "sources": [
       "https://calendar.sportic.ro/events/view?hash=d0d67037-66ea-4ac8-b83f-27f694016e1e"
     ],
@@ -526,8 +589,8 @@
   {
     "domain_name": "ultra_zarand_everesting_2026",
     "name": "Ultra Zărand Everesting+ 2026",
-    "type": "other",
-    "type_local": "Altele",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20261212",
@@ -538,9 +601,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Căsoaia, Târnova, Arad County, Romania",
-    "latitude": 46.2186929,
-    "longitude": 21.7541084,
+    "location": "Tabăra Căsoaia, Târnova, Arad County, Romania",
+    "latitude": 46.2166503,
+    "longitude": 21.7518648,
     "county": "ARAD",
     "nearest_city": "Arad",
     "nearby_cities": [],
@@ -561,27 +624,33 @@
       "10 km"
     ],
     "distance_verbose": "193 km, 172 km, 86 km, 44 km, 22 km, 11 km, 8.85 km",
-    "organizer": null,
+    "organizer": "Ultra Zărand Series și ACS Ultra Până La Capăt",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://runmap.ro/events/ultra-zarand-everesting-2026",
+    "fb_link": "https://www.facebook.com/ultrazarand/",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://runmap.ro/register",
+    "race_info_url": "https://runmap.ro/events/ultra-zarand-everesting-2026",
+    "presumed_organizer_email": "runmap.ro@gmail.com",
+    "website_emails_found": [
+      "runmap.ro@gmail.com"
+    ],
+    "description": "Ultra Zărand Everesting+ is a mountain running and ultratrail event held in the Zărand Mountains, with the race hub at Căsoaia Camp, Târnova commune, Arad County. The race format involves repeating the climb toward Highiș Peak, accumulating substantial distances and elevation gain, and is suited to runners experienced in ultratrail and winter conditions. The event offers several races of varying difficulty and distance, all with UTMB certification, from short cross-country races to ultramarathons with over 10,000 m of elevation gain. The winter atmosphere and the mental challenge of repeating the climbs define this unique race.",
+    "course_highlights": [
+      "A format based on repeating the climb toward Highiș Peak, accumulating substantial elevation gain",
+      "Varied routes from 11 km to 193 km, all with mountain terrain and significant elevation gain",
+      "The central location at Căsoaia Camp, a return point between laps and a hub for the community"
+    ],
+    "additional": "The event takes place from 11 to 13 December 2026. The longest races require substantial ultratrail experience and careful management of energy, equipment, and nutrition in cold conditions. The Everesting+ format involves accumulating elevation gain by repeating the same climb, offering a significant mental and physical challenge. Some distances have UTMB Index certification.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.93,
     "sources": [
       "https://calendar.sportic.ro/events/view?hash=9bebf012-e2a0-4bb1-8d2b-63805171f4e2"
     ],
@@ -861,9 +930,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Baia Mare, Maramureș, Romania",
-    "latitude": 47.6567387,
-    "longitude": 23.5849881,
+    "location": "Parcul Municipal Regina Maria, Baia Mare, Romania",
+    "latitude": 47.6663734,
+    "longitude": 23.5726918,
     "county": "MARAMURES",
     "nearest_city": "Baia Mare",
     "nearby_cities": [
@@ -875,27 +944,34 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "1 km",
-    "organizer": null,
+    "organizer": "Asociația Energia Mișcării, împreună cu Spartan Kids Training Group Baia Mare și Daco Spartanii",
     "contact": null,
-    "website": null,
+    "website": "https://competi.ro/ro/events/gaseste-l-pe-mos-craciun-in-inima-naturii-codrul-2026-12-13",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "Gratuit",
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://competi.ro/ro/auth/register",
+    "race_info_url": "https://competi.ro/ro/events/gaseste-l-pe-mos-craciun-in-inima-naturii-codrul-2026-12-13#main-content",
+    "presumed_organizer_email": "asociatiaenergiamiscarii@gmail.com",
+    "website_emails_found": [
+      "asociatiaenergiamiscarii@gmail.com",
+      "support@competi.ro"
+    ],
+    "description": "Find Santa Claus in the heart of nature — Codrul is a family nature adventure, now in its sixth edition, dedicated to children and families. The event features a short 1 km obstacle course through Regina Maria Municipal Park in Baia Mare, at the end of which participants find Santa Claus. It is not a competitive race, but a free recreational experience, perfect for little ones and for spending time outdoors during the winter holidays.",
+    "course_highlights": [
+      "A short 1 km obstacle course through Regina Maria Municipal Park",
+      "A non-competitive event suitable for children and families",
+      "A location in the heart of nature, with panoramic viewpoints and photo spots"
+    ],
+    "additional": "The event is organized by Asociația Energia Mișcării together with Spartan Kids Training Group Baia Mare and Daco Spartanii. Course conditions may be affected by the weather in the preceding days. Participation is free, and this is not a competitive race.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.95,
     "sources": [
       "https://321start.run/eveniment/gaseste-l-pe-mos-craciun-in-inima-naturii-codrul-2026",
       "https://calendar.sportic.ro/events/view?hash=9bebe756-3f4d-4759-99e3-5aaa1e041e3f"
@@ -1366,9 +1442,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Făget Forest, Cluj-Napoca, Romania",
-    "latitude": 46.7419283,
-    "longitude": 23.5349974,
+    "location": "Wonderland, Cluj-Napoca, Romania",
+    "latitude": 46.7206875,
+    "longitude": 23.5890625,
     "county": "CLUJ",
     "nearest_city": "Cluj-Napoca",
     "nearby_cities": [
@@ -1381,27 +1457,52 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "15 km, 8 km",
-    "organizer": null,
+    "organizer": "Runners Club",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://runnersclub.ro/faget-winter-tour/",
+    "fb_link": "https://www.facebook.com/events/wonderland-resort/11-lateral-f%C4%83get-winter-trail-6-februarie-2027/3881040705368662/",
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
+    "price_range": "110-170 lei",
+    "price_tiers": [
+      {
+        "distance": "Cros 15 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "110 lei",
+            "deadline": null,
+            "description": "Kitul include tricou tehnic cu mânecă lungă și căciulă."
+          },
+          {
+            "label": "tier_2",
+            "price": "110 lei",
+            "deadline": null,
+            "description": "Această variantă include toate serviciile și beneficiile participării la eveniment, cu excepția tricoului tehnic și a căciulii."
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://runnersclub.ro/faget-winter-tour/#fw-form-inscrieri",
+    "race_info_url": "https://runnersclub.ro/faget-winter-tour/#content",
+    "presumed_organizer_email": "office@runnersclub.ro",
+    "website_emails_found": [
+      "office@runnersclub.ro"
+    ],
+    "description": "Lateral Făget Winter Trail is a mountain running race organized in the Făget area of Cluj-Napoca, offering participants a winter experience in nature. The 15 km course combines the challenge of forest terrain with picturesque scenery, making it suitable for both experienced runners and amateurs. The event is supported by Runners Club and emphasizes a friendly atmosphere and technical gear provided to participants. It is an excellent opportunity to run outdoors during the cold season in a remarkable natural setting.",
+    "course_highlights": [
+      "15 km course in the Făget forest area",
+      "Winter scenery and varied terrain",
+      "Professional organization with a technical kit included"
+    ],
+    "additional": "The entry kit includes a long-sleeved technical shirt and a beanie. The event is organized by Runners Club, which also offers free group training sessions in Cluj-Napoca. Registration options are available with or without a race kit.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.97,
     "sources": [
       "https://calendar.sportic.ro/events/view?hash=29e09690-df4e-4275-8669-2ac2d4becd05"
     ],
