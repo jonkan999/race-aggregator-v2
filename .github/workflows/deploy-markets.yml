@@ -4,6 +4,8 @@ on:
   push:
     branches:
       - main
+  # Each market's `vercel build` output is hashed and the deploy is skipped when it
+  # equals the hash on the live production deployment (scripts/check-deploy-needed.mjs).
   # No nightly schedule. The build-time calendar first page (races on or after
   # the build day) is kept current by enrich-daily.sh, which includes every
   # enabled market that had no data change in the same daily push via
@@ -14,6 +16,11 @@ on:
         description: "Optional market code to deploy (for example: se or cz). Leave blank to deploy all enabled markets."
         required: false
         type: string
+      force:
+        description: "Deploy even when a market's built output is identical to what production already serves."
+        required: false
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -152,6 +159,29 @@ jobs:
         if: ${{ matrix.configured }}
         run: vercel build --prod --token="$VERCEL_TOKEN"
 
-      - name: Deploy project artifacts
+      # Hash the built output and compare it with the hash recorded (as deployment
+      # meta) on the production deployment the project serves now. Identical output
+      # means nothing to publish, so the paid Vercel deploy is skipped. A forced
+      # workflow_dispatch run, a missing/unreadable previous hash, or a production
+      # deploy older than 72h always deploys. The daily data publish changes the
+      # build-day content of every market, so each market still deploys at most
+      # once a day, and again only when its output really changed.
+      - name: Check whether the built output changed
+        id: changed
         if: ${{ matrix.configured }}
-        run: vercel deploy --prebuilt --archive=tgz --prod --token="$VERCEL_TOKEN"
+        env:
+          FORCE_DEPLOY: ${{ github.event.inputs.force || 'false' }}
+        run: node ./scripts/check-deploy-needed.mjs --output-dir=.vercel/output
+
+      - name: Deploy project artifacts
+        if: ${{ matrix.configured && steps.changed.outputs.deploy != 'false' }}
+        env:
+          OUTPUT_HASH: ${{ steps.changed.outputs.output_hash }}
+        run: |
+          meta=()
+          if [ -n "$OUTPUT_HASH" ]; then meta=(--meta "outputHash=$OUTPUT_HASH"); fi
+          vercel deploy --prebuilt --archive=tgz --prod "${meta[@]}" --token="$VERCEL_TOKEN"
+
+      - name: Deploy skipped (output unchanged)
+        if: ${{ matrix.configured && steps.changed.outputs.deploy == 'false' }}
+        run: echo "Skipped deploy for $MARKET_CODE, built output identical to production."
