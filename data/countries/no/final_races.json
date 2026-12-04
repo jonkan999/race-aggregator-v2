@@ -4744,7 +4744,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-04T09:14:35.476479+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -6940,8 +6947,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "18:00",
-    "location": "Prestrudhallen, Hamar, Norge",
+    "start_time": null,
+    "location": "Prestrudhallen, Hamar",
     "latitude": 60.8075318,
     "longitude": 11.0334166,
     "county": "Innlandet",
@@ -6960,56 +6967,29 @@
     "distance_verbose": "5 km",
     "organizer": "Innlandet Bedriftsidrettskrets",
     "contact": null,
-    "website": "https://innlandet.bedriftsidretten.no/events/p/1000076215/hamarkarusellen---vinter",
-    "fb_link": "https://www.facebook.com/Hamarkarusellen/?locale=nb_NO",
+    "website": "https://innlandet.bedriftsidretten.no/blog/post/285958/hamarkarusellen-vinter!",
+    "fb_link": null,
     "ig_link": null,
-    "price_range": "100 kr for ett løp; 360 kr for alle 6 løp",
-    "price_tiers": [
-      {
-        "distance": "Hamarkarusellen Vinter 5 km",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "100 kr",
-            "deadline": "20270216",
-            "description": "Kr 100,- betales ved påmelding (Webpåmelding via EQ Timing)"
-          },
-          {
-            "label": "tier_2",
-            "price": "360 kr",
-            "deadline": "20270216",
-            "description": "Kr 360,- for alle 6 løp i karusellen, betales ved påmelding"
-          }
-        ],
-        "late_fee": null
-      }
-    ],
-    "registration_close_date": "20270216",
-    "registration_url": "https://innlandet.bedriftsidretten.no/next/p/34850/kontakt-oss",
-    "race_info_url": "https://innlandet.bedriftsidretten.no/events/p/1000076215/hamarkarusellen---vinter",
-    "presumed_organizer_email": "hildehagevik.odde@bedriftsidretten.no",
-    "website_emails_found": [
-      "917237298@autoinvoice.no",
-      "hildehagevik.odde@bedriftsidretten.no",
-      "karoline.bogen@bedriftsidretten.no",
-      "medlemsservice@bedriftsidretten.no",
-      "medlemesservice@bedriftsidretten.no",
-      "hilde.odde@bedriftsidretten.no",
-      "Finn.olsen@hil.no"
-    ],
-    "description": "Hamarkarusellen Vinter er en vinterløpsserie i Hamar som består av seks løp på en kontrollmålt 5 kilometer løype i Prestrudområdet. Løypa går på belyste gang- og sykkelveier, og passer for alle nivåer, enten du går, jogger eller løper. Arrangementet ønsker alle velkommen, fra mosjonister til aktive superløpere, og fokuserer på løpeglede, mestring og sosialt samvær gjennom vinteren. Start og mål er ved Prestrudhallen, hvor det også tilbys enkel servering og fasiliteter. Det benyttes bruttotid for rangering, men nettotid vises i resultatlisten.",
+    "price_range": "110-140 kr",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://innlandet.bedriftsidretten.no/blog/post/285958/hamarkarusellen-vinter!",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Hamarkarusellen vinter er en serie med seks 5 km-løp fra oktober til mars, arrangert av Innlandet Bedriftsidrettskrets. Alle løpene går i den samme kontrollmålte løypa på belyste gang- og sykkelveier i Prestrudområdet, med start og mål ved Prestrudhallen. Her er det plass til alle, enten du løper, jogger eller går.",
     "course_highlights": [
-      "Kontrollmålt 5 kilometer løype på belyste gang- og sykkelveier i Prestrudområdet",
-      "Løypa går hovedsakelig på avskjermet gang- og sykkelvei med noe fortau i lavtrafikkerte gater",
-      "Start og mål ved Prestrudhallen med tilgang til toaletter og fellesareal for nummerutdeling og servering"
+      "Kontrollmålt 5 km på belyste gang- og sykkelveier",
+      "Start og mål ved Prestrudhallen",
+      "Samme løype i alle seks løpene"
     ],
-    "additional": "Premiering med unikt krus for deltagelse i alle 6 løp. Servering av saft og ofte kake ved målområdet. Enkelte fasiliteter for omkledning og toalett innendørs i Prestrudhallen, men dusj anbefales å tas hjemme. Resultatservice med live mellomtider via EQ Timing. Påmelding via EQ Timing fram til start. Løypa brøytes og strøs ved behov; refleksvest anbefales, men hodelykt er ikke nødvendig.",
+    "additional": "Ett løp koster 110 kr for medlemmer og 140 kr for ikke-medlemmer, og hele karusellen med seks løp koster 500 kr for medlemmer og 800 kr for ikke-medlemmer. Påmelding skjer via EQ Timing. Det er saft og noe godt å tygge i etter løpet, og deltakerpremie til alle som deltar på minst 4 av 6 løp.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.86,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/hamarkarusellen-vinter-loep-5-3"
     ],
@@ -10074,74 +10054,6 @@
     "nearby_foreign_cities": null
   },
   {
-    "domain_name": "paskemaraton",
-    "name": "Påskemaraton",
-    "type": "terrain",
-    "type_local": "Terreng",
-    "race_dates": [
-      [
-        "20270329",
-        "20270329"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Drammen, Buskerud, Norge",
-    "latitude": 59.7440738,
-    "longitude": 10.2044564,
-    "county": "Viken",
-    "nearest_city": "Oslo",
-    "nearby_cities": [
-      "Oslo"
-    ],
-    "distances": "[\"42.195\", \"21.098\"]",
-    "distance_m": [
-      42195,
-      21098
-    ],
-    "distance_keywords": [
-      "Maraton",
-      "Halvmaraton"
-    ],
-    "distance_verbose": "Maraton, Halvmaraton",
-    "organizer": null,
-    "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://terminlista.kondis.no/arrangementer/paaskemaraton-2027-03-29"
-    ],
-    "consolidated_ids": [
-      "536c5673-f1de-4e2d-8934-ec0107405683"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261204",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
     "domain_name": "sandtangstafetten",
     "name": "Sandtangstafetten",
     "type": "trail",
@@ -11407,6 +11319,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "race_dates_changed"
+      },
+      {
+        "at": "2026-12-04T09:14:35.570777+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
       }
     ],
     "origin_country": null,
@@ -11569,8 +11487,8 @@
   {
     "domain_name": "vom_dogrun_horten",
     "name": "Vom Dogrun - Horten",
-    "type": "road",
-    "type_local": "Landevei",
+    "type": "other",
+    "type_local": "Annet",
     "race_dates": [
       [
         "20270406",
@@ -11580,10 +11498,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Horten, Vestfold, Norge",
-    "latitude": 59.417084,
-    "longitude": 10.4832128,
+    "start_time": "18:00",
+    "location": "Borreparken ved Steinbrygga båthavn, Horten",
+    "latitude": 59.38253450000001,
+    "longitude": 10.4720306,
     "county": "Vestfold og Telemark",
     "nearest_city": "Fredrikstad",
     "nearby_cities": [
@@ -11595,25 +11513,29 @@
     "distance_verbose": "Blandet distanse",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.dogrun.no/horten/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "375-475 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.dogrun.no/horten/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "VOM Dogrun Horten er et løp for hund og eier, arrangert i samarbeid med Horten Flokkturer. Start og mål er i Borreparken ved Steinbrygga båthavn. Du velger konkurranseklasse med tidtaking, åpen klasse uten tid eller den gratis VOM Puppy Walk. Alle deltakere får medalje, sammenleggbar hundeskål og smaksprøver til hunden.",
+    "course_highlights": [
+      "Konkurranseklasse med tidtaking for én hund og én person per startnummer",
+      "Åpen klasse uten tid, med inntil to hunder per person",
+      "Pokaler til de raskeste i konkurranseklassen"
+    ],
+    "additional": "Startnummeret koster 375 kr pluss gebyr ved tidlig påmelding og 475 kr pluss gebyr fra 10 dager før start. Deltakere under 18 år og de som stiller med valp under 1 år i åpen klasse deltar gratis. Alle er med i loddtrekning om premier etter løpet.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/vom-dogrun-horten-2027-04-06"
     ],
@@ -12020,8 +11942,8 @@
   {
     "domain_name": "vom_dogrun_randaberg",
     "name": "Vom Dogrun - Randaberg",
-    "type": "road",
-    "type_local": "Landevei",
+    "type": "other",
+    "type_local": "Annet",
     "race_dates": [
       [
         "20270408",
@@ -12031,10 +11953,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Randaberg, Rogaland, Norge",
-    "latitude": 58.99967460000001,
-    "longitude": 5.6187068,
+    "start_time": "18:00",
+    "location": "Randaberghallen, Randaberg",
+    "latitude": 59.0018232,
+    "longitude": 5.6307674,
     "county": "Rogaland",
     "nearest_city": "Stavanger",
     "nearby_cities": [
@@ -12046,25 +11968,29 @@
     "distance_verbose": "Blandet distanse",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.dogrun.no/randaberg/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "375-475 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.dogrun.no/randaberg/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "VOM Dogrun Randaberg er et løp for hund og eier, arrangert i samarbeid med Stavanger Dyrebutikk og Grødem Runners. Start og mål er utenfor Randaberghallen. Du velger konkurranseklasse med tidtaking, åpen klasse uten tid eller den gratis VOM Puppy Walk. Alle deltakere får medalje, sammenleggbar hundeskål og smaksprøver til hunden.",
+    "course_highlights": [
+      "Konkurranseklasse med tidtaking for én hund og én person per startnummer",
+      "Åpen klasse uten tid, med inntil to hunder per person",
+      "Pokaler til de raskeste i konkurranseklassen"
+    ],
+    "additional": "Startnummeret koster 375 kr pluss gebyr ved tidlig påmelding og 475 kr pluss gebyr fra 10 dager før start. Deltakere under 18 år og de som stiller med valp under 1 år i åpen klasse deltar gratis. Alle er med i loddtrekning om premier etter løpet.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/vom-dogrun-randaberg-2027-04-08"
     ],
@@ -12602,8 +12528,8 @@
   {
     "domain_name": "vom_dogrun_kristiansand",
     "name": "Vom Dogrun - Kristiansand",
-    "type": "road",
-    "type_local": "Landevei",
+    "type": "other",
+    "type_local": "Annet",
     "race_dates": [
       [
         "20270410",
@@ -12613,10 +12539,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Kristiansand, Agder, Norge",
-    "latitude": 58.15991189999999,
-    "longitude": 8.0182064,
+    "start_time": "10:00",
+    "location": "Tresse ved Christiansholm festning, Kristiansand",
+    "latitude": 58.14416670000001,
+    "longitude": 8.003611099999999,
     "county": "Agder",
     "nearest_city": "Kristiansand",
     "nearby_cities": [
@@ -12628,25 +12554,29 @@
     "distance_verbose": "Blandet distanse",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.dogrun.no/kristiansand/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "375-475 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.dogrun.no/kristiansand/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "VOM Dogrun Kristiansand er et løp for hund og eier. Start og mål er på Tresse utenfor Christiansholm festning. Du velger konkurranseklasse med tidtaking, åpen klasse uten tid eller den gratis VOM Puppy Walk. Alle deltakere får medalje, sammenleggbar hundeskål og smaksprøver til hunden.",
+    "course_highlights": [
+      "Konkurranseklasse med tidtaking for én hund og én person per startnummer",
+      "Åpen klasse uten tid, med inntil to hunder per person",
+      "Pokaler til de raskeste i konkurranseklassen"
+    ],
+    "additional": "Startnummeret koster 375 kr pluss gebyr ved tidlig påmelding og 475 kr pluss gebyr fra 10 dager før start. Deltakere under 18 år og de som stiller med valp under 1 år i åpen klasse deltar gratis. Alle er med i loddtrekning om premier etter løpet.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/vom-dogrun-kristiansand-2027-04-10"
     ],
@@ -12675,46 +12605,52 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Halden, Østfold, Norge",
-    "latitude": 59.13299639999999,
-    "longitude": 11.3874569,
+    "start_time": "11:00",
+    "location": "Venåshytta, Halden",
+    "latitude": 59.152787,
+    "longitude": 11.4172196,
     "county": "Viken",
     "nearest_city": "Fredrikstad",
     "nearby_cities": [
       "Fredrikstad"
     ],
-    "distances": "[\"21.098\", \"5\"]",
+    "distances": "[\"21.1\", \"10\", \"5\"]",
     "distance_m": [
-      21098,
+      21100,
+      10000,
       5000
     ],
     "distance_keywords": [
       "Halvmaraton",
+      "10 km",
       "5 km"
     ],
-    "distance_verbose": "Halvmaraton, 5 km",
-    "organizer": null,
+    "distance_verbose": "Halvmaraton, 10 km, 5 km",
+    "organizer": "Gimle IF",
     "contact": null,
-    "website": null,
+    "website": "https://gimle-if.no/klart-for-gimle-lopet-lordag-10-april-2027/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "250 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://gimle-if.no/klart-for-gimle-lopet-lordag-10-april-2027/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Gimleløpet arrangeres av Gimle IF i Venåsmarka i Halden. Det er halvmaraton, 10 km og 5 km i de samme løypene som tidligere, i tillegg til et gratis barneløp. Start og oppmøte er ved Venåshytta.",
+    "course_highlights": [
+      "Halvmaraton, 10 km og 5 km i Venåsmarka",
+      "Start og oppmøte ved Venåshytta",
+      "Gratis barneløp"
+    ],
+    "additional": "Halvmaraton starter kl. 11.00, 10 km og 5 km kl. 11.30 og barneløpet kl. 11.45. Startkontingenten er 250 kr for halvmaraton, 10 km og 5 km. Påmelding skjer via RaceID.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/gimleloepet-2027-04-10"
     ],
@@ -13179,8 +13115,8 @@
   {
     "domain_name": "vom_dogrun_drammen",
     "name": "Vom Dogrun - Drammen",
-    "type": "road",
-    "type_local": "Landevei",
+    "type": "other",
+    "type_local": "Annet",
     "race_dates": [
       [
         "20270413",
@@ -13190,10 +13126,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Drammen, Buskerud, Norge",
-    "latitude": 59.7440738,
-    "longitude": 10.2044564,
+    "start_time": "18:00",
+    "location": "Spiralen Cafè, Drammen",
+    "latitude": 59.7524664,
+    "longitude": 10.2014196,
     "county": "Viken",
     "nearest_city": "Oslo",
     "nearby_cities": [
@@ -13205,25 +13141,29 @@
     "distance_verbose": "Blandet distanse",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.dogrun.no/drammen/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "375-475 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.dogrun.no/drammen/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "VOM Dogrun Drammen er et løp for hund og eier, arrangert sammen med Drammen Hundesenter. Start og mål er utenfor Spiralen Cafè. Du velger konkurranseklasse med tidtaking, åpen klasse uten tid eller den gratis VOM Puppy Walk. Alle deltakere får medalje, sammenleggbar hundeskål og smaksprøver til hunden.",
+    "course_highlights": [
+      "Konkurranseklasse med tidtaking for én hund og én person per startnummer",
+      "Åpen klasse uten tid, med inntil to hunder per person",
+      "Pokaler til de raskeste i konkurranseklassen"
+    ],
+    "additional": "Startnummeret koster 375 kr pluss gebyr ved tidlig påmelding og 475 kr pluss gebyr fra 10 dager før start. Deltakere under 18 år og de som stiller med valp under 1 år i åpen klasse deltar gratis. Alle er med i loddtrekning om premier etter løpet.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/vom-dogrun-drammen-2027-04-13"
     ],
@@ -14725,8 +14665,8 @@
   {
     "domain_name": "sfe_floromila_rett_vest",
     "name": "SFE Florømila Rett Vest",
-    "type": "terrain",
-    "type_local": "Terreng",
+    "type": "road",
+    "type_local": "Landevei",
     "race_dates": [
       [
         "20270418",
@@ -14736,10 +14676,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Kinn, Vestland, Norge",
-    "latitude": 61.56535359999999,
-    "longitude": 4.9195228,
+    "start_time": "14:00",
+    "location": "Florø stadion, Florø",
+    "latitude": 61.59808229999999,
+    "longitude": 5.023035399999999,
     "county": "Vestland",
     "nearest_city": "Ålesund",
     "nearby_cities": [],
@@ -14753,27 +14693,31 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "Florø Turn & Idrettsforening",
     "contact": null,
-    "website": null,
+    "website": "https://ftif.no/friidrett/lop/sfe-floromila-rett-vest-180427",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "30-350 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://ftif.no/friidrett/lop/sfe-floromila-rett-vest-180427",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "SFE Florømila Rett Vest arrangeres av Florø Turn & Idrettsforening med start og mål på Florø stadion. Løypene for 5 km og 10 km går langs Lille- og Storevatnet og over bruene ved Kystmuséet til Brendøya, som er vendepunkt for 5 km. På SFE-mila blir også Sørstrand folkepark med holmer og bruer en del av traseen. Dagen starter med Barnas Konglerikeløp for barn fra 0 til 12 år rundt Lilleåsen.",
+    "course_highlights": [
+      "Start og mål på Florø stadion",
+      "Trase langs Lille- og Storevatnet og over bruene ved Kystmuséet",
+      "Sørstrand folkepark på 10 km"
+    ],
+    "additional": "Barneløpet starter kl. 13, og 10 km og 5 km starter kl. 14, både i konkurranse- og mosjonsklasse. Konkurranseklassen koster 150 kr før 31.03, 200 kr fra 31.03 til 13.04 og 350 kr fra 14.04 til 16.04. Mosjonsklassen koster 100, 130 og 200 kr i de samme periodene, og 200 kr på løpsdagen. Barneløpet koster 30 til 50 kr. Det er premier til beste dame og mann på begge distanser og medalje til alle som fullfører. Lisens kreves fra det året man fyller 13 år.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/floroemila-rett-vest-2027-04-18",
       "https://live.eqtiming.com/85291#dashboard"
@@ -14804,43 +14748,51 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Hustadvika Municipality, Møre og Romsdal, Norge",
-    "latitude": 62.98444929999999,
-    "longitude": 6.9705698,
+    "location": "Stavik grendahus, Hustadvika",
+    "latitude": 62.87308609999999,
+    "longitude": 7.0158817,
     "county": "Møre og Romsdal",
     "nearest_city": "Molde",
     "nearby_cities": [
       "Molde"
     ],
-    "distances": "[\"21.098\"]",
+    "distances": "[\"21.1\", \"10\", \"5\"]",
     "distance_m": [
-      21098
+      21100,
+      10000,
+      5000
     ],
     "distance_keywords": [
-      "Halvmaraton"
+      "Halvmaraton",
+      "10 km",
+      "5 km"
     ],
-    "distance_verbose": "Halvmaraton",
+    "distance_verbose": "Halvmaraton, 10 km, 5 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.romsdal510halv.no/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.romsdal510halv.no/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Romsdal 5/10/halv er et gateløp i Hustadvika med kontrollmålte løyper på 5 km, 10 km og halvmaraton. Start og mål er ved Stavik grendahus. Halvmaratonløypa følger Fv232 mot nordøst og nord med vending litt før Hustad, mens 10 km vender etter 5 km og 5 km etter 2,5 km. Km-passeringene er merket.",
+    "course_highlights": [
+      "Kontrollmålte løyper på 5 km, 10 km og halvmaraton",
+      "Start og mål ved Stavik grendahus",
+      "Rask løype langs Fv232 i flott natur"
+    ],
+    "additional": "Det er toaletter ved grendahuset og parkering ved start og mål. På halvmaraton er det tre drikkestasjoner med flaskevann, og egen langing er ikke tillatt.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/85294#dashboard"
     ],
@@ -17011,8 +16963,8 @@
   {
     "domain_name": "vom_dogrun_frognerparken",
     "name": "Vom Dogrun - Frognerparken",
-    "type": "road",
-    "type_local": "Landevei",
+    "type": "other",
+    "type_local": "Annet",
     "race_dates": [
       [
         "20270425",
@@ -17022,10 +16974,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Frognerparken, Oslo, Norge",
-    "latitude": 59.9248381,
-    "longitude": 10.7081371,
+    "start_time": "12:00",
+    "location": "Monolitten, Frognerparken, Oslo",
+    "latitude": 59.92767389999999,
+    "longitude": 10.6989019,
     "county": "Oslo",
     "nearest_city": "Oslo",
     "nearby_cities": [
@@ -17037,25 +16989,29 @@
     "distance_verbose": "Blandet distanse",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.dogrun.no/frognerparken/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "375-475 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.dogrun.no/frognerparken/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "VOM Dogrun Frognerparken i Oslo er et løp for hund og eier. Start og mål er ved Monolitten. Du velger konkurranseklasse med tidtaking, åpen klasse uten tid eller den gratis VOM Puppy Walk. Alle deltakere får medalje, sammenleggbar hundeskål og smaksprøver til hunden.",
+    "course_highlights": [
+      "Konkurranseklasse med tidtaking for én hund og én person per startnummer",
+      "Åpen klasse uten tid, med inntil to hunder per person",
+      "Pokaler til de raskeste i konkurranseklassen"
+    ],
+    "additional": "Startnummeret koster 375 kr pluss gebyr ved tidlig påmelding og 475 kr pluss gebyr fra 10 dager før start. Deltakere under 18 år og de som stiller med valp under 1 år i åpen klasse deltar gratis. Alle er med i loddtrekning om premier etter løpet.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/vom-dogrun-frognerparken-2027-04-25"
     ],
@@ -17634,8 +17590,8 @@
   {
     "domain_name": "vom_dogrun_hamar",
     "name": "Vom Dogrun - Hamar",
-    "type": "road",
-    "type_local": "Landevei",
+    "type": "other",
+    "type_local": "Annet",
     "race_dates": [
       [
         "20270429",
@@ -17646,9 +17602,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Hamar, Innlandet, Norge",
-    "latitude": 60.7945331,
-    "longitude": 11.0679977,
+    "location": "Martodden, Norsk Jernbanemuseum, Hamar",
+    "latitude": 60.80035229999999,
+    "longitude": 11.0273973,
     "county": "Innlandet",
     "nearest_city": "Hamar",
     "nearby_cities": [
@@ -17661,25 +17617,29 @@
     "distance_verbose": "Blandet distanse",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.dogrun.no/hamar/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "375-475 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.dogrun.no/hamar/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "VOM Dogrun Hamar er et løp for hund og eier, arrangert i samarbeid med Hamar trekkhundklubb. Start og mål er på Martodden ved Norsk Jernbanemuseum. Du velger konkurranseklasse med tidtaking, åpen klasse uten tid eller den gratis VOM Puppy Walk. Alle deltakere får medalje, sammenleggbar hundeskål og smaksprøver til hunden.",
+    "course_highlights": [
+      "Konkurranseklasse med tidtaking for én hund og én person per startnummer",
+      "Åpen klasse uten tid, med inntil to hunder per person",
+      "Pokaler til de raskeste i konkurranseklassen"
+    ],
+    "additional": "Startnummeret koster 375 kr pluss gebyr ved tidlig påmelding og 475 kr pluss gebyr fra 10 dager før start. Deltakere under 18 år og de som stiller med valp under 1 år i åpen klasse deltar gratis. Alle er med i loddtrekning om premier etter løpet.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/vom-dogrun-hamar-2027-04-29"
     ],
@@ -22413,8 +22373,8 @@
   {
     "domain_name": "nekrotrail",
     "name": "Nekrotrail",
-    "type": "terrain",
-    "type_local": "Terreng",
+    "type": "trail",
+    "type_local": "Trail/Fjelløp",
     "race_dates": [
       [
         "20270508",
@@ -22425,7 +22385,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Oslo, Norge",
+    "location": "Oslo",
     "latitude": 59.9121746,
     "longitude": 10.7312704,
     "county": "Oslo",
@@ -22433,31 +22393,39 @@
     "nearby_cities": [
       "Oslo"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Blandet distanse",
+    "distances": "[\"80\"]",
+    "distance_m": [
+      80000
+    ],
+    "distance_keywords": [
+      "50 miles"
+    ],
+    "distance_verbose": "80 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.nekrotrail.no/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "777 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.nekrotrail.no/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Nekrotrail er et ultraløp på 80 km gjennom Oslo. Løypa går gjennom villmark, forstadskirkegårder og industriområder utenfor allfarvei, med hemmelige stier og spesielle steder som speiler løpets tema. Løpet er åpent for alle, men har svært få startplasser.",
+    "course_highlights": [
+      "80 km gjennom villmark, kirkegårder og industriområder i Oslo",
+      "Hemmelige stier og spesielle steder knyttet til løpets tema",
+      "Noen få matstasjoner og transport av dropbags fra start til mål"
+    ],
+    "additional": "Det er 42 startplasser, hvorav 7 er reservert for inviterte løpere, og plassene fordeles ved loddtrekning. Startkontingenten er 777 kr uten refusjon. Fjorårets vinner kan stille igjen året etter, opptil tre år på rad.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/nekrotrail-2027-05-08"
     ],
@@ -22475,8 +22443,8 @@
   {
     "domain_name": "vom_dogrun_bergen",
     "name": "Vom Dogrun - Bergen",
-    "type": "road",
-    "type_local": "Landevei",
+    "type": "other",
+    "type_local": "Annet",
     "race_dates": [
       [
         "20270508",
@@ -22486,10 +22454,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Bergen, Vestland, Norge",
-    "latitude": 60.39126279999999,
-    "longitude": 5.3220544,
+    "start_time": "10:00",
+    "location": "Skomakerdiket, Bergen",
+    "latitude": 60.394856,
+    "longitude": 5.3523182,
     "county": "Vestland",
     "nearest_city": "Bergen",
     "nearby_cities": [
@@ -22501,25 +22469,29 @@
     "distance_verbose": "Blandet distanse",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.dogrun.no/bergen/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "375-475 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.dogrun.no/bergen/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "VOM Dogrun Bergen er et løp for hund og eier, arrangert i samarbeid med Bergen Trekkhundklubb. Start og mål er ved Skomakerdiket. Du velger konkurranseklasse med tidtaking, åpen klasse uten tid eller den gratis VOM Puppy Walk. Alle deltakere får medalje, sammenleggbar hundeskål og smaksprøver til hunden.",
+    "course_highlights": [
+      "Konkurranseklasse med tidtaking for én hund og én person per startnummer",
+      "Åpen klasse uten tid, med inntil to hunder per person",
+      "Pokaler til de raskeste i konkurranseklassen"
+    ],
+    "additional": "Startnummeret koster 375 kr pluss gebyr ved tidlig påmelding og 475 kr pluss gebyr fra 10 dager før start. Deltakere under 18 år og de som stiller med valp under 1 år i åpen klasse deltar gratis. Alle er med i loddtrekning om premier etter løpet.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/vom-dogrun-bergen-2027-05-08"
     ],
@@ -23157,7 +23129,14 @@
     "supplied_at": "20261125",
     "created_date": "20261125",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-04T09:14:35.571028+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_url_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -24674,8 +24653,8 @@
   {
     "domain_name": "vom_dogrun_alesund",
     "name": "Vom Dogrun - Ålesund",
-    "type": "road",
-    "type_local": "Landevei",
+    "type": "other",
+    "type_local": "Annet",
     "race_dates": [
       [
         "20270520",
@@ -24685,14 +24664,15 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Ålesund, Møre og Romsdal, Norge",
-    "latitude": 62.4710978,
-    "longitude": 6.155816799999999,
+    "start_time": "18:00",
+    "location": "Tufteparken, Ålesund",
+    "latitude": 62.46513280000001,
+    "longitude": 6.3827557,
     "county": "Møre og Romsdal",
     "nearest_city": "Ålesund",
     "nearby_cities": [
-      "Ålesund"
+      "Ålesund",
+      "Molde"
     ],
     "distances": "[]",
     "distance_m": [],
@@ -24700,25 +24680,29 @@
     "distance_verbose": "Blandet distanse",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.dogrun.no/alesund/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "375-475 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.dogrun.no/alesund/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "VOM Dogrun Ålesund er et løp for hund og eier, arrangert i samarbeid med VetXL Ålesund og Hundesenteret i Ålesund. Start og mål er i Tufteparken. Du velger konkurranseklasse med tidtaking, åpen klasse uten tid eller den gratis VOM Puppy Walk. Alle deltakere får medalje, sammenleggbar hundeskål og smaksprøver til hunden.",
+    "course_highlights": [
+      "Konkurranseklasse med tidtaking for én hund og én person per startnummer",
+      "Åpen klasse uten tid, med inntil to hunder per person",
+      "Pokaler til de raskeste i konkurranseklassen"
+    ],
+    "additional": "Startnummeret koster 375 kr pluss gebyr ved tidlig påmelding og 475 kr pluss gebyr fra 10 dager før start. Deltakere under 18 år og de som stiller med valp under 1 år i åpen klasse deltar gratis. Alle er med i loddtrekning om premier etter løpet.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/vom-dogrun-aalesund-2027-05-20"
     ],

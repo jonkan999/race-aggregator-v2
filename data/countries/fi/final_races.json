@@ -176,8 +176,8 @@
   {
     "domain_name": "795_paloheinamaraton",
     "name": "795. Paloheinämaraton",
-    "type": "road",
-    "type_local": "Maantie",
+    "type": "trail",
+    "type_local": "Polku",
     "race_dates": [
       [
         "20261121",
@@ -195,8 +195,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "08:00",
-    "location": "Paloheinän ulkoilumaja, Pakilantie 124, Helsinki",
+    "start_time": null,
+    "location": "Paloheinän ulkoilumaja, Helsinki, Suomi",
     "latitude": 60.2554621,
     "longitude": 24.9169775,
     "county": "Uusimaa",
@@ -204,43 +204,47 @@
     "nearby_cities": [
       "Helsinki"
     ],
-    "distances": "[\"42.195\", \"21.098\", \"10.5\"]",
+    "distances": "[\"42.2\", \"21.1\", \"10.55\"]",
     "distance_m": [
-      42195,
-      21098,
-      10500
+      42200,
+      21100,
+      10550
     ],
     "distance_keywords": [
       "Maraton",
       "Puolimaraton",
       "10 km"
     ],
-    "distance_verbose": "Maraton, Puolimaraton, 10.5 km",
-    "organizer": "Anders Colliander",
+    "distance_verbose": "Maraton, Puolimaraton, 10.55 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.paloheinamaraton.fi/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "10-20 €",
+    "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.paloheinamaraton.fi/",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Paloheinämaraton on Helsingin Paloheinässä ympäri vuoden järjestettävä pienimuotoinen maraton, jonka ensimmäinen osakilpailu juostiin 16.12.2006. Matkoina ovat koko-, puoli- ja varttimaraton (noin 10,5 km), ja reittinä on virallisesti mitattu edestakainen noin 5,27 km:n kierros. Reitti kulkee pääosin kovapintaisella ulkoiluhiekkatiellä liikenneväylien ulkopuolella, osin metsän keskellä. Lähtö on Paloheinän ulkoilumajan lähellä Pakilantiellä, ja maratonit järjestetään yleensä lauantaisin tai sunnuntaisin.",
-    "course_highlights": [
-      "Virallisesti mitattu noin 5,27 km:n edestakainen kierros",
-      "Maratonilla kahdeksan kierrosta, puolimaratonilla neljä ja varttimaratonilla kaksi",
-      "Ei enimmäisaikarajaa"
+    "race_info_url": "https://www.paloheinamaraton.fi/reittiselostukset.htm",
+    "presumed_organizer_email": "anders.colliander@pp.inet.fi",
+    "website_emails_found": [
+      "anders.colliander@pp.inet.fi",
+      "acolliander@gmail.com",
+      "a_colliander@yahoo.com"
     ],
-    "additional": "Seuraava juoksu on 796. Koko maratonille on lähdettävä viimeistään kaksi tuntia päälähdön jälkeen. Osallistumismaksu maksetaan paikan päällä: maraton 20 €, 6/8-maraton 15 €, puoli- ja varttimaraton 10 €. Ennakkoilmoitus tekstiviestillä tai sähköpostilla. Ei palkintoja eikä muistomitaleita. Huolto lähtö- ja maalipaikalla 5,3 km:n välein.",
+    "description": "Paloheinämaraton on perinteikäs juoksutapahtuma Helsingissä, joka tarjoaa haastavia reittejä luonnonkauniissa ympäristössä. Tapahtuma järjestetään Paloheinän ulkoilumajalla, ja se tarjoaa useita starttiaikoja eri kellonajoille. Reitit kulkevat muun muassa Kehä I:n alueella ja Kuninkaantammentien ympäristössä, tarjoten monipuolisen juoksukokemuksen. Juoksijoille on tarjolla pesu- ja pukeutumistilat sekä varustesäilytys. Tapahtuma on avoin kaikentasoisille juoksijoille ja tarjoaa myös tilastoinnin ja palkinnot.",
+    "course_highlights": [
+      "Reitti kulkee Kehä I:n alueella",
+      "Luonnonkauniit maisemat Paloheinän ulkoilumaastossa",
+      "Useita starttiaikoja eri kellonajoille, myös aamuyöllä"
+    ],
+    "additional": "Maratonilla on useita starttiaikoja, esimerkiksi 13:30, 15:15, 15:30 ja 16:00, ja aiemmin on ollut myös 04:00 startti. Varusteet voi säilyttää järjestäjän autossa, mutta majan pukeutumistiloissa ei ole lukittavia kaappeja. Pysäköintialue sijaitsee Paloheinän jäähallin läheisyydessä. Huolto on lähtö- ja maalipaikalla noin 5,3 kilometrin välein. Ilmoittautuminen ennakkoon tekstiviestillä tai sähköpostitse, maksu paikan päällä.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://juoksija.fi/tapahtumat/797-paloheinamaraton/",
       "https://juoksija.fi/tapahtumat/795-paloheinamaraton/",
@@ -253,7 +257,14 @@
     "supplied_at": null,
     "created_date": "20261120",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-04T09:14:48.725559+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -5902,10 +5913,14 @@
     "county": "Pohjois-Savo",
     "nearest_city": "Kajaani",
     "nearby_cities": [],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Sekoitettu matka",
+    "distances": "[\"42.195\"]",
+    "distance_m": [
+      42195
+    ],
+    "distance_keywords": [
+      "Maraton"
+    ],
+    "distance_verbose": "Maraton",
     "organizer": null,
     "contact": null,
     "website": null,

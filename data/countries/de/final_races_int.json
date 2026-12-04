@@ -3290,8 +3290,8 @@
   {
     "domain_name": "nikolaus_crosslauf_in_alflen_4_lauf_der_39_crosslaufserie_cochem_zell",
     "name": "Nikolaus - Crosslauf in Alflen - 4. Lauf der 39. Crosslaufserie Cochem - Zell",
-    "type": "terrain",
-    "type_local": "Gelände",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20261206",
@@ -3306,9 +3306,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Sportplatz Auderath",
-    "latitude": 50.190048,
-    "longitude": 7.0142183,
+    "location": "Sportplatz der SG Auderath/Alflen, Alflen, Rhineland-Palatinate, Germany",
+    "latitude": 50.1868914,
+    "longitude": 7.0024723,
     "county": "Rheinland-Pfalz",
     "nearest_city": "Koblenz",
     "nearby_cities": [],
@@ -3318,7 +3318,7 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "7.5 km",
-    "organizer": "SV Schwarz-Weiß Alflen e.V.",
+    "organizer": "SV Schwarz-Weiß Alflen",
     "contact": null,
     "website": "https://www.sportverein-alflen.de/",
     "fb_link": null,
@@ -3328,21 +3328,27 @@
     "registration_close_date": null,
     "registration_url": null,
     "race_info_url": "https://www.sportverein-alflen.de/",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "The Nikolaus cross-country race of SV Schwarz-Weiß Alflen is the fourth and final race of the Cochem-Zell cross-country series. It is held on the grounds of the SG Auderath/Alflen sports field on the B259. To be ranked in the series, runners must take part in three of the four races. Last year all age groups from U8 to M/W 70 were represented, and every finisher received a Weckmann pastry.",
-    "course_highlights": [
-      "Final race of the Cochem-Zell cross-country series",
-      "Cross-country course at the Auderath sports field",
-      "Races for all age groups"
+    "presumed_organizer_email": "info@sportverein-alflen.de",
+    "website_emails_found": [
+      "info@sportverein-alflen.de",
+      "kerstin.alflen@web.de",
+      "linden.katja@gmx.de",
+      "nlatter@web.de",
+      "t.ixfeld@sportverein-alflen.de"
     ],
-    "additional": "Pre-registration closes two days before the race. Entry fees and start times are listed in the Cochem-Zell cross-country series overview.",
+    "description": "The St. Nicholas Cross-Country Run in Alflen is a long-standing event organized by the sports club SV Schwarz-Weiß Alflen e.V. The race takes place at the SG Auderath/Alflen sports field and is part of the 39th Cochem–Zell Cross-Country Series. The course offers a varied cross-country experience in a winter landscape and attracts runners of all ages. The event is known for its family-friendly atmosphere and the sporting challenge of the Advent season.",
+    "course_highlights": [
+      "Cross-country course on varied terrain at the SG Auderath/Alflen sports field",
+      "Part of the long-standing 39th Cochem–Zell Cross-Country Series",
+      "Winter running conditions on the second Sunday of Advent"
+    ],
+    "additional": "The St. Nicholas Cross-Country Run is the 4th race in the Cochem–Zell Cross-Country Series. The event is organized by SV Schwarz-Weiß Alflen e.V., which was founded in 1927. No start times or prices are published on the website. The event traditionally takes place on the second Sunday of Advent. To qualify for the series standings, participants must take part in at least three of the four races. Traditionally, everyone who takes part receives a Weckmann afterwards.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.79,
     "sources": [
       "https://www.laufen.de/dlv-laufkalender",
       "https://www.laufen.de/laufkalender/details/48-nikolaus-crosslauf-in-alflen-4-lauf-der-40-crosslaufserie-cochem-zell",
@@ -3355,7 +3361,14 @@
     "supplied_at": null,
     "created_date": "20260525",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-04T08:22:08.964065+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -24523,43 +24536,47 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Mörfelden-Walldorf, Hesse, Germany",
-    "latitude": 49.980722,
-    "longitude": 8.561487,
+    "location": "Waldstadion, Mörfelden-Walldorf, Germany",
+    "latitude": 50.0685807,
+    "longitude": 8.645472,
     "county": "Hessen",
     "nearest_city": "Frankfurt am Main",
     "nearby_cities": [
       "Frankfurt am Main"
     ],
-    "distances": "[\"21.098\"]",
+    "distances": "[\"21.1\"]",
     "distance_m": [
-      21098
+      21100
     ],
     "distance_keywords": [
       "Halbmarathon"
     ],
     "distance_verbose": "Halbmarathon",
-    "organizer": null,
+    "organizer": "LG Mörfelden-Walldorf",
     "contact": null,
-    "website": null,
+    "website": "https://lg-mw.de/halbmarathon/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://lg-mw.de/wp-content/uploads/2026/09/Ausschreibung-HM-2027.pdf",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "The LG Mörfelden-Walldorf Half Marathon takes place on 21 February 2027 at the Waldstadion in Mörfelden-Walldorf. The event includes city and district championships and is an established running event in southern Hesse. The course offers good racing conditions at the Waldstadion, which was extensively renovated in 2001. LG Mörfelden-Walldorf is a strong athletics club that regularly organizes major long-distance running events.",
+    "course_highlights": [
+      "Start and finish at the renovated Waldstadion Mörfelden",
+      "Event featuring city and district championships",
+      "Part of the established SKV Mörfelden Winter Running Series"
+    ],
+    "additional": "The participant limit has almost been reached or exceeded. There is no waiting list. New registrations are only possible if places become available through cancellations. Participants who have already registered can cancel using the link in their confirmation email and receive a refund of the entry fee minus a fee.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.93,
     "sources": [
       "https://www.laufen.de/laufkalender/details/47-halbmarathonlauf-der-skv-mörfelden"
     ],
@@ -24663,46 +24680,52 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Ludwigshafen-Oggersheim, Ludwigshafen am Rhein, Germany",
-    "latitude": 49.4910406,
-    "longitude": 8.3679951,
+    "location": "Bezirkssportanlage Oggersheim, Oggersheim, Ludwigshafen am Rhein, Rhineland-Palatinate, Germany",
+    "latitude": 49.4857549,
+    "longitude": 8.3786217,
     "county": "Rheinland-Pfalz",
     "nearest_city": "Mannheim",
     "nearby_cities": [
       "Mannheim"
     ],
-    "distances": "[\"21.1\", \"10.5\", \"7\"]",
+    "distances": "[\"21.1\", \"10.5\", \"7.5\"]",
     "distance_m": [
       21100,
       10500,
-      7000
+      7500
     ],
     "distance_keywords": [
       "Halbmarathon",
       "10 km"
     ],
-    "distance_verbose": "Halbmarathon, 10.5 km, 7 km",
-    "organizer": null,
+    "distance_verbose": "Halbmarathon, 10.5 km, 7.5 km",
+    "organizer": "Turngemeinde Oggersheim 1880 e.V.",
     "contact": null,
-    "website": null,
+    "website": "https://tgo1880.de/berglauf.php",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://tgo1880.de/berglauf.php",
+    "presumed_organizer_email": "tgo1880@freenet.de",
+    "website_emails_found": [
+      "tgo1880@freenet.de"
+    ],
+    "description": "The Oggersheim Mountain Run is a traditional running event featuring a 21.1 km half marathon, a 10.5 km mountain run and 7.5 km walking. The event attracts over 430 participants each year and offers challenging courses marked on the ground. Organized by TGO 1880 e.V., the race takes place in Ludwigshafen-Oggersheim and is known for its dedicated team of volunteers and generous sponsorship. Winners receive special prizes, including honey from young beekeeper Leon Becht.",
+    "course_highlights": [
+      "Events: 21.1 km half marathon, 10.5 km mountain run, 7.5 km walking",
+      "Challenging course with ground markings",
+      "Venue: Oggersheim District Sports Facility, Ludwigshafen-Oggersheim"
+    ],
+    "additional": "A dedicated team organizes the event, handling tasks including race-number distribution, refreshments, course marshals and parking directions. Sponsors such as Brauerei Mayer and Globus Warenhaus support the event with donated items for finish-line drinks and prizes for the winners. Events include a mountain run of approximately 10.2–10.5 km, a 21.1 km half marathon and 7.5 km walking.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://www.laufen.de/laufkalender/details/39-oggersheimer-berglauf"
     ],
@@ -24740,35 +24763,40 @@
     "nearby_cities": [
       "Flensburg"
     ],
-    "distances": "[\"42.195\"]",
+    "distances": "[\"42.2\", \"14\"]",
     "distance_m": [
-      42195
+      42200,
+      14000
     ],
     "distance_keywords": [
       "Marathon"
     ],
-    "distance_verbose": "Marathon",
-    "organizer": null,
+    "distance_verbose": "Marathon, 14 km",
+    "organizer": "Stefan Riedel",
     "contact": null,
-    "website": null,
+    "website": "https://www.marathon.de/laufevent/tresssee-marathon/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "5 Euro",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.marathon.de/laufevent/tresssee-marathon/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "The Treßsee Marathon in Munkwolstrup is a regional running event in Schleswig-Holstein that has been held annually since 2016. The event offers various distances, including the classic marathon, half marathon, and other options such as the two-thirds and five-sixths marathons. All races are run on a hilly 14 km loop that follows paved side roads only and winds through the scenic countryside around Treßsee. The start and finish are located at the level of Pumpstraße on Munkwolstruper Weg. The route passes through places such as Augaard, Großsolt, and Juhlschau, offering varied challenges with several climbs and descents.",
+    "course_highlights": [
+      "14 km loop with a hilly profile",
+      "Paved side roads around scenic Treßsee",
+      "Route through Augaard, Großsolt, and Juhlschau"
+    ],
+    "additional": "Half-marathon runners can shorten the course on the second lap at kilometer 3. The five-sixths marathon shortens the third lap via Zur Düne street. The start is at 10:00. The course is marked but is not closed to traffic; runners time themselves and enter their times online afterward. Entry fees go to a good cause.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://www.laufen.de/laufkalender/details/12-treßsee-marathon"
     ],
@@ -24786,8 +24814,8 @@
   {
     "domain_name": "wallernhauser_wintercross",
     "name": "Wallernhäuser Wintercross",
-    "type": "terrain",
-    "type_local": "Gelände",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270221",
@@ -24797,38 +24825,126 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
+    "start_time": "09:00",
     "location": "Wallernhausen, Nidda, Hesse, Germany",
     "latitude": 50.3941167,
     "longitude": 9.0166635,
     "county": "Hessen",
     "nearest_city": "Frankfurt am Main",
     "nearby_cities": [],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Gemischte Distanz",
-    "organizer": null,
+    "distances": "[\"10\", \"4.2\"]",
+    "distance_m": [
+      10000,
+      4200
+    ],
+    "distance_keywords": [
+      "10 km",
+      "5 km"
+    ],
+    "distance_verbose": "10 km, 4.2 km",
+    "organizer": "Leichtathletik-Abteilung des FC Wallernhausen (LLT Wallernhausen)",
     "contact": null,
-    "website": null,
+    "website": "https://llt-wallernhausen.de/",
     "fb_link": null,
-    "ig_link": null,
+    "ig_link": "https://www.instagram.com/llt_wallernhausen/",
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "Canicross 10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "10 €",
+            "deadline": "20270219",
+            "description": "Voranmeldung bis 19.02.2027"
+          }
+        ],
+        "late_fee": {
+          "price": "13 €",
+          "deadline": "20270221"
+        }
+      },
+      {
+        "distance": "Halbmarathon",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "18 €",
+            "deadline": "20270219",
+            "description": "Voranmeldung bis 19.02.2027"
+          }
+        ],
+        "late_fee": {
+          "price": "21 €",
+          "deadline": "20270221"
+        }
+      },
+      {
+        "distance": "Walking 10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "10 €",
+            "deadline": "20270219",
+            "description": "Voranmeldung bis 19.02.2027"
+          }
+        ],
+        "late_fee": {
+          "price": "13 €",
+          "deadline": "20270221"
+        }
+      },
+      {
+        "distance": "10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "10 €",
+            "deadline": "20270219",
+            "description": "Voranmeldung bis 19.02.2027"
+          }
+        ],
+        "late_fee": {
+          "price": "13 €",
+          "deadline": "20270221"
+        }
+      },
+      {
+        "distance": "4,2 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "6 €",
+            "deadline": "20270219",
+            "description": "Voranmeldung bis 19.02.2027"
+          }
+        ],
+        "late_fee": {
+          "price": "9 €",
+          "deadline": "20270221"
+        }
+      }
+    ],
+    "registration_close_date": "20270221",
+    "registration_url": "https://llt-wallernhausen.de/wintercross-2027/",
+    "race_info_url": "https://llt-wallernhausen.de/wintercross-2027/",
+    "presumed_organizer_email": "info@llt-wallernhausen.de",
+    "website_emails_found": [
+      "info@llt-wallernhausen.de"
+    ],
+    "description": "The Wallernhausen Winter Cross-Country Run is a traditional cross-country race through the forests on Eschberg near Nidda-Wallernhausen. Distances include a half marathon, 10 km, 4.2 km, as well as walking and canicross. The varied course winds through winter woodland and offers suitable distances for runners of all abilities. After the race, the kitchen team at the Bürgerhaus provides refreshments in a friendly, family atmosphere. The event is organized by the Wallernhausen Athletics Team and takes place on February 21, 2027.",
+    "course_highlights": [
+      "Race routes through the winter forests on Eschberg",
+      "Aid stations every 5–6 km with water and lemon tea",
+      "Refreshments at the finish: water, bananas, apples, and cake"
+    ],
+    "additional": "Late registration is available on race day from 8:00 a.m. for an additional €3. Showers, toilets, and the awards ceremony are at the Bürgerhaus. Parking is available directly at the Bürgerhaus and about 150 m away. Awards for overall and age-group winners, as well as the club with the most participants. Advance registration closes on February 19, 2027.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.96,
     "sources": [
       "https://www.laufen.de/laufkalender/details/29-wallernhäuser-wintercross"
     ],
@@ -24857,38 +24973,49 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Creuzburg, Amt Creuzburg, Thuringia, Germany",
-    "latitude": 51.05255469999999,
-    "longitude": 10.2478185,
+    "start_time": "11:40",
+    "location": "Sporthalle Creuzburg, Klosterstraße 34, Creuzburg, Germany",
+    "latitude": 51.0548822,
+    "longitude": 10.2503484,
     "county": "Thüringen",
     "nearest_city": "Erfurt",
     "nearby_cities": [],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Gemischte Distanz",
-    "organizer": null,
+    "distances": "[\"11.3\", \"5.5\"]",
+    "distance_m": [
+      11300,
+      5500
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "11.3 km, 5.5 km",
+    "organizer": "Eisenacher Leichtathletik Verein",
     "contact": null,
-    "website": null,
+    "website": "https://eisenacher-leichtathletik-verein.de/winterlauf/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_close_date": "20270216",
+    "registration_url": "https://eisenacher-leichtathletik-verein.de/winterlauf/anmeldung/",
+    "race_info_url": "https://eisenacher-leichtathletik-verein.de/winterlauf/",
+    "presumed_organizer_email": "info@eisenacher-leichtathletik-verein.de",
+    "website_emails_found": [
+      "info@eisenacher-leichtathletik-verein.de"
+    ],
+    "description": "The Eisenacher Leichtathletik Verein’s 2027 Winter Running Series takes place in Creuzburg on the beautiful running route along the Werra. The series comprises three races, with main races over 11.3 km and 5.5 km, as well as children’s races without timing. The start and finish area is at the sports hall in Creuzburg. Timing is provided by Cheap Timing, and participants who complete all three races over the same distance are included in the cup standings.",
+    "course_highlights": [
+      "Running route along the Werra in Creuzburg",
+      "Main races over 11.3 km and 5.5 km",
+      "Children’s races without timing over 1 km and 2 km"
+    ],
+    "additional": "Late registration with a late fee is possible on race day until 30 minutes before the start. Registration is only valid once payment has been received. The second race is part of the 2027 TLV Running Cup organized by the Thüringer Leichtathletik Verband. The start and finish are at the Creuzburg sports hall, Klosterstraße 34. Timing for the main races is provided by Cheap Timing. Anyone who completes all three races in the series over the same distance is automatically included in the cup standings.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": true,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.96,
     "sources": [
       "https://www.laufen.de/laufkalender/details/16-winterlaufserie-2027-des-eisenacher-lv-2-lauf"
     ],
@@ -24906,8 +25033,8 @@
   {
     "domain_name": "xantener_sparkassen_stadioncross",
     "name": "Xantener Sparkassen Stadioncross",
-    "type": "track",
-    "type_local": "Laufbahn",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270221",
@@ -24917,10 +25044,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Sparkassen Stadion, Xanten, Germany",
-    "latitude": 51.65710809999999,
-    "longitude": 6.4486504,
+    "start_time": "10:00",
+    "location": "Fürstenbergstadion, Xanten, Germany",
+    "latitude": 51.6553152,
+    "longitude": 6.4663681,
     "county": "Nordrhein-Westfalen",
     "nearest_city": "Essen",
     "nearby_cities": [],
@@ -24928,27 +25055,34 @@
     "distance_m": [],
     "distance_keywords": [],
     "distance_verbose": "Gemischte Distanz",
-    "organizer": null,
+    "organizer": "TIX-Tourist Information Xanten GmbH",
     "contact": null,
-    "website": null,
+    "website": "https://www.xanten.de/tourismus-freizeit/veranstaltungen/8-sparkassen-stadioncross",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.xanten.de/tourismus-freizeit/veranstaltungen/8-sparkassen-stadioncross",
+    "presumed_organizer_email": "info@xanten.de",
+    "website_emails_found": [
+      "tusxanten@t-online.de",
+      "info@xanten.de"
+    ],
+    "description": "The Sparkassen Stadium Cross in Xanten is a varied cross-country event held on circuits through the Fürstenberg Stadium. Different races are offered for all age groups, so both children and adults can take part. The event offers an athletic challenge in a unique stadium atmosphere and promotes grassroots sport in the region.",
+    "course_highlights": [
+      "Circuits through Xanten’s Fürstenberg Stadium",
+      "A varied cross-country event with different courses",
+      "Races for all age groups"
+    ],
+    "additional": "The first races start at 10:00. The event takes place at Fürstenberg Stadium in Xanten. The first races begin at 10:00.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.94,
     "sources": [
       "https://www.laufen.de/laufkalender/details/8-xantener-sparkassen-stadioncross"
     ],
@@ -25103,8 +25237,8 @@
   {
     "domain_name": "hawei50",
     "name": "HaWei50",
-    "type": "road",
-    "type_local": "Straße",
+    "type": "other",
+    "type_local": "Sonstiges",
     "race_dates": [
       [
         "20270226",
@@ -25114,10 +25248,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "76698 Ubstadt-Weiher, Germany",
-    "latitude": 49.1733057,
-    "longitude": 8.652404,
+    "start_time": "10:00",
+    "location": "Freizeitzentrum Hardtsee, Ubstadt-Weiher, Germany",
+    "latitude": 49.170275,
+    "longitude": 8.613024099999999,
     "county": "Baden-Württemberg",
     "nearest_city": "Karlsruhe",
     "nearby_cities": [
@@ -25139,27 +25273,34 @@
       "3000 Meter"
     ],
     "distance_verbose": "50 km, 10 km, 5 km, 3000 Meter, 1.8 km, 0.6 km",
-    "organizer": null,
+    "organizer": "LSG Weiher",
     "contact": null,
-    "website": null,
+    "website": "https://www.lsg-weiher.de/hawei50",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "ab 40 €",
     "price_tiers": [],
-    "registration_close_date": null,
+    "registration_close_date": "20270226",
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.lsg-weiher.de/hawei50",
+    "presumed_organizer_email": "info@lsg-weiher.de",
+    "website_emails_found": [
+      "info@lsg-weiher.de",
+      "laufkurs@lsg-weiher.de"
+    ],
+    "description": "The HaWei50 is a 50 km ultramarathon around Hardtsee in Ubstadt-Weiher, organised especially for ultrarunners and those who want to become ultrarunners. The course is completely flat and consists of 10 laps of 5 km each, with no road crossings. It is officially measured according to WA/AIMS standards and approved by the German Athletics Association, and has also been awarded the Golden Label by the International Association of Ultrarunners. Alongside the main race, there is a side event, HaWei by night, a night run of 5 or 10 km on the evening before. All finishers receive medals, and the event offers professional organisation with a race announcer, refreshments and a heated marquee at the start/finish area.",
+    "course_highlights": [
+      "Completely flat course with 10 laps of 5 km around Hardtsee",
+      "No road crossings and no contact with public roads",
+      "Course officially measured according to WA/AIMS standards and eligible for rankings"
+    ],
+    "additional": "Race-bib collection from 08:00, briefing at 09:45, and awards ceremony at 16:05 in the heated marquee. Refreshments after every 5 km lap. Baggage storage right by the start and finish. €100 prize for improving the course record. Free entries for the following year for the top three finishers. No late-entry or change fees; changes are possible until shortly before the start. Parking, toilets and showers are available at the start/finish area. Monthly training runs of over 30 km at Hardtsee. The event is organised 100% by runners for runners. A 5 and 10 km night run, HaWei by night, takes place on the evening before.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.98,
     "sources": [
       "https://www.laufen.de/laufkalender/details/hawei50"
     ],
@@ -35730,10 +35871,14 @@
     "county": "Mecklenburg-Vorpommern",
     "nearest_city": "Neubrandenburg",
     "nearby_cities": [],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Gemischte Distanz",
+    "distances": "[\"42.195\"]",
+    "distance_m": [
+      42195
+    ],
+    "distance_keywords": [
+      "Marathon"
+    ],
+    "distance_verbose": "Marathon",
     "organizer": null,
     "contact": null,
     "website": null,
@@ -78666,9 +78811,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "17033 Neubrandenburg",
-    "latitude": 53.5006545,
-    "longitude": 13.2066731,
+    "location": "Neubrandenburg, Mecklenburg-Vorpommern, Germany",
+    "latitude": 53.5678292,
+    "longitude": 13.2779269,
     "county": "Mecklenburg-Vorpommern",
     "nearest_city": "Neubrandenburg",
     "nearby_cities": [
@@ -78682,7 +78827,7 @@
       "10 km"
     ],
     "distance_verbose": "10 km",
-    "organizer": "SV Turbine Neubrandenburg e.V.",
+    "organizer": null,
     "contact": null,
     "website": "https://tollenseseelauf.de/",
     "fb_link": null,
@@ -78690,13 +78835,22 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "The Neubrandenburg Tollensesee Run is a scenic race around Lake Tollensesee that attracts more than 2,000 runners each year. With distances for young and old, the event offers a varied running festival in a family-friendly atmosphere. The course is challenging, with several climbs, which is why the race is also known as “The Toughest in the North.” More than 300 volunteers help create an unforgettable running experience, with certificates, technical T-shirts, and trophies for the top finishers.",
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://tollenseseelauf.de/anmeldung/",
+    "race_info_url": "https://tollenseseelauf.de/laeuferinformationen/ausschreibung/",
+    "presumed_organizer_email": "info@sv-turbine.de",
+    "website_emails_found": [
+      "info@svturbine-neubrandenburg.dede",
+      "datenschutz@workandplay.de",
+      "info@sv-turbine.de",
+      "info@svturbine-neubrandenburg.de"
+    ],
+    "description": "The Neubrandenburg Tollensesee Run is a scenic race around Lake Tollensesee, known as “The Toughest in the North.” More than 2,000 runners take part each year, tackling varied courses with some elevation gain. The event offers different distances for all ages and ability levels, so the whole family can participate together. The welcoming atmosphere and the dedication of more than 300 volunteer helpers make the race an especially memorable experience.",
+    "course_highlights": [
+      "Race routes run along and around scenic Lake Tollensesee",
+      "Varied courses with some elevation gain",
+      "Family-friendly running festival with activities for all ages"
+    ],
+    "additional": "All participants receive a certificate and a technical T-shirt. Trophies and non-cash prizes are awarded in the overall and age-group classifications. The event is supported by more than 300 volunteer helpers. The race routes are divided into four sections, with distances of approximately 8 km, 13 km, 11 km, and 10 km.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -81836,23 +81990,22 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "19288 Ludwigslust",
+    "location": "Schlosspark Ludwigslust, Ludwigslust, Germany",
     "latitude": 53.32485140000001,
     "longitude": 11.4883099,
     "county": "Mecklenburg-Vorpommern",
     "nearest_city": "Schwerin",
     "nearby_cities": [],
-    "distances": "[\"15\", \"10\", \"2\"]",
+    "distances": "[\"15\", \"10\"]",
     "distance_m": [
       15000,
-      10000,
-      2000
+      10000
     ],
     "distance_keywords": [
       "10 km"
     ],
-    "distance_verbose": "15 km, 10 km, 2 km",
-    "organizer": "SG03 Ludwigslust/Grabow",
+    "distance_verbose": "15 km, 10 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.schlossgartenlauf.de/",
     "fb_link": null,
@@ -81860,13 +82013,19 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "The Ludwigslust Palace Garden Run takes place in Ludwigslust Palace Park and offers runners of all ages a varied choice of distances. The routes range from 2 km for children to 15 km for experienced runners, with additional walking events over 5 and 10 km. New to the program is a fun run for the youngest children, with no registration or timing, who receive an official medal at the finish. This traditional event warmly welcomes beginners and professionals alike to enjoy the beautiful park landscape.",
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://www.schlossgartenlauf.de/anmeldung",
+    "race_info_url": "https://www.schlossgartenlauf.de/",
+    "presumed_organizer_email": "info@schlossgartenlauf.de",
+    "website_emails_found": [
+      "info@schlossgartenlauf.de"
+    ],
+    "description": "The Ludwigslust Palace Gardens Run is a traditional race held amid the grounds of Ludwigslust Palace. It offers distances for all ages and ability levels, from 2 to 15 kilometres, as well as 5- and 10-kilometre walking events. New this year is a Bambini run for the youngest participants, with no registration or timing. The event is open to everyone, from beginners to professionals, and takes place on 20 June 2027.",
+    "course_highlights": [
+      "Race routes through the historic grounds of Ludwigslust Palace",
+      "Distances of 2, 5, 10 and 15 kilometres, plus 5- and 10-kilometre walking events",
+      "Bambini run for children (approx. 500–600 metres), with no registration or timing"
+    ],
+    "additional": "The Bambini run is free of charge and requires no registration. Participants receive an official finisher’s medal at the finish. Adults are expressly encouraged to accompany the children.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -87470,9 +87629,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "17192 Waren (Müritz)",
-    "latitude": 53.5149285,
-    "longitude": 12.7114149,
+    "location": "17192 Waren (Müritz), Mecklenburg-Vorpommern, Germany",
+    "latitude": 53.5161667,
+    "longitude": 12.6818562,
     "county": "Mecklenburg-Vorpommern",
     "nearest_city": "Neubrandenburg",
     "nearby_cities": [],
@@ -87487,7 +87646,7 @@
       "5 km"
     ],
     "distance_verbose": "15 km, 10 km, 5 km",
-    "organizer": "SV Waren 09 e.V. Laufteam",
+    "organizer": null,
     "contact": null,
     "website": "https://ladv.de/ausschreibung/detail/41594/4.-Sommerlauf-Waren%28M%C3%BCritz%29-%28LC-NLC%29-Waren-%28M%C3%BCritz%29.htm",
     "fb_link": null,
@@ -87496,7 +87655,7 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://ladv.de/ausschreibung/detail/41594/4.-Sommerlauf-Waren%28M%C3%BCritz%29-%28LC-NLC%29-Waren-%28M%C3%BCritz%29.htm",
     "presumed_organizer_email": null,
     "website_emails_found": [],
     "description": "The 4th Summer Run Waren (Müritz) is a running event organized by the SV Waren 09 e.V. running team. The race takes place at Müritzstadion in Waren (Müritz) and is open to children, young people, active runners and Masters. The event offers runners of all ages a sporting opportunity in beautiful surroundings. Registration is through the tollense-timing.de platform.",
@@ -99327,10 +99486,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "78112 St. Georgen",
-    "latitude": 48.131663,
-    "longitude": 8.3352358,
+    "start_time": "13:00",
+    "location": "St. Georgen im Schwarzwald, Germany",
+    "latitude": 48.1289227,
+    "longitude": 8.334847600000002,
     "county": "Baden-Württemberg",
     "nearest_city": "Freiburg",
     "nearby_cities": [],
@@ -99344,21 +99503,88 @@
       "5 km"
     ],
     "distance_verbose": "10.5 km, 5 km",
-    "organizer": "Förderverein TV St. Georgen e. V. und Stadt St. Georgen",
+    "organizer": null,
     "contact": null,
     "website": "https://www.st-georgen.de/Stadtfestlauf",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "The 14th town festival run in St. Georgen im Schwarzwald takes place with races for various age groups and ability levels. The event includes fun runs for young children, children’s races, a 5 km race, a 10.5 km race, and a half marathon. The start and finish are at the Roter Löwe, Hauptstraße 18. The races are part of the Intersport-Denzer Cup and also include team and company cup competitions. There is also a health run without timekeeping, which allows Nordic walking.",
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "Schülerlauf 1.600 m",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "3,00 €",
+            "deadline": null,
+            "description": "Schülerlauf: 3,00 €"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "5 km-Lauf",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "5,00 €",
+            "deadline": null,
+            "description": "5 km-Lauf: 5,00 €"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "10,5 km-Lauf",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "12,00 €",
+            "deadline": null,
+            "description": "10,5 km-Lauf: 12,00 €"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "Halbmarathon",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "12,00 €",
+            "deadline": null,
+            "description": "Halbmarathon: 12,00 €"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "St. Georgener Gesundheitslauf",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "8,00 €",
+            "deadline": null,
+            "description": "St. Georgener Gesundheitslauf: 8,00 €"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20270622",
+    "registration_url": "https://www.st-georgen.de/Stadtfestlauf",
+    "race_info_url": "https://www.st-georgen.de/Stadtfestlauf",
+    "presumed_organizer_email": "info@st-georgen.de",
+    "website_emails_found": [
+      "info@st-georgen.de"
+    ],
+    "description": "The St. Georgen Town Festival Run is a traditional running competition in St. Georgen im Schwarzwald, offering a range of distances for different age groups. The event includes children’s fun runs, schoolchildren’s races, a 5 km run, a 10.5 km run, and a half marathon. In addition to the timed races, there is also an untimed health run open to all types of running, including Nordic walking. The races take place in central St. Georgen, starting and finishing at the Roten Löwen, and offer an appealing mix of sporting competition and community spirit.",
+    "course_highlights": [
+      "A variety of distances from approximately 400 m to a half marathon",
+      "Timed races for different age groups and teams",
+      "Untimed health run, including Nordic walking"
+    ],
+    "additional": "Late entries are accepted on the day of the event until one hour before the start of the respective race at the Bürgersaal, Roter Löwen. Race number distribution begins at 11 a.m. on the day of the event at the Bürgersaal, Roter Löwen. Award ceremonies take place at staggered times after the races. Age groups are based on the DLO dated 08.10.2021.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -110961,10 +111187,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "18055 Rostock",
-    "latitude": 54.0931658,
-    "longitude": 12.1246948,
+    "start_time": "17:00",
+    "location": "18055 Rostock, Germany",
+    "latitude": 54.0838949,
+    "longitude": 12.1666436,
     "county": "Mecklenburg-Vorpommern",
     "nearest_city": "Rostock",
     "nearby_cities": [
@@ -110976,21 +111202,85 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "7.7 km",
-    "organizer": "BMS Laufgesellschaft",
+    "organizer": null,
     "contact": null,
     "website": "https://www.rostocker-marathon-nacht.com/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "The hella marathon night rostock is an atmospheric sunset run set against the picturesque backdrop of the Haedgehalbinsel in Rostock’s city harbor. The event offers races over the marathon, half marathon, Rostocker 7 km, and a children’s race. All start at dusk and finish in a brightly lit finish area. The route passes through the Warnow Tunnel and IGA Park, among other places, and is kept traffic-free. The event combines a sporting challenge with Northern German hospitality and a holiday atmosphere.",
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "Marathon",
+        "tiers": [
+          {
+            "label": "tier_2",
+            "price": "60,00 Euro",
+            "deadline": "20261231",
+            "description": "60,00 Euro* (bis 31.12.2026)"
+          },
+          {
+            "label": "tier_3",
+            "price": "64,00 Euro",
+            "deadline": "20270331",
+            "description": "64,00 Euro* (bis 31.03.2027)"
+          },
+          {
+            "label": "tier_4",
+            "price": "72,00 Euro",
+            "deadline": "20270720",
+            "description": "72,00 Euro* (bis 20.07.2027)"
+          }
+        ],
+        "late_fee": {
+          "price": "77,00 Euro",
+          "deadline": "20270721"
+        }
+      },
+      {
+        "distance": "Halbmarathon",
+        "tiers": [
+          {
+            "label": "tier_2",
+            "price": "50,00 Euro",
+            "deadline": "20261231",
+            "description": "50,00 Euro* (bis 31.12.2026)"
+          },
+          {
+            "label": "tier_3",
+            "price": "55,00 Euro",
+            "deadline": "20270331",
+            "description": "55,00 Euro* (bis 31.03.2027)"
+          },
+          {
+            "label": "tier_4",
+            "price": "60,00 Euro",
+            "deadline": "20270720",
+            "description": "60,00 Euro* (bis 20.07.2027)"
+          }
+        ],
+        "late_fee": {
+          "price": "65,00 Euro",
+          "deadline": "20270721"
+        }
+      }
+    ],
+    "registration_close_date": "20270721",
+    "registration_url": "https://www.rostocker-marathon-nacht.com/anmeldung/",
+    "race_info_url": "https://www.rostocker-marathon-nacht.com/infos/",
+    "presumed_organizer_email": "info@rostocker-marathon-nacht.com",
+    "website_emails_found": [
+      "info@dielaufgesellschaft.de",
+      "name@example.com",
+      "info@rostocker-marathon-nacht.com",
+      "presse@dielaufgesellschaft.de"
+    ],
+    "description": "The hella marathon nacht rostock is an atmospheric sunset run in the Hanseatic city of Rostock, offering runners a unique experience with Northern German hospitality. The event features various races, including the marathon, half marathon, Rostocker 7 and school run, all starting at dusk and finishing in the brightly lit finish area. The course runs along the Warnow, through the Warnow Tunnel and IGA Park, with picturesque scenery and traffic-free roads secured by police and volunteers. The event combines a sporting challenge with a holiday feel and is open to all trained runners, with no club membership required.",
+    "course_highlights": [
+      "The marathon course passes through the Warnow Tunnel and IGA Park",
+      "Starts at dusk, with the finish in the brightly lit city harbour",
+      "Traffic-free course with clearly marked kilometre points"
+    ],
+    "additional": "The finish closes at 23:30. Marathon runners who have not passed the Warnow Crossing checkpoint by 20:40 will be withdrawn from the race for safety reasons. An optional technical T-shirt can be ordered online until 20 July 2027. The course is traffic-free and supervised by police and volunteers.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -117500,9 +117790,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "39590 Tangermünde",
-    "latitude": 52.5453199,
-    "longitude": 11.9789907,
+    "location": "Tangermünde, Saxony-Anhalt, Germany",
+    "latitude": 52.5497162,
+    "longitude": 11.9705061,
     "county": "Sachsen-Anhalt",
     "nearest_city": "Stendal",
     "nearby_cities": [
@@ -117518,7 +117808,7 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": "Tangermünder Elbdeichmarathon e. V.",
+    "organizer": null,
     "contact": null,
     "website": "https://www.lichterlauf-tangermuende.de/",
     "fb_link": null,
@@ -117526,13 +117816,21 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "The Tangermünde Lights Run is an atmospheric race right on the Elbe in the historic imperial town of Tangermünde. Runners of all ages and ability levels can take part in a range of distances, including a children’s run, a 5 km fun run, a 10 km main race, and a team relay. The course runs along the picturesque Elbe promenade and offers a special atmosphere, followed by an after-run party in Tangermünde. The race is a community sporting event that puts fun, exercise, and team spirit center stage.",
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://www.lichterlauf-tangermuende.de/anmeldung/",
+    "race_info_url": "https://www.lichterlauf-tangermuende.de/informationen/",
+    "presumed_organizer_email": "info@elbdeichmarathon.de",
+    "website_emails_found": [
+      "info@elbdeichmarathon.de",
+      "lauftreff@elbdeichmarathon.de",
+      "info@123altmark-agentur.de"
+    ],
+    "description": "The Tangermünde Lichterlauf is an atmospheric race right by the Elbe in the historic imperial town of Tangermünde. It offers several events for all age groups, including a children’s race, 5 km individual race, 10 km individual race and a team relay. The course runs along the picturesque Elbe promenade, with the start and finish at Bleichenberg. After the race, an after-run party with music and a great atmosphere invites participants to celebrate.",
+    "course_highlights": [
+      "Run along Tangermünde’s beautiful Elbe promenade",
+      "Start and finish at Bleichenberg, with views of Tangermünde Castle",
+      "A loop of approx. 1 km, with 5 laps for 5 km and 10 laps for 10 km"
+    ],
+    "additional": "Timekeeping is provided using a chip supplied by the organizer, which must be returned after the race. Medical support is available along the course. All participants receive a certificate, which is available online. The team relay is awarded a trophy. Refreshments are provided before, during and after the race. The race number must be worn clearly visible on the chest. Children up to U10 run a short loop of approx. 500 m, and parents may accompany them. After the race, an after-run party with music and drinks takes place.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -133002,8 +133300,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "17033 Neubrandenburg",
+    "start_time": "09:30",
+    "location": "Neubrandenburg, Mecklenburg-Vorpommern, Germany",
     "latitude": 53.5678292,
     "longitude": 13.2779269,
     "county": "Mecklenburg-Vorpommern",
@@ -133015,7 +133313,7 @@
     "distance_m": [],
     "distance_keywords": [],
     "distance_verbose": "Gemischte Distanz",
-    "organizer": "SV Turbine Neubrandenburg",
+    "organizer": null,
     "contact": null,
     "website": "https://sv-turbine.de/event/25-neubrandenburger-staffelmarathon-lc/",
     "fb_link": null,
@@ -133024,10 +133322,13 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "The Neubrandenburg Relay Marathon is a long-standing relay competition held in Neubrandenburg. The event is organized by SV Turbine Neubrandenburg e.V. and gives runners the opportunity to tackle the marathon distance together as teams. The start is at 9:30 a.m., and the event runs until around 2:30 p.m. The club’s running group organizes the event and looks forward to welcoming many participants.",
+    "race_info_url": "https://sv-turbine.de/event/25-neubrandenburger-staffelmarathon-lc/",
+    "presumed_organizer_email": "info@sv-turbine.de",
+    "website_emails_found": [
+      "info@sv-turbine.de",
+      "datenschutz@workandplay.de"
+    ],
+    "description": "The Neubrandenburg Relay Marathon is a long-standing running event taking place on September 11, 2027, in Neubrandenburg. The relay marathon gives runners the opportunity to complete the marathon distance together as a team. The event is organized by SV Turbine Neubrandenburg e.V. and is open to running enthusiasts of all ability levels. The race starts at 9:30 a.m. and runs until around 2:30 p.m. The SV Turbine Neubrandenburg running group has been active for decades and supports the organization of the relay marathon.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -136704,8 +137005,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "15738 Zeuthen",
+    "start_time": "09:00",
+    "location": "Zeuthen, Brandenburg, Germany",
     "latitude": 52.34765179999999,
     "longitude": 13.6207615,
     "county": "Brandenburg",
@@ -136713,30 +137014,146 @@
     "nearby_cities": [
       "Berlin"
     ],
-    "distances": "[\"10\", \"0.4\"]",
+    "distances": "[\"10\", \"5\", \"3\", \"1.5\", \"0.4\"]",
     "distance_m": [
       10000,
+      5000,
+      3000,
+      1500,
       400
     ],
     "distance_keywords": [
-      "10 km"
+      "10 km",
+      "5 km",
+      "3000 Meter",
+      "1500 Meter"
     ],
-    "distance_verbose": "10 km, 0.4 km",
-    "organizer": "Ausdauersportverein Zeuthen e.V.",
+    "distance_verbose": "10 km, 5 km, 3000 Meter, 1500 Meter, 0.4 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.asv-zeuthen.de",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
+    "price_tiers": [
+      {
+        "distance": "Bambini-Pokal 400 m",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "0,-",
+            "deadline": "20270630",
+            "description": "bis 30.06.27"
+          },
+          {
+            "label": "tier_2",
+            "price": "0,-",
+            "deadline": "20270912",
+            "description": "ab 01.07.27"
+          }
+        ],
+        "late_fee": {
+          "price": "0,-",
+          "deadline": "20270919"
+        }
+      },
+      {
+        "distance": "Schüler-Pokal 1,5 Km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "5,-",
+            "deadline": "20270630",
+            "description": "bis 30.06.27"
+          },
+          {
+            "label": "tier_2",
+            "price": "7,-",
+            "deadline": "20270912",
+            "description": "ab 01.07.27"
+          }
+        ],
+        "late_fee": {
+          "price": "10,-",
+          "deadline": "20270919"
+        }
+      },
+      {
+        "distance": "Teenager-Pokal 3 Km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "5,-",
+            "deadline": "20270630",
+            "description": "bis 30.06.27"
+          },
+          {
+            "label": "tier_2",
+            "price": "7,-",
+            "deadline": "20270912",
+            "description": "ab 01.07.27"
+          }
+        ],
+        "late_fee": {
+          "price": "10,-",
+          "deadline": "20270919"
+        }
+      },
+      {
+        "distance": "Pokal der Sparkasse 5 Km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "9,- / 11,-",
+            "deadline": "20270630",
+            "description": "bis 30.06.27"
+          },
+          {
+            "label": "tier_2",
+            "price": "14,-",
+            "deadline": "20270912",
+            "description": "ab 01.07.27"
+          }
+        ],
+        "late_fee": {
+          "price": "14,-",
+          "deadline": "20270919"
+        }
+      },
+      {
+        "distance": "Pokal der Gemeinde Zeuthen 10 Km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "11,-",
+            "deadline": "20270630",
+            "description": "bis 30.06.27"
+          },
+          {
+            "label": "tier_2",
+            "price": "13,-",
+            "deadline": "20270912",
+            "description": "ab 01.07.27"
+          }
+        ],
+        "late_fee": {
+          "price": "16,-",
+          "deadline": "20270919"
+        }
+      }
+    ],
+    "registration_close_date": "20270912",
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.asv-zeuthen.de/jedermannslauf/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "The Zeuthen Jedermannslauf is a popular community run held every September in Zeuthen. It offers various races for all age groups, from Bambini to adults, with distances ranging from 400 m to 10 km. The event is family-friendly and promotes recreational sport in the region. The races start at Zeuthen S-Bahn station and follow a varied route along the forest promenade.",
-    "course_highlights": [],
-    "additional": null,
+    "description": "The Zeuthen Jedermannslauf is a popular community race for the whole family, held every September in Zeuthen. The event offers various competitions for all age groups, from Bambini to adults, with distances ranging from 400 m to 10 km. The races start at Zeuthen S-Bahn station and offer a sporting challenge in a friendly, family atmosphere. Award ceremonies take place shortly after each competition, and the race is part of the Brandenburg Cup.",
+    "course_highlights": [
+      "Start and finish on Miersdorfer Chaussee at Zeuthen S-Bahn station",
+      "Distances from 400 m to 10 km for all age groups",
+      "Family-friendly community race with age-group rankings in the Brandenburg Cup"
+    ],
+    "additional": "The late entry fee applies if registration is completed online after the registration deadline or in person on race day, no later than 30 minutes before the start of the relevant competition. The event runs from 8:00 a.m. to approximately 4:00 p.m. There are age-group rankings and award ceremonies for all competitions.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -143254,9 +143671,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "85757 Karlsfeld",
-    "latitude": 48.2368238,
-    "longitude": 11.468295,
+    "location": "Karlsfeld, Bavaria, Germany",
+    "latitude": 48.2290733,
+    "longitude": 11.4744386,
     "county": "Bayern",
     "nearest_city": "München",
     "nearby_cities": [
@@ -143272,7 +143689,7 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": "TSV Eintracht Karlsfeld",
+    "organizer": null,
     "contact": null,
     "website": "https://www.tsvek.de/sportangebot/leichtathletik/wettkampfangebot-la/seelauf-la.html",
     "fb_link": null,
@@ -143280,12 +143697,16 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
+    "registration_url": "https://www.tsvek.de/sportangebot/leichtathletik/wettkampfangebot-la/seelauf-la/online-anmeldung.html",
+    "race_info_url": "https://www.tsvek.de/sportangebot/leichtathletik/wettkampfangebot-la/seelauf-la/ausschreibung-la-seelauf.html",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "The Karlsfeld Lake Run is a long-standing running event held at Lake Karlsfeld. The race offers an attractive route in a natural setting and is open to runners of all ages and ability levels. The event is organized by TSV Eintracht Karlsfeld and will take place for the 47th time in 2026. Participants can look forward to a well-organized event with a friendly, family atmosphere.",
-    "course_highlights": [],
+    "description": "The Karlsfeld Seelauf is a traditional running event organized by TSV Eintracht Karlsfeld and held annually in September. The course runs through the scenic surroundings of Karlsfeld and offers runners of all ability levels an appealing opportunity to run. The race is part of the local runners’ cup and welcomes both recreational runners and ambitious athletes. The event is organized by a dedicated team and supported by regional sponsors.",
+    "course_highlights": [
+      "Run through the natural surroundings of Karlsfeld",
+      "Part of the regional runners’ cup",
+      "Appealing courses for different ability levels"
+    ],
     "additional": null,
     "images": [],
     "supplied_images": false,
@@ -154690,7 +155111,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "85646 Anzing",
+    "location": "Anzing, Bavaria, Germany",
     "latitude": 48.1514756,
     "longitude": 11.8534519,
     "county": "Bayern",
@@ -154698,15 +155119,17 @@
     "nearby_cities": [
       "München"
     ],
-    "distances": "[\"10\"]",
+    "distances": "[\"10\", \"5\"]",
     "distance_m": [
-      10000
+      10000,
+      5000
     ],
     "distance_keywords": [
-      "10 km"
+      "10 km",
+      "5 km"
     ],
-    "distance_verbose": "10 km",
-    "organizer": "LG Sempt",
+    "distance_verbose": "10 km, 5 km",
+    "organizer": null,
     "contact": null,
     "website": "http://www.forstlauf.de",
     "fb_link": null,
@@ -154714,13 +155137,19 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "The Schweiger Forest Run is a long-standing running event organized by LG Sempt in Anzing, held annually on October 3 since 1983. The 44th edition in 2026 offers fast courses and a family-friendly atmosphere in the heart of the Anzing Forest. The Upper Bavarian 10 km Road Running Championships are held as part of the Forest Run. The event is open to runners of all age groups and is known for its excellent organization and large running community.",
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "http://www.forstlauf.de/anmeldung",
+    "race_info_url": "http://www.forstlauf.de",
+    "presumed_organizer_email": "post@lg-sempt.de",
+    "website_emails_found": [
+      "post@lg-sempt.de"
+    ],
+    "description": "The Schweiger Forest Run is a long-standing race through the Anzing Forest near Munich, held annually on October 3 since 1983. The event offers races for the whole family and attracts a large community of athletes. The Upper Bavarian 10 km Road Running Championships are also held as part of the Forest Run. The course runs through the picturesque forest and offers ideal running conditions in autumn.",
+    "course_highlights": [
+      "Run through the Anzing Forest",
+      "Long-standing race since 1983",
+      "Host of the Upper Bavarian 10 km Road Running Championships"
+    ],
+    "additional": "Family rate for 4 or more people with a 25% discount for the same surname. Option to support SYNGAP Elternhilfe with donations. RUNNER’S WORLD special: try 6 issues and save €10 on the entry fee.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -162028,21 +162457,23 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "17509 Lubmin",
+    "location": "Lubmin, Mecklenburg-Vorpommern, Germany",
     "latitude": 54.1338409,
     "longitude": 13.6162263,
     "county": "Mecklenburg-Vorpommern",
     "nearest_city": "Stralsund",
     "nearby_cities": [],
-    "distances": "[\"10\"]",
+    "distances": "[\"10\", \"5\"]",
     "distance_m": [
-      10000
+      10000,
+      5000
     ],
     "distance_keywords": [
-      "10 km"
+      "10 km",
+      "5 km"
     ],
-    "distance_verbose": "10 km",
-    "organizer": "HSG Universität Greifswald",
+    "distance_verbose": "10 km, 5 km",
+    "organizer": null,
     "contact": null,
     "website": "http://www.tri-hgwaii.de",
     "fb_link": null,
@@ -162051,9 +162482,12 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
+    "race_info_url": "http://www.tri-hgwaii.de",
+    "presumed_organizer_email": "ftsstelle@hsguni-greifswald.de",
+    "website_emails_found": [
+      "ftsstelle@hsguni-greifswald.de",
+      "datenschutzbeauftragter@asd-seifert.de"
+    ],
     "description": "The Sebastian Fredrich Memorial Run is a long-standing running event in Lubmin, organized by the triathlon and running group of HSG Uni Greifswald. The event offers a sporting challenge in a friendly, well-organized atmosphere, supported by many volunteers. The route passes through scenic sections and is suitable for both competitive runners and recreational athletes. The event is part of an active running and triathlon community in Mecklenburg-Western Pomerania.",
     "course_highlights": [],
     "additional": null,
@@ -163832,22 +164266,22 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Berchtesgaden",
+    "location": "Berchtesgaden, Bavaria, Germany",
     "latitude": 47.6300314,
     "longitude": 13.001148,
     "county": "Bayern",
     "nearest_city": "Rosenheim",
     "nearby_cities": [],
-    "distances": "[\"45\", \"29\", \"13\"]",
+    "distances": "[\"45\", \"26\", \"12\"]",
     "distance_m": [
       45000,
-      29000,
-      13000
+      26000,
+      12000
     ],
     "distance_keywords": [
       "50 km"
     ],
-    "distance_verbose": "45 km, 29 km, 13 km",
+    "distance_verbose": "45 km, 26 km, 12 km",
     "organizer": null,
     "contact": null,
     "website": "https://www.berchtesgaden.de/",
@@ -163857,12 +164291,18 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Berchtesgaden lies in southern Bavaria and offers an impressive alpine landscape of high peaks, romantic lakes, and Germany’s only Alpine National Park. The region is ideal for hikers and mountaineers, who can experience nature up close on a variety of circular trails and tours. The historic center of Berchtesgaden combines culture and history with a modern shopping experience in an Alpine setting. A special destination is the Kehlsteinhaus, with its breathtaking panorama at an altitude of 1,834 meters.",
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.berchtesgaden.de/",
+    "presumed_organizer_email": "info@berchtesgaden.de",
+    "website_emails_found": [
+      "info@berchtesgaden.de"
+    ],
+    "description": "Berchtesgaden is in southern Bavaria and offers a unique combination of high peaks, romantic lakes, and Germany’s only Alpine national park. The region is ideal for nature lovers and active holidaymakers who want to enjoy hiking, mountaineering, cycling, and mountain biking amid impressive Alpine scenery. Berchtesgaden is known for its varied circular trails, alpine pastures, and mountain huts, as well as guided hikes suitable for families and experienced mountaineers alike. The picturesque surroundings, including Lake Königssee and the Kehlstein, make every stay a special experience.",
+    "course_highlights": [
+      "High peaks and romantic lakes in the Alpine national park region",
+      "A variety of circular trails and routes to alpine pastures and peaks",
+      "Opportunities for mountain biking and road cycling on varied terrain"
+    ],
+    "additional": "Berchtesgaden offers guided hikes, mountain guides, cable cars, and an Alpine information service for visitors. The region is also active in winter, with options such as winter hiking, skiing, and snowshoeing. There are numerous alpine pastures and mountain huts, as well as a wide range of leisure activities such as swimming, wellness, Kneipp therapy, and ice bathing.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -186895,29 +187335,40 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Hainberg, Stadtsteinach, Bavaria, Germany",
-    "latitude": 50.1627778,
-    "longitude": 11.5262222,
+    "start_time": "13:00",
+    "location": "Steinachtalhalle, Stadtsteinach, Germany",
+    "latitude": 50.1621681,
+    "longitude": 11.5133986,
     "county": "Bayern",
     "nearest_city": "Bayreuth",
     "nearby_cities": [
       "Bayreuth"
     ],
-    "distances": "[\"4.8\"]",
+    "distances": "[\"235\", \"120\", \"47\", \"44\", \"42\", \"34\", \"32\", \"29\", \"4.8\"]",
     "distance_m": [
+      235000,
+      120000,
+      47000,
+      44000,
+      42000,
+      34000,
+      32000,
+      29000,
       4800
     ],
     "distance_keywords": [
+      "Ultramarathon",
+      "50 km",
+      "Marathon",
       "5 km"
     ],
-    "distance_verbose": "4.8 km",
-    "organizer": "SG Biathlon Stadtsteinach e.V.",
+    "distance_verbose": "235 km, 120 km, 47 km, 44 km, Marathon, 34 km, 32 km, 29 km, 4.8 km",
+    "organizer": "SG Biathlon Stadtsteinach e. V.",
     "contact": null,
     "website": "http://www.steinachtallauf.de/hainberglauf/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "kostenlos, Spende erwünscht",
+    "price_range": "Keine Startgebühr; freiwillige Spende willkommen",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
@@ -186926,21 +187377,22 @@
     "website_emails_found": [
       "info@steinachtallauf.de",
       "usc.tempel@t-online.de",
-      "anmeldung@steinachtallauf.de"
+      "anmeldung@steinachtallauf.de",
+      "tempel@steinachtallauf.de"
     ],
-    "description": "The Hainberglauf is a challenging trail race of approximately 4.8 km with 250 metres of elevation gain, held annually on the last Saturday in November in Stadtsteinach. The course runs through the area around Hainberg and requires suitable footwear. The event is a charity run with no entry fee; voluntary donations are collected for social projects. The award ceremony for the Upper Franconian Mountain Running Championships takes place afterwards at Steinachtalhalle.",
+    "description": "The Hainberglauf is a special trail race in Stadtsteinach, held annually on the last Saturday in November. The course is about 4.8 kilometres long with around 250 metres of elevation gain, offering a challenging and varied experience for sure-footed runners who want to enjoy nature and exercise together. The event is known for its family-friendly atmosphere and has no entry fee; instead, participants are invited to make a voluntary donation to social projects. The start and finish are at the Steinachtalhalle, where showers and changing rooms are also available. The awards ceremony recognises the three fastest men and women, with no age-group categories.",
     "course_highlights": [
-      "Trail race of approximately 4.8 km with 250 metres of elevation gain",
-      "Start and finish at Steinachtalhalle in Stadtsteinach",
-      "Challenging course run in all weather conditions"
+      "Approx. 4.8 km trail race with around 250 metres of elevation gain",
+      "Challenging, varied course featuring forest roads and trails",
+      "Start and finish at the Steinachtalhalle, with refreshments in the finish area"
     ],
-    "additional": "Bib pickup from approximately 11:30 a.m. at Steinachtalhalle. There is no entry fee; donations are welcome. Drinks are available in the finish area. A change of clothes may be transported to the finish, subject to capacity. Participants are responsible for their own return journey, usually travelling in groups. The German Road Traffic Regulations apply.",
+    "additional": "Race number collection from around 11:30 a.m. at the Steinachtalhalle. A change of clothes may be transported to the finish area depending on capacity, but this is not guaranteed. Participants are responsible for their own return journey; groups often form to travel back together. Drinks are available in the finish area. The race takes place in all weather conditions, with due regard for road traffic regulations. Suitable, sturdy footwear is recommended.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://www.laufen.de/laufkalender/details/22-hainberglauf"
     ],
@@ -187935,8 +188387,8 @@
   {
     "domain_name": "barbara_runde",
     "name": "Barbara-Runde",
-    "type": "road",
-    "type_local": "Straße",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20271205",
@@ -187947,9 +188399,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Bergkamen-Oberaden, Bergkamen, North Rhine-Westphalia, Germany",
-    "latitude": 51.61619959999999,
-    "longitude": 7.5976503,
+    "location": "Römerbergstadion, Bergkamen-Oberaden, Bergkamen, Germany",
+    "latitude": 51.6120224,
+    "longitude": 7.589605199999998,
     "county": "Nordrhein-Westfalen",
     "nearest_city": "Münster",
     "nearby_cities": [],
@@ -187963,7 +188415,7 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": "SuS Oberaden Laufbewerbe",
+    "organizer": "SuS Oberaden 1921 e.V.",
     "contact": null,
     "website": "https://leichtathletik.susoberaden.de/barbara-runde/",
     "fb_link": null,
@@ -187971,25 +188423,25 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://leichtathletik.susoberaden.de/kontaktformular-barbara-runde/",
-    "race_info_url": "https://leichtathletik.susoberaden.de/barbara-runde/",
+    "registration_url": null,
+    "race_info_url": "https://leichtathletik.susoberaden.de/barbara-runde-2026/",
     "presumed_organizer_email": "webmaster@susoberaden.de",
     "website_emails_found": [
       "webmaster@susoberaden.de"
     ],
-    "description": "The Barbara-Runde is a traditional running event in Bergkamen-Oberaden, organised annually by SuS Oberaden 1921 e.V. It offers various race distances, including 10 km, 5 km, student races and walking, and attracts numerous runners. The event is known for its friendly atmosphere and dedicated organising team, which ensures everything runs smoothly. The course is known for fast times and has seen several course records.",
+    "description": "The Barbara-Runde is a traditional running event at the Römerbergstadion in Bergkamen-Oberaden, organised annually by SuS Oberaden 1921 e.V. It offers a range of distances and events, including 10 km, 5 km, walking, and races for children and school pupils, catering to runners of all ages and abilities. The event is known for its family-friendly atmosphere and varied sporting programme. The course was redesigned in 2026 and caters to both recreational and competitive runners.",
     "course_highlights": [
-      "10 km course with a course record of 30:56 minutes",
-      "5 km course with fast times for men and women",
-      "A variety of distances for Bambini, students, runners and walkers"
+      "10 km loop with course records",
+      "A variety of races, from children’s events to 10 km",
+      "Start and finish at the Römerbergstadion in Bergkamen-Oberaden"
     ],
-    "additional": "The event includes a Bambini race (340 m), student races (800 m, 2,000 m, 3,000 m), main races over 10 km, a 5 km run and walking, as well as a 5 x 2,000 m relay. Results are available via my.race|result or RaceResult. The event takes place at Römerbergstadion Bergkamen. The organising team thanks the many volunteers for their commitment. The event also includes walking, Bambini races and student competitions. It is popular with around 300 to 1000 participants, with a friendly atmosphere and a strong sense of sporting community.",
+    "additional": "The event includes races for children and school pupils, relay races, and walking. Results are published via RaceResult. The Barbara-Runde is held under the motto “Democracy and diversity for a colourful society.” The venue is the Römerbergstadion in Bergkamen-Oberaden.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.84,
     "sources": [
       "https://www.laufen.de/laufkalender/details/39-barbara-runde"
     ],

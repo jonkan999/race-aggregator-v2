@@ -480,8 +480,8 @@
   {
     "domain_name": "795_paloheinamaraton",
     "name": "795. Paloheinämaraton",
-    "type": "road",
-    "type_local": "Maantie",
+    "type": "trail",
+    "type_local": "Polku",
     "race_dates": [
       [
         "20261121",
@@ -499,8 +499,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "08:00",
-    "location": "Paloheinän ulkoilumaja, Pakilantie 124, Helsinki",
+    "start_time": null,
+    "location": "Paloheinän ulkoilumaja, Helsinki, Suomi",
     "latitude": 60.2554621,
     "longitude": 24.9169775,
     "county": "Uusimaa",
@@ -508,43 +508,47 @@
     "nearby_cities": [
       "Helsinki"
     ],
-    "distances": "[\"42.195\", \"21.098\", \"10.5\"]",
+    "distances": "[\"42.2\", \"21.1\", \"10.55\"]",
     "distance_m": [
-      42195,
-      21098,
-      10500
+      42200,
+      21100,
+      10550
     ],
     "distance_keywords": [
       "Maraton",
       "Puolimaraton",
       "10 km"
     ],
-    "distance_verbose": "Maraton, Puolimaraton, 10.5 km",
-    "organizer": "Anders Colliander",
+    "distance_verbose": "Maraton, Puolimaraton, 10.55 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.paloheinamaraton.fi/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "10-20 €",
+    "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.paloheinamaraton.fi/",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Paloheinämaraton on Helsingin Paloheinässä ympäri vuoden järjestettävä pienimuotoinen maraton, jonka ensimmäinen osakilpailu juostiin 16.12.2006. Matkoina ovat koko-, puoli- ja varttimaraton (noin 10,5 km), ja reittinä on virallisesti mitattu edestakainen noin 5,27 km:n kierros. Reitti kulkee pääosin kovapintaisella ulkoiluhiekkatiellä liikenneväylien ulkopuolella, osin metsän keskellä. Lähtö on Paloheinän ulkoilumajan lähellä Pakilantiellä, ja maratonit järjestetään yleensä lauantaisin tai sunnuntaisin.",
-    "course_highlights": [
-      "Virallisesti mitattu noin 5,27 km:n edestakainen kierros",
-      "Maratonilla kahdeksan kierrosta, puolimaratonilla neljä ja varttimaratonilla kaksi",
-      "Ei enimmäisaikarajaa"
+    "race_info_url": "https://www.paloheinamaraton.fi/reittiselostukset.htm",
+    "presumed_organizer_email": "anders.colliander@pp.inet.fi",
+    "website_emails_found": [
+      "anders.colliander@pp.inet.fi",
+      "acolliander@gmail.com",
+      "a_colliander@yahoo.com"
     ],
-    "additional": "Seuraava juoksu on 796. Koko maratonille on lähdettävä viimeistään kaksi tuntia päälähdön jälkeen. Osallistumismaksu maksetaan paikan päällä: maraton 20 €, 6/8-maraton 15 €, puoli- ja varttimaraton 10 €. Ennakkoilmoitus tekstiviestillä tai sähköpostilla. Ei palkintoja eikä muistomitaleita. Huolto lähtö- ja maalipaikalla 5,3 km:n välein.",
+    "description": "Paloheinämaraton on perinteikäs juoksutapahtuma Helsingissä, joka tarjoaa haastavia reittejä luonnonkauniissa ympäristössä. Tapahtuma järjestetään Paloheinän ulkoilumajalla, ja se tarjoaa useita starttiaikoja eri kellonajoille. Reitit kulkevat muun muassa Kehä I:n alueella ja Kuninkaantammentien ympäristössä, tarjoten monipuolisen juoksukokemuksen. Juoksijoille on tarjolla pesu- ja pukeutumistilat sekä varustesäilytys. Tapahtuma on avoin kaikentasoisille juoksijoille ja tarjoaa myös tilastoinnin ja palkinnot.",
+    "course_highlights": [
+      "Reitti kulkee Kehä I:n alueella",
+      "Luonnonkauniit maisemat Paloheinän ulkoilumaastossa",
+      "Useita starttiaikoja eri kellonajoille, myös aamuyöllä"
+    ],
+    "additional": "Maratonilla on useita starttiaikoja, esimerkiksi 13:30, 15:15, 15:30 ja 16:00, ja aiemmin on ollut myös 04:00 startti. Varusteet voi säilyttää järjestäjän autossa, mutta majan pukeutumistiloissa ei ole lukittavia kaappeja. Pysäköintialue sijaitsee Paloheinän jäähallin läheisyydessä. Huolto on lähtö- ja maalipaikalla noin 5,3 kilometrin välein. Ilmoittautuminen ennakkoon tekstiviestillä tai sähköpostitse, maksu paikan päällä.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://juoksija.fi/tapahtumat/797-paloheinamaraton/",
       "https://juoksija.fi/tapahtumat/795-paloheinamaraton/",
@@ -557,7 +561,14 @@
     "supplied_at": null,
     "created_date": "20261120",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-04T09:14:48.725559+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -2787,6 +2798,138 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null
+  },
+  {
+    "domain_name": "vecgada_labdaribas_skrejiens_cesis",
+    "name": "Vecgada labdarības skrējiens Cēsīs",
+    "type": "other",
+    "type_local": "Cits",
+    "race_dates": [
+      [
+        "20261231",
+        "20261231"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": "10:00",
+    "location": "Rožu laukums, Cēsis, Latvia",
+    "latitude": 57.311665,
+    "longitude": 25.2711911,
+    "county": "Cēsu novads",
+    "nearest_city": "Valmiera",
+    "nearby_cities": [
+      "Valmiera"
+    ],
+    "distances": "[\"10\", \"6.5\"]",
+    "distance_m": [
+      10000,
+      6500
+    ],
+    "distance_keywords": [
+      "10 km"
+    ],
+    "distance_verbose": "10 km, 6.5 km",
+    "organizer": null,
+    "contact": null,
+    "website": "https://allevents.in/ligatne/vecgada-labdar%C4%ABbas-skr%C4%93jiens-31decembr%C4%AB/200031153885513",
+    "fb_link": null,
+    "ig_link": "https://www.instagram.com/sk_noskriencesis/",
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://allevents.in/ligatne/vecgada-labdarības-skrējiens-31decembrī/200031153885513",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The New Year’s Eve CHARITY Run in Cēsis is a year-end charity run held at Rožu Square in Cēsis. The event invites participants to dress colorfully and spend the last day of 2026 actively together, enjoying positive emotions and fun. The run is suitable for both runners and walkers who want to celebrate New Year’s Eve with movement and good cheer. It is a social, friendly event designed to create a special experience for all participants.",
+    "course_highlights": [
+      "Held at Rožu Square in Cēsis",
+      "Colorfully dressed participants and positive emotions",
+      "An active New Year’s Eve celebration with running and walking"
+    ],
+    "additional": "The event is suitable for both runners and walkers. Participants are encouraged to dress brightly. It is a social event focused on positive emotions and coming together at the end of the year. The event is a charity run.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.72,
+    "sources": [
+      "https://tautassports.lv/pasakumi/vecgada-labdaribas-skrejiens-cesis-2026/"
+    ],
+    "consolidated_ids": [
+      "6fe56c74-48d0-4ad2-93f0-a22d11b1bcef"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261204",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": "lv",
+    "nearby_foreign_cities": [
+      "Helsinki",
+      "Espoo",
+      "Tampere",
+      "Vantaa",
+      "Turku",
+      "Lahti",
+      "Lappeenranta",
+      "Kotka",
+      "Hämeenlinna",
+      "Porvoo",
+      "Mikkeli",
+      "Hyvinkää",
+      "Järvenpää",
+      "Nurmijärvi",
+      "Rauma",
+      "Mellunkylä",
+      "Lohja",
+      "Vuosaari",
+      "Tuusula",
+      "Kirkkonummi",
+      "Kerava",
+      "Kouvola",
+      "Imatra",
+      "Nokia",
+      "Kallio",
+      "Riihimäki",
+      "Kaarela",
+      "Vihti",
+      "Salo",
+      "Kangasala",
+      "Raisio",
+      "Karhula",
+      "Ylöjärvi",
+      "Hamina",
+      "Kaarina",
+      "Heinola",
+      "Hollola",
+      "Valkeakoski",
+      "Lauttasaari",
+      "Sipoo",
+      "Lempäälä",
+      "Mäntsälä",
+      "Forssa",
+      "Munkkiniemi",
+      "Anjala",
+      "Uusikaupunki",
+      "Janakkala",
+      "Pirkkala",
+      "Länsi-Turunmaa",
+      "Loviisa",
+      "Lieto",
+      "Vammala",
+      "Nastola",
+      "Orimattila",
+      "Ekenäs",
+      "Naantali",
+      "Ulvila",
+      "Parainen",
+      "Joutseno",
+      "Paimio"
+    ]
   },
   {
     "domain_name": "naujametinis_ruoniu_maratonas",
@@ -7498,13 +7641,13 @@
     "is_series": false,
     "max_description_relevance": 0.75,
     "sources": [
-      "https://www.sportlat.lv/kalendars/viss",
+      "https://www.sportlat.lv/files/1245/Nolikums_Rozentalam_pa_pedam_2027.docx",
       "https://ultrataka.lv/pasakumu-kalendars/",
+      "https://www.noskrien.lv/kalendars/apvidus-skrejiens-rozentalam-pa-pedam-2026/",
+      "https://www.sportlat.lv",
       "https://runbaltic.com/lv/races/skrejiens-rozentalam-pa-pedam-2027",
       "https://www.sportlat.lv/files/1198/Rozentalam_pa_pedam_2026_NOLIKUMS_apstiprinats.docx",
-      "https://ultrataka.lv/pasakumu-kalendars/",
-      "https://www.sportlat.lv",
-      "https://www.noskrien.lv/kalendars/apvidus-skrejiens-rozentalam-pa-pedam-2026/"
+      "https://tautassports.lv/pasakumi/rozentalam-pa-pedam-2027/"
     ],
     "consolidated_ids": [
       "7aebc821-524e-4840-8b3b-c267f5804b54"
@@ -7911,10 +8054,10 @@
     "is_series": false,
     "max_description_relevance": 0.0,
     "sources": [
-      "https://ultrataka.lv/pasakumu-kalendars/",
+      "https://www.noskrien.lv/kalendars/lvm-tervetes-stirnu-buks-2026-1/",
       "https://runbaltic.com/lv/races/latvijas-valsts-mezu-stirnu-buks-2027",
       "https://ultrataka.lv/pasakumu-kalendars/",
-      "https://www.noskrien.lv/kalendars/lvm-tervetes-stirnu-buks-2026-1/"
+      "https://tautassports.lv/pasakumi/stirnu-buks-2027-1-posms/"
     ],
     "consolidated_ids": [
       "e3e27259-c113-4b45-abbd-b91a710c5439"
@@ -37425,10 +37568,14 @@
     "county": "Pohjois-Savo",
     "nearest_city": "Kajaani",
     "nearby_cities": [],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Sekoitettu matka",
+    "distances": "[\"42.195\"]",
+    "distance_m": [
+      42195
+    ],
+    "distance_keywords": [
+      "Maraton"
+    ],
+    "distance_verbose": "Maraton",
     "organizer": null,
     "contact": null,
     "website": null,
@@ -63012,14 +63159,15 @@
     "is_series": false,
     "max_description_relevance": 0.0,
     "sources": [
-      "https://www.sportlat.lv/kalendars/viss",
-      "https://runbaltic.com/lv/races/kuldigas-22-pusmaratons-2027",
-      "https://www.sportlat.lv/sacensibas/1842/kuldigas-21-pusmaratons/nolikums",
-      "https://www.noskrien.lv/kalendars/22-kuldigas-pusmaratons-2027/",
-      "https://ultrataka.lv/pasakumu-kalendars/",
       "https://runbaltic.com/lv/races/kuldigas-21-pusmaratons-2026",
-      "https://tautassports.lv/pasakumi/kuldigas-22-pusmaratons-2027/",
-      "https://www.noskrien.lv/kalendars/21-kuldigas-pusmaratons-2026/"
+      "https://ultrataka.lv/pasakumu-kalendars/",
+      "https://runbaltic.com/lv/races/kuldigas-22-pusmaratons-2027",
+      "https://www.noskrien.lv/kalendars/21-kuldigas-pusmaratons-2026/",
+      "https://www.sportlat.lv/sacensibas/1918/kuldigas-22-pusmaratons-latvijas-cempionats-210975km-skrejiena/nolikums",
+      "https://www.noskrien.lv/kalendars/22-kuldigas-pusmaratons-2027/",
+      "https://www.sportlat.lv/kalendars/viss",
+      "https://www.sportlat.lv/sacensibas/1842/kuldigas-21-pusmaratons/nolikums",
+      "https://tautassports.lv/pasakumi/kuldigas-22-pusmaratons-2027/"
     ],
     "consolidated_ids": [
       "c8e1471c-eae7-4bdb-915c-a213837bb11f"
@@ -92905,6 +93053,10 @@
         "20261101"
       ],
       [
+        "20261115",
+        "20261115"
+      ],
+      [
         "20271031",
         "20271031"
       ]
@@ -92947,7 +93099,8 @@
     "is_series": false,
     "max_description_relevance": 0.55,
     "sources": [
-      "https://athletics.lv/lv/event/42069/ventspils-novada-skriesanas-serials-ugale-2026-i-posms"
+      "https://athletics.lv/lv/event/42069/ventspils-novada-skriesanas-serials-ugale-2026-i-posms",
+      "https://athletics.lv/lv/event/42070/ventspils-novada-bjss-skriesanas-serials-ugale-2026-ii-posms"
     ],
     "consolidated_ids": [
       "9a6356d4-67d0-45f1-a7e1-5af2644db593"

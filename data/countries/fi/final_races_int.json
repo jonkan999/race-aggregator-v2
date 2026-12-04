@@ -176,8 +176,8 @@
   {
     "domain_name": "795_paloheinamaraton",
     "name": "795. Paloheinämaraton",
-    "type": "road",
-    "type_local": "Maantie",
+    "type": "trail",
+    "type_local": "Polku",
     "race_dates": [
       [
         "20261121",
@@ -195,8 +195,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "08:00",
-    "location": "Paloheinän ulkoilumaja, Pakilantie 124, Helsinki",
+    "start_time": null,
+    "location": "Paloheinän ulkoilumaja, Helsinki, Finland",
     "latitude": 60.2554621,
     "longitude": 24.9169775,
     "county": "Uusimaa",
@@ -204,43 +204,47 @@
     "nearby_cities": [
       "Helsinki"
     ],
-    "distances": "[\"42.195\", \"21.098\", \"10.5\"]",
+    "distances": "[\"42.2\", \"21.1\", \"10.55\"]",
     "distance_m": [
-      42195,
-      21098,
-      10500
+      42200,
+      21100,
+      10550
     ],
     "distance_keywords": [
       "Maraton",
       "Puolimaraton",
       "10 km"
     ],
-    "distance_verbose": "Maraton, Puolimaraton, 10.5 km",
-    "organizer": "Anders Colliander",
+    "distance_verbose": "Maraton, Puolimaraton, 10.55 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.paloheinamaraton.fi/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "10-20 €",
+    "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.paloheinamaraton.fi/",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Paloheinä Marathon is a small-scale marathon held year-round in Paloheinä, Helsinki. Its first event was run on 16 December 2006. The distances are the full, half and quarter marathon (about 10.5 km), and the course is an officially measured out-and-back loop of about 5.27 km. It runs mostly on a firm-surface outdoor gravel path, away from traffic routes and partly through the forest. The start is near the Paloheinä outdoor recreation lodge on Pakilantie, and the marathons are usually held on Saturdays or Sundays.",
-    "course_highlights": [
-      "Officially measured out-and-back loop of about 5.27 km",
-      "Eight laps for the marathon, four for the half marathon and two for the quarter marathon",
-      "No time limit"
+    "race_info_url": "https://www.paloheinamaraton.fi/reittiselostukset.htm",
+    "presumed_organizer_email": "anders.colliander@pp.inet.fi",
+    "website_emails_found": [
+      "anders.colliander@pp.inet.fi",
+      "acolliander@gmail.com",
+      "a_colliander@yahoo.com"
     ],
-    "additional": "The next event is the 796th. The full marathon must be started no later than two hours after the main start. Entry fees are paid on site: marathon €20, 6/8 marathon €15, half and quarter marathon €10. Advance registration by text message or email. No prizes or commemorative medals. Refreshments are available at the start and finish every 5.3 km.",
+    "description": "Paloheinä Marathon is a long-established running event in Helsinki, offering challenging routes in a scenic setting. The event takes place at the Paloheinä outdoor recreation lodge and offers several start times throughout the day. The routes pass through areas including Ring Road I and the surroundings of Kuninkaantammentie, providing a varied running experience. Runners have access to washing and changing facilities, as well as gear storage. The event is open to runners of all abilities and also offers timing and prizes.",
+    "course_highlights": [
+      "The route passes through the Ring Road I area",
+      "Scenic landscapes in the Paloheinä outdoor recreation area",
+      "Several start times throughout the day, including in the early hours"
+    ],
+    "additional": "The marathon has several start times, for example 13:30, 15:15, 15:30 and 16:00, and a 04:00 start has also been offered in the past. Gear can be stored in the organizer's car, but the changing rooms at the lodge do not have lockable lockers. The parking area is near the Paloheinä ice rink. Aid is available at the start/finish area approximately every 5.3 kilometres. Register in advance by text message or email; payment is made on site.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://juoksija.fi/tapahtumat/797-paloheinamaraton/",
       "https://juoksija.fi/tapahtumat/795-paloheinamaraton/",
@@ -253,7 +257,14 @@
     "supplied_at": null,
     "created_date": "20261120",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-04T09:14:48.725559+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -5902,10 +5913,14 @@
     "county": "Pohjois-Savo",
     "nearest_city": "Kajaani",
     "nearby_cities": [],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Sekoitettu matka",
+    "distances": "[\"42.195\"]",
+    "distance_m": [
+      42195
+    ],
+    "distance_keywords": [
+      "Maraton"
+    ],
+    "distance_verbose": "Maraton",
     "organizer": null,
     "contact": null,
     "website": null,
