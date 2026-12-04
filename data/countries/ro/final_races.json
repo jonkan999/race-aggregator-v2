@@ -1365,8 +1365,8 @@
       ]
     ],
     "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
+    "date_status": "confirmed",
+    "estimated_dates": false,
     "start_time": "10:00",
     "location": "Pădurea Făget, Cluj-Napoca, România",
     "latitude": 46.7354823,
@@ -4831,16 +4831,16 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "description",
-      "distances",
-      "website",
+      "type",
       "name",
-      "race_dates",
-      "location",
       "latitude",
-      "longitude",
+      "race_dates",
       "contact",
-      "type"
+      "distances",
+      "description",
+      "location",
+      "longitude",
+      "website"
     ],
     "is_series": false,
     "max_description_relevance": 0.0,
@@ -14051,9 +14051,10 @@
     "is_series": false,
     "max_description_relevance": 0.9,
     "sources": [
+      "https://calendar.sportic.ro/events/view?hash=46afba2cd769a91300b145c7a1cfeedbf555d238",
+      "https://www.rosiamontanamarathon.ro/",
       "https://calendar.sportic.ro/events/view?hash=984614a3-6ba4-4887-9e8f-491c4bcbe057",
-      "http://www.rosiamontanamarathon.ro/",
-      "https://www.rosiamontanamarathon.ro/"
+      "http://www.rosiamontanamarathon.ro/"
     ],
     "consolidated_ids": [
       "4c0d908b-9ff3-4966-a300-78cc31170205"
@@ -14673,6 +14674,76 @@
     "nearby_foreign_cities": null
   },
   {
+    "domain_name": "bison_trails",
+    "name": "Bison Trails",
+    "type": "other",
+    "type_local": "Altele",
+    "race_dates": [
+      [
+        "20270625",
+        "20270625"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": null,
+    "location": "Vama Buzăului, Brașov County, România",
+    "latitude": 45.5875478,
+    "longitude": 25.9893665,
+    "county": "BRASOV",
+    "nearest_city": "Braşov",
+    "nearby_cities": [],
+    "distances": "[\"45\", \"21\", \"11\", \"5\"]",
+    "distance_m": [
+      45000,
+      21000,
+      11000,
+      5000
+    ],
+    "distance_keywords": [
+      "50 km",
+      "Semimaraton",
+      "10 km",
+      "5 km"
+    ],
+    "distance_verbose": "45 km, Semimaraton, 11 km, 5 km",
+    "organizer": null,
+    "contact": null,
+    "website": null,
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": null,
+    "course_highlights": [],
+    "additional": null,
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.0,
+    "sources": [
+      "https://bisontrails.ro/"
+    ],
+    "consolidated_ids": [
+      "281cf2cc-f5ae-4c3e-b0d6-b4a0e106e0ef"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261204",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null
+  },
+  {
     "domain_name": "rodnei_sky_race",
     "name": "Rodnei Sky Race",
     "type": "other",
@@ -15024,8 +15095,7 @@
     "is_series": false,
     "max_description_relevance": 0.0,
     "sources": [
-      "https://miovenioutdoorsports.ro/",
-      "https://calendar.sportic.ro/events/view?hash=28a89fb9c4d7066608413c249f463c39d40f720e"
+      "https://miovenioutdoorsports.ro/"
     ],
     "consolidated_ids": [
       "a9c840e6-5cb0-4951-a8b8-e4f4d53480db"
@@ -15970,16 +16040,16 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "description",
-      "distances",
-      "website",
+      "type",
       "name",
-      "race_dates",
-      "location",
       "latitude",
-      "longitude",
+      "race_dates",
       "contact",
-      "type"
+      "distances",
+      "description",
+      "location",
+      "longitude",
+      "website"
     ],
     "is_series": false,
     "max_description_relevance": 0.9,
@@ -20264,72 +20334,6 @@
     "nearby_foreign_cities": null
   },
   {
-    "domain_name": "european_masters_off_road_championships",
-    "name": "European Masters Off Road Championships",
-    "type": "other",
-    "type_local": "Altele",
-    "race_dates": [
-      [
-        "20260910",
-        "20260910"
-      ],
-      [
-        "20270909",
-        "20270909"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
-    "start_time": null,
-    "location": "Râșnov BV",
-    "latitude": 45.5746274,
-    "longitude": 25.4540278,
-    "county": "BRASOV",
-    "nearest_city": "Braşov",
-    "nearby_cities": [
-      "Braşov"
-    ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Distanțe mixte",
-    "organizer": "European Masters Athletics",
-    "contact": null,
-    "website": "https://european-masters-athletics.org/registrations-open-for-the-european-masters-off-road-running-championships-rasnov-2026/",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Campionatul European Masters de Alergare Off-Road din Râșnov 2026 reunește atleți masters din întreaga Europă pentru a concura în inima Munților Carpați. Evenimentul se desfășoară în orașul istoric Râșnov, oferind un traseu tehnic de trail running combinat cu bogata moștenire culturală a Transilvaniei. Această competiție este o oportunitate unică pentru sportivii masters de a-și testa abilitățile pe un teren provocator și pitoresc.",
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://www.runtransylvania.com/ro/european-masters-off-road-champhionships/"
-    ],
-    "consolidated_ids": [
-      "decb7a41-c0fa-490a-90b5-4f8a1df1d0ec"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261012",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
     "domain_name": "arad_half_marathon",
     "name": "Arad Half Marathon",
     "type": "road",
@@ -20475,7 +20479,8 @@
       "https://wtr.ecostuff.ro/",
       "https://www.facebook.com/events/1077719881909718",
       "https://calendar.sportic.ro/events/view?hash=96b1572e-6271-41cf-942d-c6b86fc3aac8",
-      "https://www.facebook.com/events/659141377246292/"
+      "https://www.facebook.com/events/659141377246292/",
+      "https://itra.run/Races/RaceDetails/Woodrocks.Trail.Run.Marathon...Pink.Trail/2027/128123"
     ],
     "consolidated_ids": [
       "fd7d0b0e-30e9-429a-91e4-05c40ce04073"
@@ -20622,8 +20627,8 @@
     "is_series": false,
     "max_description_relevance": 0.0,
     "sources": [
-      "https://calendar.sportic.ro/events/view?hash=0b425577-1a4e-42d1-8ebb-284b16069f74",
-      "https://www.aiudgreenrun.ro/"
+      "https://www.aiudgreenrun.ro/",
+      "https://calendar.sportic.ro/events/view?hash=0b425577-1a4e-42d1-8ebb-284b16069f74"
     ],
     "consolidated_ids": [
       "2ae162d4-e545-457f-b88d-56e642f12009"
@@ -21376,8 +21381,8 @@
     "is_series": false,
     "max_description_relevance": 0.0,
     "sources": [
-      "https://zavoitrail.adrenallina.ro/",
-      "https://calendar.sportic.ro/events/view?hash=97c52fcc-bc9a-4ac0-8cc4-d7e814c5bbd4"
+      "https://calendar.sportic.ro/events/view?hash=97c52fcc-bc9a-4ac0-8cc4-d7e814c5bbd4",
+      "https://zavoitrail.adrenallina.ro/"
     ],
     "consolidated_ids": [
       "29918ccc-8fa0-4d23-8494-083b579c8e58"
@@ -21636,8 +21641,8 @@
     "max_description_relevance": 0.0,
     "sources": [
       "https://clubatia.com/mtr/",
-      "https://www.facebook.com/photo/?fbid=1289560226549231&set=a.565432002295394",
-      "https://www.facebook.com/photo/?fbid=1167065165856100&set=a.169482142281079"
+      "https://www.facebook.com/photo/?fbid=1167065165856100&set=a.169482142281079",
+      "https://www.facebook.com/photo/?fbid=1289560226549231&set=a.565432002295394"
     ],
     "consolidated_ids": [
       "ccd3fa71-f9d6-4a5f-a81a-04badad39d9f"
@@ -22739,8 +22744,8 @@
       ]
     ],
     "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
+    "date_status": "confirmed",
+    "estimated_dates": false,
     "start_time": null,
     "location": "Moigrad SJ",
     "latitude": 47.2002263,
@@ -22855,9 +22860,9 @@
     "is_series": false,
     "max_description_relevance": 0.0,
     "sources": [
-      "https://www.facebook.com/events/33303799832601236/",
       "https://trailrace.ascotid.ro/",
-      "https://calendar.sportic.ro/events/view?hash=773d6c6a-2713-4d19-9784-427e61c4ebfb"
+      "https://calendar.sportic.ro/events/view?hash=773d6c6a-2713-4d19-9784-427e61c4ebfb",
+      "https://www.facebook.com/events/33303799832601236/"
     ],
     "consolidated_ids": [
       "91d3f928-65df-4af1-8615-ef61a1898075"
@@ -23538,8 +23543,8 @@
       ]
     ],
     "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
+    "date_status": "confirmed",
+    "estimated_dates": false,
     "start_time": null,
     "location": "Oltenița, Călărași County, România",
     "latitude": 44.0865768,
@@ -23584,8 +23589,8 @@
     "is_series": false,
     "max_description_relevance": 0.56,
     "sources": [
-      "https://danubetrail23k.ro/",
-      "https://calendar.sportic.ro/events/view?hash=65c9aca4-0924-4050-beb0-f8affeab0726"
+      "https://calendar.sportic.ro/events/view?hash=65c9aca4-0924-4050-beb0-f8affeab0726",
+      "https://danubetrail23k.ro/"
     ],
     "consolidated_ids": [
       "047227f0-8552-4813-8514-edd5425a4cbe"
@@ -23727,6 +23732,73 @@
     "nearby_foreign_cities": null
   },
   {
+    "domain_name": "opinca_trail_holod_bh",
+    "name": "Opinca Trail",
+    "type": "trail",
+    "type_local": "Trail",
+    "race_dates": [
+      [
+        "20270925",
+        "20270925"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": null,
+    "location": "Holod, Bihor County, România",
+    "latitude": 46.7959302,
+    "longitude": 22.1010702,
+    "county": "BIHOR",
+    "nearest_city": "Oradea",
+    "nearby_cities": [],
+    "distances": "[\"22\", \"17\", \"11\"]",
+    "distance_m": [
+      22000,
+      17000,
+      11000
+    ],
+    "distance_keywords": [
+      "Semimaraton",
+      "10 km"
+    ],
+    "distance_verbose": "22 km, 17 km, 11 km",
+    "organizer": null,
+    "contact": null,
+    "website": null,
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": null,
+    "course_highlights": [],
+    "additional": null,
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.0,
+    "sources": [
+      "https://oradearunningculture.ro/evenimente/opinca-trail-holod-experience-2027"
+    ],
+    "consolidated_ids": [
+      "5cbb5231-8ba8-4257-9636-089440811943"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261204",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null
+  },
+  {
     "domain_name": "crosul_arenelor",
     "name": "Crosul Arenelor",
     "type": "road",
@@ -23782,16 +23854,16 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "description",
-      "distances",
-      "website",
+      "type",
       "name",
-      "race_dates",
-      "location",
       "latitude",
-      "longitude",
+      "race_dates",
       "contact",
-      "type"
+      "distances",
+      "description",
+      "location",
+      "longitude",
+      "website"
     ],
     "is_series": false,
     "max_description_relevance": 0.0,
@@ -26496,6 +26568,93 @@
     "nearby_foreign_cities": null
   },
   {
+    "domain_name": "azuga_trail_race",
+    "name": "Azuga Trail Race",
+    "type": "trail",
+    "type_local": "Trail",
+    "race_dates": [
+      [
+        "20261016",
+        "20261016"
+      ],
+      [
+        "20261017",
+        "20261017"
+      ],
+      [
+        "20271015",
+        "20271015"
+      ],
+      [
+        "20271016",
+        "20271016"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": "10:00",
+    "location": "Azuga, Prahova County, România",
+    "latitude": 45.4450965,
+    "longitude": 25.5700368,
+    "county": "PRAHOVA",
+    "nearest_city": "Braşov",
+    "nearby_cities": [
+      "Braşov"
+    ],
+    "distances": "[\"31\", \"20\", \"13\"]",
+    "distance_m": [
+      31000,
+      20000,
+      13000
+    ],
+    "distance_keywords": [
+      "Semimaraton"
+    ],
+    "distance_verbose": "31 km, 20 km, 13 km",
+    "organizer": "Asociația Sport La Orice Vârstă",
+    "contact": null,
+    "website": "https://azuga.trailrace.ro/",
+    "fb_link": "https://www.facebook.com/AzugaTrailRace/",
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": "https://azuga.trailrace.ro/inscriere/",
+    "race_info_url": "https://azuga.trailrace.ro/",
+    "presumed_organizer_email": "contact@sportlaoricevarsta.ro",
+    "website_emails_found": [
+      "contact@sportlaoricevarsta.ro"
+    ],
+    "description": "Azuga Trail Race powered by JYSK este un eveniment anual de alergare montană ce se desfășoară în orașul Azuga și Munții Baiului, România. Evenimentul oferă alergătorilor pasionați o experiență unică pe patru trasee spectaculoase cu priveliști către Bucegi, Postăvaru și Piatra Mare. Participanții se pot bucura de natură, provocări fizice și mentale, precum și de o atmosferă plină de adrenalină și spirit competitiv. Este o oportunitate de a-ți testa limitele și de a întâlni oameni cu aceleași pasiuni.",
+    "course_highlights": [
+      "Patru trasee montane cu priveliști către Bucegi, Postăvaru și Piatra Mare",
+      "Trasee în Munții Baiului cu puncte de susținere cu apă, băuturi energizante și fructe",
+      "Starturi diferite pentru cursele principale și cursele pentru copii, inclusiv trasee speciale cu transport cu telegondola"
+    ],
+    "additional": "Kitul de concurs include număr personalizat, produse personalizate, cronometrare individuală cu cip, puncte de susținere cu apă și fructe, medalii de finisher, premii în bani și echipament sportiv, extrageri de premii surpriză, puncte ITRA/UTMB unde este cazul, album foto și video oficial. Transport cu telegondola inclus pentru Family Walk & Run și Urechea Run. Festivitatea de premiere la ora 17:00, SuperParty sâmbătă seara cu DJ Cătălin Sănătescu. Trasee cu diferențe de nivel semnificative, peisaje montane impresionante, eveniment cu atmosferă festivă și activități pentru întreaga familie",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.9,
+    "sources": [
+      "https://calendar.sportic.ro/events/view?hash=51ef4ab6-9380-442e-84a7-78f4d83761ee",
+      "https://azuga.trailrace.ro/"
+    ],
+    "consolidated_ids": [
+      "427e9d8b-9eeb-40e9-b5ab-0915cd8df455"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20260415",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null
+  },
+  {
     "domain_name": "sepsi_inst_run_2026",
     "name": "Sepsi Inst. Run 2026",
     "type": "road",
@@ -26643,89 +26802,6 @@
     "supplied_ids": [],
     "supplied_at": null,
     "created_date": "20261030",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
-    "domain_name": "azuga_trail_race",
-    "name": "Azuga Trail Race",
-    "type": "trail",
-    "type_local": "Trail",
-    "race_dates": [
-      [
-        "20261016",
-        "20261016"
-      ],
-      [
-        "20261017",
-        "20261017"
-      ],
-      [
-        "20271016",
-        "20271016"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": "10:00",
-    "location": "Azuga, Prahova County, România",
-    "latitude": 45.4450965,
-    "longitude": 25.5700368,
-    "county": "PRAHOVA",
-    "nearest_city": "Braşov",
-    "nearby_cities": [
-      "Braşov"
-    ],
-    "distances": "[\"31\", \"20\", \"13\"]",
-    "distance_m": [
-      31000,
-      20000,
-      13000
-    ],
-    "distance_keywords": [
-      "Semimaraton"
-    ],
-    "distance_verbose": "31 km, 20 km, 13 km",
-    "organizer": "Asociația Sport La Orice Vârstă",
-    "contact": null,
-    "website": "https://azuga.trailrace.ro/",
-    "fb_link": "https://www.facebook.com/AzugaTrailRace/",
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": "https://azuga.trailrace.ro/inscriere/",
-    "race_info_url": "https://azuga.trailrace.ro/",
-    "presumed_organizer_email": "contact@sportlaoricevarsta.ro",
-    "website_emails_found": [
-      "contact@sportlaoricevarsta.ro"
-    ],
-    "description": "Azuga Trail Race powered by JYSK este un eveniment anual de alergare montană ce se desfășoară în orașul Azuga și Munții Baiului, România. Evenimentul oferă alergătorilor pasionați o experiență unică pe patru trasee spectaculoase cu priveliști către Bucegi, Postăvaru și Piatra Mare. Participanții se pot bucura de natură, provocări fizice și mentale, precum și de o atmosferă plină de adrenalină și spirit competitiv. Este o oportunitate de a-ți testa limitele și de a întâlni oameni cu aceleași pasiuni.",
-    "course_highlights": [
-      "Patru trasee montane cu priveliști către Bucegi, Postăvaru și Piatra Mare",
-      "Trasee în Munții Baiului cu puncte de susținere cu apă, băuturi energizante și fructe",
-      "Starturi diferite pentru cursele principale și cursele pentru copii, inclusiv trasee speciale cu transport cu telegondola"
-    ],
-    "additional": "Kitul de concurs include număr personalizat, produse personalizate, cronometrare individuală cu cip, puncte de susținere cu apă și fructe, medalii de finisher, premii în bani și echipament sportiv, extrageri de premii surpriză, puncte ITRA/UTMB unde este cazul, album foto și video oficial. Transport cu telegondola inclus pentru Family Walk & Run și Urechea Run. Festivitatea de premiere la ora 17:00, SuperParty sâmbătă seara cu DJ Cătălin Sănătescu. Trasee cu diferențe de nivel semnificative, peisaje montane impresionante, eveniment cu atmosferă festivă și activități pentru întreaga familie",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.9,
-    "sources": [
-      "https://calendar.sportic.ro/events/view?hash=51ef4ab6-9380-442e-84a7-78f4d83761ee",
-      "https://azuga.trailrace.ro/"
-    ],
-    "consolidated_ids": [
-      "427e9d8b-9eeb-40e9-b5ab-0915cd8df455"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20260415",
     "editors_uid": [],
     "pipeline_log": [],
     "origin_country": null,
@@ -26938,8 +27014,8 @@
     "is_series": false,
     "max_description_relevance": 0.0,
     "sources": [
-      "https://calendar.sportic.ro/events/view?hash=ff8fa7eda4a7ef1401856deaa988afb32623c555",
-      "https://alergareadesambata.ro/"
+      "https://alergareadesambata.ro/",
+      "https://calendar.sportic.ro/events/view?hash=ff8fa7eda4a7ef1401856deaa988afb32623c555"
     ],
     "consolidated_ids": [
       "d6427de7-af7c-4fff-997b-810566ec5f72"
@@ -30438,10 +30514,10 @@
     "max_description_relevance": 0.9,
     "sources": [
       "https://clujecotrail.com/",
-      "https://itra.run/Races/RaceDetails/Cluj.EcoTrail.Ultramarathon.Ultra.50k/2026/114258",
+      "https://clujecotrail.com/",
+      "https://clujecotrail.com/",
       "https://321start.run/eveniment/cluj-ecotrail-ultramarathon-2026",
-      "https://calendar.sportic.ro/events/view?hash=9cb22209596bc6cf25e81d713efd3a951d2207b7",
-      "https://itra.run/Races/RaceDetails/Cluj.EcoTrail.Ultramarathon.Ultra.50k.Teams/2026/114261"
+      "https://calendar.sportic.ro/events/view?hash=9cb22209596bc6cf25e81d713efd3a951d2207b7"
     ],
     "consolidated_ids": [
       "43968504-503a-4ec5-bb86-3aca53a59e45"
