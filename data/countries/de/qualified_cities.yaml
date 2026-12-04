@@ -10,7 +10,7 @@ cities:
   population: 650000
   latitude: 50.1155
   longitude: 8.68417
-  nearby_race_count: 106
+  nearby_race_count: 107
 - name: Stuttgart
   original_name: Stuttgart
   population: 589793
@@ -52,13 +52,13 @@ cities:
   population: 194501
   latitude: 51.3167
   longitude: 9.5
-  nearby_race_count: 53
+  nearby_race_count: 55
 - name: Karlsruhe
   original_name: Karlsruhe
   population: 283799
   latitude: 49.0094
   longitude: 8.40444
-  nearby_race_count: 51
+  nearby_race_count: 52
 - name: Saarbrücken
   original_name: Saarbruecken
   population: 181227
@@ -89,6 +89,12 @@ cities:
   latitude: 50.3536
   longitude: 7.57883
   nearby_race_count: 39
+- name: Aachen
+  original_name: Aachen
+  population: 265208
+  latitude: 50.7766
+  longitude: 6.08342
+  nearby_race_count: 36
 - name: Bremen
   original_name: Bremen
   population: 546501
@@ -101,18 +107,12 @@ cities:
   latitude: 51.9624
   longitude: 7.62571
   nearby_race_count: 35
-- name: Aachen
-  original_name: Aachen
-  population: 265208
-  latitude: 50.7766
-  longitude: 6.08342
-  nearby_race_count: 34
 - name: Nürnberg
   original_name: Nuernberg
   population: 499237
   latitude: 49.4542
   longitude: 11.0775
-  nearby_race_count: 33
+  nearby_race_count: 34
 - name: Braunschweig
   original_name: Braunschweig
   population: 244715
@@ -136,7 +136,7 @@ cities:
   population: 166462
   latitude: 52.2726
   longitude: 8.0498
-  nearby_race_count: 27
+  nearby_race_count: 28
 - name: Kiel
   original_name: Kiel
   population: 232758
@@ -179,6 +179,12 @@ cities:
   latitude: 53.8689
   longitude: 10.6873
   nearby_race_count: 18
+- name: Emden
+  original_name: Emden
+  population: 51526
+  latitude: 53.3675
+  longitude: 7.20778
+  nearby_race_count: 17
 - name: Halberstadt
   original_name: Halberstadt
   population: 39729
@@ -191,24 +197,18 @@ cities:
   latitude: 48.3715
   longitude: 10.8985
   nearby_race_count: 16
+- name: Magdeburg
+  original_name: Magdeburg
+  population: 229826
+  latitude: 52.1277
+  longitude: 11.6292
+  nearby_race_count: 16
 - name: Regensburg
   original_name: Regensburg
   population: 129151
   latitude: 49.0151
   longitude: 12.1016
   nearby_race_count: 16
-- name: Emden
-  original_name: Emden
-  population: 51526
-  latitude: 53.3675
-  longitude: 7.20778
-  nearby_race_count: 16
-- name: Magdeburg
-  original_name: Magdeburg
-  population: 229826
-  latitude: 52.1277
-  longitude: 11.6292
-  nearby_race_count: 15
 - name: Würzburg
   original_name: Wuerzburg
   population: 133731
@@ -220,6 +220,12 @@ cities:
   population: 107242
   latitude: 50.8748
   longitude: 8.02431
+  nearby_race_count: 15
+- name: Offenburg
+  original_name: Offenburg
+  population: 59238
+  latitude: 48.4738
+  longitude: 7.94495
   nearby_race_count: 15
 - name: Erfurt
   original_name: Erfurt
@@ -239,23 +245,17 @@ cities:
   latitude: 51.0509
   longitude: 13.7383
   nearby_race_count: 13
-- name: Offenburg
-  original_name: Offenburg
-  population: 59238
-  latitude: 48.4738
-  longitude: 7.94495
+- name: Bayreuth
+  original_name: Bayreuth
+  population: 75061
+  latitude: 49.9478
+  longitude: 11.5789
   nearby_race_count: 13
 - name: Flensburg
   original_name: Flensburg
   population: 85838
   latitude: 54.7843
   longitude: 9.43961
-  nearby_race_count: 12
-- name: Bayreuth
-  original_name: Bayreuth
-  population: 75061
-  latitude: 49.9478
-  longitude: 11.5789
   nearby_race_count: 12
 - name: Coburg
   original_name: Coburg
@@ -293,23 +293,29 @@ cities:
   latitude: 54.0887
   longitude: 12.1405
   nearby_race_count: 8
+- name: Fulda
+  original_name: Fulda
+  population: 63760
+  latitude: 50.5516
+  longitude: 9.67518
+  nearby_race_count: 8
 - name: Amberg
   original_name: Amberg
   population: 44737
   latitude: 49.4429
   longitude: 11.8627
   nearby_race_count: 8
+- name: Stendal
+  original_name: Stendal
+  population: 37722
+  latitude: 52.6069
+  longitude: 11.8587
+  nearby_race_count: 8
 - name: Leipzig
   original_name: Leipzig
   population: 504971
   latitude: 51.3396
   longitude: 12.3713
-  nearby_race_count: 7
-- name: Fulda
-  original_name: Fulda
-  population: 63760
-  latitude: 50.5516
-  longitude: 9.67518
   nearby_race_count: 7
 - name: Passau
   original_name: Passau
@@ -322,12 +328,6 @@ cities:
   population: 42505
   latitude: 47.8824
   longitude: 10.6219
-  nearby_race_count: 7
-- name: Stendal
-  original_name: Stendal
-  population: 37722
-  latitude: 52.6069
-  longitude: 11.8587
   nearby_race_count: 7
 - name: Chemnitz
   original_name: Chemnitz
@@ -359,11 +359,17 @@ cities:
   latitude: 48.5296
   longitude: 12.1618
   nearby_race_count: 5
-- name: Hoyerswerda
-  original_name: Hoyerswerda
-  population: 43681
-  latitude: 51.4379
-  longitude: 14.2355
+- name: Neubrandenburg
+  original_name: Neubrandenburg
+  population: 68082
+  latitude: 53.5641
+  longitude: 13.2753
+  nearby_race_count: 4
+- name: Stralsund
+  original_name: Stralsund
+  population: 58976
+  latitude: 54.3091
+  longitude: 13.0818
   nearby_race_count: 4
 - name: Riesa
   original_name: Riesa
@@ -371,9 +377,15 @@ cities:
   latitude: 51.3078
   longitude: 13.2917
   nearby_race_count: 4
-- name: Stralsund
-  original_name: Stralsund
-  population: 58976
-  latitude: 54.3091
-  longitude: 13.0818
+- name: Schwerin
+  original_name: Schwerin
+  population: 96641
+  latitude: 53.6294
+  longitude: 11.4132
+  nearby_race_count: 3
+- name: Cottbus
+  original_name: Cottbus
+  population: 84754
+  latitude: 51.7577
+  longitude: 14.3289
   nearby_race_count: 3
