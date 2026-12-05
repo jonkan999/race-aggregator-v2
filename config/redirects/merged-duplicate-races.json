@@ -531,6 +531,18 @@
       "market": "cz"
     },
     {
+      "source": "/stranky-zavodu/stupenska_sedmicka/:path*",
+      "destination": "/stranky-zavodu/stupenska_sedmicka_stupno/:path*",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-pages/stupenska_sedmicka/:path*",
+      "destination": "/en/race-pages/stupenska_sedmicka_stupno/:path*",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
       "source": "/stranky-zavodu/trail_running_cup_maraton_a_1_2maraton_praha_dobris/:path*",
       "destination": "/stranky-zavodu/maraton_praha_dobris/:path*",
       "permanent": true,
@@ -4799,6 +4811,18 @@
     {
       "source": "/en/race-pages/lorenskoglopet_2027/:path*",
       "destination": "/en/race-pages/lorenskoglopet/:path*",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/lopssider/maratonkarusellen_2027_lop_2_februar_maraton/:path*",
+      "destination": "/lopssider/bergen_februarmaraton_maratonkarusellen/:path*",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-pages/maratonkarusellen_2027_lop_2_februar_maraton/:path*",
+      "destination": "/en/race-pages/bergen_februarmaraton_maratonkarusellen/:path*",
       "permanent": true,
       "market": "no"
     },
