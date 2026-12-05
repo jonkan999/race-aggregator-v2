@@ -650,6 +650,42 @@
       "destination": "/en/race-calendar/cities/fredrikstad/",
       "permanent": true,
       "market": "no"
+    },
+    {
+      "source": "/lopssider/smaland_adventure_race",
+      "destination": "/terminliste/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/lopssider/smaland_adventure_race/",
+      "destination": "/terminliste/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/lopssider/smaland_adventure_race/:path*",
+      "destination": "/terminliste/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-pages/smaland_adventure_race",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-pages/smaland_adventure_race/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-pages/smaland_adventure_race/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "no"
     }
   ]
 }

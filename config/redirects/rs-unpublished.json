@@ -182,6 +182,42 @@
       "destination": "/en/race-calendar/",
       "permanent": true,
       "market": "rs"
+    },
+    {
+      "source": "/stranice-trka/alpinist_tri",
+      "destination": "/kalendar-trka/",
+      "permanent": true,
+      "market": "rs"
+    },
+    {
+      "source": "/stranice-trka/alpinist_tri/",
+      "destination": "/kalendar-trka/",
+      "permanent": true,
+      "market": "rs"
+    },
+    {
+      "source": "/stranice-trka/alpinist_tri/:path*",
+      "destination": "/kalendar-trka/",
+      "permanent": true,
+      "market": "rs"
+    },
+    {
+      "source": "/en/race-pages/alpinist_tri",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "rs"
+    },
+    {
+      "source": "/en/race-pages/alpinist_tri/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "rs"
+    },
+    {
+      "source": "/en/race-pages/alpinist_tri/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "rs"
     }
   ]
 }

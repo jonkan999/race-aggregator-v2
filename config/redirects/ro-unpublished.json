@@ -254,6 +254,42 @@
       "destination": "/en/race-calendar/cities/brasov/",
       "permanent": true,
       "market": "ro"
+    },
+    {
+      "source": "/pagini-cursa/alpinist_tri",
+      "destination": "/calendar-alergari/",
+      "permanent": true,
+      "market": "ro"
+    },
+    {
+      "source": "/pagini-cursa/alpinist_tri/",
+      "destination": "/calendar-alergari/",
+      "permanent": true,
+      "market": "ro"
+    },
+    {
+      "source": "/pagini-cursa/alpinist_tri/:path*",
+      "destination": "/calendar-alergari/",
+      "permanent": true,
+      "market": "ro"
+    },
+    {
+      "source": "/en/race-pages/alpinist_tri",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "ro"
+    },
+    {
+      "source": "/en/race-pages/alpinist_tri/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "ro"
+    },
+    {
+      "source": "/en/race-pages/alpinist_tri/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "ro"
     }
   ]
 }

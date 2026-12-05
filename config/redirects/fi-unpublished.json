@@ -398,6 +398,42 @@
       "destination": "/en/race-calendar/cities/helsinki/",
       "permanent": true,
       "market": "fi"
+    },
+    {
+      "source": "/kilpailusivut/seiklus_x_tartu",
+      "destination": "/juoksukalenteri/",
+      "permanent": true,
+      "market": "fi"
+    },
+    {
+      "source": "/kilpailusivut/seiklus_x_tartu/",
+      "destination": "/juoksukalenteri/",
+      "permanent": true,
+      "market": "fi"
+    },
+    {
+      "source": "/kilpailusivut/seiklus_x_tartu/:path*",
+      "destination": "/juoksukalenteri/",
+      "permanent": true,
+      "market": "fi"
+    },
+    {
+      "source": "/en/race-pages/seiklus_x_tartu",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "fi"
+    },
+    {
+      "source": "/en/race-pages/seiklus_x_tartu/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "fi"
+    },
+    {
+      "source": "/en/race-pages/seiklus_x_tartu/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "fi"
     }
   ]
 }

@@ -1,0 +1,43 @@
+{
+  "id": "gr-unpublished",
+  "market": "gr",
+  "note": "Unpublished GR races kept in Supabase (published=false, never deleted). 308 the retired page to the city or calendar listing. Hand-maintained; do not fold into merged-duplicate-races.json. Delisting record: race-collector-v2 data/countries/gr/delisted/*.csv.",
+  "redirects": [
+    {
+      "source": "/selides-agonon/alpinist_tri",
+      "destination": "/kalentari-agonon/",
+      "permanent": true,
+      "market": "gr"
+    },
+    {
+      "source": "/selides-agonon/alpinist_tri/",
+      "destination": "/kalentari-agonon/",
+      "permanent": true,
+      "market": "gr"
+    },
+    {
+      "source": "/selides-agonon/alpinist_tri/:path*",
+      "destination": "/kalentari-agonon/",
+      "permanent": true,
+      "market": "gr"
+    },
+    {
+      "source": "/en/race-pages/alpinist_tri",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "gr"
+    },
+    {
+      "source": "/en/race-pages/alpinist_tri/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "gr"
+    },
+    {
+      "source": "/en/race-pages/alpinist_tri/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "gr"
+    }
+  ]
+}
