@@ -1,0 +1,174 @@
+# Grammatical place phrases for generated titles.
+# `in` is the full locative phrase a template can drop in ("w Warszawie",
+# "Magyarországon"). `genitive` / `from` / `to` are the month forms the date
+# range needs. A missing `in` must never be filled with a preposition plus the
+# nominative. Aliases keep older English or wrong-case names matching races.
+inflected: true
+near_pattern: '{in} un apkārtnē'
+date_range:
+  pattern: no {from} {year_from} līdz {to} {year_to}
+  single_pattern: '{in} {year}'
+country:
+  nominative: Latvija
+  in: Latvijā
+months:
+  '01':
+    nominative: Janvāris
+    from: janvāra
+    to: janvārim
+    in: janvārī
+  '02':
+    nominative: Februāris
+    from: februāra
+    to: februārim
+    in: februārī
+  '03':
+    nominative: Marts
+    from: marta
+    to: martam
+    in: martā
+  '04':
+    nominative: Aprīlis
+    from: aprīļa
+    to: aprīlim
+    in: aprīlī
+  '05':
+    nominative: Maijs
+    from: maija
+    to: maijam
+    in: maijā
+  '06':
+    nominative: Jūnijs
+    from: jūnija
+    to: jūnijam
+    in: jūnijā
+  '07':
+    nominative: Jūlijs
+    from: jūlija
+    to: jūlijam
+    in: jūlijā
+  '08':
+    nominative: Augusts
+    from: augusta
+    to: augustam
+    in: augustā
+  '09':
+    nominative: Septembris
+    from: septembra
+    to: septembrim
+    in: septembrī
+  '10':
+    nominative: Oktobris
+    from: oktobra
+    to: oktobrim
+    in: oktobrī
+  '11':
+    nominative: Novembris
+    from: novembra
+    to: novembrim
+    in: novembrī
+  '12':
+    nominative: Decembris
+    from: decembra
+    to: decembrim
+    in: decembrī
+regions:
+  Aizkraukles novads:
+    in: Aizkraukles novadā
+  Alūksnes novads:
+    in: Alūksnes novadā
+  Augšdaugavas novads:
+    in: Augšdaugavas novadā
+  Balvu novads:
+    in: Balvu novadā
+  Bauskas novads:
+    in: Bauskas novadā
+  Cēsu novads:
+    in: Cēsu novadā
+  Dienvidkurzemes novads:
+    in: Dienvidkurzemes novadā
+  Dobeles novads:
+    in: Dobeles novadā
+  Gulbenes novads:
+    in: Gulbenes novadā
+  Jelgavas novads:
+    in: Jelgavas novadā
+  Jelgavas pilsēta:
+    in: Jelgavas pilsētā
+  Jēkabpils novads:
+    in: Jēkabpils novadā
+  Jūrmalas pilsēta:
+    in: Jūrmalas pilsētā
+  Krāslavas novads:
+    in: Krāslavas novadā
+  Kuldīgas novads:
+    in: Kuldīgas novadā
+  Liepājas pilsēta:
+    in: Liepājas pilsētā
+  Limbažu novads:
+    in: Limbažu novadā
+  Ludzas novads:
+    in: Ludzas novadā
+  Līvānu novads:
+    in: Līvānu novadā
+  Madonas novads:
+    in: Madonas novadā
+  Mārupes novads:
+    in: Mārupes novadā
+  Ogres novads:
+    in: Ogres novadā
+  Olaines novads:
+    in: Olaines novadā
+  Preiļu novads:
+    in: Preiļu novadā
+  Ropažu novads:
+    in: Ropažu novadā
+  Rēzeknes novads:
+    in: Rēzeknes novadā
+  Rēzeknes pilsēta:
+    in: Rēzeknes pilsētā
+  Rīgas pilsēta:
+    in: Rīgas pilsētā
+  Salaspils novads:
+    in: Salaspils novadā
+  Saldus novads:
+    in: Saldus novadā
+  Saulkrastu novads:
+    in: Saulkrastu novadā
+  Siguldas novads:
+    in: Siguldas novadā
+  Smiltenes novads:
+    in: Smiltenes novadā
+  Talsu novads:
+    in: Talsu novadā
+  Tukuma novads:
+    in: Tukuma novadā
+  Valkas novads:
+    in: Valkas novadā
+  Valmieras novads:
+    in: Valmieras novadā
+  Varakļānu novads:
+    in: Varakļānu novadā
+  Ventspils novads:
+    in: Ventspils novadā
+  Ventspils pilsēta:
+    in: Ventspils pilsētā
+  Ādažu novads:
+    in: Ādažu novadā
+  Ķekavas novads:
+    in: Ķekavas novadā
+cities:
+  Rīga:
+    in: Rīgā
+  Valmiera:
+    in: Valmierā
+  Ventspils:
+    in: Ventspilī
+  Liepāja:
+    in: Liepājā
+  Jelgava:
+    in: Jelgavā
+  Jēkabpils:
+    in: Jēkabpilī
+  Daugavpils:
+    in: Daugavpilī

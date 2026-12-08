@@ -1,0 +1,130 @@
+# Grammatical place phrases for generated titles.
+# `in` is the full locative phrase a template can drop in ("w Warszawie",
+# "Magyarországon"). `genitive` / `from` / `to` are the month forms the date
+# range needs. A missing `in` must never be filled with a preposition plus the
+# nominative. Aliases keep older English or wrong-case names matching races.
+inflected: true
+near_pattern: '{in} ja lähiümbruses'
+date_range:
+  pattern: alates {from} {year_from} kuni {to} {year_to}
+  single_pattern: '{in} {year}'
+country:
+  nominative: Eesti
+  in: Eestis
+months:
+  '01':
+    nominative: Jaanuar
+    in: jaanuaris
+    from: jaanuarist
+    to: jaanuarini
+  '02':
+    nominative: Veebruar
+    in: veebruaris
+    from: veebruarist
+    to: veebruarini
+  '03':
+    nominative: Märts
+    in: märtsis
+    from: märtsist
+    to: märtsini
+  '04':
+    nominative: Aprill
+    in: aprillis
+    from: aprillist
+    to: aprillini
+  '05':
+    nominative: Mai
+    in: mais
+    from: maist
+    to: maini
+  '06':
+    nominative: Juuni
+    in: juunis
+    from: juunist
+    to: juunini
+  '07':
+    nominative: Juuli
+    in: juulis
+    from: juulist
+    to: juulini
+  '08':
+    nominative: August
+    in: augustis
+    from: augustist
+    to: augustini
+  '09':
+    nominative: September
+    in: septembris
+    from: septembrist
+    to: septembrini
+  '10':
+    nominative: Oktoober
+    in: oktoobris
+    from: oktoobrist
+    to: oktoobrini
+  '11':
+    nominative: November
+    in: novembris
+    from: novembrist
+    to: novembrini
+  '12':
+    nominative: Detsember
+    in: detsembris
+    from: detsembrist
+    to: detsembrini
+regions:
+  Harju maakond:
+    in: Harju maakonnas
+  Hiiu maakond:
+    in: Hiiu maakonnas
+  Ida-Viru maakond:
+    in: Ida-Viru maakonnas
+  Järva maakond:
+    in: Järva maakonnas
+  Jõgeva maakond:
+    in: Jõgeva maakonnas
+  Lääne maakond:
+    in: Lääne maakonnas
+  Lääne-Viru maakond:
+    in: Lääne-Viru maakonnas
+  Pärnu maakond:
+    in: Pärnu maakonnas
+  Põlva maakond:
+    in: Põlva maakonnas
+  Rapla maakond:
+    in: Rapla maakonnas
+  Saare maakond:
+    in: Saare maakonnas
+  Tartu maakond:
+    in: Tartu maakonnas
+  Valga maakond:
+    in: Valga maakonnas
+  Viljandi maakond:
+    in: Viljandi maakonnas
+  Võru maakond:
+    in: Võru maakonnas
+cities:
+  Tallinn:
+    in: Tallinnas
+    aliases:
+    - Tallinna
+  Rakvere:
+    in: Rakveres
+  Viljandi:
+    in: Viljandis
+  Tartu:
+    in: Tartus
+  Pärnu:
+    in: Pärnus
+  Võru:
+    in: Võrus
+  Kohtla-Järve:
+    in: Kohtla-Järvel
+  Narva:
+    in: Narvas
+  Valga:
+    in: Valgas
+  Kuressaare:
+    in: Kuressaares
+  Haapsalu:
+    in: Haapsalus

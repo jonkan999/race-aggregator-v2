@@ -19,6 +19,7 @@ import {
   getBrowseCategoriesIndexHref,
   getBrowseCategoryEntries,
   getBrowseCityRows,
+  qualifiedCityAliases,
   getBrowseNavigationJson,
   getBrowseNeighboringEntries,
   getBrowseNeighboringIndexHref,
@@ -225,7 +226,7 @@ let browseByCategoryHref = overviewHref;
 let alternateQuery: CalendarAlternateQuery | undefined;
 
 if (cityEntry) {
-  rows = await getBrowseCityRows(country, cityEntry.key);
+  rows = await getBrowseCityRows(country, qualifiedCityAliases(country, cityEntry.key));
   initialTotal = rows.length;
   const seoCopy = getBrowsePageSeoCopy({
     countryCode: country,
@@ -526,6 +527,7 @@ const alternateRaceListHref = alternateQuery
     countryNative={String(content.country_native ?? '')}
     countyMapping={countyMapping}
     monthMapping={monthMapping}
+    placeForms={content.place_forms}
     monthMappingShort={monthMappingShort}
     typeOptions={typeOptions}
     categoryFilterOptions={categoryFilterOptionsFromYaml(

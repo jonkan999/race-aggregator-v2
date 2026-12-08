@@ -1,0 +1,104 @@
+# Grammatical place phrases for generated titles.
+# `in` is the full locative phrase a template can drop in ("w Warszawie",
+# "Magyarországon"). `genitive` / `from` / `to` are the month forms the date
+# range needs. A missing `in` must never be filled with a preposition plus the
+# nominative. Aliases keep older English or wrong-case names matching races.
+inflected: true
+near_pattern: '{in} ir apylinkėse'
+date_range:
+  from_particle: nuo
+  to_particle: iki
+  pattern: '{from_particle} {from} {year_from} {to_particle} {to} {year_to}'
+  single_pattern: '{in} {year}'
+country:
+  nominative: Lietuva
+  in: Lietuvoje
+months:
+  '01':
+    nominative: Sausis
+    genitive: sausio
+    in: sausio mėnesį
+  '02':
+    nominative: Vasaris
+    genitive: vasario
+    in: vasario mėnesį
+  '03':
+    nominative: Kovas
+    genitive: kovo
+    in: kovo mėnesį
+  '04':
+    nominative: Balandis
+    genitive: balandžio
+    in: balandžio mėnesį
+  '05':
+    nominative: Gegužė
+    genitive: gegužės
+    in: gegužės mėnesį
+  '06':
+    nominative: Birželis
+    genitive: birželio
+    in: birželio mėnesį
+  '07':
+    nominative: Liepa
+    genitive: liepos
+    in: liepos mėnesį
+  '08':
+    nominative: Rugpjūtis
+    genitive: rugpjūčio
+    in: rugpjūčio mėnesį
+  '09':
+    nominative: Rugsėjis
+    genitive: rugsėjo
+    in: rugsėjo mėnesį
+  '10':
+    nominative: Spalis
+    genitive: spalio
+    in: spalio mėnesį
+  '11':
+    nominative: Lapkritis
+    genitive: lapkričio
+    in: lapkričio mėnesį
+  '12':
+    nominative: Gruodis
+    genitive: gruodžio
+    in: gruodžio mėnesį
+regions:
+  Alytaus apskritis:
+    in: Alytaus apskrityje
+  Kauno apskritis:
+    in: Kauno apskrityje
+  Klaipėdos apskritis:
+    in: Klaipėdos apskrityje
+  Marijampolės apskritis:
+    in: Marijampolės apskrityje
+  Panevėžio apskritis:
+    in: Panevėžio apskrityje
+  Tauragės apskritis:
+    in: Tauragės apskrityje
+  Telšių apskritis:
+    in: Telšių apskrityje
+  Utenos apskritis:
+    in: Utenos apskrityje
+  Vilniaus apskritis:
+    in: Vilniaus apskrityje
+  Šiaulių apskritis:
+    in: Šiaulių apskrityje
+cities:
+  Vilnius:
+    in: Vilniuje
+  Kaunas:
+    in: Kaune
+  Klaipėda:
+    in: Klaipėdoje
+  Alytus:
+    in: Alytuje
+  Šiauliai:
+    in: Šiauliuose
+  Panevėžys:
+    in: Panevėžyje
+  Marijampolė:
+    in: Marijampolėje
+  Utena:
+    in: Utenoje
+  Druskininkai:
+    in: Druskininkuose

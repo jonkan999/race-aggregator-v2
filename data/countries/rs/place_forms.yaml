@@ -1,0 +1,134 @@
+# Grammatical place phrases for generated titles.
+# `in` is the full locative phrase a template can drop in ("w Warszawie",
+# "Magyarországon"). `genitive` / `from` / `to` are the month forms the date
+# range needs. A missing `in` must never be filled with a preposition plus the
+# nominative. Aliases keep older English or wrong-case names matching races.
+inflected: true
+near_pattern: '{in} i okolini'
+date_range:
+  from_particle: od
+  to_particle: do
+  pattern: '{from_particle} {from} {year_from} {to_particle} {to} {year_to}'
+  single_pattern: '{in} {year}'
+country:
+  nominative: Srbija
+  in: u Srbiji
+months:
+  '01':
+    nominative: januar
+    genitive: januara
+    in: u januaru
+  '02':
+    nominative: februar
+    genitive: februara
+    in: u februaru
+  '03':
+    nominative: mart
+    genitive: marta
+    in: u martu
+  '04':
+    nominative: april
+    genitive: aprila
+    in: u aprilu
+  '05':
+    nominative: maj
+    genitive: maja
+    in: u maju
+  '06':
+    nominative: jun
+    genitive: juna
+    in: u junu
+  '07':
+    nominative: jul
+    genitive: jula
+    in: u julu
+  '08':
+    nominative: avgust
+    genitive: avgusta
+    in: u avgustu
+  '09':
+    nominative: septembar
+    genitive: septembra
+    in: u septembru
+  '10':
+    nominative: oktobar
+    genitive: oktobra
+    in: u oktobru
+  '11':
+    nominative: novembar
+    genitive: novembra
+    in: u novembru
+  '12':
+    nominative: decembar
+    genitive: decembra
+    in: u decembru
+regions:
+  Sremski okrug:
+    in: u Sremskom okrugu
+  Južnobanatski okrug:
+    in: u Južnobanatskom okrugu
+  Severnobanatski okrug:
+    in: u Severnobanatskom okrugu
+  Severnobački okrug:
+    in: u Severnobačkom okrugu
+  Srednjobanatski okrug:
+    in: u Srednjobanatskom okrugu
+  Zapadnobački okrug:
+    in: u Zapadnobačkom okrugu
+  Južnobački okrug:
+    in: u Južnobačkom okrugu
+  Beograd:
+    in: u Beogradu
+  Borski okrug:
+    in: u Borskom okrugu
+  Mačvanski okrug:
+    in: u Mačvanskom okrugu
+  Pčinjski okrug:
+    in: u Pčinjskom okrugu
+  Kolubarski okrug:
+    in: u Kolubarskom okrugu
+  Podunavski okrug:
+    in: u Podunavskom okrugu
+  Braničevski okrug:
+    in: u Braničevskom okrugu
+  Šumadijski okrug:
+    in: u Šumadijskom okrugu
+  Pomoravski okrug:
+    in: u Pomoravskom okrugu
+  Moravički okrug:
+    in: u Moravičkom okrugu
+  Zaječarski okrug:
+    in: u Zaječarskom okrugu
+  Zlatiborski okrug:
+    in: u Zlatiborskom okrugu
+  Raški okrug:
+    in: u Raškom okrugu
+  Pirotski okrug:
+    in: u Pirotskom okrugu
+  Jablanički okrug:
+    in: u Jablaničkom okrugu
+  Toplički okrug:
+    in: u Topličkom okrugu
+  Nišavski okrug:
+    in: u Nišavskom okrugu
+  Rasinski okrug:
+    in: u Rasinskom okrugu
+cities:
+  Novi Sad:
+    in: u Novom Sadu
+  Beograd:
+    in: u Beogradu
+  Valjevo:
+    in: u Valjevu
+  Užice:
+    in: u Užicu
+  Čačak:
+    in: u Čačku
+  Kragujevac:
+    in: u Kragujevcu
+  Subotica:
+    in: u Subotici
+  Niš:
+    in: u Nišu
+  Vranje:
+    in: u Vranju

@@ -356,20 +356,20 @@ seo_templates:
     default_suffix: Täältä löydät päivämäärät, matkat ja kaikki tiedot, joita tarvitset seuraavan kilpailusi suunnittelemiseen.
   browse_page_templates:
     county:
-      title: '{label} juoksukilpailut | {site_name}'
-      meta_description: Selaa juoksukilpailuja maakunnassa {label}. Vertaa päiviä, matkoja, kilpailutyyppejä ja käytännön tietoja ennen seuraavaa kisaasi.
-      h1: Kilpailut maakunnassa {label}
-      paragraph: Tälle sivulle on koottu juoksukilpailut maakunnassa {label}, jotta päiviä, matkoja, kilpailutyyppejä ja käytännön tietoja on helpompi vertailla. Käytä sitä, kun haluat selkeämmän kokonaiskuvan ennen ilmoittautumista.
+      title: 'Kilpailut {label_in} | {site_name}'
+      meta_description: Selaa juoksukilpailuja {label_in}. Vertaa päiviä, matkoja, kilpailutyyppejä ja käytännön tietoja ennen seuraavaa kisaasi.
+      h1: Kilpailut {label_in}
+      paragraph: Tälle sivulle on koottu juoksukilpailut {label_in}, jotta päiviä, matkoja, kilpailutyyppejä ja käytännön tietoja on helpompi vertailla. Käytä sitä, kun haluat selkeämmän kokonaiskuvan ennen ilmoittautumista.
     city:
-      title: '{label} juoksukilpailut | {site_name}'
-      meta_description: Löydä juoksukilpailuja kaupungissa {label}. Vertaa päiviä, matkoja, lähivaihtoehtoja ja käytännön tietoja.
-      h1: Kilpailut lähellä kaupunkia {label}
-      paragraph: Tämä kaupunkisivu auttaa selaamaan juoksukilpailuja, jotka liittyvät paikkaan {label}, mukaan lukien lähivaihtoehdot kisapäivän tai matkan suunnitteluun.
+      title: 'Kilpailut {label_in} | {site_name}'
+      meta_description: Löydä juoksukilpailuja {label_in}. Vertaa päiviä, matkoja, lähivaihtoehtoja ja käytännön tietoja.
+      h1: Kilpailut {label_near}
+      paragraph: Tämä kaupunkisivu auttaa selaamaan juoksukilpailuja, jotka liittyvät {label_in}, mukaan lukien lähivaihtoehdot kisapäivän tai matkan suunnitteluun.
     month:
-      title: '{label} juoksukilpailut | {site_name}'
-      meta_description: Selaa juoksukilpailuja kuukaudessa {label} Suomessa. Vertaa päiviä, matkoja ja kilpailutyyppejä kauden suunnitteluun.
-      h1: Kilpailut kuukaudessa {label}
-      paragraph: Tämä sivu on juoksijoille, jotka haluavat kuukausinäkymän kalenteriin ja nopeamman tavan vertailla, mitä {label}-kuussa tapahtuu.
+      title: 'Kilpailut {label_in} | {site_name}'
+      meta_description: Selaa juoksukilpailuja {label_in} Suomessa. Vertaa päiviä, matkoja ja kilpailutyyppejä kauden suunnitteluun.
+      h1: Kilpailut {label_in}
+      paragraph: Tämä sivu on juoksijoille, jotka haluavat kuukausinäkymän kalenteriin ja nopeamman tavan vertailla, mitä {label_in} tapahtuu.
     race_type:
       title: '{label} juoksukilpailut Suomessa | {site_name}'
       meta_description: Selaa {label_lower}-kilpailuja Suomessa. Vertaa päiviä, matkoja, paikkoja ja käytännön tietoja.
@@ -386,20 +386,20 @@ seo_templates:
       h1: '{label} juoksukilpailut Suomessa ({secondary_label})'
       paragraph: Tämä sivu rajaa kalenterin {label}-kilpailuihin tyypissä {secondary_label_lower}, kun sekä matka että kilpailumuoto ratkaisevat valinnan.
     race_type_county:
-      title: '{secondary_label} juoksukilpailut maakunnassa {label} | {site_name}'
-      meta_description: Selaa {secondary_label_lower}-kilpailuja maakunnassa {label}. Vertaa päiviä, matkoja ja käytännön tietoja.
-      h1: '{secondary_label} juoksukilpailut maakunnassa {label}'
-      paragraph: Tämä sivu keskittyy {secondary_label_lower}-kilpailuihin maakunnassa {label}, jotta saman alueen vaihtoehtoja on helpompi vertailla.
+      title: '{secondary_label} juoksukilpailut {label_in} | {site_name}'
+      meta_description: Selaa {secondary_label_lower}-kilpailuja {label_in}. Vertaa päiviä, matkoja ja käytännön tietoja.
+      h1: '{secondary_label} juoksukilpailut {label_in}'
+      paragraph: Tämä sivu keskittyy {secondary_label_lower}-kilpailuihin {label_in}, jotta saman alueen vaihtoehtoja on helpompi vertailla.
     race_type_month:
-      title: '{secondary_label} juoksukilpailut kuukaudessa {label} | {site_name}'
-      meta_description: Selaa {secondary_label_lower}-kilpailuja ajankohtana {label_lower}. Vertaa päiviä, matkoja ja käytännön tietoja.
-      h1: '{secondary_label} juoksukilpailut kuukaudessa {label}'
-      paragraph: Tälle sivulle on koottu {secondary_label_lower}-kilpailut ajankohtana {label_lower} juoksijoille, jotka suunnittelevat kauden kalenterin kautta.
+      title: '{secondary_label} juoksukilpailut {label_in} | {site_name}'
+      meta_description: Selaa {secondary_label_lower}-kilpailuja {label_in}. Vertaa päiviä, matkoja ja käytännön tietoja.
+      h1: '{secondary_label} juoksukilpailut {label_in}'
+      paragraph: Tälle sivulle on koottu {secondary_label_lower}-kilpailut {label_in} juoksijoille, jotka suunnittelevat kauden kalenterin kautta.
     race_type_city:
-      title: '{secondary_label} juoksukilpailut lähellä kaupunkia {label} | {site_name}'
-      meta_description: Selaa {secondary_label_lower}-kilpailuja, jotka liittyvät paikkaan {label}. Vertaa päiviä, matkoja ja lähivaihtoehtoja.
-      h1: '{secondary_label} juoksukilpailut lähellä kaupunkia {label}'
-      paragraph: Tälle sivulle on koottu {secondary_label_lower}-kilpailut, jotka liittyvät paikkaan {label}, jotta paikallista kisatarjontaa on nopeampi vertailla.
+      title: '{secondary_label} juoksukilpailut {label_near} | {site_name}'
+      meta_description: Selaa {secondary_label_lower}-kilpailuja, jotka liittyvät {label_in}. Vertaa päiviä, matkoja ja lähivaihtoehtoja.
+      h1: '{secondary_label} juoksukilpailut {label_near}'
+      paragraph: Tälle sivulle on koottu {secondary_label_lower}-kilpailut, jotka liittyvät {label_in}, jotta paikallista kisatarjontaa on nopeampi vertailla.
 seo_generation:
   browse_model: gpt-5-mini
   browse_system_prompt: 'You write evergreen SEO copy for indexable running race browse pages. Write for humans first, search intent second. Output valid JSON only. Keep the copy timeless: never mention a current year, current counts, limited-time wording, or freshness claims. Avoid keyword stuffing, hype, clickbait, superlatives, and unverifiable claims. Make each page clearly distinct based on the provided route context. Use natural Finnish suitable for a running calendar in Finland. Prefer concise titles, concise H1s, meta descriptions around 120-160 characters when practical, and a paragraph of 2-3 short sentences.'

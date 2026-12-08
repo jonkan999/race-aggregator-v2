@@ -46,7 +46,7 @@ test('every retired PL race page 308s on the native and /en/ paths, including th
   const smak = [...bySlug.keys()].filter((s) => /(^|_)smak_maraton/.test(s));
   assert.ok(smak.length >= 24, `Smak Maraton slugs redirected: ${smak.length}`);
   for (const r of conf.redirects.filter((x) => /smak_maraton/.test(x.source))) {
-    assert.ok(['/kalendarz-biegow/miasta/warsaw/', '/en/race-calendar/cities/warsaw/'].includes(r.destination), r.source);
+    assert.ok(['/kalendarz-biegow/miasta/warszawa/', '/en/race-calendar/cities/warszawa/'].includes(r.destination), r.source);
   }
 });
 

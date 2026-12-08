@@ -62,6 +62,7 @@ Race Aggregator v2 replaces the legacy static Jinja site with an SEO-first Astro
 - SEO cache generation should cover county, city, month, race type, category, and valid race type + category pages in both native and English where English content exists.
 - Cached copy should stay timeless and reusable; avoid year-specific language and avoid making claims that only hold for a single snapshot moment.
 - Deterministic browse fallback copy should be YAML-driven per market under `seo_templates.browse_page_templates`, so the generator and page-level fallback share the same content source.
+- Inflected markets fill `{label_in}`, `{label_near}` and `{market_in}` from collector `place_forms.yaml`. A missing locative is a dash label (`— Name`). Homepage titles do not append the nominative when the title already ends with the locative (`w Polsce`, `Eestis`). City slug changes ship as 308s in `config/redirects/`.
 - SEO cache rebuilds should be self-healing: prune obsolete keys, rewrite all current aliases, and prefer fresh generated copy when available while falling back to the market’s current native/English templates.
 - Browse indexability rules should also be YAML-driven per market under `browse_seo_indexing`, so canonical subsets and thresholds can be tuned without route-code edits.
 - Browse distance categories should match `distance_m` first, then collector fallbacks (`distances`, keywords, verbose labels, and explicit km/marathon cues in names). Do not leave the category hub empty when `distance_m` is stubbed.

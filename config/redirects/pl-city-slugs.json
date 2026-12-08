@@ -1,0 +1,17 @@
+{
+  "id": "pl-city-slugs",
+  "market": "pl",
+  "note": "Native city slug migration. Warsaw was the English qualified-city name; the page is now Warszawa. 308 the old native and /en/ URLs. Hand-maintained; generate-market-routes.mjs must not write or clear this file.",
+  "redirects": [
+    {
+      "source": "/kalendarz-biegow/miasta/warsaw/:path*",
+      "destination": "/kalendarz-biegow/miasta/warszawa/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/warsaw/:path*",
+      "destination": "/en/race-calendar/cities/warszawa/:path*",
+      "permanent": true
+    }
+  ]
+}

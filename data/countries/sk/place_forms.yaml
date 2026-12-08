@@ -1,0 +1,102 @@
+# Grammatical place phrases for generated titles.
+# `in` is the full locative phrase a template can drop in ("w Warszawie",
+# "Magyarországon"). `genitive` / `from` / `to` are the month forms the date
+# range needs. A missing `in` must never be filled with a preposition plus the
+# nominative. Aliases keep older English or wrong-case names matching races.
+inflected: true
+near_pattern: '{in} a okolí'
+date_range:
+  from_particle: od
+  to_particle: do
+  pattern: '{from_particle} {from} {year_from} {to_particle} {to} {year_to}'
+  single_pattern: '{in} {year}'
+country:
+  nominative: Slovensko
+  in: na Slovensku
+months:
+  '01':
+    nominative: Január
+    genitive: januára
+    in: v januári
+  '02':
+    nominative: Február
+    genitive: februára
+    in: v februári
+  '03':
+    nominative: Marec
+    genitive: marca
+    in: v marci
+  '04':
+    nominative: Apríl
+    genitive: apríla
+    in: v apríli
+  '05':
+    nominative: Máj
+    genitive: mája
+    in: v máji
+  '06':
+    nominative: Jún
+    genitive: júna
+    in: v júni
+  '07':
+    nominative: Júl
+    genitive: júla
+    in: v júli
+  '08':
+    nominative: August
+    genitive: augusta
+    in: v auguste
+  '09':
+    nominative: September
+    genitive: septembra
+    in: v septembri
+  '10':
+    nominative: Október
+    genitive: októbra
+    in: v októbri
+  '11':
+    nominative: November
+    genitive: novembra
+    in: v novembri
+  '12':
+    nominative: December
+    genitive: decembra
+    in: v decembri
+regions:
+  Bratislavský kraj:
+    in: v Bratislavskom kraji
+  Trnavský kraj:
+    in: v Trnavskom kraji
+  Trenčiansky kraj:
+    in: v Trenčianskom kraji
+  Nitriansky kraj:
+    in: v Nitrianskom kraji
+  Žilinský kraj:
+    in: v Žilinskom kraji
+  Banskobystrický kraj:
+    in: v Banskobystrickom kraji
+  Prešovský kraj:
+    in: v Prešovskom kraji
+  Košický kraj:
+    in: v Košickom kraji
+cities:
+  Bratislava:
+    in: v Bratislave
+  Žilina:
+    in: v Žiline
+  Košice:
+    in: v Košiciach
+  Michalovce:
+    in: v Michalovciach
+  Poprad:
+    in: v Poprade
+  Nitra:
+    in: v Nitre
+  Trenčín:
+    in: v Trenčíne
+  Liptovský Mikuláš:
+    in: v Liptovskom Mikuláši
+  Banská Bystrica:
+    in: v Banskej Bystrici
+  Komárno:
+    in: v Komárne

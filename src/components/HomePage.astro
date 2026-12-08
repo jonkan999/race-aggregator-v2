@@ -9,9 +9,9 @@ interface Props {
   data: HomePageData;
 }
 
-const { content, data } = Astro.props;
+const { content, data, locale } = Astro.props;
 const navigation = content.navigation ?? {};
-const heroTitle = heroTitleParts(content);
+const heroTitle = heroTitleParts(content, locale);
 const featuredLead = data.featuredRaces[0] ?? null;
 const featuredStrip = data.featuredRaces.slice(1, 7);
 const trendingLead = data.trendingRaces[0] ?? null;

@@ -123,7 +123,7 @@ supabase_auth_email:
     body: E-mail-cím módosítását kérted a(z) {site_name} oldalon használt fiókodhoz. Az alábbi gombra kattintva erősítheted meg a változást.
     button_label: Új e-mail-cím megerősítése
     ignore_note: Ha nem te kérted a módosítást, ezt az e-mailt figyelmen kívül hagyhatod.
-title: Minden a futásról itt
+title: Minden a futásról Magyarországon
 country_native: Magyarország
 country: Magyarország
 meta_description: Magyarország egyik legátfogóbb futóverseny-naptára és futó közösségi oldala
@@ -359,49 +359,49 @@ seo_templates:
     default_suffix: Itt megtalálod a dátumokat, távokat és minden fontos információt a következő versenyed megtervezéséhez.
   browse_page_templates:
     county:
-      title: '{label} versenyek | {site_name}'
-      meta_description: 'Böngészd a futóversenyeket itt: {label}. Hasonlítsd össze a dátumokat, távokat, versenyformátumokat és gyakorlati részleteket, mielőtt kiválasztod a következő versenyedet.'
-      h1: 'Versenyek itt: {label}'
-      paragraph: 'Ez az oldal összegyűjti a futóversenyeket itt: {label}, hogy könnyebb legyen egy helyen összehasonlítani a dátumokat, távokat, versenyformátumokat és gyakorlati részleteket. Akkor hasznos, ha tisztább áttekintést szeretnél a következő verseny kiválasztása előtt.'
+      title: 'Versenyek {label_in} | {site_name}'
+      meta_description: 'Böngészd a futóversenyeket {label_in}. Hasonlítsd össze a dátumokat, távokat, versenyformátumokat és gyakorlati részleteket, mielőtt kiválasztod a következő versenyedet.'
+      h1: 'Versenyek {label_in}'
+      paragraph: 'Ez az oldal összegyűjti a futóversenyeket {label_in}, hogy könnyebb legyen egy helyen összehasonlítani a dátumokat, távokat, versenyformátumokat és gyakorlati részleteket. Akkor hasznos, ha tisztább áttekintést szeretnél a következő verseny kiválasztása előtt.'
     city:
-      title: '{label} versenyek | {site_name}'
+      title: 'Versenyek {label_in} | {site_name}'
       meta_description: 'Találj futóversenyeket, amelyek kapcsolódnak ehhez a városhoz: {label}. Hasonlítsd össze a dátumokat, távokat, közeli lehetőségeket és gyakorlati részleteket, mielőtt kiválasztod a következő versenyedet.'
-      h1: Versenyek {label} közelében
+      h1: Versenyek {label_near}
       paragraph: Ez a városi oldal segít böngészni a(z) {label} városhoz kapcsolódó futóversenyeket, beleértve a közeli alternatívákat is, amelyek hasznosak lehetnek egy versenynap vagy utazás megtervezésekor. Azért készült, hogy gyorsabbá és könnyebben összehasonlíthatóvá tegye a helyi versenykeresést.
     month:
-      title: '{label} versenyek | {site_name}'
-      meta_description: 'Böngészd a futóversenyeket itt: {label}, ebben a piacon: {market}. Hasonlítsd össze a dátumokat, távokat, versenytípusokat és gyakorlati részleteket, mielőtt megtervezed a szezonodat.'
-      h1: 'Versenyek ekkor: {label}'
-      paragraph: 'Ez az oldal azoknak a futóknak szól, akik hónap szerinti nézetben szeretnék látni a naptárat, és gyorsabban akarják összehasonlítani, mi történik ekkor: {label}. Segít szűkíteni a lehetőségeket, mielőtt belemerülnél a távokba, borításokba és helyszínekbe.'
+      title: 'Versenyek {label_in} | {site_name}'
+      meta_description: 'Böngészd a futóversenyeket {label_in}, ebben a piacon: {market}. Hasonlítsd össze a dátumokat, távokat, versenytípusokat és gyakorlati részleteket, mielőtt megtervezed a szezonodat.'
+      h1: 'Versenyek {label_in}'
+      paragraph: 'Ez az oldal azoknak a futóknak szól, akik hónap szerinti nézetben szeretnék látni a naptárat, és gyorsabban akarják összehasonlítani, mi történik {label_in}. Segít szűkíteni a lehetőségeket, mielőtt belemerülnél a távokba, borításokba és helyszínekbe.'
     race_type:
-      title: '{label} versenyek itt: {market} | {site_name}'
-      meta_description: 'Böngészd a(z) {label_lower} versenyeket itt: {market}. Hasonlítsd össze a dátumokat, távokat, helyszíneket és gyakorlati részleteket, mielőtt kiválasztod a hozzád illő versenyt.'
-      h1: '{label} versenyek itt: {market}'
+      title: '{label} versenyek {market_in} | {site_name}'
+      meta_description: 'Böngészd a(z) {label_lower} versenyeket {market_in}. Hasonlítsd össze a dátumokat, távokat, helyszíneket és gyakorlati részleteket, mielőtt kiválasztod a hozzád illő versenyt.'
+      h1: '{label} versenyek {market_in}'
       paragraph: Ez az oldal a(z) {label_lower} versenyekre fókuszál, és átláthatóbb képet ad, amikor a versenyformátum legalább annyira fontos, mint a táv. Használd arra, hogy régiók, dátumok és gyakorlati részletek szerint hasonlítsd össze a lehetőségeket anélkül, hogy a teljes naptárból kellene kiindulnod.
     category:
-      title: '{label} versenyek itt: {market} | {site_name}'
-      meta_description: 'Böngészd a(z) {label} versenyeket itt: {market}. Hasonlítsd össze a dátumokat, versenytípusokat, helyszíneket és gyakorlati részleteket, mielőtt döntesz a következő eseményedről.'
-      h1: '{label} versenyek itt: {market}'
+      title: '{label} versenyek {market_in} | {site_name}'
+      meta_description: 'Böngészd a(z) {label} versenyeket {market_in}. Hasonlítsd össze a dátumokat, versenytípusokat, helyszíneket és gyakorlati részleteket, mielőtt döntesz a következő eseményedről.'
+      h1: '{label} versenyek {market_in}'
       paragraph: Ez a táv- és kategóriaoldal egy helyre gyűjti a(z) {label} címkéhez illő versenyeket, hogy könnyebb legyen összehasonlítani a releváns lehetőségeket. Azoknak a futóknak készült, akik gyorsabban szeretnének eljutni az általános böngészéstől egy reális rövidlistáig.
     race_type_category:
-      title: '{label} {secondary_label} versenyek itt: {market} | {site_name}'
-      meta_description: 'Böngészd a(z) {label} versenyeket itt: {market}, a(z) {secondary_label_lower} versenytípuson belül. Hasonlítsd össze a dátumokat, helyszíneket és gyakorlati részleteket, mielőtt kiválasztod a következő eseményedet.'
-      h1: '{label} versenyek itt: {market} ({secondary_label})'
+      title: '{label} {secondary_label} versenyek {market_in} | {site_name}'
+      meta_description: 'Böngészd a(z) {label} versenyeket {market_in}, a(z) {secondary_label_lower} versenytípuson belül. Hasonlítsd össze a dátumokat, helyszíneket és gyakorlati részleteket, mielőtt kiválasztod a következő eseményedet.'
+      h1: '{label} versenyek {market_in} ({secondary_label})'
       paragraph: Ez az oldal a naptárat a(z) {secondary_label_lower} versenytípuson belüli {label} versenyekre szűkíti, ami hasznos, amikor a táv és a versenyformátum együtt határozza meg a jó választást. Használd arra, hogy valóban összeillő lehetőségeket vess össze, mielőtt elköteleződsz egy verseny mellett.
     race_type_county:
-      title: '{secondary_label} versenyek itt: {label} | {site_name}'
-      meta_description: 'Böngészd a(z) {secondary_label_lower} versenyeket itt: {label}. Hasonlítsd össze a dátumokat, távokat és gyakorlati részleteket, mielőtt kiválasztod a következő versenyedet.'
-      h1: '{secondary_label} versenyek itt: {label}'
+      title: '{secondary_label} versenyek {label_in} | {site_name}'
+      meta_description: 'Böngészd a(z) {secondary_label_lower} versenyeket {label_in}. Hasonlítsd össze a dátumokat, távokat és gyakorlati részleteket, mielőtt kiválasztod a következő versenyedet.'
+      h1: '{secondary_label} versenyek {label_in}'
       paragraph: Ez az oldal a(z) {label} területén rendezett {secondary_label_lower} versenyekre fókuszál, így könnyebb összehasonlítani a relevánsabb lehetőségeket ugyanazon a régión belül. Akkor hasznos, ha a földrajzi elhelyezkedés és a versenyformátum is meghatározza a rövidlistát.
     race_type_month:
-      title: '{secondary_label} versenyek ekkor: {label} | {site_name}'
+      title: '{secondary_label} versenyek {label_in} | {site_name}'
       meta_description: 'Böngészd a(z) {secondary_label_lower} versenyeket ekkor: {label_lower}. Hasonlítsd össze a dátumokat, távokat és gyakorlati részleteket, miközben megtervezed a szezonodat.'
-      h1: '{secondary_label} versenyek ekkor: {label}'
+      h1: '{secondary_label} versenyek {label_in}'
       paragraph: 'Ez az oldal a(z) {secondary_label_lower} versenyeket gyűjti össze ekkor: {label_lower}, azoknak a futóknak, akik először a naptár alapján terveznek. Segít összehasonlítani a hasonló versenyformátumokat, mielőtt tovább szűkítenél helyszín vagy táv szerint.'
     race_type_city:
-      title: '{secondary_label} versenyek {label} közelében | {site_name}'
+      title: '{secondary_label} versenyek {label_near} | {site_name}'
       meta_description: 'Böngészd a(z) {secondary_label_lower} versenyeket, amelyek kapcsolódnak ehhez a városhoz: {label}. Hasonlítsd össze a dátumokat, távokat és a közeli lehetőségeket, mielőtt kiválasztod a következő versenyedet.'
-      h1: '{secondary_label} versenyek {label} közelében'
+      h1: '{secondary_label} versenyek {label_near}'
       paragraph: Ez az oldal a(z) {label} városhoz kapcsolódó {secondary_label_lower} versenyeket gyűjti egybe, hogy gyorsabban lehessen összehasonlítani a helyi lehetőségeket. Akkor hasznos, ha egy adott versenyformátumot keresel egy város közelében anélkül, hogy a teljes naptárból kellene kiindulnod.
 seo_generation:
   browse_model: gpt-5-mini

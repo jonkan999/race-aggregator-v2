@@ -1,0 +1,156 @@
+# Grammatical place phrases for generated titles.
+# `in` is the full locative phrase a template can drop in ("w Warszawie",
+# "Magyarországon"). `genitive` / `from` / `to` are the month forms the date
+# range needs. A missing `in` must never be filled with a preposition plus the
+# nominative. Aliases keep older English or wrong-case names matching races.
+inflected: true
+near_pattern: '{in} és környékén'
+date_range:
+  pattern: '{year_from}. {from} {year_to}. {to}'
+  single_pattern: '{in} {year}'
+country:
+  nominative: Magyarország
+  in: Magyarországon
+months:
+  '01':
+    nominative: január
+    in: januárban
+    from: januártól
+    to: januárig
+  '02':
+    nominative: február
+    in: februárban
+    from: februártól
+    to: februárig
+  '03':
+    nominative: március
+    in: márciusban
+    from: márciustól
+    to: márciusig
+  '04':
+    nominative: április
+    in: áprilisban
+    from: áprilistól
+    to: áprilisig
+  '05':
+    nominative: május
+    in: májusban
+    from: májustól
+    to: májusig
+  '06':
+    nominative: június
+    in: júniusban
+    from: júniustól
+    to: júniusig
+  '07':
+    nominative: július
+    in: júliusban
+    from: júliustól
+    to: júliusig
+  '08':
+    nominative: augusztus
+    in: augusztusban
+    from: augusztustól
+    to: augusztusig
+  '09':
+    nominative: szeptember
+    in: szeptemberben
+    from: szeptembertől
+    to: szeptemberig
+  '10':
+    nominative: október
+    in: októberben
+    from: októbertől
+    to: októberig
+  '11':
+    nominative: november
+    in: novemberben
+    from: novembertől
+    to: novemberig
+  '12':
+    nominative: december
+    in: decemberben
+    from: decembertől
+    to: decemberig
+regions:
+  Budapest:
+    in: Budapesten
+  Baranya:
+    in: Baranya megyében
+  Bács-Kiskun:
+    in: Bács-Kiskun megyében
+  Békés:
+    in: Békés megyében
+  Borsod-Abaúj-Zemplén:
+    in: Borsod-Abaúj-Zemplén megyében
+  Csongrád:
+    in: Csongrád megyében
+  Fejér:
+    in: Fejér megyében
+  Győr-Moson-Sopron:
+    in: Győr-Moson-Sopron megyében
+  Hajdú-Bihar:
+    in: Hajdú-Bihar megyében
+  Heves:
+    in: Heves megyében
+  Komárom-Esztergom:
+    in: Komárom-Esztergom megyében
+  Nógrád:
+    in: Nógrád megyében
+  Pest:
+    in: Pest megyében
+  Somogy:
+    in: Somogy megyében
+  Szabolcs-Szatmár-Bereg:
+    in: Szabolcs-Szatmár-Bereg megyében
+  Jász-Nagykun-Szolnok:
+    in: Jász-Nagykun-Szolnok megyében
+  Tolna:
+    in: Tolna megyében
+  Vas:
+    in: Vas megyében
+  Veszprém:
+    in: Veszprém megyében
+  Zala:
+    in: Zala megyében
+cities:
+  Budapest:
+    in: Budapesten
+  Tatabánya:
+    in: Tatabányán
+  Győr:
+    in: Győrben
+  Székesfehérvár:
+    in: Székesfehérváron
+  Szombathely:
+    in: Szombathelyen
+  Miskolc:
+    in: Miskolcon
+  Pécs:
+    in: Pécsett
+  Debrecen:
+    in: Debrecenben
+  Szeged:
+    in: Szegeden
+  Salgótarján:
+    in: Salgótarjánban
+  Kecskemét:
+    in: Kecskeméten
+  Baja:
+    in: Baján
+  Sopron:
+    in: Sopronban
+  Pápa:
+    in: Pápán
+  Dunaújváros:
+    in: Dunaújvárosban
+  Kaposvár:
+    in: Kaposváron
+  Szolnok:
+    in: Szolnokon
+  Nyíregyháza:
+    in: Nyíregyházán
+  Békéscsaba:
+    in: Békéscsabán
+  Nagykanizsa:
+    in: Nagykanizsán
