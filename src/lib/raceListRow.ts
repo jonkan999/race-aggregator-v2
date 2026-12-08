@@ -23,7 +23,7 @@ export type RaceListRow = {
   distance_m: unknown;
   website: string | null;
   payload?: Record<string, unknown> | null;
-  /** Last time the row changed in Supabase (used for sitemap lastmod / og:updated_time). */
+  /** Supabase row write time. Not used for sitemap lastmod; that comes from the race content date. */
   updated_at?: string | null;
   race_translations: RaceTranslationRow[] | null;
 };

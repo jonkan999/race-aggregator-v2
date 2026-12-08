@@ -74,7 +74,12 @@ async function main() {
 
     await runNodeScript('./scripts/check-html-size-budget.mjs');
     await runNodeScript('./scripts/check-event-schema.mjs');
-    await runNodeScript('./scripts/generate-sitemap.mjs');
+    await runNodeScript('./scripts/generate-sitemap.mjs', [], {
+      RACE_LIST_BUILD_SNAPSHOT_DIR: snapshotDir,
+    });
+    await runNodeScript('./scripts/check-sitemap.mjs', [], {
+      RACE_LIST_BUILD_SNAPSHOT_DIR: snapshotDir,
+    });
     await runNodeScript('./scripts/check-calendar-hreflang.mjs', [], {}, ['--experimental-strip-types']);
   } finally {
     if (markersBackup == null) {

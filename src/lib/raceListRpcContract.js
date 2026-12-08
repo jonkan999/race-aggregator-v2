@@ -74,6 +74,7 @@ export const RACE_PAGE_PAYLOAD_KEYS = Object.freeze([
   'estimated_dates',
   'date_status',
   'created_date',
+  'content_changed_at',
   'distances',
   'distance_keywords',
   'distance_m',
