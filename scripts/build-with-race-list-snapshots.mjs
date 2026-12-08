@@ -73,6 +73,12 @@ async function main() {
     });
 
     await runNodeScript('./scripts/check-html-size-budget.mjs');
+    await runNodeScript(
+      './scripts/check-calendar-scope-links.mjs',
+      [],
+      { RACE_LIST_BUILD_SNAPSHOT_DIR: snapshotDir },
+      ['--experimental-strip-types', '--import', './tests/register-ts-resolver.mjs'],
+    );
     await runNodeScript('./scripts/check-event-schema.mjs');
     await runNodeScript('./scripts/generate-sitemap.mjs', [], {
       RACE_LIST_BUILD_SNAPSHOT_DIR: snapshotDir,

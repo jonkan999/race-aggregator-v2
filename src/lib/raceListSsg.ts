@@ -443,6 +443,47 @@ export async function getAllRaceListRows(countryCode: string): Promise<{
   return pending;
 }
 
+const scopeCache = new Map<
+  string,
+  Promise<{
+    rows: SsgRaceRow[];
+    total: number;
+    source: RaceListSsgSource;
+  }>
+>();
+
+/** Every race matching a calendar scope, in list order. Not paged. */
+export async function getRaceListScopeRows(
+  countryCode: string,
+  filters: RaceListSnapshotFilters = {},
+): Promise<{
+  rows: SsgRaceRow[];
+  total: number;
+  source: RaceListSsgSource;
+}> {
+  const cacheKey = JSON.stringify({ countryCode, filters });
+  const cached = scopeCache.get(cacheKey);
+  if (cached) return cached;
+
+  const pending = (async () => {
+    const all = await getAllRaceListRows(countryCode);
+    const filtered = applySnapshotFilters(all.rows, countryCode, filters);
+    const startComparable = normalizeComparableDate(filters.dateFrom);
+    const endComparable = normalizeComparableDate(filters.dateTo);
+    filtered.sort((left, right) =>
+      compareRaceRowsByDateThenDomain(left, right, startComparable, endComparable),
+    );
+    return {
+      rows: filtered,
+      total: filtered.length,
+      source: all.source,
+    };
+  })();
+
+  scopeCache.set(cacheKey, pending);
+  return pending;
+}
+
 export async function getRaceListSnapshot(
   countryCode: string,
   filters: RaceListSnapshotFilters = {},
@@ -465,18 +506,12 @@ export async function getRaceListSnapshot(
   if (cached) return cached;
 
   const pending = (async () => {
-    const all = await getAllRaceListRows(countryCode);
-    const filtered = applySnapshotFilters(all.rows, countryCode, filters);
-    const startComparable = normalizeComparableDate(filters.dateFrom);
-    const endComparable = normalizeComparableDate(filters.dateTo);
-    filtered.sort((left, right) =>
-      compareRaceRowsByDateThenDomain(left, right, startComparable, endComparable),
-    );
+    const scope = await getRaceListScopeRows(countryCode, filters);
     const start = (safePage - 1) * safePageSize;
     return {
-      rows: filtered.slice(start, start + safePageSize),
-      total: filtered.length,
-      source: all.source,
+      rows: scope.rows.slice(start, start + safePageSize),
+      total: scope.total,
+      source: scope.source,
     };
   })();
 

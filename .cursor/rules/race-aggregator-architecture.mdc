@@ -13,8 +13,8 @@ globs:
 - **Priority order for trade-offs**: SEO outcomes first, then recurring infra cost, then client runtime performance, then implementation convenience.
 - **SEO references**: Follow Google Search Central guidance and Schema.org feature-specific types. Avoid using overly generic schema when a concrete type (`Event`, `ItemList`, `BreadcrumbList`, etc.) exists.
 - **Copy**: No hardcoded user-facing strings. Use `data/countries/{code}/index.yaml` (native) and `merged_index_int.yaml` (English) where present. Add new keys there instead of literals in components.
-- **Race list page 1**: Built from `getRaceListFirstPageSnapshot` (Supabase at build if URL + secret, else `final_races.json`). Same data is passed into the client island for hydration.
-- **Pagination / filters / page 2+**: Use the browser Supabase client (`PUBLIC_SUPABASE_*` publishable key) and the `get_races_list_page` RPC (single request returns `total` + `rows` with translations).
+- **Race list page 1**: Built from `getRaceListFirstPageSnapshot` (Supabase at build if URL + secret, else `final_races.json`). Same data is passed into the client island for hydration. A visible link index below the island lists every race in the scope; do not hide those links.
+- **Pagination / filters / page 2+**: Use the browser Supabase client (`PUBLIC_SUPABASE_*` publishable key) and the `get_races_list_page` RPC (single request returns `total` + `rows` with translations). The interactive UI stays paged. Crawlable coverage comes from the visible index, not from extra `/2/` URLs.
 - **Map pins**: Load from static `public/markers-{country}.json` only — never from paginated list queries.
 - **Keys**: Only **publishable** keys in client bundles. **Secret** / service keys for `seed-races`, `export-markers`, and build-time DB snapshot only.
 - **New markets**: Add `data/countries/{code}/` (YAML + seed JSON), ensure `getStaticPaths` picks up the folder, run seed + `export-markers` for that code, update PRD if behaviour changes.

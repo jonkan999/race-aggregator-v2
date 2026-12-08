@@ -1,0 +1,168 @@
+---
+import type { IndexYaml } from '../lib/content';
+import { buildCalendarScopeIndex, linksForScopeRows, rememberCalendarScope } from '../lib/calendarScopeRows.js';
+import { pickTranslation } from '../lib/raceListRow';
+import { displayRaceDate, upcomingWindowEnd, upcomingWindowStart } from '../lib/upcomingRaceWindow';
+
+interface Props {
+  countryCode: string;
+  locale: 'native' | 'en';
+  content: IndexYaml;
+  kind: string;
+  county?: string;
+  month?: string;
+  city?: string;
+  raceType?: string;
+  categorySlug?: string;
+  neighbor?: string;
+}
+
+const {
+  countryCode,
+  locale,
+  content,
+  kind,
+  county = '',
+  month = '',
+  city = '',
+  raceType = '',
+  categorySlug = '',
+  neighbor = '',
+} = Astro.props;
+
+const query = {
+  countryCode,
+  locale,
+  kind,
+  county,
+  month,
+  city,
+  raceType,
+  categorySlug,
+  neighbor,
+};
+const index = await buildCalendarScopeIndex(query);
+const rows = index.rows;
+const childLinks = index.childLinks;
+const links = linksForScopeRows(rows, { countryCode, locale, content });
+rememberCalendarScope({
+  ...query,
+  pathname: Astro.url.pathname,
+  raceIds: links.map((link) => link.id),
+  childHrefs: childLinks.map((link) => link.href),
+});
+
+const windowStart = upcomingWindowStart();
+const windowEnd = upcomingWindowEnd();
+const translationLocale = locale === 'en' ? 'en' : String(content.country_language_code ?? 'sv');
+const monthShort = (content.month_mapping_short as Record<string, string> | undefined) ?? {};
+const heading = index.broad
+  ? String(content.browse_overview?.title ?? content.race_list_name ?? '').trim()
+  : String(content.cta_all_races ?? content.race_list_name ?? '').trim();
+
+function formatScopeDate(raw: string | null): string {
+  if (!raw || raw.length < 8) return '';
+  const monthName = monthShort[raw.slice(4, 6)] ?? raw.slice(4, 6);
+  const day = String(Number.parseInt(raw.slice(6, 8), 10));
+  return `${day} ${monthName} ${raw.slice(0, 4)}`;
+}
+
+const items = rows.map((row, index) => {
+  const link = links[index];
+  const translation = pickTranslation(row.race_translations, translationLocale);
+  return {
+    id: link.id,
+    href: link.href,
+    name: String(translation?.name || row.domain_name),
+    date: formatScopeDate(displayRaceDate(row.race_dates, windowStart, windowEnd)),
+  };
+});
+---
+
+{
+  (items.length > 0 || childLinks.length > 0) && (
+    <section class="race-scope-index" aria-labelledby="race-scope-index-heading">
+      <h2 id="race-scope-index-heading">
+        {heading}{index.broad ? '' : ` (${items.length})`}
+      </h2>
+      {
+        childLinks.length > 0 && (
+          <ul class="race-scope-index__scopes">
+            {
+              childLinks.map((link) => (
+                <li>
+                  <a href={link.href}>{link.label} ({link.count})</a>
+                </li>
+              ))
+            }
+          </ul>
+        )
+      }
+      <ul class="race-scope-index__list">
+        {
+          items.map((item) => (
+            <li>
+              <a class="race-scope-index__link" href={item.href} data-race-id={item.id}>
+                {item.date ? `${item.name}, ${item.date}` : item.name}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  )
+}
+
+<style>
+  .race-scope-index {
+    width: min(118rem, calc(100% - 3.2rem));
+    margin: 3.2rem auto 4.8rem;
+    content-visibility: auto;
+    contain-intrinsic-size: auto 1200px;
+  }
+
+  .race-scope-index__scopes {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem 1.6rem;
+    margin: 0 0 2rem;
+    padding: 0;
+    list-style: none;
+  }
+
+  .race-scope-index__scopes a {
+    color: var(--color-primary);
+    font-size: 1.6rem;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
+  .race-scope-index h2 {
+    margin: 0 0 1.6rem;
+    color: var(--color-primary-dark);
+    font-size: 2.4rem;
+    line-height: 1.2;
+  }
+
+  .race-scope-index__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(32rem, 1fr));
+    gap: 1.2rem 2.4rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .race-scope-index__link {
+    color: var(--color-primary);
+    font-size: 1.6rem;
+    line-height: 1.35;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
+  .race-scope-index__link:hover,
+  .race-scope-index__link:focus-visible {
+    color: var(--color-primary-tint);
+  }
+</style>

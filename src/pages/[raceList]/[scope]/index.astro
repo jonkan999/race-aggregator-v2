@@ -2,6 +2,7 @@
 import BrowseLayout from '../../../layouts/BrowseLayout.astro';
 import BrowsePopularLinks from '../../../components/BrowsePopularLinks.astro';
 import RaceListPageIsland from '../../../components/RaceListPageIsland';
+import RaceScopeLinkIndex from '../../../components/RaceScopeLinkIndex.astro';
 import {
   findCountryByRaceListSlug,
   localeBasePrefix,
@@ -33,7 +34,6 @@ import {
   getCountySeoCacheKeys,
   getMonthSeoCacheKeys,
 } from '../../../lib/seoPageCopy';
-import { pickTranslation } from '../../../lib/raceListRow';
 import { toIslandListRows } from '../../../lib/raceListIslandData.js';
 import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from '../../../lib/raceListSsg';
 import { RACE_LIST_PAGE_SIZE } from '../../../lib/raceListConfig';
@@ -265,23 +265,6 @@ const alternateRaceListHref = alternateQuery
       <>
         <script slot="head" type="application/ld+json" set:html={itemListJson} />
         {navigationJson && <script slot="head" type="application/ld+json" set:html={navigationJson} />}
-        <nav class="visually-hidden" aria-label={title}>
-          <ul>
-            {
-              rows.map((row) => {
-                const translation = pickTranslation(row.race_translations, translationLocale);
-                return (
-                  <li>
-                    <a href={`${localeBasePrefix(country, locale)}${racePageFolder}/${row.domain_name}/`}>
-                      {translation?.name ?? row.domain_name}
-                    </a>
-                  </li>
-                );
-              })
-            }
-          </ul>
-        </nav>
-
         <RaceListPageIsland
           client:load
           countryCode={country}
@@ -339,6 +322,14 @@ const alternateRaceListHref = alternateQuery
           centerLng={listMap.centerLng}
           zoom={listMap.zoom}
           verboseLocalDistanceMapping={verboseLocalDistanceMapping}
+        />
+        <RaceScopeLinkIndex
+          countryCode={country}
+          locale="native"
+          content={content}
+          kind={countyEntry ? 'county' : 'month'}
+          county={countyEntry?.key ?? ''}
+          month={monthEntry?.key ?? ''}
         />
         <BrowsePopularLinks
           title={String(content.popular_subcategories_title ?? 'Populära underkategorier')}

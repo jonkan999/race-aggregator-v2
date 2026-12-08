@@ -1,6 +1,7 @@
 ---
 import RaceListLayout from '../../layouts/RaceListLayout.astro';
 import RaceListPageIsland from '../../components/RaceListPageIsland';
+import RaceScopeLinkIndex from '../../components/RaceScopeLinkIndex.astro';
 import {
   findCountryByRaceListSlug,
   localeBasePrefix,
@@ -110,21 +111,6 @@ const itemListJson = JSON.stringify({
   alternateRaceListHref={alternateRaceListHref}
 >
   <script slot="head" type="application/ld+json" set:html={itemListJson} />
-  <nav class="visually-hidden" aria-label={String(content.race_list_name ?? '')}>
-    <ul>
-      {
-        listSnapshot.rows.map((r) => {
-          const tr = pickTranslation(r.race_translations, translationLocale);
-          const name = tr?.name ?? r.domain_name;
-          return (
-            <li>
-              <a href={`${localeBasePrefix(country, locale)}${racePageFolder}/${r.domain_name}/`}>{name}</a>
-            </li>
-          );
-        })
-      }
-    </ul>
-  </nav>
   <RaceListPageIsland
     client:load
     countryCode={country}
@@ -190,18 +176,5 @@ const itemListJson = JSON.stringify({
     zoom={listMap.zoom}
     verboseLocalDistanceMapping={verboseLocalDistanceMapping}
   />
+  <RaceScopeLinkIndex countryCode={country} locale="native" content={content} kind="country" />
 </RaceListLayout>
-
-<style is:global>
-  .visually-hidden {
-    position: absolute;
-    width: 1px;
-    height: 1px;
-    padding: 0;
-    margin: -1px;
-    overflow: hidden;
-    clip: rect(0, 0, 0, 0);
-    white-space: nowrap;
-    border: 0;
-  }
-</style>

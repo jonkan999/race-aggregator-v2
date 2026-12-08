@@ -2,10 +2,9 @@
 import BrowseLayout from '../../../../layouts/BrowseLayout.astro';
 import BrowsePopularLinks from '../../../../components/BrowsePopularLinks.astro';
 import RaceListPageIsland from '../../../../components/RaceListPageIsland';
+import RaceScopeLinkIndex from '../../../../components/RaceScopeLinkIndex.astro';
 import { loadIndexYaml, raceListSlug } from '../../../../lib/content';
-import { getMarketRouteTargets } from '../../../../lib/marketRouteTargets';
 import { getListMapView } from '../../../../lib/mapDefaults';
-import { resolveRaceDetailHref } from '../../../../lib/marketRoutes';
 import { getNeighboringCountryOptions } from '../../../../lib/neighboringCountryOptions';
 import {
   getBrowseCategoriesIndexHref,
@@ -19,7 +18,6 @@ import {
 } from '../../../../lib/raceBrowse';
 import { categoryFilterOptionsFromYaml } from '../../../../lib/categoryFilterOptions';
 import { getScopedSeoCopy } from '../../../../lib/seoPageCopy';
-import { pickTranslation } from '../../../../lib/raceListRow';
 import { orderIslandRowsForDefaultWindow, prepareLocalDataset } from '../../../../lib/raceListIslandData.js';
 import { RACE_LIST_PAGE_SIZE } from '../../../../lib/raceListConfig';
 
@@ -103,7 +101,6 @@ const navigationJson = getBrowseNavigationJson({
   content,
   locale,
 });
-const marketRouteTargets = getMarketRouteTargets();
 const alternateRaceListHref = (
   await getLocalNeighboringRaceEntries({
     countryCode: country,
@@ -133,31 +130,6 @@ const alternateRaceListHref = (
 >
   <script slot="head" type="application/ld+json" set:html={itemListJson} />
   {navigationJson && <script slot="head" type="application/ld+json" set:html={navigationJson} />}
-  <nav class="visually-hidden" aria-label={entry.label}>
-    <ul>
-      {
-        pageRows.map((row) => {
-          const translation = pickTranslation(row.race_translations, translationLocale);
-          return (
-            <li>
-              <a
-                href={resolveRaceDetailHref({
-                  hostCountryCode: country,
-                  routeLocale: locale,
-                  localRacePageFolder: racePageFolder,
-                  row,
-                  marketRouteTargets,
-                })}
-              >
-                {translation?.name ?? row.domain_name}
-              </a>
-            </li>
-          );
-        })
-      }
-    </ul>
-  </nav>
-
   <RaceListPageIsland
     client:load
     countryCode={country}
@@ -224,6 +196,13 @@ const alternateRaceListHref = (
     centerLng={listMap.centerLng}
     zoom={listMap.zoom}
     verboseLocalDistanceMapping={verboseLocalDistanceMapping}
+  />
+  <RaceScopeLinkIndex
+    countryCode={country}
+    locale={locale}
+    content={content}
+    kind="neighbor"
+    neighbor={entry.key}
   />
 
   <BrowsePopularLinks
