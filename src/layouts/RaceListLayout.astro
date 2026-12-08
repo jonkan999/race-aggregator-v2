@@ -49,6 +49,7 @@ const metaDescription = fitMetaDescription(description, [title, String(content.p
     <meta name="description" content={metaDescription} />
     <link rel="icon" href="/common_images/logo.svg" type="image/svg+xml" />
     <title>{title}</title>
+    <meta name="list-page" content="1" />
     <SeoHead country={country} locale={locale} content={content} title={title} description={metaDescription} currentUrl={currentUrl} alternateUrl={alternateUrl} disableCanonical={disableCanonical} />
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="preload" href="/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />

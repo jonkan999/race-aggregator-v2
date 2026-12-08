@@ -40,9 +40,10 @@ import {
   getRaceTypeMonthSeoCacheKeys,
   getRaceTypeSeoCacheKeys,
 } from '../../../../../lib/seoPageCopy';
-import { orderIslandRowsForDefaultWindow, prepareLocalDataset, toIslandListRows } from '../../../../../lib/raceListIslandData.js';
+import { defaultIslandDateWindow, orderIslandRowsForDefaultWindow, prepareLocalDataset, toIslandListRows } from '../../../../../lib/raceListIslandData.js';
+import { renderListHeading } from '../../../../../lib/listPageHeading';
 import { RACE_LIST_PAGE_SIZE } from '../../../../../lib/raceListConfig';
-import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from '../../../../../lib/raceListSsg';
+import { defaultUpcomingRaceListFilters, getRaceListScopeRows, getRaceListSnapshot } from '../../../../../lib/raceListSsg';
 
 export async function getStaticPaths() {
   const country = (process.env.MARKET_CODE ?? 'se').trim().toLowerCase();
@@ -198,6 +199,7 @@ const verboseLocalDistanceMapping =
 const listMap = getListMapView(country, content);
 
 let title = '';
+let listH1 = '';
 let description = '';
 let activeTab: 'overview' | 'categories' | 'neighboring' = 'overview';
 let breadcrumbs: Array<{ label: string; href?: string }> = [];
@@ -425,6 +427,97 @@ const initialRows = orderedRows
   : toIslandListRows(rows);
 if (orderedRows) initialTotal = orderedRows.length;
 
+const listBounds = defaultUpcomingRaceListFilters();
+const islandBounds = defaultIslandDateWindow();
+const typeLabelOf = (key: string) => typeOptions[key] ?? key;
+let composed: ReturnType<typeof renderListHeading> | null = null;
+if (cityEntry) {
+  composed = renderListHeading({
+    countryCode: country,
+    locale,
+    content,
+    kind: 'city',
+    label: cityEntry.label,
+    count: initialTotal,
+    rows: orderedRows ?? rows,
+    bounds: islandBounds,
+  });
+} else if (neighboringEntry) {
+  composed = renderListHeading({
+    countryCode: country,
+    locale,
+    content,
+    kind: 'neighbor',
+    label: neighboringEntry.label,
+    count: initialTotal,
+    rows: orderedRows ?? rows,
+    bounds: islandBounds,
+  });
+} else if (typeEntry) {
+  const scopeRows = await getRaceListScopeRows(country, { ...listBounds, raceType: typeEntry.key });
+  composed = renderListHeading({
+    countryCode: country,
+    locale,
+    content,
+    kind: 'race_type',
+    label: typeEntry.label,
+    count: initialTotal,
+    rows: scopeRows.rows,
+    bounds: listBounds,
+  });
+} else if (countyEntry) {
+  const scopeRows = await getRaceListScopeRows(country, {
+    ...listBounds,
+    county: countyEntry.key,
+    raceType: initialRaceType,
+  });
+  composed = renderListHeading({
+    countryCode: country,
+    locale,
+    content,
+    kind: 'race_type_county',
+    label: countyEntry.label,
+    secondaryLabel: typeLabelOf(initialRaceType),
+    countyKey: countyEntry.key,
+    count: initialTotal,
+    rows: scopeRows.rows,
+    bounds: listBounds,
+  });
+} else if (monthEntry) {
+  const scopeRows = await getRaceListScopeRows(country, {
+    ...listBounds,
+    month: Number.parseInt(monthEntry.key, 10),
+    raceType: initialRaceType,
+  });
+  composed = renderListHeading({
+    countryCode: country,
+    locale,
+    content,
+    kind: 'race_type_month',
+    label: monthEntry.label,
+    secondaryLabel: typeLabelOf(initialRaceType),
+    monthKey: monthEntry.key,
+    count: initialTotal,
+    rows: scopeRows.rows,
+    bounds: listBounds,
+  });
+} else if (categoryEntry) {
+  composed = renderListHeading({
+    countryCode: country,
+    locale,
+    content,
+    kind: 'category',
+    label: categoryEntry.label,
+    count: initialTotal,
+    rows: orderedRows ?? rows,
+    bounds: islandBounds,
+  });
+}
+if (composed) {
+  title = composed.title;
+  listH1 = composed.h1;
+}
+
 itemListJson = getCategoryItemListJson({
   rows: useLocalRows ? initialRows : rows,
   total: initialTotal,
@@ -466,6 +559,7 @@ const alternateRaceListHref = alternateQuery
   categoriesHref={categoriesHref}
   neighboringHref={neighboringHref}
   breadcrumbs={breadcrumbs}
+  listPage={Boolean(listH1)}
 >
   <script slot="head" type="application/ld+json" set:html={itemListJson} />
   {navigationJson && <script slot="head" type="application/ld+json" set:html={navigationJson} />}
@@ -486,7 +580,7 @@ const alternateRaceListHref = alternateQuery
     autoPopulateDateRange={true}
     showIntroHeader={true}
     pagination={content.pagination ?? {}}
-    raceListTitle={title}
+    raceListTitle={listH1}
     raceListMeta1={description}
     raceListMeta2=""
     filterDateFrom={String(content.filter_date_from ?? '')}

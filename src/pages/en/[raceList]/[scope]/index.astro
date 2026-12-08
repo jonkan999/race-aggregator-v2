@@ -33,7 +33,8 @@ import {
   getMonthSeoCacheKeys,
 } from '../../../../lib/seoPageCopy';
 import { toIslandListRows } from '../../../../lib/raceListIslandData.js';
-import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from '../../../../lib/raceListSsg';
+import { renderListHeading } from '../../../../lib/listPageHeading';
+import { defaultUpcomingRaceListFilters, getRaceListScopeRows, getRaceListSnapshot } from '../../../../lib/raceListSsg';
 
 export async function getStaticPaths() {
   const country = (process.env.MARKET_CODE ?? 'se').trim().toLowerCase();
@@ -93,6 +94,7 @@ const verboseLocalDistanceMapping =
 const listMap = getListMapView(country, content);
 
 let title = '';
+let listH1 = '';
 let description = '';
 let activeTab: 'overview' | 'categories' | 'neighboring' = 'overview';
 let breadcrumbs: Array<{ label: string; href?: string }> = [];
@@ -200,6 +202,30 @@ if (countyEntry) {
   return Astro.redirect(getRaceListBaseHref(country, locale, content), 302);
 }
 
+if (countyEntry || monthEntry) {
+  const listBounds = defaultUpcomingRaceListFilters();
+  const scopeRows = await getRaceListScopeRows(
+    country,
+    countyEntry
+      ? { ...listBounds, county: countyEntry.key }
+      : { ...listBounds, month: Number.parseInt(monthEntry.key, 10) },
+  );
+  const composed = renderListHeading({
+    countryCode: country,
+    locale,
+    content,
+    kind: countyEntry ? 'county' : 'month',
+    label: countyEntry ? countyEntry.label : monthEntry.label,
+    countyKey: countyEntry?.key,
+    monthKey: monthEntry?.key,
+    count: initialTotal,
+    rows: scopeRows.rows,
+    bounds: listBounds,
+  });
+  title = composed.title;
+  listH1 = composed.h1;
+}
+
 const alternateRaceListHref = alternateQuery
   ? await getCalendarAlternateHref({
       countryCode: country,
@@ -223,6 +249,7 @@ const alternateRaceListHref = alternateQuery
   categoriesHref={categoriesHref}
   neighboringHref={neighboringHref}
   breadcrumbs={breadcrumbs}
+  listPage={Boolean(listH1)}
 >
   {
     isNeighboringIndex ? (
@@ -259,7 +286,7 @@ const alternateRaceListHref = alternateQuery
           autoPopulateDateRange={true}
           showIntroHeader={true}
           pagination={content.pagination ?? {}}
-          raceListTitle={title}
+          raceListTitle={listH1}
           raceListMeta1={description}
           raceListMeta2=""
           filterDateFrom={String(content.filter_date_from ?? '')}
