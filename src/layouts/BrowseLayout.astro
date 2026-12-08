@@ -33,6 +33,7 @@ interface Props {
   breadcrumbs?: Breadcrumb[];
   noindex?: boolean;
   disableCanonical?: boolean;
+  listPage?: boolean;
 }
 
 const {
@@ -51,6 +52,7 @@ const {
 } = Astro.props;
 const noindex = Boolean(Astro.props.noindex);
 const disableCanonical = Boolean(Astro.props.disableCanonical);
+const listPage = Boolean(Astro.props.listPage);
 const marketRouteTargetsJson = JSON.stringify(getMarketRouteTargets());
 
 const baseUrl = String(content.base_url ?? '').replace(/\/$/, '');
@@ -95,6 +97,7 @@ const metaDescription = fitMetaDescription(description, [title, String(content.p
     <meta name="description" content={metaDescription} />
     <link rel="icon" href="/common_images/logo.svg" type="image/svg+xml" />
     <title>{title}</title>
+    {listPage && <meta name="list-page" content="1" />}
     <SeoHead country={country} locale={locale} content={content} title={title} description={metaDescription} currentUrl={currentUrl} alternateUrl={alternateRaceListHref && baseUrl ? `${baseUrl}${alternateRaceListHref}` : undefined} disableCanonical={disableCanonical} />
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="preload" href="/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />
