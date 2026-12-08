@@ -292,7 +292,7 @@ seo_templates:
   title_parts:
     category: '{category} závody'
     race_type: '{race_type}'
-    location: {location_in}
+    location: '{location_in}'
     default: Všechny závody
   paragraph_templates:
     category_race_location: Najděte {category} {race_type} závody {location_in}.
@@ -305,17 +305,17 @@ seo_templates:
     default_suffix: Najdete zde termíny, vzdálenosti a praktické informace pro plánování svého dalšího závodu.
   browse_page_templates:
     county:
-      title: 'Závody {label_in} | {site_name}'
+      title: Závody {label_in} | {site_name}
       meta_description: Procházejte běžecké závody {label_in}. Porovnejte termíny, vzdálenosti, formát závodu i praktické informace před výběrem dalšího závodu.
       h1: Závody {label_in}
       paragraph: Tato stránka shromažďuje běžecké závody {label_in}, aby bylo snazší porovnat termíny, vzdálenosti, formát závodu a praktické informace na jednom místě. Hodí se ve chvíli, kdy chcete lepší přehled před výběrem dalšího závodu.
     city:
-      title: 'Závody {label_in} | {site_name}'
+      title: Závody {label_in} | {site_name}
       meta_description: Najděte běžecké závody spojené s {label}. Porovnejte termíny, vzdálenosti, blízké alternativy a praktické informace před svým dalším závodem.
       h1: Závody {label_near}
       paragraph: Tato městská stránka pomáhá procházet běžecké závody spojené s {label}, včetně blízkých alternativ, které dávají smysl při plánování závodního dne nebo cesty. Je navržena tak, aby bylo místní objevování závodů rychlejší a přehlednější.
     month:
-      title: 'Závody {label_in} | {site_name}'
+      title: Závody {label_in} | {site_name}
       meta_description: Procházejte běžecké závody {label_in} {market_in}. Porovnejte termíny, vzdálenosti, typy závodů a praktické informace při plánování sezony.
       h1: Závody {label_in}
       paragraph: Tato stránka je pro běžce, kteří chtějí vidět kalendář měsíc po měsíci a rychleji porovnat, co se děje {label_in}. Pomůže zúžit výběr dřív, než se pustíte do porovnávání vzdáleností, povrchů a míst konání.

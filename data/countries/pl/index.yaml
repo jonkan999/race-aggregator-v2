@@ -342,7 +342,7 @@ seo_templates:
   title_parts:
     category: '{category} biegi'
     race_type: '{race_type}'
-    location: {location_in}
+    location: '{location_in}'
     default: Wszystkie biegi
   paragraph_templates:
     category_race_location: Znajdź {category} biegi typu {race_type} {location_in}.
@@ -355,17 +355,17 @@ seo_templates:
     default_suffix: Tutaj znajdziesz daty, dystanse i wszystkie informacje, których potrzebujesz, aby zaplanować swój następny bieg.
   browse_page_templates:
     county:
-      title: 'Biegi {label_in} | {site_name}'
+      title: Biegi {label_in} | {site_name}
       meta_description: Przeglądaj biegi {label_in}. Porównuj terminy, dystanse, formaty zawodów i praktyczne informacje przed wyborem kolejnego startu.
       h1: Biegi {label_in}
       paragraph: Ta strona zbiera biegi {label_in}, aby łatwiej było porównywać terminy, dystanse, formaty zawodów i praktyczne informacje w jednym miejscu. Sprawdza się, gdy chcesz mieć lepszy przegląd przed wyborem kolejnego startu.
     city:
-      title: 'Biegi {label_in} | {site_name}'
+      title: Biegi {label_in} | {site_name}
       meta_description: Znajdź biegi powiązane z {label}. Porównuj terminy, dystanse, pobliskie opcje i praktyczne informacje przed wyborem kolejnego startu.
       h1: Biegi {label_near}
       paragraph: Ta strona miejska pomaga przeglądać biegi powiązane z {label}, w tym pobliskie alternatywy przydatne podczas planowania startu lub wyjazdu. Powstała po to, aby lokalne odkrywanie biegów było szybsze i łatwiejsze do porównania.
     month:
-      title: 'Biegi {label_in} | {site_name}'
+      title: Biegi {label_in} | {site_name}
       meta_description: Przeglądaj biegi {label_in} {market_in}. Porównuj terminy, dystanse, typy biegów i praktyczne informacje podczas planowania sezonu.
       h1: Biegi {label_in}
       paragraph: Ta strona jest dla biegaczy, którzy chcą oglądać kalendarz miesiąc po miesiącu i szybciej porównywać to, co dzieje się {label_in}. Pomaga zawęzić wybór, zanim przejdziesz do porównywania dystansów, nawierzchni i lokalizacji.

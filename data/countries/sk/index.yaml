@@ -286,7 +286,7 @@ seo_templates:
   title_parts:
     category: '{category} preteky'
     race_type: '{race_type}'
-    location: {location_in}
+    location: '{location_in}'
     default: Všetky preteky
   paragraph_templates:
     category_race_location: Nájdite {category} {race_type} preteky {location_in}.
@@ -299,17 +299,17 @@ seo_templates:
     default_suffix: Tu nájdete dátumy, vzdialenosti a všetky informácie, ktoré potrebujete na plánovanie svojho ďalšieho preteku.
   browse_page_templates:
     county:
-      title: 'Preteky {label_in} | {site_name}'
+      title: Preteky {label_in} | {site_name}
       meta_description: Prehliadajte si bežecké preteky {label_in}. Porovnajte dátumy, vzdialenosti, formát pretekov a praktické informácie pred výberom svojho ďalšieho preteku.
       h1: Preteky {label_in}
       paragraph: Táto stránka zhromažďuje bežecké preteky {label_in}, aby bolo jednoduchšie porovnať dátumy, vzdialenosti, formát pretekov a praktické informácie na jednom mieste. Použite ju, keď chcete získať lepší prehľad pred výberom svojho ďalšieho preteku.
     city:
-      title: 'Preteky {label_in} | {site_name}'
+      title: Preteky {label_in} | {site_name}
       meta_description: Nájdite bežecké preteky spojené s {label}. Porovnajte dátumy, vzdialenosti, blízke alternatívy a praktické informácie pred svojím ďalším pretekom.
       h1: Preteky {label_near}
       paragraph: Táto mestská stránka vám pomôže prehliadať bežecké preteky spojené s {label}, vrátane blízkych alternatív, ktoré sú relevantné pri plánovaní pretekového dňa alebo cesty. Je vytvorená tak, aby bolo lokálne objavovanie pretekov rýchlejšie a jednoduchšie na porovnanie.
     month:
-      title: 'Preteky {label_in} | {site_name}'
+      title: Preteky {label_in} | {site_name}
       meta_description: Prehliadajte si bežecké preteky {label_in} {market_in}. Porovnajte dátumy, vzdialenosti, typy pretekov a praktické informácie pri plánovaní sezóny.
       h1: Preteky {label_in}
       paragraph: Táto stránka je určená pre bežcov, ktorí chcú vidieť kalendár mesiac po mesiaci a potrebujú rýchlejší spôsob porovnania toho, čo sa deje {label_in}. Pomáha zúžiť výber ešte predtým, než sa pustíte do vzdialeností, povrchov a miest konania.

@@ -345,7 +345,7 @@ seo_templates:
   title_parts:
     category: '{category} trke'
     race_type: '{race_type}'
-    location: {location_in}
+    location: '{location_in}'
     default: Sve trke
   paragraph_templates:
     category_race_location: Pronađi {category} {race_type} trke {location_in}.
@@ -358,17 +358,17 @@ seo_templates:
     default_suffix: Ovde ćeš pronaći termine, distance i praktične informacije za planiranje svoje sledeće trke.
   browse_page_templates:
     county:
-      title: 'Trke {label_in} | {site_name}'
+      title: Trke {label_in} | {site_name}
       meta_description: Pregledaj trke {label_in}. Uporedi datume, distance, format trke i praktične detalje pre nego što izabereš sledeću trku.
       h1: Trke {label_in}
       paragraph: Ova stranica okuplja trke {label_in} kako bi bilo lakše da na jednom mestu uporediš datume, distance, format trke i praktične informacije.
     city:
-      title: 'Trke {label_in} | {site_name}'
+      title: Trke {label_in} | {site_name}
       meta_description: Pronađi trke povezane sa {label}. Uporedi datume, distance, obližnje opcije i praktične detalje pre izbora sledeće trke.
       h1: Trke {label_near}
       paragraph: Ova gradska stranica pomaže da pregledaš trke povezane sa {label}, uključujući obližnje alternative koje imaju smisla kada planiraš trkački dan ili put.
     month:
-      title: 'Trke {label_in} | {site_name}'
+      title: Trke {label_in} | {site_name}
       meta_description: Pregledaj trke {label_in} {market_in}. Uporedi datume, distance, vrste trka i praktične detalje dok planiraš sezonu.
       h1: Trke {label_in}
       paragraph: Ova stranica pomaže trkačima da kalendar pregledaju mesec po mesec i brže vide šta se dešava {label_in} pre nego što suze izbor po distanci, podlozi ili mestu.
