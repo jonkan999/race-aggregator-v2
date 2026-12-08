@@ -3,7 +3,8 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { resolveMarketDataRoot } from './market';
-import { loadPlaceForms, type PlaceForms } from './placePhrases';
+import { loadPlaceForms } from './placeFormsLoad';
+import type { PlaceForms } from './placePhrases';
 import { slugify } from './slugify';
 
 export type Locale = 'native' | 'en';

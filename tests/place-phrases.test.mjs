@@ -4,16 +4,17 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { loadIndexYaml } from '../src/lib/content.ts';
+import { loadPlaceForms } from '../src/lib/placeFormsLoad.ts';
 import {
   formatDateRange,
   heroTitleParts,
   homeTitle,
   inPhrase,
-  loadPlaceForms,
   placeTemplateValues,
 } from '../src/lib/placePhrases.ts';
 import { getBrowsePageSeoCopy } from '../src/lib/seoPageCopy.ts';
 import { loadRedirectConfigs, redirectToRoute } from '../scripts/merge-vercel-redirects.mjs';
+import { getBrowseCityRows, getBrowseOverviewData } from '../src/lib/raceBrowse.ts';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -114,6 +115,59 @@ test('sample markets render a locative country and a native city', () => {
     const title = homeTitle(content, 'native');
     assert.equal(title.includes(`${content.country_native} ${content.country_native}`), false, title);
     assert.doesNotMatch(title, new RegExp(`${marketIn} ${market}\\b`), title);
+  }
+});
+
+function redirectBase(value) {
+  return String(value ?? '')
+    .replace(/\/:path\*$/, '')
+    .replace(/\/+$/, '');
+}
+
+test('old city slugs are not the destination of another redirect', () => {
+  const retired = [
+    '/kalendarz-biegow/miasta/warsaw',
+    '/en/race-calendar/cities/warsaw',
+    '/jooksuvoistlused/linnad/tallinna',
+    '/en/race-calendar/cities/tallinna',
+  ];
+  const configs = loadRedirectConfigs(path.join(repoRoot, 'config/redirects'));
+  const sources = new Set();
+  const hits = [];
+  for (const config of configs) {
+    for (const redirect of config.redirects) {
+      sources.add(redirectBase(redirect.source));
+    }
+  }
+  for (const base of retired) {
+    assert.equal(sources.has(base), true, `${base} should 308`);
+  }
+  for (const config of configs) {
+    for (const redirect of config.redirects) {
+      const destination = redirectBase(redirect.destination);
+      if (retired.includes(destination)) {
+        hits.push(`${config.id}: ${redirect.source} -> ${redirect.destination}`);
+      }
+    }
+  }
+  assert.deepEqual(hits, []);
+});
+
+test('renamed city pages still list races stored under the old nearest_city', async () => {
+  const cases = [
+    ['pl', 'Warszawa', 'Warsaw'],
+    ['ee', 'Tallinn', 'Tallinna'],
+  ];
+  for (const [code, label, oldName] of cases) {
+    const content = loadIndexYaml(code, 'native');
+    const overview = await getBrowseOverviewData({ countryCode: code, locale: 'native', content });
+    const city = overview.cities.find((entry) => entry.label === label);
+    assert.ok(city, `${code} city ${label}`);
+    assert.ok(city.count > 0, `${label} overview count`);
+    const rows = await getBrowseCityRows(code, label);
+    const oldRows = rows.filter((row) => row.payload?.nearest_city === oldName);
+    assert.ok(oldRows.length > 0, `${label} rows still named ${oldName}`);
+    assert.ok(rows.length > 0);
   }
 });
 
