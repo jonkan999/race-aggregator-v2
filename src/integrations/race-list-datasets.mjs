@@ -6,6 +6,7 @@
 import { cpSync, createReadStream, existsSync, mkdirSync, readdirSync, rmSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { calendarScopeManifestDir } from '../lib/calendarScopeManifest.js';
 import { RACE_LIST_DATA_URL_PREFIX, raceListDatasetDir } from '../lib/raceListIslandData.js';
 
 function datasetFile(urlPath) {
@@ -23,6 +24,8 @@ export function raceListDatasetsIntegration() {
       'astro:build:start': () => {
         rmSync(raceListDatasetDir(), { recursive: true, force: true });
         mkdirSync(raceListDatasetDir(), { recursive: true });
+        rmSync(calendarScopeManifestDir(), { recursive: true, force: true });
+        mkdirSync(calendarScopeManifestDir(), { recursive: true });
       },
       'astro:build:done': ({ dir }) => {
         const source = raceListDatasetDir();

@@ -38,10 +38,11 @@ Race Aggregator v2 replaces the legacy static Jinja site with an SEO-first Astro
 - `npm run build` should also rebuild missing browse SEO cache entries from that same temporary snapshot before Astro renders the static browse routes.
 - Build-time snapshot should prefer the temporary build snapshot when present, otherwise fall back to Supabase, otherwise local JSON.
 - Page 2 and any filtered state on the main calendar should use one browser-side Supabase RPC call to `get_races_list_page`.
-- Race-list island props carry the list-card field contract only: description excerpts of 200 characters, and no collector-only payload keys. The first page of races stays in the HTML, including the visually hidden link list.
+- Race-list island props carry the list-card field contract only: description excerpts of 200 characters, and no collector-only payload keys. The first page of race cards stays in the HTML for the interactive island. A visible link index below the island lists every race in that calendar scope (country, county, month, city, distance/category, race type, and neighbor), using the same hrefs as the cards.
 - Neighbour, city, and category pages do not embed the whole filtered set in the island. Sets larger than 100 KB of slim JSON are written to content-hashed `/race-list-data/{hash}.json` during the build and fetched only when the visitor paginates or changes filters. Smaller sets stay inline so a filter does not need a second request.
 - `npm run build` fails if any generated HTML file is larger than 1.5 MB uncompressed (`scripts/check-html-size-budget.mjs`). That keeps every page under Googlebot's 2 MB fetch.
 - `npm run build` fails if a race page whose displayed date is estimated contains an Event (including SportsEvent), or if any Event on a race page lacks `eventStatus` (`scripts/check-event-schema.mjs`). Confirmed, cancelled, and postponed editions keep an Event. Offers are emitted only from a real price or registration URL.
+- `npm run build` also fails unless every calendar scope's race ids appear as visible `<a href>` links in that page's HTML (`scripts/check-calendar-scope-links.mjs`).
 - The list route should preserve legacy CSS compatibility via `src/layouts/RaceListLayout.astro` and `src/styles/legacy/`.
 
 ## Data and Key Boundaries

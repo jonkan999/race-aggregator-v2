@@ -1,0 +1,153 @@
+---
+import type { IndexYaml } from '../lib/content';
+import { linksForScopeRows, loadCalendarScopeRows, rememberCalendarScope } from '../lib/calendarScopeRows.js';
+import { pickTranslation } from '../lib/raceListRow';
+import {
+  compareRaceRowsByRelevantDate,
+  displayRaceDate,
+  upcomingWindowEnd,
+  upcomingWindowStart,
+} from '../lib/upcomingRaceWindow';
+
+interface Props {
+  countryCode: string;
+  locale: 'native' | 'en';
+  content: IndexYaml;
+  kind: string;
+  county?: string;
+  month?: string;
+  city?: string;
+  raceType?: string;
+  categorySlug?: string;
+  neighbor?: string;
+}
+
+const {
+  countryCode,
+  locale,
+  content,
+  kind,
+  county = '',
+  month = '',
+  city = '',
+  raceType = '',
+  categorySlug = '',
+  neighbor = '',
+} = Astro.props;
+
+const query = {
+  countryCode,
+  locale,
+  kind,
+  county,
+  month,
+  city,
+  raceType,
+  categorySlug,
+  neighbor,
+};
+const windowStart = upcomingWindowStart();
+const windowEnd = upcomingWindowEnd();
+const rows = (await loadCalendarScopeRows(query))
+  .slice()
+  .sort((left, right) => compareRaceRowsByRelevantDate(left, right, windowStart, windowEnd));
+const links = linksForScopeRows(rows, { countryCode, locale, content });
+rememberCalendarScope({
+  ...query,
+  pathname: Astro.url.pathname,
+  raceIds: links.map((link) => link.id),
+});
+
+const translationLocale = locale === 'en' ? 'en' : String(content.country_language_code ?? 'sv');
+const monthShort = (content.month_mapping_short as Record<string, string> | undefined) ?? {};
+const heading = String(content.cta_all_races ?? content.race_list_name ?? '').trim();
+
+function formatScopeDate(raw: string | null): string {
+  if (!raw || raw.length < 8) return '';
+  const monthName = monthShort[raw.slice(4, 6)] ?? raw.slice(4, 6);
+  const day = String(Number.parseInt(raw.slice(6, 8), 10));
+  return `${day} ${monthName} ${raw.slice(0, 4)}`;
+}
+
+const items = rows.map((row, index) => {
+  const link = links[index];
+  const translation = pickTranslation(row.race_translations, translationLocale);
+  return {
+    id: link.id,
+    href: link.href,
+    name: String(translation?.name || row.domain_name),
+    date: formatScopeDate(displayRaceDate(row.race_dates, windowStart, windowEnd)),
+  };
+});
+---
+
+{
+  items.length > 0 && (
+    <section class="race-scope-index" aria-labelledby="race-scope-index-heading">
+      <h2 id="race-scope-index-heading">
+        {heading} ({items.length})
+      </h2>
+      <ul class="race-scope-index__list">
+        {
+          items.map((item) => (
+            <li>
+              <a class="race-scope-index__link" href={item.href} data-race-id={item.id}>
+                <span class="race-scope-index__name">{item.name}</span>
+                {item.date ? <span class="race-scope-index__date">{item.date}</span> : null}
+              </a>
+            </li>
+          ))
+        }
+      </ul>
+    </section>
+  )
+}
+
+<style>
+  .race-scope-index {
+    width: min(118rem, calc(100% - 3.2rem));
+    margin: 3.2rem auto 4.8rem;
+  }
+
+  .race-scope-index h2 {
+    margin: 0 0 1.6rem;
+    color: var(--color-primary-dark);
+    font-size: 2.4rem;
+    line-height: 1.2;
+  }
+
+  .race-scope-index__list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(32rem, 1fr));
+    gap: 1.2rem 2.4rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .race-scope-index__link {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.2rem;
+    color: var(--color-primary);
+    font-size: 1.6rem;
+    line-height: 1.35;
+    text-decoration: none;
+  }
+
+  .race-scope-index__link:hover .race-scope-index__name,
+  .race-scope-index__link:focus-visible .race-scope-index__name {
+    color: var(--color-primary-tint);
+  }
+
+  .race-scope-index__name {
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+  }
+
+  .race-scope-index__date {
+    color: var(--color-grey-dark-1);
+    font-size: 1.4rem;
+  }
+</style>

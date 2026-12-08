@@ -2,8 +2,8 @@
 import BrowseLayout from '../../../../../layouts/BrowseLayout.astro';
 import BrowsePopularLinks from '../../../../../components/BrowsePopularLinks.astro';
 import RaceListPageIsland from '../../../../../components/RaceListPageIsland';
+import RaceScopeLinkIndex from '../../../../../components/RaceScopeLinkIndex.astro';
 import {
-  localeBasePrefix,
   loadIndexYaml,
   raceListSlug,
   type Locale,
@@ -40,7 +40,6 @@ import {
   getRaceTypeMonthSeoCacheKeys,
   getRaceTypeSeoCacheKeys,
 } from '../../../../../lib/seoPageCopy';
-import { pickTranslation } from '../../../../../lib/raceListRow';
 import { orderIslandRowsForDefaultWindow, prepareLocalDataset, toIslandListRows } from '../../../../../lib/raceListIslandData.js';
 import { RACE_LIST_PAGE_SIZE } from '../../../../../lib/raceListConfig';
 import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from '../../../../../lib/raceListSsg';
@@ -406,6 +405,18 @@ if (cityEntry) {
   return Astro.redirect(getRaceListBaseHref(country, locale, content), 302);
 }
 
+const calendarScope = cityEntry
+  ? { kind: 'city', city: cityEntry.key }
+  : neighboringEntry
+    ? { kind: 'neighbor', neighbor: neighboringEntry.key }
+    : typeEntry
+      ? { kind: 'race_type', raceType: typeEntry.key }
+      : countyEntry
+        ? { kind: 'county_type', county: countyEntry.key, raceType: initialRaceType }
+        : monthEntry
+          ? { kind: 'month_type', month: monthEntry.key, raceType: initialRaceType }
+          : { kind: 'category', categorySlug: categoryEntry?.slug ?? '' };
+
 const useLocalRows = isCity || isNeighboring || Boolean(categoryEntry);
 const localDataset = useLocalRows ? prepareLocalDataset(rows) : null;
 const orderedRows = localDataset ? orderIslandRowsForDefaultWindow(localDataset.slimRows) : null;
@@ -458,23 +469,6 @@ const alternateRaceListHref = alternateQuery
 >
   <script slot="head" type="application/ld+json" set:html={itemListJson} />
   {navigationJson && <script slot="head" type="application/ld+json" set:html={navigationJson} />}
-  <nav class="visually-hidden" aria-label={title}>
-    <ul>
-      {
-        initialRows.map((row) => {
-          const translation = pickTranslation(row.race_translations, translationLocale);
-          return (
-            <li>
-              <a href={`${localeBasePrefix(country, 'en')}${racePageFolder}/${row.domain_name}/`}>
-                {translation?.name ?? row.domain_name}
-              </a>
-            </li>
-          );
-        })
-      }
-    </ul>
-  </nav>
-
   <RaceListPageIsland
     client:load
     countryCode={country}
@@ -538,6 +532,18 @@ const alternateRaceListHref = alternateQuery
     centerLng={listMap.centerLng}
     zoom={listMap.zoom}
     verboseLocalDistanceMapping={verboseLocalDistanceMapping}
+  />
+  <RaceScopeLinkIndex
+    countryCode={country}
+    locale={locale}
+    content={content}
+    kind={calendarScope.kind}
+    county={calendarScope.county}
+    month={calendarScope.month}
+    city={calendarScope.city}
+    raceType={calendarScope.raceType}
+    categorySlug={calendarScope.categorySlug}
+    neighbor={calendarScope.neighbor}
   />
 
   <BrowsePopularLinks

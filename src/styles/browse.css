@@ -232,18 +232,6 @@ body.race-list-page.v2-race-list .browse-category-hero__description {
   line-height: 1.6;
 }
 
-body.race-list-page.v2-race-list .visually-hidden {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
-}
-
 @media (max-width: 44em) {
   body.race-list-page.v2-race-list .browse-shell {
     width: min(118rem, calc(100% - 2rem));
