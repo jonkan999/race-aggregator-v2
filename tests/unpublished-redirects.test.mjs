@@ -49,3 +49,28 @@ test('every retired PL race page 308s on the native and /en/ paths, including th
     assert.ok(['/kalendarz-biegow/miasta/warsaw/', '/en/race-calendar/cities/warsaw/'].includes(r.destination), r.source);
   }
 });
+
+test('kept stage series: origin pages have no unpublished redirect, neighbour copies 308 to the calendar root, seed keeps them published', async () => {
+  const { loadUnpublishedSlugs } = await import('../scripts/lib/unpublished-slugs.mjs');
+  const groups = [
+    { origin: 'pl', match: (s) => /^kresowe_trail_\d+$/.test(s) },
+    { origin: 'pl', match: (s) => /^grand_prix_biskupca_[234]$/.test(s) },
+    { origin: 'no', match: (s) => s === 'team_macody_kvalomilen_4_lop' },
+    { origin: 'rs', match: (s) => s === 'serbia_epic_mionica_3' },
+  ];
+  for (const f of files) {
+    const cc = f.replace('-unpublished.json', '');
+    const retired = loadUnpublishedSlugs(repoRoot, cc);
+    for (const g of groups) {
+      const hits = load(f).redirects.filter((r) => {
+        const parts = r.source.replace('/:path*', '').split('/').filter(Boolean);
+        return g.match(parts.at(-1) ?? '');
+      });
+      if (cc === g.origin) assert.equal(hits.length, 0, `${f}: origin page must serve 200`);
+      for (const r of hits) {
+        assert.ok(!/\/(strony_biegow|race-pages)\//.test(r.destination + '/'), `${f}: neighbour copy to root`);
+      }
+      for (const slug of retired) assert.ok(!g.match(slug), `${cc}: seed would unpublish ${slug}`);
+    }
+  }
+});
