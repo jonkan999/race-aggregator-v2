@@ -60,12 +60,15 @@ test('every market language has a note and unknown languages fall back to Englis
   assert.equal(nextDateNotAnnouncedText('xx'), NEXT_DATE_NOT_ANNOUNCED.en);
 });
 
-test('past events carry no eventStatus and no offers', () => {
+test('past confirmed events keep EventScheduled and drop offers', () => {
   const schema = buildEventSchema({
     name: 'Old Run', startIso: '2025-05-01', isPast: true, todayIso: '2026-11-25',
-    offers: [{ '@type': 'Offer', price: 100 }], countryCode: 'SE', url: 'https://x.se/a/',
+    priceTiers: [{ distance: '10 km', tiers: [{ price: '100 kr' }] }],
+    registrationUrl: 'https://x.se/signup',
+    currency: 'SEK', countryCode: 'SE', url: 'https://x.se/a/',
   });
-  assert.equal(schema.eventStatus, undefined);
+  assert.equal(schema['@type'], 'Event');
+  assert.equal(schema.eventStatus, 'https://schema.org/EventScheduled');
   assert.equal(schema.offers, undefined);
   assert.equal(schema.startDate, '2025-05-01');
 });

@@ -28,7 +28,7 @@
 | Surface | Primary schema | Status | Notes |
 |--------|-----------------|--------|-------|
 | Race list (`/...race-list...` on the market domain, `/en/...` for English) | `ItemList` + `ListItem` | Implemented | Keep URLs stable and ensure list item names align with visible UI copy. |
-| Race detail (`/.../{race_page_folder}/{domain_name}/`) | `Event` | Planned next | Highest-value schema for this project; include name, dates, location, organizer, url, image where available. |
+| Race detail (`/.../{race_page_folder}/{domain_name}/`) | `Event` + `BreadcrumbList` | Implemented | `Event` only when the displayed date is confirmed, cancelled, or postponed, and always with `eventStatus`. Estimated dates stay visible in the market's estimated-date label and emit no `Event`. `offers` only from a real price or registration URL. `image` only when the organizer supplied one. |
 | Site-level identity | `Organization` + `WebSite` | Planned | Add once core race routes stabilize; support sitename consistency and trust signals. |
 | Breadcrumb trails | `BreadcrumbList` | Planned | Add on list/detail routes with canonical path hierarchy. |
 
