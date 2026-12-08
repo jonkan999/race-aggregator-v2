@@ -4,7 +4,10 @@ import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { resolveMarketDataRoot } from './market';
 import type { CategoryFilterOption } from './categoryFilterOptions';
-import { categoryFilterOptionsFromYaml } from './categoryFilterOptions';
+import {
+  categoryFilterOptionsFromYaml,
+  categorySynonymRetirements,
+} from './categoryFilterOptions';
 import {
   getBrowseSeoIndexingPolicy,
   isBrowseCombinationAllowed,
@@ -252,6 +255,29 @@ export function getBrowseNeighboringCountryPageHref(args: {
   });
 }
 
+function categorySlugAliases(countryCode: string, content: IndexYaml): Map<string, string> {
+  const verbose = content.verbose_local_distance_mapping as Record<string, unknown> | undefined;
+  const aliases = new Map<string, string>();
+  for (const { option, survivor } of categorySynonymRetirements(content.category_mapping, verbose)) {
+    const from = slugify(option.label, countryCode);
+    const to = slugify(survivor.label, countryCode);
+    if (from && to && from !== to) aliases.set(from, to);
+  }
+  return aliases;
+}
+
+/** Map a retired synonym slug (native "marathon") onto the page that is actually built ("maraton"). */
+export function resolveCategorySlug(countryCode: string, content: IndexYaml, categorySlug: string): string {
+  return categorySlugAliases(countryCode, content).get(categorySlug) ?? categorySlug;
+}
+
+function categoryPagePath(countryCode: string, locale: Locale, content: IndexYaml, categorySlug: string): string {
+  return `${raceListBasePath(countryCode, locale, content)}${allCountiesSlug(
+    countryCode,
+    content,
+  )}/${categorySlug}/`;
+}
+
 export function getCategoryPageHref(args: {
   countryCode: string;
   locale: Locale;
@@ -259,10 +285,7 @@ export function getCategoryPageHref(args: {
   categorySlug: string;
 }): string {
   const { countryCode, locale, content, categorySlug } = args;
-  return `${raceListBasePath(countryCode, locale, content)}${allCountiesSlug(
-    countryCode,
-    content,
-  )}/${categorySlug}/`;
+  return categoryPagePath(countryCode, locale, content, resolveCategorySlug(countryCode, content, categorySlug));
 }
 
 export function getCategoryTypePageHref(args: {
@@ -272,7 +295,8 @@ export function getCategoryTypePageHref(args: {
   categorySlug: string;
   raceTypeKey: string;
 }): string {
-  const { countryCode, locale, content, categorySlug, raceTypeKey } = args;
+  const { countryCode, locale, content, raceTypeKey } = args;
+  const categorySlug = resolveCategorySlug(countryCode, content, args.categorySlug);
   const typeSlug = raceTypeSlug(countryCode, locale, content, raceTypeKey);
   // `/x/x/` would duplicate the category page `/x/`; link to the category page instead.
   if (isRedundantTypeCategoryCombination(typeSlug, categorySlug)) {
@@ -976,6 +1000,47 @@ export async function getCategorySnapshot(args: {
 
 export function getCategoryFilters(category: BrowseCategoryEntry): RaceListSnapshotFilters {
   return categoryFiltersForOption(category.option);
+}
+
+/**
+ * 308 sources for category slugs that collapse onto another label. Includes the
+ * category hub and each race-type combination the survivor actually generates.
+ * Empty when this locale's YAML has one label per distance.
+ */
+export async function listCategorySynonymRedirects(args: {
+  countryCode: string;
+  locale: Locale;
+  content: IndexYaml;
+}): Promise<Array<{ source: string; destination: string }>> {
+  const { countryCode, locale, content } = args;
+  const verbose = content.verbose_local_distance_mapping as Record<string, unknown> | undefined;
+  const retired = categorySynonymRetirements(content.category_mapping, verbose);
+  if (retired.length === 0) return [];
+
+  const categories = await getBrowseCategoryEntries(args);
+  const redirects: Array<{ source: string; destination: string }> = [];
+  for (const { option, survivor } of retired) {
+    const fromSlug = slugify(option.label, countryCode);
+    const toSlug = slugify(survivor.label, countryCode);
+    if (!fromSlug || fromSlug === toSlug) continue;
+    const survivorEntry = categories.find((entry) => entry.slug === toSlug);
+    if (!survivorEntry) continue;
+
+    redirects.push({
+      source: categoryPagePath(countryCode, locale, content, fromSlug),
+      destination: survivorEntry.href,
+    });
+    for (const typeLink of survivorEntry.allTypes) {
+      const destination = typeLink.href.endsWith('/') ? typeLink.href : `${typeLink.href}/`;
+      const needle = `/${toSlug}/`;
+      if (!destination.endsWith(needle)) continue;
+      redirects.push({
+        source: `${destination.slice(0, -needle.length)}/${fromSlug}/`,
+        destination,
+      });
+    }
+  }
+  return redirects;
 }
 
 export function findMatchingBrowseCategory(

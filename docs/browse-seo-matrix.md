@@ -65,7 +65,7 @@ Current inventory signal in Sweden shows:
 Use these principles across markets:
 
 - One search intent should map to one canonical page family.
-- Synonym labels should support copy, internal links, and filters, not separate canonical URLs.
+- Synonym labels should support copy, internal links, and filters, not separate canonical URLs. When two `category_mapping` labels share a canonical key and distance range, the build keeps the market-language label and 308s the other slug.
 - Combination pages should exist only when they have enough inventory and enough unique intent.
 - The same race set should not be indexable through multiple near-identical category pages.
 - When a page drops below threshold, keep the UX state available but remove it from indexable SEO surfaces.

@@ -9,8 +9,8 @@
 // A race-type × category URL that collapses to the category page (native backyard-ultra) is not
 // a separate page, so it is not an alternate of the English leaf.
 //
-// Two native URLs can share one English URL (Norway halvmaraton and half-marathon). Only the
-// URL the English page points back to declares hreflang="en". The other keeps a self reference.
+// Synonym category labels collapse to one native URL before this lookup (Norway
+// halvmaraton, not half-marathon). That URL is the one English hreflangs back to.
 
 import type { Locale } from './content';
 import { hasEnglishMerge, loadIndexYaml } from './content';

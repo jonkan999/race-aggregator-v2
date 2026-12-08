@@ -114,7 +114,7 @@ Legacy SEO uses dedicated URLs per county, city, type, etc. Category browse page
 - Generated copy should be timeless in both native and English, avoid year-specific phrasing, and avoid claims that depend on transient race counts.
 - Browse family thresholds and canonical subsets should live in market YAML under `browse_seo_indexing`, so future markets can tune indexability without code forks.
 - Browse SEO should follow the canonical matrix in [`docs/browse-seo-matrix.md`](./docs/browse-seo-matrix.md): keep broad filter coverage for users, but index only the page families and combinations that clear intent, uniqueness, and inventory thresholds.
-- Do not create multiple canonical browse families for the same practical intent. Examples to avoid are `10 km` vs `Millopp` vs `10000 meter`, or a separate distance-style page that duplicates a race-type page such as `Backyard Ultra`.
+- Do not create multiple canonical browse families for the same practical intent. Examples to avoid are `10 km` vs `Millopp` vs `10000 meter`, or a separate distance-style page that duplicates a race-type page such as `Backyard Ultra`. Labels that share a canonical distance key and range (Norway `Half Marathon` / `Halvmaraton` and `Marathon` / `Maraton`) are one page: the market-language slug stays, and the other native URL 308s to it, including race-type combinations. The build fails when two same-locale indexable calendars have race lists that are at least 0.9 identical, unless one canonicalises or redirects to the other or the pair is allowlisted.
 
 This keeps **hot paths cheap** (CDN + optional zero DB reads) while **long tail and interaction** stay on Supabase.
 
