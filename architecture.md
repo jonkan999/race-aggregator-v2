@@ -68,6 +68,7 @@ Race Aggregator v2 replaces the legacy static Jinja site with an SEO-first Astro
 - Browse SEO should distinguish between the full filter taxonomy and the smaller canonical indexable SEO surface. Use the matrix in [`docs/browse-seo-matrix.md`](./docs/browse-seo-matrix.md) for which category labels, race types, and combinations should actually be indexed.
 - Avoid canonical duplication across equivalent intents such as `10 km` vs `Millopp` or distance-style labels that duplicate race-type intent such as `Backyard Ultra`.
 - Browse month hubs sort in calendar order (`01`–`12`), not by race count.
+- Calendar hreflang pairs are reciprocal. Native and English calendar URLs point at each other by stable key (raw county, month number, city label, race-type key, category identity), not by copying the native slug under `/en/`. When the other language does not generate that page, omit the alternate. Do not point it at the calendar root. If two native URLs resolve to one English URL, only the URL that English page points back to declares `hreflang="en"`. `x-default` stays on the native URL. Hreflang targets the canonical 200 URL, never a redirect source such as `/lobekalender/kobenhavn`.
 
 ## Market Expansion
 

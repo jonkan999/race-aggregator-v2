@@ -8,6 +8,7 @@
     "build:astro": "node scripts/merge-vercel-redirects.mjs && node scripts/generate-market-routes.mjs && astro build",
     "merge-vercel-redirects": "node scripts/merge-vercel-redirects.mjs",
     "generate-sitemap": "node scripts/generate-sitemap.mjs",
+    "check:hreflang": "node --experimental-strip-types scripts/check-calendar-hreflang.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "export-markers": "node scripts/export-markers.mjs",
@@ -18,7 +19,7 @@
     "validate:content": "node scripts/validate-content-contract.mjs",
     "check:html-size": "node scripts/check-html-size-budget.mjs",
     "seed-races": "node scripts/seed-races.mjs",
-    "test:unit": "node --experimental-strip-types --test tests/*.test.mjs",
+    "test:unit": "node --experimental-strip-types --import ./tests/register-ts-resolver.mjs --test tests/*.test.mjs",
     "test:e2e": "playwright test",
     "test:e2e:legacy-ref": "PW_LEGACY_REFERENCE=1 PW_SKIP_WEB_SERVER=1 playwright test --project=legacy-reference"
   },

@@ -4,12 +4,15 @@ import BrowsePopularLinks from '../../../../components/BrowsePopularLinks.astro'
 import RaceListPageIsland from '../../../../components/RaceListPageIsland';
 import {
   findCountryByRaceListSlug,
-  hasEnglishMerge,
   localeBasePrefix,
   loadIndexYaml,
   raceListSlug,
   type Locale,
 } from '../../../../lib/content';
+import {
+  getCalendarAlternateHref,
+  type CalendarAlternateQuery,
+} from '../../../../lib/calendarAlternates';
 import { slugify } from '../../../../lib/slugify';
 import { getListMapView } from '../../../../lib/mapDefaults';
 import {
@@ -219,6 +222,7 @@ let initialRaceType = '';
 let initialCategoryKey = '';
 let initialMonth = 'all';
 let browseByCategoryHref = overviewHref;
+let alternateQuery: CalendarAlternateQuery | undefined;
 
 if (cityEntry) {
   rows = await getBrowseCityRows(country, cityEntry.key);
@@ -239,6 +243,7 @@ if (cityEntry) {
     { label: cityEntry.label },
   ];
   currentHref = cityEntry.href;
+  alternateQuery = { kind: 'city', key: cityEntry.key };
 } else if (neighboringEntry) {
   rows = await getBrowseNeighboringRows(country, neighboringEntry.key);
   initialTotal = rows.length;
@@ -257,6 +262,7 @@ if (cityEntry) {
   currentHref = neighboringEntry.href;
   initialCounty = `__neighbor__:${neighboringEntry.key}`;
   browseByCategoryHref = neighboringHref;
+  alternateQuery = { kind: 'neighboring-country', key: neighboringEntry.key };
 } else if (typeEntry) {
   const snapshot = await getRaceListSnapshot(country, {
     ...defaultUpcomingRaceListFilters(),
@@ -280,6 +286,7 @@ if (cityEntry) {
   ];
   currentHref = typeEntry.href;
   initialRaceType = typeEntry.key;
+  alternateQuery = { kind: 'race-type', key: typeEntry.key };
 } else if (countyEntry) {
   const countyScopedRows = (
     await getRaceListSnapshot(country, {
@@ -328,6 +335,7 @@ if (cityEntry) {
   currentHref = countyTypeEntry.href;
   initialCounty = countyEntry.key;
   initialRaceType = countyTypeEntry.key;
+  alternateQuery = { kind: 'county-type', countyKey: countyEntry.key, raceTypeKey: countyTypeEntry.key };
 } else if (monthEntry) {
   const monthScopedRows = (
     await getRaceListSnapshot(country, {
@@ -376,6 +384,7 @@ if (cityEntry) {
   currentHref = monthTypeEntry.href;
   initialRaceType = monthTypeEntry.key;
   initialMonth = monthEntry.key;
+  alternateQuery = { kind: 'month-type', monthKey: monthEntry.key, raceTypeKey: monthTypeEntry.key };
 } else if (categoryEntry) {
   const snapshot = await getCategorySnapshot({ countryCode: country, category: categoryEntry });
   rows = snapshot.rows;
@@ -398,6 +407,7 @@ if (cityEntry) {
   currentHref = categoryEntry.href;
   initialCategoryKey = categoryEntry.label;
   browseByCategoryHref = categoriesHref;
+  alternateQuery = { kind: 'category', category: categoryEntry };
 } else {
   return Astro.redirect(getRaceListBaseHref(country, locale, content), 302);
 }
@@ -428,8 +438,13 @@ popularEntries = getScopedPopularNavigationEntries({
 });
 navigationJson = getBrowseNavigationJson({ entries: popularEntries, content, locale });
 
-const alternateRaceListHref = hasEnglishMerge(country)
-  ? `${localeBasePrefix(country, 'en')}${raceListSlug(loadIndexYaml(country, 'en'), country)}/`
+const alternateRaceListHref = alternateQuery
+  ? await getCalendarAlternateHref({
+      countryCode: country,
+      targetLocale: 'en',
+      query: alternateQuery,
+      currentHref,
+    })
   : undefined;
 ---
 
