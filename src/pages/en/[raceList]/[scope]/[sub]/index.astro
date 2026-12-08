@@ -8,10 +8,13 @@ import {
   raceListSlug,
   type Locale,
 } from '../../../../../lib/content';
+import {
+  getCalendarAlternateHref,
+  type CalendarAlternateQuery,
+} from '../../../../../lib/calendarAlternates';
 import { slugify } from '../../../../../lib/slugify';
 import { getListMapView } from '../../../../../lib/mapDefaults';
 import {
-  findMatchingBrowseCategory,
   getBrowseCategoriesIndexHref,
   getBrowseCategoryEntries,
   getBrowseCityRows,
@@ -209,7 +212,7 @@ let initialRaceType = '';
 let initialCategoryKey = '';
 let initialMonth = 'all';
 let browseByCategoryHref = overviewHref;
-let alternateRaceListHref: string | undefined;
+let alternateQuery: CalendarAlternateQuery | undefined;
 
 if (cityEntry) {
   rows = await getBrowseCityRows(country, cityEntry.key);
@@ -230,14 +233,7 @@ if (cityEntry) {
     { label: cityEntry.label },
   ];
   currentHref = cityEntry.href;
-
-  const nativeContent = loadIndexYaml(country, 'native');
-  const nativeOverview = await getBrowseOverviewData({
-    countryCode: country,
-    locale: 'native',
-    content: nativeContent,
-  });
-  alternateRaceListHref = nativeOverview.cities.find((item) => item.key === cityEntry.key)?.href;
+  alternateQuery = { kind: 'city', key: cityEntry.key };
 } else if (neighboringEntry) {
   rows = await getBrowseNeighboringRows(country, neighboringEntry.key);
   initialTotal = rows.length;
@@ -259,14 +255,7 @@ if (cityEntry) {
   currentHref = neighboringEntry.href;
   initialCounty = `__neighbor__:${neighboringEntry.key}`;
   browseByCategoryHref = neighboringHref;
-
-  const nativeContent = loadIndexYaml(country, 'native');
-  const nativeEntries = await getBrowseNeighboringEntries({
-    countryCode: country,
-    locale: 'native',
-    content: nativeContent,
-  });
-  alternateRaceListHref = nativeEntries.find((item) => item.key === neighboringEntry.key)?.href;
+  alternateQuery = { kind: 'neighboring-country', key: neighboringEntry.key };
 } else if (typeEntry) {
   const snapshot = await getRaceListSnapshot(country, {
     ...defaultUpcomingRaceListFilters(),
@@ -290,14 +279,7 @@ if (cityEntry) {
   ];
   currentHref = typeEntry.href;
   initialRaceType = typeEntry.key;
-
-  const nativeContent = loadIndexYaml(country, 'native');
-  const nativeOverview = await getBrowseOverviewData({
-    countryCode: country,
-    locale: 'native',
-    content: nativeContent,
-  });
-  alternateRaceListHref = nativeOverview.types.find((item) => item.key === typeEntry.key)?.href;
+  alternateQuery = { kind: 'race-type', key: typeEntry.key };
 } else if (countyEntry) {
   const countyScopedRows = (
     await getRaceListSnapshot(country, {
@@ -346,24 +328,7 @@ if (cityEntry) {
   currentHref = countyTypeEntry.href;
   initialCounty = countyEntry.key;
   initialRaceType = countyTypeEntry.key;
-
-  const nativeContent = loadIndexYaml(country, 'native');
-  const nativeSnapshot = await getRaceListSnapshot(country, {
-    ...defaultUpcomingRaceListFilters(),
-    county: countyEntry.key,
-  });
-  alternateRaceListHref = getScopedRaceTypeEntries({
-    rows: nativeSnapshot.rows,
-    countryCode: country,
-    locale: 'native',
-    content: nativeContent,
-    scopeKind: 'county',
-    scopeLabel: countyEntry.label,
-    scopeHref:
-      (await getBrowseOverviewData({ countryCode: country, locale: 'native', content: nativeContent })).counties.find(
-        (item) => item.key === countyEntry.key,
-      )?.href ?? countyEntry.href,
-  }).find((item) => item.key === countyTypeEntry.key)?.href;
+  alternateQuery = { kind: 'county-type', countyKey: countyEntry.key, raceTypeKey: countyTypeEntry.key };
 } else if (monthEntry) {
   const monthScopedRows = (
     await getRaceListSnapshot(country, {
@@ -412,29 +377,7 @@ if (cityEntry) {
   currentHref = monthTypeEntry.href;
   initialRaceType = monthTypeEntry.key;
   initialMonth = monthEntry.key;
-
-  const nativeContent = loadIndexYaml(country, 'native');
-  const nativeOverview = await getBrowseOverviewData({
-    countryCode: country,
-    locale: 'native',
-    content: nativeContent,
-  });
-  const nativeMonth = nativeOverview.months.find((item) => item.key === monthEntry.key);
-  if (nativeMonth) {
-    const nativeSnapshot = await getRaceListSnapshot(country, {
-      ...defaultUpcomingRaceListFilters(),
-      month: Number.parseInt(nativeMonth.key, 10),
-    });
-    alternateRaceListHref = getScopedRaceTypeEntries({
-      rows: nativeSnapshot.rows,
-      countryCode: country,
-      locale: 'native',
-      content: nativeContent,
-      scopeKind: 'month',
-      scopeLabel: nativeMonth.label,
-      scopeHref: nativeMonth.href,
-    }).find((item) => item.key === monthTypeEntry.key)?.href;
-  }
+  alternateQuery = { kind: 'month-type', monthKey: monthEntry.key, raceTypeKey: monthTypeEntry.key };
 } else if (categoryEntry) {
   const snapshot = await getCategorySnapshot({ countryCode: country, category: categoryEntry });
   rows = snapshot.rows;
@@ -457,15 +400,7 @@ if (cityEntry) {
   currentHref = categoryEntry.href;
   initialCategoryKey = categoryEntry.label;
   browseByCategoryHref = categoriesHref;
-
-  const nativeContent = loadIndexYaml(country, 'native');
-  const nativeCategories = await getBrowseCategoryEntries({
-    countryCode: country,
-    locale: 'native',
-    content: nativeContent,
-  });
-  const nativeMatch = findMatchingBrowseCategory(nativeCategories, categoryEntry);
-  alternateRaceListHref = nativeMatch?.href;
+  alternateQuery = { kind: 'category', category: categoryEntry };
 } else {
   return Astro.redirect(getRaceListBaseHref(country, locale, content), 302);
 }
@@ -496,6 +431,9 @@ popularEntries = getScopedPopularNavigationEntries({
   lockedCategoryLabel: categoryEntry?.label,
 });
 navigationJson = getBrowseNavigationJson({ entries: popularEntries, content, locale });
+const alternateRaceListHref = alternateQuery
+  ? await getCalendarAlternateHref({ countryCode: country, targetLocale: 'native', query: alternateQuery })
+  : undefined;
 ---
 
 <BrowseLayout

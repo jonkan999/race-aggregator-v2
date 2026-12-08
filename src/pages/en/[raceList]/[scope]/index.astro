@@ -8,6 +8,10 @@ import {
   raceListSlug,
   type Locale,
 } from '../../../../lib/content';
+import {
+  getCalendarAlternateHref,
+  type CalendarAlternateQuery,
+} from '../../../../lib/calendarAlternates';
 import { slugify } from '../../../../lib/slugify';
 import { getListMapView } from '../../../../lib/mapDefaults';
 import {
@@ -100,7 +104,7 @@ let itemListJson = '';
 let navigationJson: string | null = null;
 let popularEntries: Array<{ label: string; href: string; count: number }> = [];
 let initialCounty = '';
-let alternateRaceListHref: string | undefined;
+let alternateQuery: CalendarAlternateQuery | undefined;
 
 if (countyEntry) {
   const snapshot = await getRaceListSnapshot(country, {
@@ -141,14 +145,7 @@ if (countyEntry) {
   });
   navigationJson = getBrowseNavigationJson({ entries: popularEntries, content, locale });
   initialCounty = countyEntry.key;
-
-  const nativeContent = loadIndexYaml(country, 'native');
-  const nativeOverview = await getBrowseOverviewData({
-    countryCode: country,
-    locale: 'native',
-    content: nativeContent,
-  });
-  alternateRaceListHref = nativeOverview.counties.find((item) => item.key === countyEntry.key)?.href;
+  alternateQuery = { kind: 'county', key: countyEntry.key };
 } else if (monthEntry) {
   const snapshot = await getRaceListSnapshot(country, {
     ...defaultUpcomingRaceListFilters(),
@@ -187,14 +184,7 @@ if (countyEntry) {
     currentHref,
   });
   navigationJson = getBrowseNavigationJson({ entries: popularEntries, content, locale });
-
-  const nativeContent = loadIndexYaml(country, 'native');
-  const nativeOverview = await getBrowseOverviewData({
-    countryCode: country,
-    locale: 'native',
-    content: nativeContent,
-  });
-  alternateRaceListHref = nativeOverview.months.find((item) => item.key === monthEntry.key)?.href;
+  alternateQuery = { kind: 'month', key: monthEntry.key };
 } else if (isNeighboringIndex) {
   title = String(
     content.browse_neighboring?.title ?? content.browse_by_category?.neighboring ?? 'Neighboring Countries',
@@ -205,14 +195,14 @@ if (countyEntry) {
     { label: String(content.browse_by_category?.overview ?? ''), href: overviewHref },
     { label: title },
   ];
-  alternateRaceListHref = getBrowseNeighboringIndexHref(
-    country,
-    'native',
-    loadIndexYaml(country, 'native'),
-  );
+  alternateQuery = { kind: 'neighboring-index' };
 } else {
   return Astro.redirect(getRaceListBaseHref(country, locale, content), 302);
 }
+
+const alternateRaceListHref = alternateQuery
+  ? await getCalendarAlternateHref({ countryCode: country, targetLocale: 'native', query: alternateQuery })
+  : undefined;
 ---
 
 <BrowseLayout

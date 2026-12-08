@@ -11,9 +11,9 @@ const root = path.join(__dirname, '..');
 loadLocalEnvFiles(root);
 const snapshotDir = path.join(root, '.cache', 'race-list-build-snapshots');
 
-function runNodeScript(scriptPath, args = [], extraEnv = {}) {
+function runNodeScript(scriptPath, args = [], extraEnv = {}, nodeArgs = []) {
   return new Promise((resolve, reject) => {
-    const child = spawn(process.execPath, [scriptPath, ...args], {
+    const child = spawn(process.execPath, [...nodeArgs, scriptPath, ...args], {
       cwd: root,
       stdio: 'inherit',
       env: { ...process.env, ...extraEnv },
@@ -74,6 +74,7 @@ async function main() {
 
     await runNodeScript('./scripts/check-html-size-budget.mjs');
     await runNodeScript('./scripts/generate-sitemap.mjs');
+    await runNodeScript('./scripts/check-calendar-hreflang.mjs', [], {}, ['--experimental-strip-types']);
   } finally {
     if (markersBackup == null) {
       fs.rmSync(markersPath, { force: true });

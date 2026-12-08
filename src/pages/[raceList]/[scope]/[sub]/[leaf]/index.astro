@@ -3,11 +3,11 @@ import BrowseLayout from '../../../../../layouts/BrowseLayout.astro';
 import RaceListPageIsland from '../../../../../components/RaceListPageIsland';
 import {
   findCountryByRaceListSlug,
-  hasEnglishMerge,
   localeBasePrefix,
   loadIndexYaml,
   raceListSlug,
 } from '../../../../../lib/content';
+import { getCalendarAlternateHref } from '../../../../../lib/calendarAlternates';
 import { slugify } from '../../../../../lib/slugify';
 import { getListMapView } from '../../../../../lib/mapDefaults';
 import {
@@ -140,9 +140,11 @@ const navigationJson = getBrowseNavigationJson({
   content,
   locale: 'native',
 });
-const alternateRaceListHref = hasEnglishMerge(country)
-  ? `${localeBasePrefix(country, 'en')}${raceListSlug(loadIndexYaml(country, 'en'), country)}/`
-  : undefined;
+const alternateRaceListHref = await getCalendarAlternateHref({
+  countryCode: country,
+  targetLocale: 'en',
+  query: { kind: 'category-type', category, raceTypeKey },
+});
 ---
 
 <BrowseLayout

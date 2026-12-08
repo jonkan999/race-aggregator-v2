@@ -2,15 +2,14 @@
 import BrowseLayout from '../../../../../../layouts/BrowseLayout.astro';
 import RaceListPageIsland from '../../../../../../components/RaceListPageIsland';
 import {
-  hasEnglishMerge,
   localeBasePrefix,
   loadIndexYaml,
   raceListSlug,
 } from '../../../../../../lib/content';
+import { getCalendarAlternateHref } from '../../../../../../lib/calendarAlternates';
 import { slugify } from '../../../../../../lib/slugify';
 import { getListMapView } from '../../../../../../lib/mapDefaults';
 import {
-  findMatchingBrowseCategory,
   getBrowseCategoriesIndexHref,
   getBrowseCategoryEntries,
   getBrowseNavigationJson,
@@ -18,7 +17,6 @@ import {
   getCategoryItemListJson,
   getCategorySiblingNavigationEntries,
   getCategorySnapshot,
-  getCategoryTypePageHref,
   getRaceListBaseHref,
 } from '../../../../../../lib/raceBrowse';
 import { categoryFilterOptionsFromYaml } from '../../../../../../lib/categoryFilterOptions';
@@ -140,25 +138,11 @@ const navigationJson = getBrowseNavigationJson({
   locale: 'en',
 });
 
-let alternateRaceListHref: string | undefined;
-if (hasEnglishMerge(country)) {
-  const nativeContent = loadIndexYaml(country, 'native');
-  const nativeCategories = await getBrowseCategoryEntries({
-    countryCode: country,
-    locale: 'native',
-    content: nativeContent,
-  });
-  const nativeMatch = findMatchingBrowseCategory(nativeCategories, category);
-  if (nativeMatch) {
-    alternateRaceListHref = getCategoryTypePageHref({
-      countryCode: country,
-      locale: 'native',
-      content: nativeContent,
-      categorySlug: nativeMatch.slug,
-      raceTypeKey,
-    });
-  }
-}
+const alternateRaceListHref = await getCalendarAlternateHref({
+  countryCode: country,
+  targetLocale: 'native',
+  query: { kind: 'category-type', category, raceTypeKey },
+});
 ---
 
 <BrowseLayout

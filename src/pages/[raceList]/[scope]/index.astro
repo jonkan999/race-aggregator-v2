@@ -4,12 +4,15 @@ import BrowsePopularLinks from '../../../components/BrowsePopularLinks.astro';
 import RaceListPageIsland from '../../../components/RaceListPageIsland';
 import {
   findCountryByRaceListSlug,
-  hasEnglishMerge,
   localeBasePrefix,
   loadIndexYaml,
   raceListSlug,
   type Locale,
 } from '../../../lib/content';
+import {
+  getCalendarAlternateHref,
+  type CalendarAlternateQuery,
+} from '../../../lib/calendarAlternates';
 import { slugify } from '../../../lib/slugify';
 import { getListMapView } from '../../../lib/mapDefaults';
 import {
@@ -119,6 +122,7 @@ let itemListJson = '';
 let navigationJson: string | null = null;
 let popularEntries: Array<{ label: string; href: string; count: number }> = [];
 let initialCounty = '';
+let alternateQuery: CalendarAlternateQuery | undefined;
 
 if (countyEntry) {
   const snapshot = await getRaceListSnapshot(country, {
@@ -159,6 +163,7 @@ if (countyEntry) {
   });
   navigationJson = getBrowseNavigationJson({ entries: popularEntries, content, locale });
   initialCounty = countyEntry.key;
+  alternateQuery = { kind: 'county', key: countyEntry.key };
 } else if (monthEntry) {
   const snapshot = await getRaceListSnapshot(country, {
     ...defaultUpcomingRaceListFilters(),
@@ -197,6 +202,7 @@ if (countyEntry) {
     currentHref,
   });
   navigationJson = getBrowseNavigationJson({ entries: popularEntries, content, locale });
+  alternateQuery = { kind: 'month', key: monthEntry.key };
 } else if (isNeighboringIndex) {
   title = String(content.browse_neighboring?.title ?? content.browse_by_category?.neighboring ?? 'Närliggande länder');
   description = String(content.browse_neighboring?.meta_description ?? '');
@@ -205,12 +211,13 @@ if (countyEntry) {
     { label: String(content.browse_by_category?.overview ?? 'Bläddra'), href: overviewHref },
     { label: title },
   ];
+  alternateQuery = { kind: 'neighboring-index' };
 } else {
   return Astro.redirect(getRaceListBaseHref(country, locale, content), 302);
 }
 
-const alternateRaceListHref = hasEnglishMerge(country)
-  ? `${localeBasePrefix(country, 'en')}${raceListSlug(loadIndexYaml(country, 'en'), country)}/`
+const alternateRaceListHref = alternateQuery
+  ? await getCalendarAlternateHref({ countryCode: country, targetLocale: 'en', query: alternateQuery })
   : undefined;
 ---
 
