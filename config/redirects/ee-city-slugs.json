@@ -1,0 +1,17 @@
+{
+  "id": "ee-city-slugs",
+  "market": "ee",
+  "note": "Tallinna was the genitive used as the city name. The page is now the nominative Tallinn. 308 the old native and /en/ URLs. Hand-maintained; generate-market-routes.mjs must not write or clear this file.",
+  "redirects": [
+    {
+      "source": "/jooksuvoistlused/linnad/tallinna/:path*",
+      "destination": "/jooksuvoistlused/linnad/tallinn/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/tallinna/:path*",
+      "destination": "/en/race-calendar/cities/tallinn/:path*",
+      "permanent": true
+    }
+  ]
+}

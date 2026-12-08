@@ -1,0 +1,154 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import test from 'node:test';
+import { fileURLToPath } from 'node:url';
+import { loadIndexYaml } from '../src/lib/content.ts';
+import {
+  formatDateRange,
+  heroTitleParts,
+  homeTitle,
+  inPhrase,
+  loadPlaceForms,
+  placeTemplateValues,
+} from '../src/lib/placePhrases.ts';
+import { getBrowsePageSeoCopy } from '../src/lib/seoPageCopy.ts';
+import { loadRedirectConfigs, redirectToRoute } from '../scripts/merge-vercel-redirects.mjs';
+
+const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+test('homepage titles do not append a second country name', () => {
+  const pl = loadIndexYaml('pl', 'native');
+  assert.equal(homeTitle(pl, 'native'), 'Wszystko o bieganiu w Polsce');
+  const hero = heroTitleParts(pl, 'native');
+  assert.equal(`${hero.lead} ${hero.accent}`.trim(), 'Wszystko o bieganiu w Polsce');
+  assert.equal(hero.accent, 'w Polsce');
+
+  const ee = loadIndexYaml('ee', 'native');
+  assert.equal(homeTitle(ee, 'native'), 'Kõik jooksmisest Eestis');
+  assert.equal(heroTitleParts(ee, 'native').accent, 'Eestis');
+
+  const se = loadIndexYaml('se', 'native');
+  assert.equal(homeTitle(se, 'native'), 'Allt om löpning i Sverige');
+
+  const en = loadIndexYaml('pl', 'en');
+  assert.equal(homeTitle(en, 'en'), 'Everything about running in Poland');
+  assert.equal(heroTitleParts(en, 'en').accent, 'Poland');
+});
+
+test('browse templates use locative phrases and spaced genitive months', () => {
+  const content = loadIndexYaml('pl', 'native');
+  const category = getBrowsePageSeoCopy({
+    countryCode: 'pl',
+    locale: 'native',
+    content,
+    cacheKeys: ['category:place-forms-test'],
+    kind: 'category',
+    label: 'Maraton',
+  });
+  assert.equal(category.h1, 'Maraton biegi w Polsce');
+  assert.equal(category.title, 'Maraton biegi w Polsce | BiegajPL');
+  assert.doesNotMatch(category.h1, /w Polska\b/);
+
+  const city = getBrowsePageSeoCopy({
+    countryCode: 'pl',
+    locale: 'native',
+    content,
+    cacheKeys: ['city:place-forms-test-warszawa'],
+    kind: 'city',
+    label: 'Warszawa',
+  });
+  assert.equal(city.h1, 'Biegi w Warszawie i okolicach');
+  assert.match(city.title, /w Warszawie/);
+
+  const dated = formatDateRange({
+    forms: loadPlaceForms('pl'),
+    yearFrom: 2026,
+    monthFrom: '12',
+    yearTo: 2027,
+    monthTo: '12',
+    fromParticle: 'od',
+    toParticle: 'do',
+  });
+  assert.equal(dated, 'od grudnia 2026 do grudnia 2027');
+  assert.doesNotMatch(dated, /odgrudzień|dogrudzień/);
+
+  const german = formatDateRange({
+    forms: null,
+    yearFrom: 2026,
+    monthFrom: '12',
+    yearTo: 2027,
+    monthTo: '12',
+    fromParticle: 'von',
+    toParticle: 'bis',
+    monthName: () => 'Dezember',
+  });
+  assert.equal(german, 'von Dezember 2026 bis Dezember 2027');
+});
+
+test('a missing locative is a dash label, not a preposition plus the nominative', () => {
+  const forms = loadPlaceForms('pl');
+  assert.equal(inPhrase(forms, 'Atlantis'), '— Atlantis');
+  const values = placeTemplateValues({ forms, market: 'Polska', label: 'Atlantis', kind: 'county' });
+  assert.equal(values.label_in, '— Atlantis');
+  assert.equal(values.market_in, 'w Polsce');
+});
+
+test('sample markets render a locative country and a native city', () => {
+  const samples = [
+    ['cz', 'Česko', 'v Česku', 'Praha', 'v Praze'],
+    ['sk', 'Slovensko', 'na Slovensku', 'Bratislava', 'v Bratislave'],
+    ['rs', 'Srbija', 'u Srbiji', 'Beograd', 'u Beogradu'],
+    ['hu', 'Magyarország', 'Magyarországon', 'Budapest', 'Budapesten'],
+    ['lt', 'Lietuva', 'Lietuvoje', 'Vilnius', 'Vilniuje'],
+    ['lv', 'Latvija', 'Latvijā', 'Rīga', 'Rīgā'],
+    ['fi', 'Suomi', 'Suomessa', 'Helsinki', 'Helsingissä'],
+    ['ee', 'Eesti', 'Eestis', 'Tallinn', 'Tallinnas'],
+  ];
+  for (const [code, market, marketIn, city, cityIn] of samples) {
+    const forms = loadPlaceForms(code);
+    const values = placeTemplateValues({ forms, market, label: city, kind: 'city' });
+    assert.equal(values.market_in, marketIn, code);
+    assert.match(values.label_near, new RegExp(cityIn.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')), code);
+    const content = loadIndexYaml(code, 'native');
+    const title = homeTitle(content, 'native');
+    assert.equal(title.includes(`${content.country_native} ${content.country_native}`), false, title);
+    assert.doesNotMatch(title, new RegExp(`${marketIn} ${market}\\b`), title);
+  }
+});
+
+test('renamed city pages 308 from the old native and /en/ URLs', () => {
+  const configs = loadRedirectConfigs(path.join(repoRoot, 'config/redirects'));
+  const expectRedirect = (id, source, destination) => {
+    const config = configs.find((item) => item.id === id);
+    assert.ok(config, id);
+    const redirect = config.redirects.find((item) => item.source === source);
+    assert.ok(redirect, source);
+    assert.equal(redirect.destination, destination);
+    assert.equal(redirect.permanent, true);
+    const route = redirectToRoute(redirect);
+    assert.equal(route.status, 308);
+    assert.notEqual(route.headers.Location, undefined);
+  };
+  expectRedirect(
+    'pl-city-slugs',
+    '/kalendarz-biegow/miasta/warsaw/:path*',
+    '/kalendarz-biegow/miasta/warszawa/:path*',
+  );
+  expectRedirect(
+    'pl-city-slugs',
+    '/en/race-calendar/cities/warsaw/:path*',
+    '/en/race-calendar/cities/warszawa/:path*',
+  );
+  expectRedirect(
+    'ee-city-slugs',
+    '/jooksuvoistlused/linnad/tallinna/:path*',
+    '/jooksuvoistlused/linnad/tallinn/:path*',
+  );
+  expectRedirect(
+    'ee-city-slugs',
+    '/en/race-calendar/cities/tallinna/:path*',
+    '/en/race-calendar/cities/tallinn/:path*',
+  );
+  assert.equal(fs.existsSync(path.join(repoRoot, 'data/countries/pl/qualified_cities.yaml')), true);
+});

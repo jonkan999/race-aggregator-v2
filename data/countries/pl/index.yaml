@@ -342,62 +342,62 @@ seo_templates:
   title_parts:
     category: '{category} biegi'
     race_type: '{race_type}'
-    location: w {location}
+    location: {location_in}
     default: Wszystkie biegi
   paragraph_templates:
-    category_race_location: Znajdź {category} biegi typu {race_type} w {location}.
+    category_race_location: Znajdź {category} biegi typu {race_type} {location_in}.
     category_race: Odkryj {category} biegi typu {race_type} w całej Polsce.
-    category_location: Odkryj {category} biegi w {location}.
-    race_location: Zobacz wszystkie biegi typu {race_type} w {location}.
+    category_location: Odkryj {category} biegi {location_in}.
+    race_location: Zobacz wszystkie biegi typu {race_type} {location_in}.
     category_only: Znajdź biegi w kategorii {category} w całej Polsce.
     race_only: Odkryj biegi typu {race_type} we wszystkich województwach.
-    location_only: Zobacz wszystkie rodzaje biegów w {location}.
+    location_only: Zobacz wszystkie rodzaje biegów {location_in}.
     default_suffix: Tutaj znajdziesz daty, dystanse i wszystkie informacje, których potrzebujesz, aby zaplanować swój następny bieg.
   browse_page_templates:
     county:
-      title: '{label} biegi | {site_name}'
-      meta_description: Przeglądaj biegi w {label}. Porównuj terminy, dystanse, formaty zawodów i praktyczne informacje przed wyborem kolejnego startu.
-      h1: Biegi w {label}
-      paragraph: Ta strona zbiera biegi w {label}, aby łatwiej było porównywać terminy, dystanse, formaty zawodów i praktyczne informacje w jednym miejscu. Sprawdza się, gdy chcesz mieć lepszy przegląd przed wyborem kolejnego startu.
+      title: 'Biegi {label_in} | {site_name}'
+      meta_description: Przeglądaj biegi {label_in}. Porównuj terminy, dystanse, formaty zawodów i praktyczne informacje przed wyborem kolejnego startu.
+      h1: Biegi {label_in}
+      paragraph: Ta strona zbiera biegi {label_in}, aby łatwiej było porównywać terminy, dystanse, formaty zawodów i praktyczne informacje w jednym miejscu. Sprawdza się, gdy chcesz mieć lepszy przegląd przed wyborem kolejnego startu.
     city:
-      title: '{label} biegi | {site_name}'
+      title: 'Biegi {label_in} | {site_name}'
       meta_description: Znajdź biegi powiązane z {label}. Porównuj terminy, dystanse, pobliskie opcje i praktyczne informacje przed wyborem kolejnego startu.
-      h1: Biegi w okolicach {label}
+      h1: Biegi {label_near}
       paragraph: Ta strona miejska pomaga przeglądać biegi powiązane z {label}, w tym pobliskie alternatywy przydatne podczas planowania startu lub wyjazdu. Powstała po to, aby lokalne odkrywanie biegów było szybsze i łatwiejsze do porównania.
     month:
-      title: '{label} biegi | {site_name}'
-      meta_description: Przeglądaj biegi w {label} w {market}. Porównuj terminy, dystanse, typy biegów i praktyczne informacje podczas planowania sezonu.
-      h1: Biegi w {label}
-      paragraph: Ta strona jest dla biegaczy, którzy chcą oglądać kalendarz miesiąc po miesiącu i szybciej porównywać to, co dzieje się w {label}. Pomaga zawęzić wybór, zanim przejdziesz do porównywania dystansów, nawierzchni i lokalizacji.
+      title: 'Biegi {label_in} | {site_name}'
+      meta_description: Przeglądaj biegi {label_in} {market_in}. Porównuj terminy, dystanse, typy biegów i praktyczne informacje podczas planowania sezonu.
+      h1: Biegi {label_in}
+      paragraph: Ta strona jest dla biegaczy, którzy chcą oglądać kalendarz miesiąc po miesiącu i szybciej porównywać to, co dzieje się {label_in}. Pomaga zawęzić wybór, zanim przejdziesz do porównywania dystansów, nawierzchni i lokalizacji.
     race_type:
-      title: '{label} biegi w {market} | {site_name}'
-      meta_description: Przeglądaj {label_lower} biegi w {market}. Porównuj terminy, dystanse, lokalizacje i praktyczne informacje przed wyborem startu odpowiedniego dla Ciebie.
-      h1: '{label} biegi w {market}'
+      title: '{label} biegi {market_in} | {site_name}'
+      meta_description: Przeglądaj {label_lower} biegi {market_in}. Porównuj terminy, dystanse, lokalizacje i praktyczne informacje przed wyborem startu odpowiedniego dla Ciebie.
+      h1: '{label} biegi {market_in}'
       paragraph: Ta strona skupia się na biegach typu {label_lower} i daje czytelniejszy przegląd wtedy, gdy format zawodów jest równie ważny jak dystans. Użyj jej, aby porównywać opcje między województwami, terminami i praktycznymi szczegółami bez zaczynania od całego kalendarza.
     category:
-      title: '{label} biegi w {market} | {site_name}'
-      meta_description: Przeglądaj biegi {label} w {market}. Porównuj terminy, typy biegów, lokalizacje i praktyczne informacje przed wyborem kolejnego startu.
-      h1: '{label} biegi w {market}'
+      title: '{label} biegi {market_in} | {site_name}'
+      meta_description: Przeglądaj biegi {label} {market_in}. Porównuj terminy, typy biegów, lokalizacje i praktyczne informacje przed wyborem kolejnego startu.
+      h1: '{label} biegi {market_in}'
       paragraph: Ta strona dystansu i kategorii zbiera biegi pasujące do {label}, aby łatwiej było porównać najtrafniejsze opcje w jednym miejscu. Jest przeznaczona dla biegaczy, którzy chcą szybciej przejść od szerokiego przeglądu do krótkiej listy realnych startów.
     race_type_category:
-      title: '{label} biegi {secondary_label} w {market} | {site_name}'
-      meta_description: Przeglądaj biegi {label} w {market} w ramach typu {secondary_label_lower}. Porównuj terminy, lokalizacje i praktyczne informacje przed wyborem kolejnego startu.
-      h1: '{label} biegi w {market} ({secondary_label})'
-      paragraph: Ta strona zawęża kalendarz do biegów {label} w ramach typu {secondary_label_lower}, co pomaga wtedy, gdy zarówno dystans, jak i format zawodów wpływają na wybór. Użyj jej, aby porównać naprawdę podobne opcje przed zapisaniem się na bieg.
+      title: '{label} biegi {secondary_label} {market_in} | {site_name}'
+      meta_description: Przeglądaj biegi {label} {market_in} w ramach typu {secondary_label_lower}. Porównuj terminy, lokalizacje i praktyczne informacje przed wyborem kolejnego startu.
+      h1: '{label} biegi {market_in} ({secondary_label})'
+      paragraph: Ta strona zawęża kalendarz do biegó{label_in} w ramach typu {secondary_label_lower}, co pomaga wtedy, gdy zarówno dystans, jak i format zawodów wpływają na wybór. Użyj jej, aby porównać naprawdę podobne opcje przed zapisaniem się na bieg.
     race_type_county:
-      title: '{secondary_label} biegi w {label} | {site_name}'
-      meta_description: Przeglądaj biegi typu {secondary_label_lower} w {label}. Porównuj terminy, dystanse i praktyczne informacje przed wyborem kolejnego startu.
-      h1: '{secondary_label} biegi w {label}'
-      paragraph: Ta strona skupia się na biegach typu {secondary_label_lower} w {label}, dzięki czemu łatwiej porównać bardziej trafne opcje w tym samym regionie. Przydaje się wtedy, gdy na krótką listę wpływają zarówno geografia, jak i format zawodów.
+      title: '{secondary_label} biegi {label_in} | {site_name}'
+      meta_description: Przeglądaj biegi typu {secondary_label_lower} {label_in}. Porównuj terminy, dystanse i praktyczne informacje przed wyborem kolejnego startu.
+      h1: '{secondary_label} biegi {label_in}'
+      paragraph: Ta strona skupia się na biegach typu {secondary_label_lower} {label_in}, dzięki czemu łatwiej porównać bardziej trafne opcje w tym samym regionie. Przydaje się wtedy, gdy na krótką listę wpływają zarówno geografia, jak i format zawodów.
     race_type_month:
-      title: '{secondary_label} biegi w {label} | {site_name}'
-      meta_description: Przeglądaj biegi typu {secondary_label_lower} w {label_lower}. Porównuj terminy, dystanse i praktyczne informacje podczas planowania sezonu.
-      h1: '{secondary_label} biegi w {label}'
-      paragraph: Ta strona zbiera biegi typu {secondary_label_lower} w {label_lower} dla biegaczy, którzy najpierw planują kalendarz. Pomaga porównywać podobne formaty zawodów, zanim zawęzisz wybór według miejsca lub dystansu.
+      title: '{secondary_label} biegi {label_in} | {site_name}'
+      meta_description: Przeglądaj biegi typu {secondary_label_lower} {label_in}. Porównuj terminy, dystanse i praktyczne informacje podczas planowania sezonu.
+      h1: '{secondary_label} biegi {label_in}'
+      paragraph: Ta strona zbiera biegi typu {secondary_label_lower} {label_in} dla biegaczy, którzy najpierw planują kalendarz. Pomaga porównywać podobne formaty zawodów, zanim zawęzisz wybór według miejsca lub dystansu.
     race_type_city:
-      title: '{secondary_label} biegi w okolicach {label} | {site_name}'
+      title: '{secondary_label} biegi {label_near} | {site_name}'
       meta_description: Przeglądaj biegi typu {secondary_label_lower} powiązane z {label}. Porównuj terminy, dystanse i pobliskie opcje przed wyborem kolejnego startu.
-      h1: '{secondary_label} biegi w okolicach {label}'
+      h1: '{secondary_label} biegi {label_near}'
       paragraph: Ta strona zbiera biegi typu {secondary_label_lower} powiązane z {label}, aby lokalne odkrywanie startów było szybsze i łatwiejsze do porównania. Przydaje się, gdy szukasz konkretnego formatu biegu w pobliżu jednego miasta bez zaczynania od całego kalendarza.
 seo_generation:
   browse_model: gpt-5-mini

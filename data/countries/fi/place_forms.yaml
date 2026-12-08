@@ -1,0 +1,142 @@
+# Grammatical place phrases for generated titles.
+# `in` is the full locative phrase a template can drop in ("w Warszawie",
+# "Magyarországon"). `genitive` / `from` / `to` are the month forms the date
+# range needs. A missing `in` must never be filled with a preposition plus the
+# nominative. Aliases keep older English or wrong-case names matching races.
+inflected: true
+near_pattern: '{in} ja lähistöllä'
+date_range:
+  pattern: '{from} {year_from} {to} {year_to}'
+  single_pattern: '{in} {year}'
+country:
+  nominative: Suomi
+  in: Suomessa
+months:
+  '01':
+    nominative: Tammikuu
+    in: tammikuussa
+    from: tammikuusta
+    to: tammikuuhun
+  '02':
+    nominative: Helmikuu
+    in: helmikuussa
+    from: helmikuusta
+    to: helmikuuhun
+  '03':
+    nominative: Maaliskuu
+    in: maaliskuussa
+    from: maaliskuusta
+    to: maaliskuuhun
+  '04':
+    nominative: Huhtikuu
+    in: huhtikuussa
+    from: huhtikuusta
+    to: huhtikuuhun
+  '05':
+    nominative: Toukokuu
+    in: toukokuussa
+    from: toukokuusta
+    to: toukokuuhun
+  '06':
+    nominative: Kesäkuu
+    in: kesäkuussa
+    from: kesäkuusta
+    to: kesäkuuhun
+  '07':
+    nominative: Heinäkuu
+    in: heinäkuussa
+    from: heinäkuusta
+    to: heinäkuuhun
+  '08':
+    nominative: Elokuu
+    in: elokuussa
+    from: elokuusta
+    to: elokuuhun
+  '09':
+    nominative: Syyskuu
+    in: syyskuussa
+    from: syyskuusta
+    to: syyskuuhun
+  '10':
+    nominative: Lokakuu
+    in: lokakuussa
+    from: lokakuusta
+    to: lokakuuhun
+  '11':
+    nominative: Marraskuu
+    in: marraskuussa
+    from: marraskuusta
+    to: marraskuuhun
+  '12':
+    nominative: Joulukuu
+    in: joulukuussa
+    from: joulukuusta
+    to: joulukuuhun
+regions:
+  Ahvenanmaa:
+    in: Ahvenanmaalla
+  Etelä-Karjala:
+    in: Etelä-Karjalassa
+  Etelä-Pohjanmaa:
+    in: Etelä-Pohjanmaalla
+  Etelä-Savo:
+    in: Etelä-Savossa
+  Häme:
+    in: Hämeessä
+  Kainuu:
+    in: Kainuussa
+  Keski-Pohjanmaa:
+    in: Keski-Pohjanmaalla
+  Keski-Suomi:
+    in: Keski-Suomessa
+  Kymenlaakso:
+    in: Kymenlaaksossa
+  Lappi:
+    in: Lapissa
+  Pirkanmaa:
+    in: Pirkanmaalla
+  Pohjanmaa:
+    in: Pohjanmaalla
+  Pohjois-Karjala:
+    in: Pohjois-Karjalassa
+  Pohjois-Pohjanmaa:
+    in: Pohjois-Pohjanmaalla
+  Pohjois-Savo:
+    in: Pohjois-Savossa
+  Päijät-Häme:
+    in: Päijät-Hämeessä
+  Satakunta:
+    in: Satakunnassa
+  Uusimaa:
+    in: Uudellamaalla
+  Varsinais-Suomi:
+    in: Varsinais-Suomessa
+cities:
+  Helsinki:
+    in: Helsingissä
+  Jyväskylä:
+    in: Jyväskylässä
+  Tampere:
+    in: Tampereella
+  Salo:
+    in: Salossa
+  Seinäjoki:
+    in: Seinäjoella
+  Lahti:
+    in: Lahdessa
+  Lappeenranta:
+    in: Lappeenrannassa
+  Mikkeli:
+    in: Mikkelissä
+  Kotka:
+    in: Kotkassa
+  Joensuu:
+    in: Joensuussa
+  Rauma:
+    in: Raumalla
+  Oulu:
+    in: Oulussa
+  Kajaani:
+    in: Kajaanissa
+  Kokkola:
+    in: Kokkolassa

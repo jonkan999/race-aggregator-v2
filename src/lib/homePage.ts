@@ -1,4 +1,5 @@
 import { auxiliaryPageHref } from './auxiliaryPages';
+import { heroTitleParts as grammaticalHeroTitleParts, homeTitle as grammaticalHomeTitle } from './placePhrases';
 import { localeBasePrefix, raceListSlug, slugify, type IndexYaml, type Locale } from './content';
 import { getMarketRouteTargets } from './marketRouteTargets';
 import { resolveRaceDetailHref } from './marketRoutes';
@@ -627,7 +628,7 @@ export async function getHomePageData(args: {
   ].filter((stat) => stat.value && stat.label);
 
   return {
-    title: homeTitle(content),
+    title: homeTitle(content, locale),
     description: String(content.meta_description ?? ''),
     raceListHref,
     addRaceHref,
@@ -644,23 +645,18 @@ export async function getHomePageData(args: {
   };
 }
 
-/** Index title plus country name, unless the title already ends with it (avoids "i Norge Norge"). */
-export function homeTitle(content: Record<string, unknown>): string {
-  const base = String(content.title ?? '').trim();
-  const country = String(content.country_native ?? content.country ?? '').trim();
-  if (!country || base.toLowerCase().endsWith(country.toLowerCase())) return base;
-  return `${base} ${country}`.trim();
+/** Index title plus the country, unless a nominative or locative form is already there. */
+export function homeTitle(content: Record<string, unknown>, locale: 'native' | 'en' = 'native'): string {
+  return grammaticalHomeTitle(content, locale);
 }
 
 /**
  * Hero heading parts. When the YAML title already ends with the country ("Alt om løb i Danmark"),
  * the trailing country becomes the accent span instead of being printed twice.
  */
-export function heroTitleParts(content: Record<string, unknown>): { lead: string; accent: string } {
-  const title = String(content.title ?? '').trim();
-  const country = String(content.country_native ?? content.country ?? '').trim();
-  if (country && title.toLowerCase().endsWith(country.toLowerCase())) {
-    return { lead: title.slice(0, title.length - country.length).trim(), accent: country };
-  }
-  return { lead: title, accent: country };
+export function heroTitleParts(
+  content: Record<string, unknown>,
+  locale: 'native' | 'en' = 'native',
+): { lead: string; accent: string } {
+  return grammaticalHeroTitleParts(content, locale);
 }

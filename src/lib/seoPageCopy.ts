@@ -2,6 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import type { IndexYaml, Locale } from './content';
+import { placeTemplateValues } from './placePhrases';
 
 type RawSeoCacheEntry = {
   title?: string;
@@ -270,6 +271,12 @@ function browseTemplateValues(args: {
     site_name: siteName,
     market,
     market_lower: market.toLowerCase(),
+    ...placeTemplateValues({
+      forms: args.content.place_forms,
+      market,
+      label,
+      kind: args.kind,
+    }),
     label,
     label_lower: label.toLowerCase(),
     secondary_label: secondaryLabel,

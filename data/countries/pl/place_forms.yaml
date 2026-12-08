@@ -1,0 +1,194 @@
+# Grammatical place phrases for generated titles.
+# `in` is the full locative phrase a template can drop in ("w Warszawie",
+# "Magyarországon"). `genitive` / `from` / `to` are the month forms the date
+# range needs. A missing `in` must never be filled with a preposition plus the
+# nominative. Aliases keep older English or wrong-case names matching races.
+inflected: true
+near_pattern: '{in} i okolicach'
+date_range:
+  from_particle: od
+  to_particle: do
+  pattern: '{from_particle} {from} {year_from} {to_particle} {to} {year_to}'
+  single_pattern: '{in} {year}'
+country:
+  nominative: Polska
+  in: w Polsce
+months:
+  '01':
+    nominative: Styczeń
+    genitive: stycznia
+    in: w styczniu
+  '02':
+    nominative: Luty
+    genitive: lutego
+    in: w lutym
+  '03':
+    nominative: Marzec
+    genitive: marca
+    in: w marcu
+  '04':
+    nominative: Kwiecień
+    genitive: kwietnia
+    in: w kwietniu
+  '05':
+    nominative: Maj
+    genitive: maja
+    in: w maju
+  '06':
+    nominative: Czerwiec
+    genitive: czerwca
+    in: w czerwcu
+  '07':
+    nominative: Lipiec
+    genitive: lipca
+    in: w lipcu
+  '08':
+    nominative: Sierpień
+    genitive: sierpnia
+    in: w sierpniu
+  '09':
+    nominative: Wrzesień
+    genitive: września
+    in: we wrześniu
+  '10':
+    nominative: Październik
+    genitive: października
+    in: w październiku
+  '11':
+    nominative: Listopad
+    genitive: listopada
+    in: w listopadzie
+  '12':
+    nominative: Grudzień
+    genitive: grudnia
+    in: w grudniu
+regions:
+  Dolnośląskie:
+    in: w Dolnośląskiem
+  Kujawsko-Pomorskie:
+    in: w Kujawsko-Pomorskiem
+  Lubelskie:
+    in: w Lubelskiem
+  Lubuskie:
+    in: w Lubuskiem
+  Mazowieckie:
+    in: w Mazowieckiem
+  Małopolskie:
+    in: w Małopolskiem
+  Opolskie:
+    in: w Opolskiem
+  Podkarpackie:
+    in: w Podkarpackiem
+  Podlaskie:
+    in: w Podlaskiem
+  Pomorskie:
+    in: w Pomorskiem
+  Warmińsko-Mazurskie:
+    in: w Warmińsko-Mazurskiem
+  Wielkopolskie:
+    in: w Wielkopolskiem
+  Zachodniopomorskie:
+    in: w Zachodniopomorskiem
+  Łódzkie:
+    in: w Łódzkiem
+  Śląskie:
+    in: w Śląskiem
+  Świętokrzyskie:
+    in: w Świętokrzyskiem
+cities:
+  Tychy:
+    in: w Tychach
+  Poznań:
+    in: w Poznaniu
+  Warszawa:
+    in: w Warszawie
+    aliases:
+    - Warsaw
+  Wrocław:
+    in: we Wrocławiu
+  Kraków:
+    in: w Krakowie
+  Gniezno:
+    in: w Gnieźnie
+  Świdnica:
+    in: w Świdnicy
+  Gdańsk:
+    in: w Gdańsku
+  Gdynia:
+    in: w Gdyni
+  Częstochowa:
+    in: w Częstochowie
+  Nowy Sącz:
+    in: w Nowym Sączu
+  Stargard:
+    in: w Stargardzie
+  Pabianice:
+    in: w Pabianicach
+  Inowrocław:
+    in: w Inowrocławiu
+  Olsztyn:
+    in: w Olsztynie
+  Piotrków Trybunalski:
+    in: w Piotrkowie Trybunalskim
+  Tarnów:
+    in: w Tarnowie
+  Jelenia Góra:
+    in: w Jeleniej Górze
+  Ostrów Wielkopolski:
+    in: w Ostrowie Wielkopolskim
+  Leszno:
+    in: w Lesznie
+  Legnica:
+    in: w Legnicy
+  Elbląg:
+    in: w Elblągu
+  Zielona Góra:
+    in: w Zielonej Górze
+  Koszalin:
+    in: w Koszalinie
+  Rzeszów:
+    in: w Rzeszowie
+  Grudziądz:
+    in: w Grudziądzu
+  Słupsk:
+    in: w Słupsku
+  Mielec:
+    in: w Mielcu
+  Kielce:
+    in: w Kielcach
+  Radom:
+    in: w Radomiu
+  Ełk:
+    in: w Ełku
+  Białystok:
+    in: w Białymstoku
+  Siedlce:
+    in: w Siedlcach
+  Włocławek:
+    in: we Włocławku
+  Konin:
+    in: w Koninie
+  Przemyśl:
+    in: w Przemyślu
+  Suwałki:
+    in: w Suwałkach
+  Piła:
+    in: w Pile
+  Ostrowiec Świętokrzyski:
+    in: w Ostrowcu Świętokrzyskim
+  Płock:
+    in: w Płocku
+  Lublin:
+    in: w Lublinie
+  Łomża:
+    in: w Łomży
+  Gorzów Wielkopolski:
+    in: w Gorzowie Wielkopolskim
+  Zamość:
+    in: w Zamościu
+  Biała Podlaska:
+    in: w Białej Podlaskiej
+  Stalowa Wola:
+    in: w Stalowej Woli
+  Chełm:
+    in: w Chełmie

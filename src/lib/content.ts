@@ -3,6 +3,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { resolveMarketDataRoot } from './market';
+import { loadPlaceForms, type PlaceForms } from './placePhrases';
 import { slugify } from './slugify';
 
 export type Locale = 'native' | 'en';
@@ -62,6 +63,8 @@ export type IndexYaml = {
   country_code?: string;
   country_language?: string;
   country_language_code?: string;
+  /** Native locative phrases. Attached at load time for the native locale. */
+  place_forms?: PlaceForms;
   race_list_title?: string;
   race_list_meta_description_1?: string;
   race_list_meta_description_2?: string;
@@ -298,6 +301,9 @@ export function loadIndexYaml(countryCode: string, locale: Locale): IndexYaml {
   const resolved = resolveContentPlaceholders(doc) as IndexYaml;
   if (typeof resolved.base_url === 'string' && resolved.base_url.trim()) {
     resolved.base_url = toServingBaseUrl(resolved.base_url);
+  }
+  if (locale === 'native') {
+    resolved.place_forms = loadPlaceForms(countryCode) ?? undefined;
   }
   indexYamlCache.set(cacheKey, resolved);
   return resolved;

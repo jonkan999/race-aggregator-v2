@@ -1,0 +1,132 @@
+# Grammatical place phrases for generated titles.
+# `in` is the full locative phrase a template can drop in ("w Warszawie",
+# "Magyarországon"). `genitive` / `from` / `to` are the month forms the date
+# range needs. A missing `in` must never be filled with a preposition plus the
+# nominative. Aliases keep older English or wrong-case names matching races.
+inflected: true
+near_pattern: '{in} a okolí'
+date_range:
+  from_particle: od
+  to_particle: do
+  pattern: '{from_particle} {from} {year_from} {to_particle} {to} {year_to}'
+  single_pattern: '{in} {year}'
+country:
+  nominative: Česko
+  in: v Česku
+months:
+  '01':
+    nominative: leden
+    genitive: ledna
+    in: v lednu
+  '02':
+    nominative: únor
+    genitive: února
+    in: v únoru
+  '03':
+    nominative: březen
+    genitive: března
+    in: v březnu
+  '04':
+    nominative: duben
+    genitive: dubna
+    in: v dubnu
+  '05':
+    nominative: květen
+    genitive: května
+    in: v květnu
+  '06':
+    nominative: červen
+    genitive: června
+    in: v červnu
+  '07':
+    nominative: červenec
+    genitive: července
+    in: v červenci
+  '08':
+    nominative: srpen
+    genitive: srpna
+    in: v srpnu
+  '09':
+    nominative: září
+    genitive: září
+    in: v září
+  '10':
+    nominative: říjen
+    genitive: října
+    in: v říjnu
+  '11':
+    nominative: listopad
+    genitive: listopadu
+    in: v listopadu
+  '12':
+    nominative: prosinec
+    genitive: prosince
+    in: v prosinci
+regions:
+  Hlavní město Praha:
+    in: v hlavním městě Praze
+  Středočeský kraj:
+    in: ve Středočeském kraji
+  Jihočeský kraj:
+    in: v Jihočeském kraji
+  Plzeňský kraj:
+    in: v Plzeňském kraji
+  Karlovarský kraj:
+    in: v Karlovarském kraji
+  Ústecký kraj:
+    in: v Ústeckém kraji
+  Liberecký kraj:
+    in: v Libereckém kraji
+  Královéhradecký kraj:
+    in: v Královéhradeckém kraji
+  Pardubický kraj:
+    in: v Pardubickém kraji
+  Kraj Vysočina:
+    in: v Kraji Vysočina
+  Jihomoravský kraj:
+    in: v Jihomoravském kraji
+  Olomoucký kraj:
+    in: v Olomouckém kraji
+  Zlínský kraj:
+    in: ve Zlínském kraji
+  Moravskoslezský kraj:
+    in: v Moravskoslezském kraji
+cities:
+  Praha:
+    in: v Praze
+  Ostrava:
+    in: v Ostravě
+  Brno:
+    in: v Brně
+  Olomouc:
+    in: v Olomouci
+  Liberec:
+    in: v Liberci
+  Hradec Králové:
+    in: v Hradci Králové
+  Zlín:
+    in: ve Zlíně
+  Ústí nad Labem:
+    in: v Ústí nad Labem
+  Příbram:
+    in: v Příbrami
+  Mladá Boleslav:
+    in: v Mladé Boleslavi
+  Plzeň:
+    in: v Plzni
+  Jihlava:
+    in: v Jihlavě
+  České Budějovice:
+    in: v Českých Budějovicích
+  Šumperk:
+    in: ve Šumperku
+  Kolín:
+    in: v Kolíně
+  Karlovy Vary:
+    in: v Karlových Varech
+  Tábor:
+    in: v Táboře
+  Břeclav:
+    in: v Břeclavi
+  Znojmo:
+    in: ve Znojmě

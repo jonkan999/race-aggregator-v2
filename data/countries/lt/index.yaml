@@ -342,50 +342,50 @@ seo_templates:
     default_suffix: Čia rasite datas, distancijas ir praktinę informaciją kitam bėgimui.
   browse_page_templates:
     county:
-      title: '{label} bėgimai | {site_name}'
-      meta_description: Naršykite bėgimo varžybas apskrityje {label}. Palyginkite datas, distancijas ir praktinę informaciją.
-      h1: Bėgimai apskrityje {label}
+      title: 'Bėgimai {label_in} | {site_name}'
+      meta_description: Naršykite bėgimo varžybas {label_in}. Palyginkite datas, distancijas ir praktinę informaciją.
+      h1: Bėgimai {label_in}
       paragraph: Šiame puslapyje surinkti {label} bėgimai, kad būtų lengviau palyginti datas, distancijas ir varžybų formatą.
     city:
-      title: '{label} bėgimai | {site_name}'
-      meta_description: Raskite bėgimus, susijusius su miestu {label}. Palyginkite datas, distancijas ir netoliese esančius variantus.
-      h1: Bėgimai prie {label}
-      paragraph: Šis miesto puslapis padeda naršyti su {label} susijusius bėgimus, įskaitant netoliese esančias alternatyvas.
+      title: 'Bėgimai {label_in} | {site_name}'
+      meta_description: Raskite bėgimus, susijusius {label_in}. Palyginkite datas, distancijas ir netoliese esančius variantus.
+      h1: Bėgimai {label_near}
+      paragraph: Šis miesto puslapis padeda naršyti {label_in} susijusius bėgimus, įskaitant netoliese esančias alternatyvas.
     month:
-      title: '{label} bėgimai | {site_name}'
-      meta_description: Naršykite {label} mėnesio bėgimus rinkoje {market}. Palyginkite datas, distancijas ir tipus.
-      h1: Bėgimai {label} mėnesį
+      title: 'Bėgimai {label_in} | {site_name}'
+      meta_description: Naršykite {label_in} bėgimus {market_in}. Palyginkite datas, distancijas ir tipus.
+      h1: Bėgimai {label_in}
       paragraph: Šis puslapis skirtas bėgikams, kurie nori matyti kalendorių pagal mėnesį ir greičiau palyginti, kas vyksta {label}.
     race_type:
-      title: '{label} bėgimai rinkoje {market} | {site_name}'
-      meta_description: Naršykite {label_lower} bėgimus rinkoje {market}. Palyginkite datas, distancijas ir vietas.
-      h1: '{label} bėgimai rinkoje {market}'
+      title: '{label} bėgimai {market_in} | {site_name}'
+      meta_description: Naršykite {label_lower} bėgimus {market_in}. Palyginkite datas, distancijas ir vietas.
+      h1: '{label} bėgimai {market_in}'
       paragraph: Šis puslapis telkiasi į {label_lower} bėgimus ir padeda palyginti variantus, kai svarbus ir formatas, ir distancija.
     category:
-      title: '{label} bėgimai rinkoje {market} | {site_name}'
-      meta_description: Naršykite {label} bėgimus rinkoje {market}. Palyginkite datas, tipus ir vietas.
-      h1: '{label} bėgimai rinkoje {market}'
+      title: '{label} bėgimai {market_in} | {site_name}'
+      meta_description: Naršykite {label} bėgimus {market_in}. Palyginkite datas, tipus ir vietas.
+      h1: '{label} bėgimai {market_in}'
       paragraph: Šis distancijos ir kategorijos puslapis surenka varžybas, atitinkančias {label}.
     race_type_category:
-      title: '{label} {secondary_label} bėgimai rinkoje {market} | {site_name}'
-      meta_description: Naršykite {label} bėgimus rinkoje {market} pagal tipą {secondary_label_lower}.
-      h1: '{label} bėgimai rinkoje {market} ({secondary_label})'
+      title: '{label} {secondary_label} bėgimai {market_in} | {site_name}'
+      meta_description: Naršykite {label} bėgimus {market_in} pagal tipą {secondary_label_lower}.
+      h1: '{label} bėgimai {market_in} ({secondary_label})'
       paragraph: Šis puslapis susiaurina kalendorių iki {label} varžybų {secondary_label_lower} tipe.
     race_type_county:
-      title: '{secondary_label} bėgimai apskrityje {label} | {site_name}'
-      meta_description: Naršykite {secondary_label_lower} bėgimus apskrityje {label}.
-      h1: '{secondary_label} bėgimai apskrityje {label}'
-      paragraph: Šiame puslapyje surinkti {secondary_label_lower} bėgimai apskrityje {label}.
+      title: '{secondary_label} bėgimai {label_in} | {site_name}'
+      meta_description: Naršykite {secondary_label_lower} bėgimus {label_in}.
+      h1: '{secondary_label} bėgimai {label_in}'
+      paragraph: Šiame puslapyje surinkti {secondary_label_lower} bėgimai {label_in}.
     race_type_month:
-      title: '{secondary_label} races in {label} | {site_name}'
-      meta_description: Browse {secondary_label_lower} races in {label_lower}. Compare dates, distances and practical details while planning your season.
-      h1: '{secondary_label} races in {label}'
-      paragraph: This page gathers {secondary_label_lower} races in {label_lower} for runners who plan around the calendar first. It helps you compare similar race formats before narrowing further by place or distance.
+      title: '{secondary_label} bėgimai {label_in} | {site_name}'
+      meta_description: Naršykite {secondary_label_lower} bėgimus {label_in}.
+      h1: '{secondary_label} bėgimai {label_in}'
+      paragraph: Šiame puslapyje surinkti {secondary_label_lower} bėgimai {label_in}.
     race_type_city:
-      title: '{secondary_label} races near {label} | {site_name}'
-      meta_description: Browse {secondary_label_lower} races linked to {label}. Compare dates, distances and nearby options before choosing your next race.
-      h1: '{secondary_label} races near {label}'
-      paragraph: This page gathers {secondary_label_lower} races connected to {label} to make local race discovery faster to compare. It is useful when you want a specific race format near one city without starting from the full calendar.
+      title: '{secondary_label} bėgimai {label_near} | {site_name}'
+      meta_description: Naršykite {secondary_label_lower} bėgimus {label_near}.
+      h1: '{secondary_label} bėgimai {label_near}'
+      paragraph: Šiame puslapyje surinkti {secondary_label_lower} bėgimai {label_near}.
 seo_generation:
   browse_model: gpt-5-mini
   browse_system_prompt: 'You write evergreen SEO copy for indexable running race browse pages. Write for humans first, search intent second. Output valid JSON only. Keep the copy timeless: never mention a current year, current counts, limited-time wording, or freshness claims. Avoid keyword stuffing, hype, clickbait, superlatives, and unverifiable claims. Make each page clearly distinct based on the provided route context. Use natural Lithuanian suitable for a running calendar in Lithuania. Prefer concise titles, concise H1s, meta descriptions around 120-160 characters when practical, and a paragraph of 2-3 short sentences.'

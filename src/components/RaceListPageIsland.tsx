@@ -25,6 +25,7 @@ import {
   supportedFlagCode,
 } from '../lib/raceCardDisplay';
 import { cityNamesMatch } from '../lib/cityNames';
+import { formatDateRange, regionHeading, type PlaceForms } from '../lib/placePhrases';
 import {
   ALL_NEIGHBORING_COUNTIES_VALUE,
   isDomesticOrigin,
@@ -321,6 +322,7 @@ export default function RaceListPageIsland(props: {
   sectionRaceCardHeaderDateRangeFrom?: string;
   sectionRaceCardHeaderDateRangeTo?: string;
   sectionRaceCardHeaderDateRangeSingle?: string;
+  placeForms?: PlaceForms | null;
   raceCardCta: string;
   altPrefix: string;
   racePageFolder: string;
@@ -395,6 +397,7 @@ export default function RaceListPageIsland(props: {
     sectionRaceCardHeaderDateRangeFrom = '',
     sectionRaceCardHeaderDateRangeTo = '',
     sectionRaceCardHeaderDateRangeSingle = '',
+    placeForms = null,
     raceCardCta,
     altPrefix,
     racePageFolder,
@@ -1177,22 +1180,35 @@ export default function RaceListPageIsland(props: {
 
   const dateRangeTitle = useMemo(() => {
     if (!dateFrom || !dateTo) return '';
-
-    const from = new Date(dateFrom);
-    const to = new Date(dateTo);
-    if (Number.isNaN(from.getTime()) || Number.isNaN(to.getTime())) return '';
-
+    const read = (value: string) => {
+      const match = /^(\d{4})-(\d{2})-(\d{2})/.exec(value);
+      if (match) return { year: Number(match[1]), month: match[2] };
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) return null;
+      return { year: date.getFullYear(), month: String(date.getMonth() + 1).padStart(2, '0') };
+    };
+    const from = read(dateFrom);
+    const to = read(dateTo);
+    if (!from || !to) return '';
     const localeCode = routeLocale === 'en' ? 'en' : translationLocale || 'sv';
-    const fromMonth = from.toLocaleString(localeCode, { month: 'long' });
-    const toMonth = to.toLocaleString(localeCode, { month: 'long' });
-    const fromYear = from.getFullYear();
-    const toYear = to.getFullYear();
-
-    if (fromMonth === toMonth && fromYear === toYear) {
-      return ` ${sectionRaceCardHeaderDateRangeSingle}${fromMonth} ${fromYear}`;
-    }
-
-    return ` ${sectionRaceCardHeaderDateRangeFrom}${fromMonth} ${fromYear} ${sectionRaceCardHeaderDateRangeTo}${toMonth} ${toYear}`;
+    const text = formatDateRange({
+      forms: placeForms,
+      locale: routeLocale,
+      yearFrom: from.year,
+      monthFrom: from.month,
+      yearTo: to.year,
+      monthTo: to.month,
+      fromParticle: sectionRaceCardHeaderDateRangeFrom,
+      toParticle: sectionRaceCardHeaderDateRangeTo,
+      singleParticle: sectionRaceCardHeaderDateRangeSingle,
+      monthName: (monthKey) => {
+        const stored = monthMapping[monthKey];
+        if (stored) return stored;
+        const date = new Date(Date.UTC(2026, Number(monthKey) - 1, 1));
+        return date.toLocaleString(localeCode, { month: 'long', timeZone: 'UTC' });
+      },
+    });
+    return text ? ` ${text}` : '';
   }, [
     dateFrom,
     dateTo,
@@ -1201,7 +1217,20 @@ export default function RaceListPageIsland(props: {
     sectionRaceCardHeaderDateRangeFrom,
     sectionRaceCardHeaderDateRangeTo,
     sectionRaceCardHeaderDateRangeSingle,
+    placeForms,
+    monthMapping,
   ]);
+
+  const regionHeadingParts = useMemo(
+    () =>
+      regionHeading({
+        forms: placeForms,
+        locale: routeLocale,
+        name: selectedRegionTitle,
+        separator: sectionRaceCardHeaderSeparator,
+      }),
+    [placeForms, routeLocale, selectedRegionTitle, sectionRaceCardHeaderSeparator],
+  );
 
   const highlightInsertionIndex = rows.length > 1 ? 1 : 0;
   const orderedMonthEntries = useMemo(
@@ -1416,10 +1445,22 @@ export default function RaceListPageIsland(props: {
             </p>
             <h2 className="section-header phone-min-height-51rem">
               {sectionRaceCardCategoryPrefix}{' '}
-              <span id="race-cards-title-category">{selectedCategoryTitle}</span>{' '}
+              {selectedCategoryTitle ? (
+                <>
+                  <span id="race-cards-title-category">{selectedCategoryTitle}</span>{' '}
+                </>
+              ) : (
+                <span id="race-cards-title-category" />
+              )}
               {sectionRaceCardCategorySuffix}{' '}
-              <span id="race-cards-title-separator">{sectionRaceCardHeaderSeparator}</span>{' '}
-              <span id="race-cards-title-region">{selectedRegionTitle}</span>
+              {regionHeadingParts.separator ? (
+                <>
+                  <span id="race-cards-title-separator">{regionHeadingParts.separator}</span>{' '}
+                </>
+              ) : (
+                <span id="race-cards-title-separator" />
+              )}
+              <span id="race-cards-title-region">{regionHeadingParts.region}</span>
               <span id="date-range">{dateRangeTitle}</span>
             </h2>
           </div>
