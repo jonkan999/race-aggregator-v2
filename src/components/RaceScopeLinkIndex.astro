@@ -91,8 +91,7 @@ const items = rows.map((row, index) => {
             {
               childLinks.map((link) => (
                 <li>
-                  <a href={link.href}>{link.label}</a>
-                  <span class="race-scope-index__count">{link.count}</span>
+                  <a href={link.href}>{link.label} ({link.count})</a>
                 </li>
               ))
             }
@@ -104,8 +103,7 @@ const items = rows.map((row, index) => {
           items.map((item) => (
             <li>
               <a class="race-scope-index__link" href={item.href} data-race-id={item.id}>
-                <span class="race-scope-index__name">{item.name}</span>
-                {item.date ? <span class="race-scope-index__date">{item.date}</span> : null}
+                {item.date ? `${item.name}, ${item.date}` : item.name}
               </a>
             </li>
           ))
@@ -120,7 +118,7 @@ const items = rows.map((row, index) => {
     width: min(118rem, calc(100% - 3.2rem));
     margin: 3.2rem auto 4.8rem;
     content-visibility: auto;
-    contain-intrinsic-size: auto 6000px;
+    contain-intrinsic-size: auto 1200px;
   }
 
   .race-scope-index__scopes {
@@ -137,12 +135,6 @@ const items = rows.map((row, index) => {
     font-size: 1.6rem;
     text-decoration: underline;
     text-underline-offset: 0.15em;
-  }
-
-  .race-scope-index__count {
-    margin-left: 0.4rem;
-    color: var(--color-grey-dark-1);
-    font-size: 1.4rem;
   }
 
   .race-scope-index h2 {
@@ -162,28 +154,15 @@ const items = rows.map((row, index) => {
   }
 
   .race-scope-index__link {
-    display: flex;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 0.2rem;
     color: var(--color-primary);
     font-size: 1.6rem;
     line-height: 1.35;
-    text-decoration: none;
-  }
-
-  .race-scope-index__link:hover .race-scope-index__name,
-  .race-scope-index__link:focus-visible .race-scope-index__name {
-    color: var(--color-primary-tint);
-  }
-
-  .race-scope-index__name {
     text-decoration: underline;
     text-underline-offset: 0.15em;
   }
 
-  .race-scope-index__date {
-    color: var(--color-grey-dark-1);
-    font-size: 1.4rem;
+  .race-scope-index__link:hover,
+  .race-scope-index__link:focus-visible {
+    color: var(--color-primary-tint);
   }
 </style>
