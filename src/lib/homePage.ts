@@ -24,6 +24,7 @@ import {
   primaryRaceImageUrl,
   splitDistanceVerbose,
 } from './raceCardDisplay';
+import { isFeaturedBlocked } from './featuredRace';
 
 export type HomeRaceEntry = {
   id: string;
@@ -520,6 +521,7 @@ export async function getHomePageData(args: {
   });
 
   const featuredRaces = imageFirstRows
+    .filter((row) => !isFeaturedBlocked(row))
     .slice(0, 8)
     .map((row) =>
       toHomeRaceEntry({
