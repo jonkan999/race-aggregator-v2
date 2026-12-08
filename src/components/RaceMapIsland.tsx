@@ -1,7 +1,8 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
-import mapboxgl from 'mapbox-gl';
-import 'mapbox-gl/dist/mapbox-gl.css';
+import type mapboxgl from 'mapbox-gl';
 import { formatDistanceSegment, splitDistanceVerbose } from '../lib/raceCardDisplay';
+import { CALENDAR_MAP_NARROW_MEDIA, shouldActivateCalendarMap } from '../lib/mapActivation';
+import { loadMapbox } from '../lib/loadMapbox';
 import type { CategoryFilterOption } from '../lib/categoryFilterOptions';
 import {
   parseNeighboringSelection,
@@ -115,7 +116,7 @@ function matchesDistanceRange(distanceVerbose: string | null | undefined, minKm:
 }
 
 function readFeatureId(
-  feature: mapboxgl.MapboxGeoJSONFeature | null | undefined,
+  feature: { properties?: { id?: unknown } | null } | null | undefined,
 ): string | null {
   const raw = feature?.properties?.id;
   return typeof raw === 'string' && raw.trim() ? raw : null;
@@ -213,6 +214,9 @@ export default function RaceMapIsland(props: {
   markersLoadError: string;
   mapNotConfiguredMessage: string;
   onMapInstance?: (map: mapboxgl.Map | null) => void;
+  /** When set, Mapbox boots only while this pane is the one CSS is showing. */
+  mobileMapOpen?: boolean;
+  desktopMapOpen?: boolean;
   hideToolbar?: boolean;
   neighboringCountries?: NeighboringCountryOption[];
   neighboringMapTitle?: string;
@@ -248,6 +252,8 @@ export default function RaceMapIsland(props: {
     markersLoadError,
     mapNotConfiguredMessage,
     onMapInstance,
+    mobileMapOpen,
+    desktopMapOpen,
     hideToolbar = false,
     neighboringCountries = [],
     neighboringMapTitle = '',
@@ -269,6 +275,7 @@ export default function RaceMapIsland(props: {
   const [selectedIndex, setSelectedIndex] = useState(0);
   const [selectedClusterId, setSelectedClusterId] = useState<number | null>(null);
   const [isMobileViewport, setIsMobileViewport] = useState(false);
+  const [mapRequested, setMapRequested] = useState(false);
   const marketRouteTargets = useMemo(() => getBrowserMarketRouteTargets(), []);
 
   const filteredRaces = useMemo(() => {
@@ -379,6 +386,23 @@ export default function RaceMapIsland(props: {
   }, [selectedRaceIds.length, selectedRaces.length]);
 
   useEffect(() => {
+    const media = window.matchMedia(CALENDAR_MAP_NARROW_MEDIA);
+    const sync = () => {
+      setMapRequested(
+        shouldActivateCalendarMap({
+          narrowLayout: media.matches,
+          mobileMapOpen,
+          desktopMapOpen,
+        }),
+      );
+    };
+    sync();
+    media.addEventListener('change', sync);
+    return () => media.removeEventListener('change', sync);
+  }, [mobileMapOpen, desktopMapOpen]);
+
+  useEffect(() => {
+    if (!mapRequested) return;
     const url = `/markers-${countryCode.toLowerCase()}.json`;
     fetch(url)
       .then((response) => {
@@ -398,6 +422,7 @@ export default function RaceMapIsland(props: {
         setLoadError(markersLoadError);
       });
   }, [
+    mapRequested,
     countryCode,
     markersLoadError,
   ]);
@@ -417,49 +442,63 @@ export default function RaceMapIsland(props: {
   }, []);
 
   useEffect(() => {
-    if (!mapboxToken?.trim() || !containerRef.current) return;
+    if (!mapRequested || !mapboxToken?.trim() || !containerRef.current) return;
 
-    if (typeof mapboxgl.supported === 'function' && !mapboxgl.supported()) {
-      setMapError(mapNotConfiguredMessage);
-      return;
-    }
+    const container = containerRef.current;
+    let cancelled = false;
+    let map: mapboxgl.Map | null = null;
+    let handleMapError: (() => void) | null = null;
 
-    setMapError(null);
-    mapboxgl.accessToken = mapboxToken;
-    let map: mapboxgl.Map;
-    try {
-      map = new mapboxgl.Map({
-        container: containerRef.current,
-        style: 'mapbox://styles/mapbox/light-v10',
-        center: [centerLng, centerLat],
-        zoom,
-      });
-    } catch (error) {
-      console.error('Race map failed to initialize', error);
-      setMapError(mapNotConfiguredMessage);
-      setMapInstance(null);
-      onMapInstance?.(null);
-      return;
-    }
+    (async () => {
+      try {
+        const mapboxgl = await loadMapbox();
+        if (cancelled) return;
 
-    const handleMapError = () => {
-      setMapError(mapNotConfiguredMessage);
-    };
+        if (typeof mapboxgl.supported === 'function' && !mapboxgl.supported()) {
+          setMapError(mapNotConfiguredMessage);
+          return;
+        }
 
-    map.on('error', handleMapError);
-    map.addControl(new mapboxgl.NavigationControl(), 'top-right');
-    map.once('load', () => {
-      setMapInstance(map);
-      onMapInstance?.(map);
-    });
+        setMapError(null);
+        mapboxgl.accessToken = mapboxToken;
+        map = new mapboxgl.Map({
+          container,
+          style: 'mapbox://styles/mapbox/light-v10',
+          center: [centerLng, centerLat],
+          zoom,
+        });
+
+        handleMapError = () => {
+          setMapError(mapNotConfiguredMessage);
+        };
+
+        map.on('error', handleMapError);
+        map.addControl(new mapboxgl.NavigationControl(), 'top-right');
+        map.once('load', () => {
+          if (cancelled || !map) return;
+          map.resize();
+          setMapInstance(map);
+          onMapInstance?.(map);
+        });
+      } catch (error) {
+        console.error('Race map failed to initialize', error);
+        if (!cancelled) {
+          setMapError(mapNotConfiguredMessage);
+          setMapInstance(null);
+          onMapInstance?.(null);
+        }
+      }
+    })();
 
     return () => {
+      cancelled = true;
+      if (!map) return;
       setMapInstance(null);
       onMapInstance?.(null);
-      map.off('error', handleMapError);
+      if (handleMapError) map.off('error', handleMapError);
       map.remove();
     };
-  }, [mapboxToken, centerLat, centerLng, zoom, mapNotConfiguredMessage, onMapInstance]);
+  }, [mapRequested, mapboxToken, centerLat, centerLng, zoom, mapNotConfiguredMessage, onMapInstance]);
 
   useEffect(() => {
     const map = mapInstance;
@@ -576,7 +615,7 @@ export default function RaceMapIsland(props: {
       });
     };
 
-    const handleClusterClick = (event: mapboxgl.MapMouseEvent & mapboxgl.EventData) => {
+    const handleClusterClick = (event: mapboxgl.MapMouseEvent) => {
       clickedFeatureRef.current = true;
       window.setTimeout(() => {
         clickedFeatureRef.current = false;
@@ -613,7 +652,7 @@ export default function RaceMapIsland(props: {
       });
     };
 
-    const handleSingleClick = (event: mapboxgl.MapMouseEvent & mapboxgl.EventData) => {
+    const handleSingleClick = (event: mapboxgl.MapMouseEvent) => {
       clickedFeatureRef.current = true;
       window.setTimeout(() => {
         clickedFeatureRef.current = false;
@@ -728,8 +767,9 @@ export default function RaceMapIsland(props: {
       <div className="race-map-stage" data-filtered-marker-count={filteredRaces.length}>
         <div
           ref={containerRef}
-          className="race-map-canvas"
+          className={`race-map-canvas${mapRequested && !mapInstance ? ' race-map-canvas--pending' : ''}`}
           data-testid="race-map-canvas"
+          aria-busy={mapRequested && !mapInstance && !mapError}
           style={{ display: mapVisible ? 'block' : 'none' }}
         />
         {!hideNeighborMapControl && neighboringCountries.length > 0 ? (

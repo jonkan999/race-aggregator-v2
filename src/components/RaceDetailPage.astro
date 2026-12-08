@@ -667,6 +667,7 @@ const newsletterContext = {
                 zoom={Number.parseInt(String(content.race_page_map_zoom ?? content.mapbox_zoom ?? '8'), 10) || 8}
                 markerLabel={detail.location || detail.raceName}
                 mapNotConfiguredMessage={String(content.map_not_configured ?? '')}
+                showMapLabel={String(content.map?.show_map ?? content.map_toggle_desktop ?? '')}
               />
             </article>
           ) : null
