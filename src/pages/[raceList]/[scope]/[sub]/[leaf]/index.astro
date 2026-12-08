@@ -26,6 +26,7 @@ import {
   getRaceTypeCategorySeoCacheKeys,
 } from '../../../../../lib/seoPageCopy';
 import { pickTranslation } from '../../../../../lib/raceListRow';
+import { orderIslandRowsForDefaultWindow, prepareLocalDataset } from '../../../../../lib/raceListIslandData.js';
 import { RACE_LIST_PAGE_SIZE } from '../../../../../lib/raceListConfig';
 
 export async function getStaticPaths() {
@@ -90,9 +91,11 @@ const categorySnapshot = await getCategorySnapshot({ countryCode: country, categ
 const rows = categorySnapshot.rows.filter(
   (row) => (row.race_type?.trim().toLowerCase() ?? '') === raceTypeKey,
 );
+const localDataset = prepareLocalDataset(rows);
+const orderedRows = orderIslandRowsForDefaultWindow(localDataset.slimRows);
 const snapshot = {
-  rows: rows.slice(0, RACE_LIST_PAGE_SIZE),
-  total: rows.length,
+  rows: orderedRows.slice(0, RACE_LIST_PAGE_SIZE),
+  total: orderedRows.length,
 };
 
 const seoCopy = getBrowsePageSeoCopy({
@@ -186,7 +189,8 @@ const alternateRaceListHref = hasEnglishMerge(country)
     translationLocale={translationLocale}
     initialRows={snapshot.rows}
     initialTotal={snapshot.total}
-    localRows={rows}
+    localRows={localDataset.localRows}
+    localRowsUrl={localDataset.localRowsUrl}
     initialCategoryKey={category.label}
     initialRaceType={raceTypeKey}
     autoPopulateDateRange={true}

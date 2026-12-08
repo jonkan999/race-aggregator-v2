@@ -34,6 +34,7 @@ import {
   type NeighboringCountryOption,
 } from '../lib/neighboringSelection';
 import { getBrowserMarketRouteTargets, resolveRaceDetailHref } from '../lib/marketRoutes';
+import { shouldFetchLocalDataset } from '../lib/raceListIslandClient.js';
 import { pickTranslation, type RaceListRow } from '../lib/raceListRow';
 import { rowMatchesDistanceRange } from '../lib/raceDistances.js';
 import { locationForLocale } from '../lib/locationLabel.js';
@@ -281,6 +282,8 @@ export default function RaceListPageIsland(props: {
   initialRows: RaceListRow[];
   initialTotal: number;
   localRows?: RaceListRow[];
+  /** Slim list rows for this page. Fetched only after pagination or a filter change. */
+  localRowsUrl?: string;
   highlightedRows?: RaceListRow[];
   initialCity?: string;
   initialCounty?: string;
@@ -354,6 +357,7 @@ export default function RaceListPageIsland(props: {
     initialRows,
     initialTotal,
     localRows,
+    localRowsUrl,
     highlightedRows,
     initialCity = '',
     initialCounty = '',
@@ -466,6 +470,9 @@ export default function RaceListPageIsland(props: {
   const [total, setTotal] = useState(() => initialTotal);
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState<string | null>(null);
+  const [fetchedLocalRows, setFetchedLocalRows] = useState<RaceListRow[] | null>(null);
+  const [datasetFailed, setDatasetFailed] = useState(false);
+  const effectiveLocalRows = localRows ?? fetchedLocalRows ?? undefined;
   const dateStartComparable = useMemo(() => comparableFilterDate(dateFrom), [dateFrom]);
   const dateEndComparable = useMemo(() => comparableFilterDate(dateTo), [dateTo]);
 
@@ -635,7 +642,7 @@ export default function RaceListPageIsland(props: {
   }, [countryCode, page, county, visibleNeighborCodes, raceType, dateFrom, dateTo, month, categoryKey, categoryFilterOptions]);
 
   const localResult = useMemo(() => {
-    if (!localRows) return null;
+    if (!effectiveLocalRows) return null;
 
     let pMin: number | null = null;
     let pMax: number | null = null;
@@ -652,7 +659,7 @@ export default function RaceListPageIsland(props: {
     const effectiveRaceType = (raceType || extraType).trim().toLowerCase();
     const neighboringSelection = parseNeighboringSelection(county);
 
-    const filtered = localRows.filter((row) => {
+    const filtered = effectiveLocalRows.filter((row) => {
       if (city && !rowMatchesCity(row, city)) return false;
       if (
         !rowMatchesNeighborAndCountyFilter({
@@ -685,7 +692,7 @@ export default function RaceListPageIsland(props: {
       rows: filtered.slice(start, start + RACE_LIST_PAGE_SIZE),
     };
   }, [
-    localRows,
+    effectiveLocalRows,
     categoryKey,
     categoryFilterOptions,
     raceType,
@@ -702,7 +709,7 @@ export default function RaceListPageIsland(props: {
   ]);
 
   const filteredHighlightedRows = useMemo(() => {
-    const sourceRows = localRows ?? highlightedRows ?? null;
+    const sourceRows = effectiveLocalRows ?? highlightedRows ?? null;
     if (!sourceRows) return null;
 
     let pMin: number | null = null;
@@ -749,7 +756,7 @@ export default function RaceListPageIsland(props: {
 
     return filtered;
   }, [
-    localRows,
+    effectiveLocalRows,
     highlightedRows,
     categoryKey,
     categoryFilterOptions,
@@ -765,8 +772,7 @@ export default function RaceListPageIsland(props: {
     dateEndComparable,
   ]);
 
-  const needsRemote = useMemo(() => {
-    if (localRows) return false;
+  const interactionBeyondSnapshot = useMemo(() => {
     const initial = initialFilterState.current;
     return (
       county !== initial.county ||
@@ -778,7 +784,21 @@ export default function RaceListPageIsland(props: {
       visibleNeighborCodes.length > 0 ||
       page !== 1
     );
-  }, [localRows, county, raceType, dateFrom, dateTo, month, categoryKey, visibleNeighborCodes, page]);
+  }, [county, raceType, dateFrom, dateTo, month, categoryKey, visibleNeighborCodes, page]);
+
+  const needsRemote = useMemo(() => {
+    if (localRows || localRowsUrl) return false;
+    return interactionBeyondSnapshot;
+  }, [localRows, localRowsUrl, interactionBeyondSnapshot]);
+
+  const awaitingDataset =
+    shouldFetchLocalDataset({
+      localRowsUrl,
+      hasInlineRows: Boolean(localRows),
+      alreadyLoaded: Boolean(fetchedLocalRows),
+      interactionBeyondSnapshot,
+    }) && !datasetFailed;
+  const listBusy = loading || awaitingDataset;
 
   const fetchPage = useCallback(async () => {
     if (!isSupabaseConfigured()) {
@@ -815,7 +835,7 @@ export default function RaceListPageIsland(props: {
   }, [localResult]);
 
   useEffect(() => {
-    if (localRows) return;
+    if (localRows || localRowsUrl) return;
     if (!needsRemote) {
       const snap = snapshotRef.current;
       setRows(snap.rows);
@@ -825,7 +845,40 @@ export default function RaceListPageIsland(props: {
       return;
     }
     void fetchPage();
-  }, [localRows, needsRemote, fetchPage, localResult]);
+  }, [localRows, localRowsUrl, needsRemote, fetchPage, localResult]);
+
+  useEffect(() => {
+    if (
+      !localRowsUrl ||
+      !shouldFetchLocalDataset({
+        localRowsUrl,
+        hasInlineRows: Boolean(localRows),
+        alreadyLoaded: Boolean(fetchedLocalRows),
+        interactionBeyondSnapshot,
+      })
+    ) {
+      return;
+    }
+    const controller = new AbortController();
+    fetch(localRowsUrl, { signal: controller.signal })
+      .then(async (response) => {
+        if (!response.ok) throw new Error(`dataset ${response.status}`);
+        const data = (await response.json()) as unknown;
+        if (!Array.isArray(data)) throw new Error('dataset shape');
+        setFetchedLocalRows(data as RaceListRow[]);
+        setDatasetFailed(false);
+      })
+      .catch((fetchError: unknown) => {
+        if (controller.signal.aborted) return;
+        if (fetchError instanceof Error && fetchError.name === 'AbortError') return;
+        setDatasetFailed(true);
+        setError(dataError);
+        setRows([]);
+        setTotal(0);
+        setLoading(false);
+      });
+    return () => controller.abort();
+  }, [localRowsUrl, localRows, fetchedLocalRows, interactionBeyondSnapshot, dataError]);
 
   useEffect(() => {
     if (!didMountRef.current) {
@@ -851,9 +904,9 @@ export default function RaceListPageIsland(props: {
     return `${start}–${end} ${pagination.results_text ?? ''} ${total} ${pagination.events_text ?? ''}`;
   }, [page, total, pagination]);
 
-  const prevDisabled = loading || page <= 1;
+  const prevDisabled = listBusy || page <= 1;
   const nextDisabled =
-    loading ||
+    listBusy ||
     page >= totalPages ||
     (!isSupabaseConfigured() && totalPages > 1 && page === 1 && needsRemote);
 
@@ -1386,10 +1439,10 @@ export default function RaceListPageIsland(props: {
                 {error}
               </p>
             ) : null}
-            {loading ? <p className="race-list-loading">{loadingMessage}</p> : null}
-            {!loading && !error && rows.length === 0 ? <p>{emptyMessage}</p> : null}
+            {listBusy ? <p className="race-list-loading">{loadingMessage}</p> : null}
+            {!listBusy && !error && rows.length === 0 ? <p>{emptyMessage}</p> : null}
 
-            {!loading &&
+            {!listBusy &&
               !error &&
               rows.map((r, index) => {
                 const name = pickName(r);
@@ -1560,7 +1613,7 @@ export default function RaceListPageIsland(props: {
                           className={token === page ? 'active' : undefined}
                           aria-current={token === page ? 'page' : undefined}
                           onClick={() => setPage(token)}
-                          disabled={loading || token === page}
+                          disabled={listBusy || token === page}
                         >
                           {token}
                         </button>

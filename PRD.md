@@ -77,7 +77,7 @@ Google Funding Choices cookie consent and AdSense Auto ads are restored for mark
 
 ## Race list: cost, speed, and SEO
 
-**Intent:** The **default list view (page 1, no filters)** should be **fully pre-rendered at build time** and served from the CDN **without a client database round-trip**. That minimizes Supabase read cost for the majority of visitors who never paginate. **SEO:** each list page emits **schema.org `ItemList`** JSON-LD and a **visually hidden** `<nav>` of page-1 race links so crawlers see stable URLs and names without duplicating the interactive card grid in static HTML (full static cards remain a possible follow-up for LCP).
+**Intent:** The **default list view (page 1, no filters)** should be **fully pre-rendered at build time** and served from the CDN **without a client database round-trip**. That minimizes Supabase read cost for the majority of visitors who never paginate. **SEO:** each list page emits **schema.org `ItemList`** JSON-LD and a **visually hidden** `<nav>` of page-1 race links so crawlers see stable URLs and names without duplicating the interactive card grid in static HTML (full static cards remain a possible follow-up for LCP). Island props for that first page use the list-card field contract (200-character excerpts). A scoped list that would otherwise serialise every matching race (neighbour country, city, category) publishes the remainder as static `/race-list-data/{hash}.json` and loads it only after pagination or a filter change. The build fails when any HTML file exceeds 1.5 MB uncompressed.
 
 **Pagination and filters** require **live queries**: the client uses the **publishable** key and **`rpc('get_races_list_page', …)`**. Only users who change page or apply filters incur read cost.
 

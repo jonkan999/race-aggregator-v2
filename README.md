@@ -110,7 +110,9 @@ At **`npm run build`**, the repo now uses a snapshot-first flow:
 
 This keeps build-time Supabase egress roughly proportional to the number of countries being built, rather than the number of generated routes.
 
-In the browser, **pagination** and **filters** (dates, month, distance/category, county, race type, map neighbor overlay) call **`get_races_list_page`** once per change (returns total + rows with translations). Neighbor checkboxes pass `p_neighbor_countries` so the list stays domestic-plus-selected-neighbors. If `PUBLIC_SUPABASE_*` keys are missing, page 1 still works; further pages and filtering show copy from `race_list_remote_required` in YAML.
+In the browser, **pagination** and **filters** on the main calendar (dates, month, distance/category, county, race type, map neighbor overlay) call **`get_races_list_page`** once per change (returns total + rows with translations). Neighbor checkboxes pass `p_neighbor_countries` so the list stays domestic-plus-selected-neighbors. If `PUBLIC_SUPABASE_*` keys are missing, page 1 still works; further pages and filtering on that calendar show copy from `race_list_remote_required` in YAML.
+
+Neighbour, city, and category pages keep page 1 in the HTML and, when the filtered set is large, load the rest from a content-hashed `/race-list-data/{hash}.json` file emitted at build time. That fetch happens only after the visitor paginates or changes filters, so the HTML stays under the 1.5 MB build budget (`npm run check:html-size`, also run by `npm run build`).
 
 ### Newsletter capture popups
 
