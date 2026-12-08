@@ -14,7 +14,7 @@ import {
 } from '../src/lib/placePhrases.ts';
 import { getBrowsePageSeoCopy } from '../src/lib/seoPageCopy.ts';
 import { loadRedirectConfigs, redirectToRoute } from '../scripts/merge-vercel-redirects.mjs';
-import { getBrowseCityRows, getBrowseOverviewData } from '../src/lib/raceBrowse.ts';
+import { getBrowseCityRows, getBrowseOverviewData, rowMatchesCityAliases } from '../src/lib/raceBrowse.ts';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -153,7 +153,16 @@ test('old city slugs are not the destination of another redirect', () => {
   assert.deepEqual(hits, []);
 });
 
-test('renamed city pages still list races stored under the old nearest_city', async () => {
+test('a row stored under the old city spelling still matches the new city', () => {
+  const warsaw = { payload: { nearest_city: 'Warsaw' } };
+  assert.equal(rowMatchesCityAliases(warsaw, ['Warszawa', 'Warsaw']), true);
+  assert.equal(rowMatchesCityAliases(warsaw, ['Warszawa']), false);
+  const tallinn = { payload: { nearest_city: 'Tallinna' } };
+  assert.equal(rowMatchesCityAliases(tallinn, ['Tallinn', 'Tallinna']), true);
+  assert.equal(rowMatchesCityAliases(tallinn, ['Tallinn']), false);
+});
+
+test('renamed city pages keep the pre-change race count for the old spelling', async () => {
   const cases = [
     ['pl', 'Warszawa', 'Warsaw'],
     ['ee', 'Tallinn', 'Tallinna'],
@@ -163,11 +172,15 @@ test('renamed city pages still list races stored under the old nearest_city', as
     const overview = await getBrowseOverviewData({ countryCode: code, locale: 'native', content });
     const city = overview.cities.find((entry) => entry.label === label);
     assert.ok(city, `${code} city ${label}`);
-    assert.ok(city.count > 0, `${label} overview count`);
-    const rows = await getBrowseCityRows(code, label);
-    const oldRows = rows.filter((row) => row.payload?.nearest_city === oldName);
-    assert.ok(oldRows.length > 0, `${label} rows still named ${oldName}`);
-    assert.ok(rows.length > 0);
+    const byNewName = await getBrowseCityRows(code, label);
+    const byOldName = await getBrowseCityRows(code, oldName);
+    const byBoth = await getBrowseCityRows(code, [label, oldName]);
+    assert.equal(byNewName.length, byOldName.length, `${label} vs ${oldName}`);
+    assert.equal(byBoth.length, byNewName.length, `${label} aliases`);
+    assert.equal(byNewName.length, city.count, `${label} page vs overview`);
+    const oldRows = byNewName.filter((row) => row.payload?.nearest_city === oldName);
+    assert.ok(oldRows.length > 3, `${label} only matched ${oldRows.length} old-name rows`);
+    console.log(`${label}: ${byNewName.length} races (${oldRows.length} still stored as ${oldName})`);
   }
 });
 

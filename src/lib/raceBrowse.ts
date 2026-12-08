@@ -522,8 +522,23 @@ export function rowMatchesCity(row: RaceListRow, city: string): boolean {
   return uniqueRowCities(row).some((value) => cityNamesMatch(value, normalized));
 }
 
-function rowMatchesAnyCity(row: RaceListRow, cityAliases: string[]): boolean {
+/** A row belongs to the city when any stored spelling matches (Warsaw and Warszawa). */
+export function rowMatchesCityAliases(row: RaceListRow, cityAliases: readonly string[]): boolean {
   return cityAliases.some((city) => rowMatchesCity(row, city));
+}
+
+function rowMatchesAnyCity(row: RaceListRow, cityAliases: string[]): boolean {
+  return rowMatchesCityAliases(row, cityAliases);
+}
+
+/** Qualified-city label plus original_name, or the label itself when it is not qualified. */
+export function qualifiedCityAliases(countryCode: string, cityLabel: string): string[] {
+  const needle = cityLabel.trim();
+  if (!needle) return [];
+  const match = loadQualifiedCities(countryCode).find((city) =>
+    city.aliases.some((alias) => cityNamesMatch(alias, needle)),
+  );
+  return match ? match.aliases : [needle];
 }
 
 function firstNearestCity(row: RaceListRow): string | null {
@@ -833,15 +848,24 @@ export async function getBrowseOverviewData(args: {
   return pending;
 }
 
-export async function getBrowseCityRows(countryCode: string, cityLabel: string): Promise<RaceListRow[]> {
-  const cacheKey = `${countryCode}:${cityLabel.trim().toLowerCase()}`;
+export async function getBrowseCityRows(
+  countryCode: string,
+  cityLabel: string | readonly string[],
+): Promise<RaceListRow[]> {
+  const requested = (Array.isArray(cityLabel) ? cityLabel : [cityLabel])
+    .map((value) => value.trim())
+    .filter(Boolean);
+  const aliases = Array.from(
+    new Set(requested.flatMap((label) => qualifiedCityAliases(countryCode, label))),
+  );
+  const cacheKey = `${countryCode}:${aliases.map((alias) => alias.toLocaleLowerCase()).sort().join('|')}`;
   const cached = browseCityRowsCache.get(cacheKey);
   if (cached) return cached;
 
   const pending = (async () => {
     const allRows = await getAllRaceListRows(countryCode);
     return filterRowsToUpcomingWindow(allRows.rows).filter(
-      (row) => isDomesticOrigin(row.origin_country, countryCode) && rowMatchesCity(row, cityLabel),
+      (row) => isDomesticOrigin(row.origin_country, countryCode) && rowMatchesAnyCity(row, aliases),
     );
   })();
 
