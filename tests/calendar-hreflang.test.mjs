@@ -237,26 +237,19 @@ test('calendar alternates pair by stable key, including translated slugs', async
   );
 });
 
-test('Norway synonym categories keep a single reciprocal English URL', async () => {
+test('Norway synonym categories collapse to one native URL with a reciprocal English URL', async () => {
+  const nativeContent = loadIndexYaml('no', 'native');
+  const englishContent = loadIndexYaml('no', 'en');
   const nativeCategories = await getBrowseCategoryEntries({
     countryCode: 'no',
     locale: 'native',
-    content: loadIndexYaml('no', 'native'),
+    content: nativeContent,
   });
   const englishCategories = await getBrowseCategoryEntries({
     countryCode: 'no',
     locale: 'en',
-    content: loadIndexYaml('no', 'en'),
+    content: englishContent,
   });
-
-  async function declaredEnglish(category, currentHref = category.href) {
-    return getCalendarAlternateHref({
-      countryCode: 'no',
-      targetLocale: 'en',
-      query: { kind: 'category', category },
-      currentHref,
-    });
-  }
 
   const halves = nativeCategories.filter(
     (entry) => entry.option.kind === 'distance' && entry.option.minKm === 20 && entry.option.maxKm === 22,
@@ -265,76 +258,62 @@ test('Norway synonym categories keep a single reciprocal English URL', async () 
     (entry) => entry.option.kind === 'distance' && entry.option.minKm === 40 && entry.option.maxKm === 44,
   );
   assert.deepEqual(
-    halves.map((entry) => entry.href).sort(),
-    ['/terminliste/alle-fylker/half-marathon/', '/terminliste/alle-fylker/halvmaraton/'],
+    halves.map((entry) => entry.href),
+    ['/terminliste/alle-fylker/halvmaraton/'],
   );
   assert.deepEqual(
-    marathons.map((entry) => entry.href).sort(),
-    ['/terminliste/alle-fylker/marathon/', '/terminliste/alle-fylker/maraton/'],
+    marathons.map((entry) => entry.href),
+    ['/terminliste/alle-fylker/maraton/'],
   );
-
-  const halfWinner = [];
-  for (const category of halves) {
-    const englishHref = await declaredEnglish(category);
-    if (englishHref) halfWinner.push({ href: category.href, englishHref });
-  }
-  assert.deepEqual(halfWinner, [
-    {
-      href: '/terminliste/alle-fylker/half-marathon/',
-      englishHref: '/en/race-calendar/all-regions/half-marathon/',
-    },
-  ]);
   assert.equal(
-    await declaredEnglish(halves.find((entry) => entry.href.endsWith('/halvmaraton/'))),
-    undefined,
+    englishCategories.filter((entry) => entry.href.endsWith('/half-marathon/')).length,
+    1,
   );
-
-  const marathonWinner = [];
-  for (const category of marathons) {
-    const englishHref = await declaredEnglish(category);
-    if (englishHref) marathonWinner.push({ href: category.href, englishHref });
-  }
-  assert.deepEqual(marathonWinner, [
-    {
-      href: '/terminliste/alle-fylker/marathon/',
-      englishHref: '/en/race-calendar/all-regions/marathon/',
-    },
-  ]);
   assert.equal(
-    await declaredEnglish(marathons.find((entry) => entry.href.endsWith('/maraton/'))),
-    undefined,
+    englishCategories.filter((entry) => entry.href.endsWith('/marathon/')).length,
+    1,
   );
 
-  const englishHalf = englishCategories.find((entry) => entry.href.endsWith('/half-marathon/'));
+  const half = halves[0];
+  const marathon = marathons[0];
+  assert.equal(
+    await getCalendarAlternateHref({
+      countryCode: 'no',
+      targetLocale: 'en',
+      query: { kind: 'category', category: half },
+      currentHref: half.href,
+    }),
+    '/en/race-calendar/all-regions/half-marathon/',
+  );
   assert.equal(
     await getCalendarAlternateHref({
       countryCode: 'no',
       targetLocale: 'native',
-      query: { kind: 'category', category: englishHalf },
-      currentHref: englishHalf.href,
+      query: { kind: 'category', category: englishCategories.find((entry) => entry.href.endsWith('/half-marathon/')) },
+      currentHref: '/en/race-calendar/all-regions/half-marathon/',
     }),
-    '/terminliste/alle-fylker/half-marathon/',
+    '/terminliste/alle-fylker/halvmaraton/',
+  );
+  assert.equal(
+    await getCalendarAlternateHref({
+      countryCode: 'no',
+      targetLocale: 'en',
+      query: { kind: 'category', category: marathon },
+      currentHref: marathon.href,
+    }),
+    '/en/race-calendar/all-regions/marathon/',
   );
 
-  const silentLeaves = [
-    '/terminliste/alle-fylker/landevei/halvmaraton/',
-    '/terminliste/alle-fylker/landevei/maraton/',
-    '/terminliste/alle-fylker/trailfjellop/halvmaraton/',
-    '/terminliste/alle-fylker/trailfjellop/maraton/',
-  ];
   const keptLeaves = [
-    ['/terminliste/alle-fylker/landevei/half-marathon/', '/en/race-calendar/all-regions/road/half-marathon/'],
-    ['/terminliste/alle-fylker/landevei/marathon/', '/en/race-calendar/all-regions/road/marathon/'],
-    ['/terminliste/alle-fylker/trailfjellop/half-marathon/', '/en/race-calendar/all-regions/trail/half-marathon/'],
-    ['/terminliste/alle-fylker/trailfjellop/marathon/', '/en/race-calendar/all-regions/trail/marathon/'],
+    ['/terminliste/alle-fylker/landevei/halvmaraton/', '/en/race-calendar/all-regions/road/half-marathon/', 'road'],
+    ['/terminliste/alle-fylker/landevei/maraton/', '/en/race-calendar/all-regions/road/marathon/', 'road'],
+    ['/terminliste/alle-fylker/trailfjellop/halvmaraton/', '/en/race-calendar/all-regions/trail/half-marathon/', 'trail'],
+    ['/terminliste/alle-fylker/trailfjellop/maraton/', '/en/race-calendar/all-regions/trail/marathon/', 'trail'],
   ];
-  for (const [nativeHref, englishHref] of [
-    ...silentLeaves.map((href) => [href, undefined]),
-    ...keptLeaves,
-  ]) {
+  for (const [nativeHref, englishHref, raceTypeKey] of keptLeaves) {
     const slug = nativeHref.split('/').filter(Boolean).at(-1);
     const category = nativeCategories.find((entry) => entry.slug === slug);
-    const raceTypeKey = nativeHref.includes('/landevei/') ? 'road' : 'trail';
+    assert.ok(category?.allTypes.some((type) => type.href === nativeHref), nativeHref);
     const declared = await getCalendarAlternateHref({
       countryCode: 'no',
       targetLocale: 'en',
@@ -342,15 +321,13 @@ test('Norway synonym categories keep a single reciprocal English URL', async () 
       currentHref: nativeHref,
     });
     assert.equal(declared, englishHref, nativeHref);
-    if (englishHref) {
-      const back = await getCalendarAlternateHref({
-        countryCode: 'no',
-        targetLocale: 'native',
-        query: { kind: 'category-type', category, raceTypeKey },
-        currentHref: englishHref,
-      });
-      assert.equal(back, nativeHref, englishHref);
-    }
+    const back = await getCalendarAlternateHref({
+      countryCode: 'no',
+      targetLocale: 'native',
+      query: { kind: 'category-type', category, raceTypeKey },
+      currentHref: englishHref,
+    });
+    assert.equal(back, nativeHref, englishHref);
   }
 });
 

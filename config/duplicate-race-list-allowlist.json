@@ -1,0 +1,437 @@
+{
+  "note": "Intentional same-locale calendar pairs whose race-id sets are at least 0.9 identical (Jaccard) on the current snapshot. Paths include the trailing slash. Native and English translations are not compared. A pair is also skipped when one page canonicalises or 308-redirects to the other. County/city overlap is issue #21. Synonym category slugs are merged instead of listed here.",
+  "pairs": [
+    {
+      "market": "bg",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/burgas/",
+        "/en/race-calendar/cities/burgas/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "bg",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/pazardzhik/",
+        "/en/race-calendar/pazardzhik/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "bg",
+      "locale": "native",
+      "paths": [
+        "/kalendar/burgas/",
+        "/kalendar/gradove/burgas/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "bg",
+      "locale": "native",
+      "paths": [
+        "/kalendar/gradove/pazardzhik/",
+        "/kalendar/pazardzhik/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "bg",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/plovdiv/",
+        "/en/race-calendar/plovdiv/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "bg",
+      "locale": "native",
+      "paths": [
+        "/kalendar/gradove/plovdiv/",
+        "/kalendar/plovdiv/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "cz",
+      "locale": "native",
+      "paths": [
+        "/bezecky-kalendar/mesta/plzen/",
+        "/bezecky-kalendar/plzensky-kraj/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "cz",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/plzen/",
+        "/en/race-calendar/pilsen-region/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "cz",
+      "locale": "native",
+      "paths": [
+        "/bezecky-kalendar/mesta/ostrava/",
+        "/bezecky-kalendar/moravskoslezsky-kraj/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "cz",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/ostrava/",
+        "/en/race-calendar/moravian-silesian-region/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "de",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/all-federal-states/backyard-ultra/",
+        "/en/race-calendar/all-federal-states/backyard/backyard-ultra/"
+      ],
+      "reason": "English backyard category slug and the backyard race-type page list the same races. Native URLs already share one path. Left for a follow-up so this change does not retarget backyard hreflang in every market."
+    },
+    {
+      "market": "de",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/all-federal-states/backyard-ultra/",
+        "/en/race-calendar/all-federal-states/backyard/"
+      ],
+      "reason": "English backyard category slug and the backyard race-type page list the same races. Native URLs already share one path. Left for a follow-up so this change does not retarget backyard hreflang in every market."
+    },
+    {
+      "market": "de",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/all-federal-states/backyard/",
+        "/en/race-calendar/all-federal-states/backyard/backyard-ultra/"
+      ],
+      "reason": "English backyard category slug and the backyard race-type page list the same races. Native URLs already share one path. Left for a follow-up so this change does not retarget backyard hreflang in every market."
+    },
+    {
+      "market": "dk",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/april/",
+        "/en/race-calendar/april/road/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "dk",
+      "locale": "native",
+      "paths": [
+        "/lobekalender/april/",
+        "/lobekalender/april/landevej/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "dk",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/september/",
+        "/en/race-calendar/september/road/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "dk",
+      "locale": "native",
+      "paths": [
+        "/lobekalender/september/",
+        "/lobekalender/september/landevej/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "fi",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/central-finland/",
+        "/en/race-calendar/cities/jyvaskyla/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "fi",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/lappeenranta/",
+        "/en/race-calendar/south-karelia/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "fi",
+      "locale": "native",
+      "paths": [
+        "/juoksukalenteri/etela-karjala/",
+        "/juoksukalenteri/kaupungit/lappeenranta/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "fi",
+      "locale": "native",
+      "paths": [
+        "/juoksukalenteri/kaupungit/jyvaskyla/",
+        "/juoksukalenteri/keski-suomi/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "fi",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/tampere/",
+        "/en/race-calendar/pirkanmaa/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "fi",
+      "locale": "native",
+      "paths": [
+        "/juoksukalenteri/kaupungit/tampere/",
+        "/juoksukalenteri/pirkanmaa/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "hu",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/debrecen/",
+        "/en/race-calendar/hajdu-bihar-county/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "hu",
+      "locale": "native",
+      "paths": [
+        "/futonaptar/hajdu-bihar/",
+        "/futonaptar/varosok/debrecen/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "hu",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/szeged/",
+        "/en/race-calendar/csongrad-county/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "hu",
+      "locale": "native",
+      "paths": [
+        "/futonaptar/csongrad/",
+        "/futonaptar/varosok/szeged/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "hu",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/szombathely/",
+        "/en/race-calendar/vas-county/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "hu",
+      "locale": "native",
+      "paths": [
+        "/futonaptar/varosok/szombathely/",
+        "/futonaptar/vas/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "lt",
+      "locale": "native",
+      "paths": [
+        "/begimo-kalendorius/klaipedos-apskritis/",
+        "/begimo-kalendorius/miestai/klaipeda/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "lt",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/klaipeda/",
+        "/en/race-calendar/klaipeda-county/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "nl",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/vlissingen/",
+        "/en/race-calendar/zeeland/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "nl",
+      "locale": "native",
+      "paths": [
+        "/hardloopkalender/steden/vlissingen/",
+        "/hardloopkalender/zeeland/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "ro",
+      "locale": "native",
+      "paths": [
+        "/calendar-alergari/bihor/",
+        "/calendar-alergari/orase/oradea/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "ro",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/bihor-county/",
+        "/en/race-calendar/cities/oradea/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "ro",
+      "locale": "native",
+      "paths": [
+        "/calendar-alergari/arad/",
+        "/calendar-alergari/orase/arad/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "ro",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/arad-county/",
+        "/en/race-calendar/cities/arad/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "ro",
+      "locale": "native",
+      "paths": [
+        "/calendar-alergari/orase/timisoara/",
+        "/calendar-alergari/timis/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "ro",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/timisoara/",
+        "/en/race-calendar/timis-county/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "rs",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/kolubara-district/",
+        "/en/race-calendar/kolubara-district/trail/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "rs",
+      "locale": "native",
+      "paths": [
+        "/kalendar-trka/kolubarski-okrug/",
+        "/kalendar-trka/kolubarski-okrug/trail/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "se",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/all-regions/backyard-ultra/",
+        "/en/race-calendar/all-regions/backyard/backyard-ultra/"
+      ],
+      "reason": "English backyard category slug and the backyard race-type page list the same races. Native URLs already share one path. Left for a follow-up so this change does not retarget backyard hreflang in every market."
+    },
+    {
+      "market": "se",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/all-regions/backyard-ultra/",
+        "/en/race-calendar/all-regions/backyard/"
+      ],
+      "reason": "English backyard category slug and the backyard race-type page list the same races. Native URLs already share one path. Left for a follow-up so this change does not retarget backyard hreflang in every market."
+    },
+    {
+      "market": "se",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/all-regions/backyard/",
+        "/en/race-calendar/all-regions/backyard/backyard-ultra/"
+      ],
+      "reason": "English backyard category slug and the backyard race-type page list the same races. Native URLs already share one path. Left for a follow-up so this change does not retarget backyard hreflang in every market."
+    },
+    {
+      "market": "se",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/stockholm/",
+        "/en/race-calendar/stockholm/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "se",
+      "locale": "native",
+      "paths": [
+        "/loppkalender/stader/stockholm/",
+        "/loppkalender/stockholm/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "se",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/all-regions/50-km/",
+        "/en/race-calendar/all-regions/trail/50-km/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "se",
+      "locale": "native",
+      "paths": [
+        "/loppkalender/alla-lan/50-km/",
+        "/loppkalender/alla-lan/trail/50-km/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    }
+  ]
+}

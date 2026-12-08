@@ -1,0 +1,37 @@
+{
+  "id": "no-category-synonyms",
+  "market": "no",
+  "note": "Norway category_mapping lists both the English distance label and the Norwegian label for the same key and kilometre range, so the builder used to emit two indexable calendars. The market-language slug stays (halvmaraton, maraton). These 308s cover the retired native hubs and the race-type combinations that were generated. English already has one slug per distance (/en/race-calendar/.../half-marathon/ and /marathon/) and those URLs stay; they hreflang to the native survivors. Hand-maintained; generate-market-routes.mjs must not write or clear this file.",
+  "redirects": [
+    {
+      "source": "/terminliste/alle-fylker/half-marathon/:path*",
+      "destination": "/terminliste/alle-fylker/halvmaraton/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/terminliste/alle-fylker/landevei/half-marathon/:path*",
+      "destination": "/terminliste/alle-fylker/landevei/halvmaraton/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/terminliste/alle-fylker/trailfjellop/half-marathon/:path*",
+      "destination": "/terminliste/alle-fylker/trailfjellop/halvmaraton/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/terminliste/alle-fylker/marathon/:path*",
+      "destination": "/terminliste/alle-fylker/maraton/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/terminliste/alle-fylker/landevei/marathon/:path*",
+      "destination": "/terminliste/alle-fylker/landevei/maraton/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/terminliste/alle-fylker/trailfjellop/marathon/:path*",
+      "destination": "/terminliste/alle-fylker/trailfjellop/maraton/:path*",
+      "permanent": true
+    }
+  ]
+}

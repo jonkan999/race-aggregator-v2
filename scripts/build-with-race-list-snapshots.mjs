@@ -87,6 +87,12 @@ async function main() {
       RACE_LIST_BUILD_SNAPSHOT_DIR: snapshotDir,
     });
     await runNodeScript('./scripts/check-calendar-hreflang.mjs', [], {}, ['--experimental-strip-types']);
+    await runNodeScript(
+      './scripts/check-duplicate-race-lists.mjs',
+      [],
+      { RACE_LIST_BUILD_SNAPSHOT_DIR: snapshotDir },
+      ['--experimental-strip-types', '--import', './tests/register-ts-resolver.mjs'],
+    );
   } finally {
     if (markersBackup == null) {
       fs.rmSync(markersPath, { force: true });

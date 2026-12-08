@@ -10,6 +10,7 @@
     "generate-sitemap": "node scripts/generate-sitemap.mjs",
     "check:sitemap": "node scripts/check-sitemap.mjs",
     "check:hreflang": "node --experimental-strip-types scripts/check-calendar-hreflang.mjs",
+    "check:duplicate-race-lists": "node --experimental-strip-types --import ./tests/register-ts-resolver.mjs scripts/check-duplicate-race-lists.mjs",
     "preview": "astro preview",
     "astro": "astro",
     "export-markers": "node scripts/export-markers.mjs",
