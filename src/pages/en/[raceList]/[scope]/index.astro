@@ -29,6 +29,7 @@ import {
   getMonthSeoCacheKeys,
 } from '../../../../lib/seoPageCopy';
 import { pickTranslation } from '../../../../lib/raceListRow';
+import { toIslandListRows } from '../../../../lib/raceListIslandData.js';
 import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from '../../../../lib/raceListSsg';
 
 export async function getStaticPaths() {
@@ -274,7 +275,7 @@ if (countyEntry) {
           countryCode={country}
           routeLocale="en"
           translationLocale={translationLocale}
-          initialRows={rows}
+          initialRows={toIslandListRows(rows)}
           initialTotal={initialTotal}
           initialCounty={initialCounty}
           autoPopulateDateRange={true}

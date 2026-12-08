@@ -16,6 +16,7 @@
     "build-browse-seo-cache": "node scripts/build-browse-seo-cache.mjs",
     "build-auth-email-templates": "node scripts/build-supabase-auth-templates.mjs",
     "validate:content": "node scripts/validate-content-contract.mjs",
+    "check:html-size": "node scripts/check-html-size-budget.mjs",
     "seed-races": "node scripts/seed-races.mjs",
     "test:unit": "node --experimental-strip-types --test tests/*.test.mjs",
     "test:e2e": "playwright test",

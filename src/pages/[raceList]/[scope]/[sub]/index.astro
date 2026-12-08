@@ -38,6 +38,7 @@ import {
   getRaceTypeSeoCacheKeys,
 } from '../../../../lib/seoPageCopy';
 import { pickTranslation } from '../../../../lib/raceListRow';
+import { orderIslandRowsForDefaultWindow, prepareLocalDataset, toIslandListRows } from '../../../../lib/raceListIslandData.js';
 import { RACE_LIST_PAGE_SIZE } from '../../../../lib/raceListConfig';
 import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from '../../../../lib/raceListSsg';
 
@@ -402,8 +403,14 @@ if (cityEntry) {
 }
 
 const useLocalRows = isCity || isNeighboring || Boolean(categoryEntry);
+const localDataset = useLocalRows ? prepareLocalDataset(rows) : null;
+const orderedRows = localDataset ? orderIslandRowsForDefaultWindow(localDataset.slimRows) : null;
+const initialRows = orderedRows
+  ? orderedRows.slice(0, RACE_LIST_PAGE_SIZE)
+  : toIslandListRows(rows);
+if (orderedRows) initialTotal = orderedRows.length;
 itemListJson = getCategoryItemListJson({
-  rows: useLocalRows ? rows.slice(0, RACE_LIST_PAGE_SIZE) : rows,
+  rows: useLocalRows ? initialRows : rows,
   total: initialTotal,
   countryCode: country,
   locale,
@@ -421,7 +428,6 @@ popularEntries = getScopedPopularNavigationEntries({
 });
 navigationJson = getBrowseNavigationJson({ entries: popularEntries, content, locale });
 
-const initialRows = useLocalRows ? rows.slice(0, RACE_LIST_PAGE_SIZE) : rows;
 const alternateRaceListHref = hasEnglishMerge(country)
   ? `${localeBasePrefix(country, 'en')}${raceListSlug(loadIndexYaml(country, 'en'), country)}/`
   : undefined;
@@ -467,7 +473,8 @@ const alternateRaceListHref = hasEnglishMerge(country)
     translationLocale={translationLocale}
     initialRows={initialRows}
     initialTotal={initialTotal}
-    localRows={isCity || isNeighboring || Boolean(categoryEntry) ? rows : undefined}
+    localRows={localDataset?.localRows}
+    localRowsUrl={localDataset?.localRowsUrl}
     initialCounty={initialCounty}
     initialRaceType={initialRaceType}
     initialCategoryKey={initialCategoryKey}

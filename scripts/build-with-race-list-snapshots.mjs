@@ -72,6 +72,7 @@ async function main() {
       RACE_LIST_BUILD_SNAPSHOT_DIR: snapshotDir,
     });
 
+    await runNodeScript('./scripts/check-html-size-budget.mjs');
     await runNodeScript('./scripts/generate-sitemap.mjs');
   } finally {
     if (markersBackup == null) {

@@ -15,6 +15,7 @@ import { categoryFilterOptionsFromYaml } from '../../lib/categoryFilterOptions';
 import { getNeighboringCountryOptions } from '../../lib/neighboringCountryOptions';
 import { getListMapView } from '../../lib/mapDefaults';
 import { pickTranslation } from '../../lib/raceListRow';
+import { toIslandListRows } from '../../lib/raceListIslandData.js';
 import { rowHasUpcomingRaceWithinWindow } from '../../lib/upcomingRaceWindow';
 
 export function getStaticPaths() {
@@ -129,9 +130,9 @@ const itemListJson = JSON.stringify({
     countryCode={country}
     routeLocale="native"
     translationLocale={translationLocale}
-    initialRows={listSnapshot.rows}
+    initialRows={toIslandListRows(listSnapshot.rows)}
     initialTotal={listSnapshot.total}
-    highlightedRows={highlightedRows}
+    highlightedRows={toIslandListRows(highlightedRows)}
     pagination={content.pagination ?? {}}
     raceListTitle={String(content.race_list_title ?? '')}
     raceListMeta1={String(content.race_list_meta_description_1 ?? '')}

@@ -31,6 +31,7 @@ import {
   getMonthSeoCacheKeys,
 } from '../../../lib/seoPageCopy';
 import { pickTranslation } from '../../../lib/raceListRow';
+import { toIslandListRows } from '../../../lib/raceListIslandData.js';
 import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from '../../../lib/raceListSsg';
 import { RACE_LIST_PAGE_SIZE } from '../../../lib/raceListConfig';
 
@@ -273,7 +274,7 @@ const alternateRaceListHref = hasEnglishMerge(country)
           countryCode={country}
           routeLocale="native"
           translationLocale={translationLocale}
-          initialRows={rows}
+          initialRows={toIslandListRows(rows)}
           initialTotal={initialTotal}
           initialCounty={initialCounty}
           autoPopulateDateRange={true}
