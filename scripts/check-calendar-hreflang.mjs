@@ -8,6 +8,7 @@ import yaml from 'js-yaml';
 import { getActiveMarketCode, resolveCountriesRoot } from './lib/market-config.mjs';
 import { compileRedirectMatchers, isRedirectSource } from './lib/redirect-match.mjs';
 import { slugify } from '../src/lib/slugify.ts';
+import { readPublishedRoutePaths } from './lib/sitemap-plan.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..');
@@ -173,7 +174,7 @@ function main() {
     : [];
 
   const pages = [];
-  for (const routePath of sitemapPaths(fs.readFileSync(sitemapPath, 'utf8'))) {
+  for (const routePath of readPublishedRoutePaths(distDir)) {
     if (!isCalendarPath(routePath, nativeListPath, englishListPath)) continue;
     const htmlPath = htmlPathForRoute(distDir, routePath);
     if (!htmlPath) {

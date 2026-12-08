@@ -86,14 +86,23 @@ test('excerpt migration keeps the contracted keys and shortens descriptions', ()
   assert.deepEqual(translationKeys, [...RACE_LIST_RPC_TRANSLATION_KEYS]);
 });
 
+function latestRacePayloadFunctionSql() {
+  const dir = path.join(root, 'supabase/migrations');
+  const files = fs.readdirSync(dir).filter((name) => name.endsWith('.sql')).sort();
+  let sql = '';
+  for (const name of files) {
+    const text = fs.readFileSync(path.join(dir, name), 'utf8');
+    if (text.includes('function public.race_payload_for_pages')) sql = text;
+  }
+  return sql;
+}
+
 test('races_for_pages payload keys match the page-payload contract', () => {
-  const sql = fs.readFileSync(migrationPath, 'utf8');
-  assert.match(sql, /create view public\.races_for_pages/);
-  const fnBlock = sql.match(
-    /create or replace function public\.race_payload_for_pages\(payload jsonb\)[\s\S]*?jsonb_build_object\(([\s\S]*?)\)\s*\)\s*\)/,
-  );
-  assert.ok(fnBlock, 'race_payload_for_pages jsonb_build_object is missing');
-  const keys = [...fnBlock[1].matchAll(/'([a-z_]+)', payload ->/g)].map((match) => match[1]);
+  const original = fs.readFileSync(migrationPath, 'utf8');
+  assert.match(original, /create view public\.races_for_pages/);
+  const sql = latestRacePayloadFunctionSql();
+  assert.match(sql, /create or replace function public\.race_payload_for_pages\(payload jsonb\)/);
+  const keys = [...sql.matchAll(/'([a-z_]+)', payload ->/g)].map((match) => match[1]);
   assert.deepEqual(keys, [...RACE_PAGE_PAYLOAD_KEYS]);
 });
 

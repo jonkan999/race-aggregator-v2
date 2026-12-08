@@ -8,6 +8,7 @@
     "build:astro": "node scripts/merge-vercel-redirects.mjs && node scripts/generate-market-routes.mjs && astro build",
     "merge-vercel-redirects": "node scripts/merge-vercel-redirects.mjs",
     "generate-sitemap": "node scripts/generate-sitemap.mjs",
+    "check:sitemap": "node scripts/check-sitemap.mjs",
     "check:hreflang": "node --experimental-strip-types scripts/check-calendar-hreflang.mjs",
     "preview": "astro preview",
     "astro": "astro",

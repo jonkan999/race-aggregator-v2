@@ -174,7 +174,7 @@ npm run build
 npm run preview
 ```
 
-`npm run build` now regenerates `dist/sitemap.xml` from the canonical built HTML routes, so `/neighbors/*` entries and market-specific race-detail URLs stay aligned with the actual Astro output.
+`npm run build` writes `dist/sitemap.xml` as a sitemap index and `dist/robots.txt` pointing at it. Child sitemaps split native race pages, native calendars and browse (including `/neighbors/`), English URLs, and other static pages. Race `lastmod` comes from each race's content date. Races whose displayed edition has already ended are left out. `npm run check:sitemap` fails the build when race lastmod coverage is under 90%, a sitemap URL is missing or redirects, or a past-dated race is listed.
 
 If you want the raw Astro build without the snapshot wrapper:
 

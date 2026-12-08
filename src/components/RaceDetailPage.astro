@@ -17,6 +17,7 @@ import { buildEventSchema, publishedDateStatus } from '../lib/eventSchema.js';
 import { buildRaceTitle, extractCity } from '../lib/raceTitle.js';
 import { isPastEdition, nextDateNotAnnouncedText } from '../lib/pastEdition.js';
 import { loadIndexYaml } from '../lib/content';
+import { contentChangedOn } from '../lib/raceContentChangedAt.mjs';
 
 interface Props {
   country: string;
@@ -124,11 +125,8 @@ function toAbsoluteUrl(path: string | null | undefined): string | undefined {
   return `${baseUrl}${path.startsWith('/') ? path : `/${path}`}`;
 }
 
-const updatedTimeIso = (() => {
-  const raw = row.updated_at;
-  const parsed = raw ? new Date(raw) : null;
-  return parsed && !Number.isNaN(parsed.getTime()) ? parsed.toISOString() : null;
-})();
+const contentChangedDay = contentChangedOn(row.payload ?? {});
+const updatedTimeIso = contentChangedDay ? `${contentChangedDay}T00:00:00.000Z` : null;
 const dateStatusRaw = String(
   (row.payload as Record<string, unknown> | null | undefined)?.date_status ?? '',
 ).trim();

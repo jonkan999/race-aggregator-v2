@@ -5,12 +5,22 @@ import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { getActiveMarketCode, resolveCountriesRoot } from './lib/market-config.mjs';
 import { compileRedirectMatchers, isRedirectSource } from './lib/redirect-match.mjs';
+import {
+  SITEMAP_GROUPS,
+  buildSitemapIndexXml,
+  buildUrlsetXml,
+  groupSitemapEntries,
+  loadRacesByDomain,
+  loadSitemapContext,
+  newestLastmod,
+  planSitemapEntries,
+  raceDomainForRoute,
+} from './lib/sitemap-plan.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..');
 const distDir = path.join(root, 'dist');
 const countriesDir = resolveCountriesRoot(root);
-const sitemapPath = path.join(distDir, 'sitemap.xml');
 
 function listConfiguredCountries() {
   if (!fs.existsSync(countriesDir)) return [];
@@ -50,7 +60,7 @@ export function isNoindexHtmlSource(html) {
   return /<meta\s+name="robots"\s+content="[^"]*noindex/i.test(html);
 }
 
-/** `<meta property="og:updated_time">` on race pages -> `YYYY-MM-DD` for `<lastmod>`. */
+/** `<meta property="og:updated_time">` on race pages -> `YYYY-MM-DD`. */
 export function extractLastmod(html) {
   const match = html.match(/<meta\s+property="og:updated_time"\s+content="([^"]+)"/i);
   if (!match) return null;
@@ -112,40 +122,11 @@ function preferAsciiCanonical(urls) {
   return [...chosen.values()];
 }
 
-function xmlEscape(value) {
-  return value
-    .replaceAll('&', '&amp;')
-    .replaceAll('<', '&lt;')
-    .replaceAll('>', '&gt;')
-    .replaceAll('"', '&quot;')
-    .replaceAll("'", '&apos;');
-}
-
-function buildSitemapXml(urls, lastmods = new Map()) {
-  const lines = ['<?xml version="1.0" encoding="UTF-8"?>', '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'];
-  for (const url of urls) {
-    lines.push('  <url>');
-    lines.push(`    <loc>${xmlEscape(url)}</loc>`);
-    const lastmod = lastmods.get(url);
-    if (lastmod) lines.push(`    <lastmod>${lastmod}</lastmod>`);
-    lines.push('  </url>');
-  }
-  lines.push('</urlset>');
-  return `${lines.join('\n')}\n`;
-}
-
-function main() {
-  if (!fs.existsSync(distDir)) {
-    throw new Error(`Missing dist directory: ${distDir}`);
-  }
-
+function collectIndexablePaths(redirectMatchers) {
   const configuredCountries = new Set(listConfiguredCountries());
-  const baseUrl = loadDefaultBaseUrl();
-  const redirectMatchers = loadRedirectMatchers();
-  const lastmods = new Map();
-  let skippedRedirectSources = 0;
-  const urls = [];
+  const paths = [];
   const seen = new Set();
+  let skippedRedirectSources = 0;
   for (const filePath of walkHtmlFiles(distDir)) {
     const routePath = toRoutePath(path.relative(distDir, filePath));
     if (!shouldIncludeRoute(routePath, configuredCountries)) continue;
@@ -155,21 +136,65 @@ function main() {
       skippedRedirectSources += 1;
       continue;
     }
-    const url = routePath === '/' ? `${baseUrl}/` : `${baseUrl}${routePath}`;
-    if (seen.has(url)) continue;
-    seen.add(url);
-    urls.push(url);
-    const lastmod = extractLastmod(html);
-    if (lastmod) lastmods.set(url, lastmod);
+    if (seen.has(routePath)) continue;
+    seen.add(routePath);
+    paths.push(routePath);
   }
-  const canonicalUrls = preferAsciiCanonical(urls).sort((a, b) => a.localeCompare(b));
+  return { paths: preferAsciiCanonical(paths), skippedRedirectSources };
+}
 
-  fs.writeFileSync(sitemapPath, buildSitemapXml(canonicalUrls, lastmods), 'utf8');
+function main() {
+  if (!fs.existsSync(distDir)) {
+    throw new Error(`Missing dist directory: ${distDir}`);
+  }
+
+  const countryCode = getActiveMarketCode();
+  const baseUrl = loadDefaultBaseUrl();
+  const context = loadSitemapContext(countriesDir, countryCode);
+  const racesByDomain = loadRacesByDomain({
+    countriesRoot: countriesDir,
+    countryCode,
+    snapshotDir: process.env.RACE_LIST_BUILD_SNAPSHOT_DIR?.trim() || '',
+  });
+  const { paths, skippedRedirectSources } = collectIndexablePaths(loadRedirectMatchers());
+  const { entries, skippedPast } = planSitemapEntries({
+    paths,
+    racesByDomain,
+    context,
+    baseUrl,
+  });
+  const grouped = groupSitemapEntries(entries);
+  const children = [];
+  for (const [group, file] of SITEMAP_GROUPS) {
+    const groupEntries = grouped.get(group) ?? [];
+    if (groupEntries.length === 0) continue;
+    fs.writeFileSync(path.join(distDir, file), buildUrlsetXml(groupEntries), 'utf8');
+    children.push({ file, lastmod: newestLastmod(groupEntries) });
+  }
+  fs.writeFileSync(path.join(distDir, 'sitemap.xml'), buildSitemapIndexXml(baseUrl, children), 'utf8');
+
+  const raceEntries = entries.filter((entry) => raceDomainForRoute(entry.routePath, context));
+  const raceWithLastmod = raceEntries.filter((entry) => entry.lastmod).length;
   console.log(
-    `Wrote ${canonicalUrls.length} sitemap URLs (${lastmods.size} with lastmod, ${skippedRedirectSources} redirect sources skipped) to ${path.relative(root, sitemapPath)}`,
+    `Wrote sitemap index with ${children.map((child) => child.file).join(', ')} ` +
+      `(${entries.length} URLs, ${skippedPast} past races omitted, ${skippedRedirectSources} redirect sources skipped). ` +
+      `Race lastmod ${raceWithLastmod}/${raceEntries.length}.`,
   );
+  for (const [group, file] of SITEMAP_GROUPS) {
+    const count = grouped.get(group)?.length ?? 0;
+    if (count > 0) console.log(`  ${file}: ${count}`);
+  }
 
-  const robots = ['User-agent: *', 'Allow: /', 'Disallow: /auth/', 'Disallow: /en/auth/', '', `Sitemap: ${baseUrl}/sitemap.xml`, ''];
+  const robots = [
+    'User-agent: *',
+    'Allow: /',
+    'Disallow: /auth/',
+    'Disallow: /en/auth/',
+    '',
+    '# sitemap.xml is the index of race, calendar, English, and static sitemaps.',
+    `Sitemap: ${baseUrl}/sitemap.xml`,
+    '',
+  ];
   fs.writeFileSync(path.join(distDir, 'robots.txt'), robots.join('\n'), 'utf8');
   console.log('Wrote dist/robots.txt');
 }
