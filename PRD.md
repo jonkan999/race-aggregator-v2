@@ -153,7 +153,8 @@ All future markets should use the same per-country build snapshot flow automatic
 
 - **race-collector-v2** should upsert Supabase and trigger marker export + site rebuild (or upload `markers-*.json` to CDN) as part of its pipeline.
 - Production deploy automation should live in GitHub Actions and target one Vercel project per live market. The launch registry belongs in `config/deploy-markets.json`, and market deploy jobs should fail independently rather than cancel sibling markets.
-- **Production builds** should pass **Supabase URL + secret** so the temporary build snapshot matches the database; use JSON-only builds only for local/offline previews.
+- Pull requests to `main` run unit tests and a JSON-only `npm run build` for Sweden and Poland. That check does not receive Supabase or Vercel credentials and does not deploy.
+- **Production builds** should pass **Supabase URL + secret** so the temporary build snapshot matches the database. JSON-only builds are for local previews and for the pull-request check.
 - **Sitemap:** `dist/sitemap.xml` is an index of native races, native calendars and browse, English, and other static pages. `dist/robots.txt` points at that index. Race `lastmod` is the collector `content_changed_at` when the synced JSON has it, otherwise the later of `created_date` and `supplied_at`. It is not the build time. Race pages whose displayed edition has already ended are omitted. `npm run check:sitemap` enforces lastmod coverage, live URLs, and that exclusion.
 - Secrets: client bundle only `PUBLIC_SUPABASE_URL` + `PUBLIC_SUPABASE_PUBLISHABLE_KEY` (and Mapbox). Elevated keys are for build scripts, CI, and seed—never shipped to the browser.
 - Add-race submissions are intentionally anonymous in v2. Keep submission review/manual moderation on the backend table rather than re-introducing required login on the public form unless product requirements change.

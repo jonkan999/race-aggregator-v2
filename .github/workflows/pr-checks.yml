@@ -1,0 +1,81 @@
+name: PR checks
+
+# Pre-merge checks. Deploy Markets is the only workflow that talks to Vercel.
+# Do not add a Vercel token, a deploy step, or pull_request_target here:
+# pull_request_target would expose secrets to fork builds.
+on:
+  pull_request:
+    branches:
+      - main
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pr-checks-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  unit-tests:
+    name: Unit tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Unit tests
+        run: npm run test:unit
+
+  build:
+    name: Build ${{ matrix.marketCode }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        # Sweden covers the original calendar template. Poland is a large
+        # market (city pages, ads, inflected place names). Both stay inside
+        # the pull-request time budget; the rest still build on main.
+        marketCode:
+          - se
+          - pl
+    env:
+      MARKET_CODE: ${{ matrix.marketCode }}
+      # Offline build. With these empty, export-race-list-snapshots skips the
+      # Supabase read and Astro uses committed final_races*.json. Same-repo
+      # pull requests stay on that path too, so a fork is not a weaker check.
+      # Browse copy stays on the template provider so the job never calls OpenAI.
+      BROWSE_SEO_PROVIDER: template
+      SUPABASE_URL: ""
+      PUBLIC_SUPABASE_URL: ""
+      SUPABASE_SECRET_KEY: ""
+      SUPABASE_SERVICE_ROLE_KEY: ""
+      OPENAI_API_KEY: ""
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v6
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v6
+        with:
+          node-version: 24
+          cache: npm
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Validate synced market content
+        run: npm run validate:content -- "$MARKET_CODE"
+
+      - name: Build market
+        run: npm run build
