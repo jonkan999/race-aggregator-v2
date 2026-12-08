@@ -171,6 +171,14 @@
   height: min(55vh, 420px);
 }
 
+.race-map-canvas--pending {
+  background-color: var(--color-primary-overlay-hard, #e6edea);
+  background-image:
+    linear-gradient(rgba(0, 73, 47, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(0, 73, 47, 0.06) 1px, transparent 1px);
+  background-size: 2.8rem 2.8rem;
+}
+
 @media (min-width: 900px) {
   .race-map-canvas {
     height: 480px;

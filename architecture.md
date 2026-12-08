@@ -25,6 +25,7 @@ Race Aggregator v2 replaces the legacy static Jinja site with an SEO-first Astro
 - Build-time race-list snapshot: temporary JSON under `.cache/race-list-build-snapshots/` generated once per country for each build
 - Build fallback data: `data/countries/{code}/final_races*.json`
 - Map pins: `public/markers-{country}.json` (includes `race_dates[]` plus a first-date `race_date` fallback so the map can apply the same any-date window as the list)
+- Mapbox GL is not part of the initial race-page or calendar JavaScript. Race pages render a fixed-size placeholder and load Mapbox on click. Calendar pages load Mapbox and `markers-{country}.json` only when the map pane is shown (desktop map open, or the mobile map toggle). The placeholder uses the same box as the live map so activation does not shift layout.
 - Neighbor-market SEO graph: [`config/neighbor-markets.json`](config/neighbor-markets.json)
 - List/browse Mapbox center/zoom overlays: [`config/map-defaults.json`](config/map-defaults.json) (wins over YAML `mapbox_center` / `mapbox_zoom`)
 

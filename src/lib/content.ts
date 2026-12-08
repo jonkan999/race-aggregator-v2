@@ -78,6 +78,12 @@ export type IndexYaml = {
   map_toggle_desktop_active?: string;
   map_toggle_mobile?: string;
   map_toggle_mobile_list?: string;
+  map?: {
+    show_map?: string;
+    show_list?: string;
+    map?: string;
+    list?: string;
+  };
   mapbox_center?: { latitude?: number; longitude?: number };
   mapbox_zoom?: string;
   county_mapping?: Record<string, string>;

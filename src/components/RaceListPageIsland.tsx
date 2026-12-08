@@ -1678,6 +1678,8 @@ export default function RaceListPageIsland(props: {
               }}
               hideNeighborMapControl={isNeighborsPage || !hasMapboxToken}
               hideToolbar
+              mobileMapOpen={mobileMapOpen}
+              desktopMapOpen={desktopMapOpen}
               onMapInstance={handleMapInstance}
             />
           </div>
