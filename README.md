@@ -295,6 +295,17 @@ Each market runs in its own isolated GitHub Actions job so generated route wrapp
 
 The deploy step uses `--archive=tgz` intentionally so Vercel receives the prebuilt output as a single compressed upload. That avoids free-plan file-upload rate limits such as `api-upload-free` when large Astro/Vercel outputs would otherwise be sent as thousands of individual files.
 
+### Pull request checks
+
+[`.github/workflows/pr-checks.yml`](./.github/workflows/pr-checks.yml) runs on every pull request to `main`. It does not install the Vercel CLI, read secrets, or deploy.
+
+1. `npm ci` and `npm run test:unit`
+2. `npm run validate:content` and `npm run build` for `se` and `pl`, in parallel with the unit tests
+
+`npm run build` is the same command Deploy Markets runs inside `vercel build`. It fails the check on the HTML size budget, Event schema, sitemap index, and calendar hreflang. Without `SUPABASE_SECRET_KEY`, snapshot export skips Supabase and static pages are built from `data/countries/{code}/final_races*.json`. Fork pull requests and same-repo pull requests both use that offline path, so the check does not depend on credentials that forks cannot see. Production deploys on `main` still read Supabase through Deploy Markets.
+
+A newer push to the same pull request cancels the in-progress run. `actions/setup-node` caches npm from the lockfile. Sweden plus Poland is the representative pair: the original calendar template, and a large market. The other markets still build after merge.
+
 ### Manual deploys and retries
 
 - Push to `main`: deploy all enabled markets in [`config/deploy-markets.json`](./config/deploy-markets.json)
