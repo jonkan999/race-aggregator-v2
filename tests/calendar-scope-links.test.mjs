@@ -4,7 +4,13 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 import { missingScopeRaceLinks } from '../src/lib/calendarScopeLinks.js';
-import { loadCalendarScopeRows } from '../src/lib/calendarScopeRows.js';
+import {
+  BROAD_SCOPE_RACE_CAP,
+  buildCalendarScopeIndex,
+  linkedRaceIdsForMarket,
+  listNativeScopeQueries,
+  loadCalendarScopeRows,
+} from '../src/lib/calendarScopeRows.js';
 import {
   defaultUpcomingRaceListFilters,
   getRaceListScopeRows,
@@ -53,7 +59,9 @@ test('calendar pages that render the race island also render the visible scope i
   const index = readFileSync(path.join(root, 'src/components/RaceScopeLinkIndex.astro'), 'utf8');
   assert.match(index, /class="race-scope-index"/);
   assert.match(index, /data-race-id=\{item\.id\}/);
-  assert.doesNotMatch(index, /visually-hidden|aria-hidden|display:\s*none|clip:/);
+  assert.match(index, /content-visibility:\s*auto/);
+  assert.match(index, /contain-intrinsic-size/);
+  assert.doesNotMatch(index, /client:load|visually-hidden|aria-hidden|display:\s*none|clip:/);
 });
 
 test('country scopes keep every upcoming race, not the first page of 20', async () => {
@@ -73,15 +81,28 @@ test('country scopes keep every upcoming race, not the first page of 20', async 
   }
 });
 
-test('a compact link index of the German calendar stays well under the HTML budget', async () => {
-  const rows = await loadCalendarScopeRows({ countryCode: 'de', locale: 'native', kind: 'country' });
-  let bytes = 0;
-  for (const row of rows) {
-    const name = row.race_translations?.find((entry) => entry.locale)?.name || row.domain_name;
-    bytes += Buffer.byteLength(
-      `<li><a href="/rennseiten/${row.domain_name}/" data-race-id="${row.domain_name}"><span>${name}</span><span>8 Dez 2026</span></a></li>`,
-    );
+test('root and county indexes stay within the upcoming-race cap', async () => {
+  for (const code of ['se', 'pl', 'de']) {
+    const full = await loadCalendarScopeRows({ countryCode: code, locale: 'native', kind: 'country' });
+    const index = await buildCalendarScopeIndex({ countryCode: code, locale: 'native', kind: 'country' });
+    assert.ok(full.length > BROAD_SCOPE_RACE_CAP, `${code} country scope should exceed the cap`);
+    assert.equal(index.rows.length, BROAD_SCOPE_RACE_CAP);
+    assert.ok(index.childLinks.length > 0, `${code} root should link to child scopes`);
+    assert.ok(index.childLinks.every((link) => link.count > 0 && link.href && link.label));
   }
-  assert.ok(rows.length > 2000, `expected the DE calendar scope to be about 2,600 races, got ${rows.length}`);
-  assert.ok(bytes < 800_000, `DE link index is ${bytes} bytes`);
+});
+
+test('every published race is linked from at least one native scope', async () => {
+  for (const code of ['se', 'pl']) {
+    const published = await loadCalendarScopeRows({ countryCode: code, locale: 'native', kind: 'country' });
+    const linked = await linkedRaceIdsForMarket(code);
+    const missing = published.map((row) => row.domain_name).filter((id) => !linked.has(id));
+    assert.deepEqual(missing, [], `${code} races missing a scope link: ${missing.slice(0, 8).join(', ')}`);
+    const queries = await listNativeScopeQueries(code);
+    for (const query of queries.filter((entry) => entry.kind === 'neighbor')) {
+      const rows = await loadCalendarScopeRows(query);
+      const neighborMissing = rows.map((row) => row.domain_name).filter((id) => !linked.has(id));
+      assert.deepEqual(neighborMissing, [], `${code} neighbor races missing a scope link`);
+    }
+  }
 });

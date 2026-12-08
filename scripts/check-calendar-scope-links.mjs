@@ -15,7 +15,12 @@ import {
   normalizeCalendarPathname,
 } from '../src/lib/calendarScopeManifest.js';
 import { loadIndexYaml } from '../src/lib/content';
-import { linksForScopeRows, loadCalendarScopeRows } from '../src/lib/calendarScopeRows.js';
+import {
+  buildCalendarScopeIndex,
+  linksForScopeRows,
+  loadCalendarScopeRows,
+} from '../src/lib/calendarScopeRows.js';
+import { extractRaceAnchors } from '../src/lib/calendarScopeLinks.js';
 
 function sameIdSet(left, right) {
   if (left.length !== right.length) return false;
@@ -71,28 +76,40 @@ export async function checkCalendarScopeLinks(distDir, manifestDir = calendarSco
       continue;
     }
 
-    const rows = await loadCalendarScopeRows(manifest);
-    const expectedIds = rows.map((row) => row.domain_name);
+    const index = await buildCalendarScopeIndex(manifest);
+    const expectedIds = index.rows.map((row) => row.domain_name);
     const manifestIds = Array.isArray(manifest.raceIds) ? manifest.raceIds : [];
     if (!sameIdSet(expectedIds, manifestIds)) {
       failures.push(
-        `${pathname}: manifest lists ${manifestIds.length} races, scope loader found ${expectedIds.length}`,
+        `${pathname}: manifest lists ${manifestIds.length} races, index plan has ${expectedIds.length}`,
       );
+    }
+    if (index.broad && expectedIds.length > 150) {
+      failures.push(`${pathname}: broad scope lists ${expectedIds.length} races, cap is 150`);
     }
 
     const content = loadIndexYaml(manifest.countryCode, manifest.locale === 'en' ? 'en' : 'native');
-    const expectedLinks = linksForScopeRows(rows, {
+    const expectedLinks = linksForScopeRows(index.rows, {
       countryCode: manifest.countryCode,
       locale: manifest.locale,
       content,
     });
     const missing = missingScopeRaceLinks(expectedLinks, html);
-    if (expectedLinks.length > 0 && !html.includes('race-scope-index')) {
+    const anchors = extractRaceAnchors(html);
+    const hrefs = new Set(anchors.map((anchor) => anchor.href));
+    const missingChildren = index.childLinks.filter((link) => !hrefs.has(link.href));
+    if ((expectedLinks.length > 0 || index.childLinks.length > 0) && !html.includes('race-scope-index')) {
       failures.push(`${pathname}: missing visible race-scope-index section`);
+    }
+    if (!html.includes('content-visibility:auto') && !html.includes('content-visibility: auto')) {
+      failures.push(`${pathname}: race index is missing content-visibility`);
     }
     if (missing.length > 0) {
       const sample = missing.slice(0, 8).join(', ');
       failures.push(`${pathname}: ${missing.length} race link(s) missing (${sample})`);
+    }
+    if (missingChildren.length > 0) {
+      failures.push(`${pathname}: ${missingChildren.length} child scope link(s) missing (${missingChildren[0].href})`);
     }
     checked.push({
       pathname,
@@ -100,6 +117,21 @@ export async function checkCalendarScopeLinks(distDir, manifestDir = calendarSco
       missing: missing.length,
       bytes: statSync(htmlPath).size,
     });
+  }
+
+  const fullIds = new Set();
+  const linkedIds = new Set();
+  for (const manifest of manifests) {
+    if (manifest.locale !== 'native') continue;
+    const scopeRows = await loadCalendarScopeRows(manifest);
+    for (const row of scopeRows) fullIds.add(row.domain_name);
+    for (const id of manifest.raceIds ?? []) linkedIds.add(id);
+  }
+  const uncovered = [...fullIds].filter((id) => !linkedIds.has(id));
+  if (uncovered.length > 0) {
+    failures.push(
+      `${uncovered.length} published race(s) are not linked from any native calendar scope (${uncovered.slice(0, 8).join(', ')})`,
+    );
   }
 
   const htmlFiles = [];
