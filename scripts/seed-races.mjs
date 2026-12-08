@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 import { getNativeLocaleForCountry, resolveCountriesRoot, resolveCountryArg } from './lib/market-config.mjs';
 import { raceColumns, raceTranslations } from './lib/race-rows.mjs';
 import { loadSeedState, planSeed, saveSeedState, SEED_STATE_VERSION, seedStatePath } from './lib/seed-plan.mjs';
+import { loadUnpublishedSlugs } from './lib/unpublished-slugs.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..');
@@ -57,12 +58,16 @@ function loadJson(name) {
   return JSON.parse(fs.readFileSync(fp, 'utf8'));
 }
 
+// Retired race pages (config/redirects/<cc>-unpublished.json) stay published=false even when a
+// stale master_data copy still lists them, so the seed never republishes an unpublished race.
+const unpublishedSlugs = loadUnpublishedSlugs(root, country);
+
 function racePayload(race) {
   return {
     country_code: country,
     ...raceColumns(race),
     payload: race,
-    published: true,
+    published: !unpublishedSlugs.has(race.domain_name),
     updated_at: new Date().toISOString(),
   };
 }
@@ -217,6 +222,26 @@ async function main() {
         .select('domain_name');
       if (pruneErr) throw pruneErr;
       if (gone?.length) console.warn(`Unpublished ${gone.length} merged duplicate rows for ${country}.`);
+    }
+  }
+
+  // Retired races that are no longer in the seed source (or were skipped as unchanged) keep
+  // whatever flag they had; rows still published get published=false here. Never deleted.
+  const retired = [...unpublishedSlugs];
+  for (let i = 0; i < retired.length; i += 200) {
+    const { data: gone, error: retireErr } = await sb
+      .from('races')
+      .update({ published: false })
+      .eq('country_code', country)
+      .eq('published', true)
+      .in('domain_name', retired.slice(i, i + 200))
+      .select('domain_name');
+    if (retireErr) throw retireErr;
+    if (gone?.length) {
+      console.warn(
+        `Unpublished ${gone.length} retired rows for ${country} (${country}-unpublished.json): ` +
+          gone.map((r) => r.domain_name).join(', '),
+      );
     }
   }
 
