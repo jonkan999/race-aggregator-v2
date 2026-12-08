@@ -41,6 +41,7 @@ Race Aggregator v2 replaces the legacy static Jinja site with an SEO-first Astro
 - Race-list island props carry the list-card field contract only: description excerpts of 200 characters, and no collector-only payload keys. The first page of races stays in the HTML, including the visually hidden link list.
 - Neighbour, city, and category pages do not embed the whole filtered set in the island. Sets larger than 100 KB of slim JSON are written to content-hashed `/race-list-data/{hash}.json` during the build and fetched only when the visitor paginates or changes filters. Smaller sets stay inline so a filter does not need a second request.
 - `npm run build` fails if any generated HTML file is larger than 1.5 MB uncompressed (`scripts/check-html-size-budget.mjs`). That keeps every page under Googlebot's 2 MB fetch.
+- `npm run build` fails if a race page whose displayed date is estimated contains an Event (including SportsEvent), or if any Event on a race page lacks `eventStatus` (`scripts/check-event-schema.mjs`). Confirmed, cancelled, and postponed editions keep an Event. Offers are emitted only from a real price or registration URL.
 - The list route should preserve legacy CSS compatibility via `src/layouts/RaceListLayout.astro` and `src/styles/legacy/`.
 
 ## Data and Key Boundaries

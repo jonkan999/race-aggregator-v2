@@ -18,6 +18,7 @@
     "build-auth-email-templates": "node scripts/build-supabase-auth-templates.mjs",
     "validate:content": "node scripts/validate-content-contract.mjs",
     "check:html-size": "node scripts/check-html-size-budget.mjs",
+    "check:event-schema": "node scripts/check-event-schema.mjs",
     "seed-races": "node scripts/seed-races.mjs",
     "test:unit": "node --experimental-strip-types --import ./tests/register-ts-resolver.mjs --test tests/*.test.mjs",
     "test:e2e": "playwright test",

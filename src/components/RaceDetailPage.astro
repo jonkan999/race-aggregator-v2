@@ -12,8 +12,8 @@ import {
 import type { IndexYaml, Locale } from '../lib/content';
 import type { RaceListRow } from '../lib/raceListRow';
 import { deriveSiteIdentity } from '../lib/siteIdentity';
-import { fitMetaDescription, marketCurrency, parsePriceAmount } from '../lib/seoMeta.js';
-import { buildEventSchema } from '../lib/eventSchema.js';
+import { fitMetaDescription, marketCurrency } from '../lib/seoMeta.js';
+import { buildEventSchema, publishedDateStatus } from '../lib/eventSchema.js';
 import { buildRaceTitle, extractCity } from '../lib/raceTitle.js';
 import { isPastEdition, nextDateNotAnnouncedText } from '../lib/pastEdition.js';
 import { loadIndexYaml } from '../lib/content';
@@ -73,9 +73,6 @@ const description = fitMetaDescription(rawDescription || `${detail.raceName} ${c
   detail.raceTypeLabel,
   siteName,
 ]);
-const offerUrl = detail.registrationUrl || detail.raceInfoUrl || detail.website || undefined;
-// Prices of an estimated edition are last year's; only publish offers for confirmed dates
-// and drop tiers whose deadline has already passed.
 const todayIso = new Date().toISOString().slice(0, 10);
 const nativeContent = locale === 'en' ? loadIndexYaml(country, 'native') : content;
 const countyMapping = (content.county_mapping as Record<string, string> | undefined) ?? {};
@@ -94,29 +91,6 @@ const createdRaw = String((row.payload as Record<string, unknown> | null | undef
 const listedSinceIso = /^\d{8}$/.test(createdRaw)
   ? `${createdRaw.slice(0, 4)}-${createdRaw.slice(4, 6)}-${createdRaw.slice(6, 8)}`
   : undefined;
-const offers = (hasEstimatedDates ? [] : detail.priceTiers).flatMap((group) => {
-  // Tiers are sequential: each tier is valid from the day after the previous deadline.
-  let previousDeadline: string | undefined;
-  return group.tiers.flatMap((tier) => {
-    const amount = parsePriceAmount(tier.price);
-    const validFrom = previousDeadline
-      ? new Date(Date.parse(`${previousDeadline}T00:00:00Z`) + 86400000).toISOString().slice(0, 10)
-      : listedSinceIso;
-    if (tier.deadlineIso) previousDeadline = tier.deadlineIso;
-    if (amount == null) return [];
-    if (tier.deadlineIso && tier.deadlineIso < todayIso) return [];
-    return [{
-      '@type': 'Offer',
-      name: [group.distance, tier.description].filter(Boolean).join(', ') || undefined,
-      price: amount,
-      priceCurrency: marketCurrency(country),
-      availability: 'https://schema.org/InStock',
-      url: offerUrl,
-      validFrom: validFrom && validFrom <= todayIso ? validFrom : listedSinceIso ?? todayIso,
-      validThrough: tier.deadlineIso || undefined,
-    }];
-  });
-});
 const distinctActionLinks = [
   detail.registrationUrl
     ? {
@@ -155,32 +129,44 @@ const updatedTimeIso = (() => {
   const parsed = raw ? new Date(raw) : null;
   return parsed && !Number.isNaN(parsed.getTime()) ? parsed.toISOString() : null;
 })();
-const eventJson = JSON.stringify(
-  buildEventSchema({
-    name: detail.raceName,
-    description: rawDescription,
-    startIso: comparableDateForSchema(detail.displayDateEntries, 'startIso'),
-    endIso: comparableDateForSchema(detail.displayDateEntries, 'endIso'),
-    startTime: detail.startTime,
-    isEstimated: primaryDetailDate ? primaryDetailDate.isEstimated : hasEstimatedDates,
-    isPast: pastEdition,
-    locationName: detail.location || countyLabel,
-    locality: eventLocality || undefined,
-    region: countyLabel || undefined,
-    countryCode: String(row.origin_country ?? country).trim().toUpperCase(),
-    latitude: row.latitude,
-    longitude: row.longitude,
-    images: detail.images.map((image) => toAbsoluteUrl(image.src)).filter(Boolean) as string[],
-    organizerName: detail.organizer,
-    organizerUrl: detail.website,
-    offers,
-    priceRange: detail.priceRange,
-    currency: marketCurrency(country),
-    offerUrl,
-    todayIso,
-    url: toAbsoluteUrl(canonicalPath) ?? canonicalPath,
-  }),
-);
+const dateStatusRaw = String(
+  (row.payload as Record<string, unknown> | null | undefined)?.date_status ?? '',
+).trim();
+const displayedEstimated = primaryDetailDate
+  ? primaryDetailDate.isEstimated
+  : hasEstimatedDates || dateStatusRaw.toLowerCase() === 'estimated';
+const dateStatusAttr = publishedDateStatus({
+  isEstimated: displayedEstimated,
+  dateStatus: dateStatusRaw,
+});
+const eventSchema = buildEventSchema({
+  name: detail.raceName,
+  description: rawDescription,
+  startIso: comparableDateForSchema(detail.displayDateEntries, 'startIso'),
+  endIso: comparableDateForSchema(detail.displayDateEntries, 'endIso'),
+  startTime: detail.startTime,
+  isEstimated: displayedEstimated,
+  isPast: pastEdition,
+  dateStatus: dateStatusRaw,
+  locationName: detail.location || countyLabel,
+  locality: eventLocality || undefined,
+  region: countyLabel || undefined,
+  countryCode: String(row.origin_country ?? country).trim().toUpperCase(),
+  latitude: row.latitude,
+  longitude: row.longitude,
+  images: detail.images.map((image) => toAbsoluteUrl(image.src)).filter(Boolean) as string[],
+  organizerName: detail.organizer,
+  organizerUrl: detail.website,
+  priceTiers: detail.priceTiers,
+  priceRange: detail.priceRange,
+  registrationUrl: detail.registrationUrl,
+  registrationCloseIso: detail.registrationCloseDateIso,
+  currency: marketCurrency(country),
+  listedSinceIso,
+  todayIso,
+  url: toAbsoluteUrl(canonicalPath) ?? canonicalPath,
+});
+const eventJson = eventSchema ? JSON.stringify(eventSchema) : null;
 
 const breadcrumbJson = JSON.stringify({
   '@context': 'https://schema.org',
@@ -229,7 +215,7 @@ const newsletterContext = {
   noindex={noindex}
 >
   {updatedTimeIso && <meta slot="head" property="og:updated_time" content={updatedTimeIso} />}
-  <script slot="head" type="application/ld+json" set:html={eventJson} />
+  {eventJson && <script slot="head" type="application/ld+json" set:html={eventJson} />}
   <script slot="head" type="application/ld+json" set:html={breadcrumbJson} />
   <NewsletterPopup client:load context={newsletterContext} />
   <RaceDetailPageViewTracker
@@ -241,7 +227,7 @@ const newsletterContext = {
     domainName={row.domain_name}
   />
 
-  <section class="race-detail-shell">
+  <section class="race-detail-shell" data-date-status={dateStatusAttr}>
     <nav
       class="race-detail-breadcrumbs"
       aria-label={String(accessibility.breadcrumb_label ?? '')}

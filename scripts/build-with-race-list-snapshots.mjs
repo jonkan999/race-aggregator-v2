@@ -73,6 +73,7 @@ async function main() {
     });
 
     await runNodeScript('./scripts/check-html-size-budget.mjs');
+    await runNodeScript('./scripts/check-event-schema.mjs');
     await runNodeScript('./scripts/generate-sitemap.mjs');
     await runNodeScript('./scripts/check-calendar-hreflang.mjs', [], {}, ['--experimental-strip-types']);
   } finally {
