@@ -195,13 +195,19 @@ if (countyEntry) {
     { label: String(content.browse_by_category?.overview ?? ''), href: overviewHref },
     { label: title },
   ];
+  currentHref = neighboringHref;
   alternateQuery = { kind: 'neighboring-index' };
 } else {
   return Astro.redirect(getRaceListBaseHref(country, locale, content), 302);
 }
 
 const alternateRaceListHref = alternateQuery
-  ? await getCalendarAlternateHref({ countryCode: country, targetLocale: 'native', query: alternateQuery })
+  ? await getCalendarAlternateHref({
+      countryCode: country,
+      targetLocale: 'native',
+      query: alternateQuery,
+      currentHref,
+    })
   : undefined;
 ---
 

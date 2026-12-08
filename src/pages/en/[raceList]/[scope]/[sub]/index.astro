@@ -432,7 +432,12 @@ popularEntries = getScopedPopularNavigationEntries({
 });
 navigationJson = getBrowseNavigationJson({ entries: popularEntries, content, locale });
 const alternateRaceListHref = alternateQuery
-  ? await getCalendarAlternateHref({ countryCode: country, targetLocale: 'native', query: alternateQuery })
+  ? await getCalendarAlternateHref({
+      countryCode: country,
+      targetLocale: 'native',
+      query: alternateQuery,
+      currentHref,
+    })
   : undefined;
 ---
 

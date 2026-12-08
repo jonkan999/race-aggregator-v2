@@ -8,6 +8,9 @@
 // root instead would not be reciprocal: the root's native hreflang is the native root.
 // A race-type × category URL that collapses to the category page (native backyard-ultra) is not
 // a separate page, so it is not an alternate of the English leaf.
+//
+// Two native URLs can share one English URL (Norway halvmaraton and half-marathon). Only the
+// URL the English page points back to declares hreflang="en". The other keeps a self reference.
 
 import type { Locale } from './content';
 import { hasEnglishMerge, loadIndexYaml } from './content';
@@ -36,7 +39,16 @@ export type CalendarAlternateQuery =
   | { kind: 'neighboring-index' }
   | { kind: 'neighboring-country'; key: string };
 
-export async function getCalendarAlternateHref(args: {
+function sameCalendarPath(left: string, right: string): boolean {
+  const normalize = (value: string) => {
+    const path = value.trim();
+    if (!path) return '';
+    return path.endsWith('/') ? path : `${path}/`;
+  };
+  return normalize(left) === normalize(right);
+}
+
+async function resolveCalendarHref(args: {
   countryCode: string;
   targetLocale: Locale;
   query: CalendarAlternateQuery;
@@ -142,4 +154,28 @@ export async function getCalendarAlternateHref(args: {
   if (href === categoryHref) return undefined;
   if (!match.allTypes.some((type) => type.href === href)) return undefined;
   return href;
+}
+
+export async function getCalendarAlternateHref(args: {
+  countryCode: string;
+  targetLocale: Locale;
+  query: CalendarAlternateQuery;
+  /** This page's own path. The alternate is returned only when the other page points back here. */
+  currentHref: string;
+}): Promise<string | undefined> {
+  const candidate = await resolveCalendarHref({
+    countryCode: args.countryCode,
+    targetLocale: args.targetLocale,
+    query: args.query,
+  });
+  if (!candidate) return undefined;
+
+  const sourceLocale: Locale = args.targetLocale === 'en' ? 'native' : 'en';
+  const back = await resolveCalendarHref({
+    countryCode: args.countryCode,
+    targetLocale: sourceLocale,
+    query: args.query,
+  });
+  if (!back || !sameCalendarPath(back, args.currentHref)) return undefined;
+  return candidate;
 }

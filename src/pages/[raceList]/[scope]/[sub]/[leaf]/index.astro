@@ -18,6 +18,7 @@ import {
   getCategoryItemListJson,
   getCategorySiblingNavigationEntries,
   getCategorySnapshot,
+  getCategoryTypePageHref,
   getRaceListBaseHref,
 } from '../../../../../lib/raceBrowse';
 import { categoryFilterOptionsFromYaml } from '../../../../../lib/categoryFilterOptions';
@@ -144,6 +145,13 @@ const alternateRaceListHref = await getCalendarAlternateHref({
   countryCode: country,
   targetLocale: 'en',
   query: { kind: 'category-type', category, raceTypeKey },
+  currentHref: getCategoryTypePageHref({
+    countryCode: country,
+    locale: 'native',
+    content,
+    categorySlug: category.slug,
+    raceTypeKey,
+  }),
 });
 ---
 

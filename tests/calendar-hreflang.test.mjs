@@ -3,23 +3,91 @@ import test from 'node:test';
 import { getCalendarAlternateHref } from '../src/lib/calendarAlternates.ts';
 import { loadIndexYaml } from '../src/lib/content.ts';
 import {
+  findMatchingBrowseCategory,
   getBrowseCategoryEntries,
   getBrowseOverviewData,
+  getCategoryTypePageHref,
   getRaceListBaseHref,
+  getScopedRaceTypeEntries,
 } from '../src/lib/raceBrowse.ts';
+import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from '../src/lib/raceListSsg.ts';
 import { auditCalendarHreflang } from '../scripts/check-calendar-hreflang.mjs';
 
+async function ownHref(countryCode, locale, query) {
+  const content = loadIndexYaml(countryCode, locale);
+  if (query.kind === 'county' || query.kind === 'month' || query.kind === 'city' || query.kind === 'race-type') {
+    const overview = await getBrowseOverviewData({ countryCode, locale, content });
+    const list =
+      query.kind === 'county'
+        ? overview.counties
+        : query.kind === 'month'
+          ? overview.months
+          : query.kind === 'city'
+            ? overview.cities
+            : overview.types;
+    return list.find((item) => item.key === query.key)?.href;
+  }
+  if (query.kind === 'category') {
+    const categories = await getBrowseCategoryEntries({ countryCode, locale, content });
+    return findMatchingBrowseCategory(categories, query.category)?.href;
+  }
+  if (query.kind === 'category-type') {
+    const categories = await getBrowseCategoryEntries({ countryCode, locale, content });
+    const match = findMatchingBrowseCategory(categories, query.category);
+    if (!match) return undefined;
+    return getCategoryTypePageHref({
+      countryCode,
+      locale,
+      content,
+      categorySlug: match.slug,
+      raceTypeKey: query.raceTypeKey,
+    });
+  }
+  if (query.kind === 'county-type' || query.kind === 'month-type') {
+    const overview = await getBrowseOverviewData({ countryCode, locale, content });
+    const scope =
+      query.kind === 'county-type'
+        ? overview.counties.find((item) => item.key === query.countyKey)
+        : overview.months.find((item) => item.key === query.monthKey);
+    if (!scope) return undefined;
+    const snapshot = await getRaceListSnapshot(
+      countryCode,
+      query.kind === 'county-type'
+        ? { ...defaultUpcomingRaceListFilters(), county: query.countyKey }
+        : { ...defaultUpcomingRaceListFilters(), month: Number.parseInt(query.monthKey, 10) },
+    );
+    return getScopedRaceTypeEntries({
+      rows: snapshot.rows,
+      countryCode,
+      locale,
+      content,
+      scopeKind: query.kind === 'county-type' ? 'county' : 'month',
+      scopeLabel: scope.label,
+      scopeHref: scope.href,
+    }).find((item) => item.key === query.raceTypeKey)?.href;
+  }
+  return undefined;
+}
+
 async function pair(countryCode, query) {
-  const nativeHref = await getCalendarAlternateHref({
-    countryCode,
-    targetLocale: 'native',
-    query,
-  });
-  const englishHref = await getCalendarAlternateHref({
-    countryCode,
-    targetLocale: 'en',
-    query,
-  });
+  const nativeOwn = await ownHref(countryCode, 'native', query);
+  const englishOwn = await ownHref(countryCode, 'en', query);
+  const nativeHref = englishOwn
+    ? await getCalendarAlternateHref({
+        countryCode,
+        targetLocale: 'native',
+        query,
+        currentHref: englishOwn,
+      })
+    : undefined;
+  const englishHref = nativeOwn
+    ? await getCalendarAlternateHref({
+        countryCode,
+        targetLocale: 'en',
+        query,
+        currentHref: nativeOwn,
+      })
+    : undefined;
   return { nativeHref, englishHref };
 }
 
@@ -129,12 +197,14 @@ test('calendar alternates pair by stable key, including translated slugs', async
     countryCode: 'se',
     targetLocale: 'native',
     query: { kind: 'category-type', category: backyard, raceTypeKey: 'backyard' },
+    currentHref: backyard.href,
   });
   assert.equal(collapsedLeaf, undefined, 'no distinct native leaf when the type slug equals the category slug');
   const backyardAsCategory = await getCalendarAlternateHref({
     countryCode: 'se',
     targetLocale: 'native',
     query: { kind: 'category', category: backyard },
+    currentHref: backyard.href,
   });
   assert.equal(
     backyardAsCategory,
@@ -161,9 +231,127 @@ test('calendar alternates pair by stable key, including translated slugs', async
       countryCode: 'se',
       targetLocale: 'en',
       query: { kind: 'county', key: 'does-not-exist' },
+      currentHref: '/loppkalender/missing/',
     }),
     undefined,
   );
+});
+
+test('Norway synonym categories keep a single reciprocal English URL', async () => {
+  const nativeCategories = await getBrowseCategoryEntries({
+    countryCode: 'no',
+    locale: 'native',
+    content: loadIndexYaml('no', 'native'),
+  });
+  const englishCategories = await getBrowseCategoryEntries({
+    countryCode: 'no',
+    locale: 'en',
+    content: loadIndexYaml('no', 'en'),
+  });
+
+  async function declaredEnglish(category, currentHref = category.href) {
+    return getCalendarAlternateHref({
+      countryCode: 'no',
+      targetLocale: 'en',
+      query: { kind: 'category', category },
+      currentHref,
+    });
+  }
+
+  const halves = nativeCategories.filter(
+    (entry) => entry.option.kind === 'distance' && entry.option.minKm === 20 && entry.option.maxKm === 22,
+  );
+  const marathons = nativeCategories.filter(
+    (entry) => entry.option.kind === 'distance' && entry.option.minKm === 40 && entry.option.maxKm === 44,
+  );
+  assert.deepEqual(
+    halves.map((entry) => entry.href).sort(),
+    ['/terminliste/alle-fylker/half-marathon/', '/terminliste/alle-fylker/halvmaraton/'],
+  );
+  assert.deepEqual(
+    marathons.map((entry) => entry.href).sort(),
+    ['/terminliste/alle-fylker/marathon/', '/terminliste/alle-fylker/maraton/'],
+  );
+
+  const halfWinner = [];
+  for (const category of halves) {
+    const englishHref = await declaredEnglish(category);
+    if (englishHref) halfWinner.push({ href: category.href, englishHref });
+  }
+  assert.deepEqual(halfWinner, [
+    {
+      href: '/terminliste/alle-fylker/half-marathon/',
+      englishHref: '/en/race-calendar/all-regions/half-marathon/',
+    },
+  ]);
+  assert.equal(
+    await declaredEnglish(halves.find((entry) => entry.href.endsWith('/halvmaraton/'))),
+    undefined,
+  );
+
+  const marathonWinner = [];
+  for (const category of marathons) {
+    const englishHref = await declaredEnglish(category);
+    if (englishHref) marathonWinner.push({ href: category.href, englishHref });
+  }
+  assert.deepEqual(marathonWinner, [
+    {
+      href: '/terminliste/alle-fylker/marathon/',
+      englishHref: '/en/race-calendar/all-regions/marathon/',
+    },
+  ]);
+  assert.equal(
+    await declaredEnglish(marathons.find((entry) => entry.href.endsWith('/maraton/'))),
+    undefined,
+  );
+
+  const englishHalf = englishCategories.find((entry) => entry.href.endsWith('/half-marathon/'));
+  assert.equal(
+    await getCalendarAlternateHref({
+      countryCode: 'no',
+      targetLocale: 'native',
+      query: { kind: 'category', category: englishHalf },
+      currentHref: englishHalf.href,
+    }),
+    '/terminliste/alle-fylker/half-marathon/',
+  );
+
+  const silentLeaves = [
+    '/terminliste/alle-fylker/landevei/halvmaraton/',
+    '/terminliste/alle-fylker/landevei/maraton/',
+    '/terminliste/alle-fylker/trailfjellop/halvmaraton/',
+    '/terminliste/alle-fylker/trailfjellop/maraton/',
+  ];
+  const keptLeaves = [
+    ['/terminliste/alle-fylker/landevei/half-marathon/', '/en/race-calendar/all-regions/road/half-marathon/'],
+    ['/terminliste/alle-fylker/landevei/marathon/', '/en/race-calendar/all-regions/road/marathon/'],
+    ['/terminliste/alle-fylker/trailfjellop/half-marathon/', '/en/race-calendar/all-regions/trail/half-marathon/'],
+    ['/terminliste/alle-fylker/trailfjellop/marathon/', '/en/race-calendar/all-regions/trail/marathon/'],
+  ];
+  for (const [nativeHref, englishHref] of [
+    ...silentLeaves.map((href) => [href, undefined]),
+    ...keptLeaves,
+  ]) {
+    const slug = nativeHref.split('/').filter(Boolean).at(-1);
+    const category = nativeCategories.find((entry) => entry.slug === slug);
+    const raceTypeKey = nativeHref.includes('/landevei/') ? 'road' : 'trail';
+    const declared = await getCalendarAlternateHref({
+      countryCode: 'no',
+      targetLocale: 'en',
+      query: { kind: 'category-type', category, raceTypeKey },
+      currentHref: nativeHref,
+    });
+    assert.equal(declared, englishHref, nativeHref);
+    if (englishHref) {
+      const back = await getCalendarAlternateHref({
+        countryCode: 'no',
+        targetLocale: 'native',
+        query: { kind: 'category-type', category, raceTypeKey },
+        currentHref: englishHref,
+      });
+      assert.equal(back, nativeHref, englishHref);
+    }
+  }
 });
 
 test('hreflang audit rejects a one-way pair and accepts a reciprocal one', () => {
