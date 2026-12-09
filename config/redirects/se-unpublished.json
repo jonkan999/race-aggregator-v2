@@ -5114,6 +5114,42 @@
       "destination": "/en/race-calendar/",
       "permanent": true,
       "market": "se"
+    },
+    {
+      "source": "/loppsidor/trashmageddon",
+      "destination": "/loppkalender/",
+      "permanent": true,
+      "market": "se"
+    },
+    {
+      "source": "/loppsidor/trashmageddon/",
+      "destination": "/loppkalender/",
+      "permanent": true,
+      "market": "se"
+    },
+    {
+      "source": "/loppsidor/trashmageddon/:path*",
+      "destination": "/loppkalender/",
+      "permanent": true,
+      "market": "se"
+    },
+    {
+      "source": "/en/race-pages/trashmageddon",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "se"
+    },
+    {
+      "source": "/en/race-pages/trashmageddon/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "se"
+    },
+    {
+      "source": "/en/race-pages/trashmageddon/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "se"
     }
   ]
 }
