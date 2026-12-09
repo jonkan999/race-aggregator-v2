@@ -5690,6 +5690,42 @@
       "destination": "/en/race-calendar/",
       "permanent": true,
       "market": "cz"
+    },
+    {
+      "source": "/stranky-zavodu/maraton_gredzinski",
+      "destination": "/bezecky-kalendar/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/stranky-zavodu/maraton_gredzinski/",
+      "destination": "/bezecky-kalendar/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/stranky-zavodu/maraton_gredzinski/:path*",
+      "destination": "/bezecky-kalendar/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-pages/maraton_gredzinski",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-pages/maraton_gredzinski/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-pages/maraton_gredzinski/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "cz"
     }
   ]
 }

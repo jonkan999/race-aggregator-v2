@@ -4898,6 +4898,42 @@
       "destination": "/en/race-calendar/",
       "permanent": true,
       "market": "sk"
+    },
+    {
+      "source": "/stranky-pretekov/maraton_gredzinski",
+      "destination": "/terminovka/",
+      "permanent": true,
+      "market": "sk"
+    },
+    {
+      "source": "/stranky-pretekov/maraton_gredzinski/",
+      "destination": "/terminovka/",
+      "permanent": true,
+      "market": "sk"
+    },
+    {
+      "source": "/stranky-pretekov/maraton_gredzinski/:path*",
+      "destination": "/terminovka/",
+      "permanent": true,
+      "market": "sk"
+    },
+    {
+      "source": "/en/race-pages/maraton_gredzinski",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "sk"
+    },
+    {
+      "source": "/en/race-pages/maraton_gredzinski/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "sk"
+    },
+    {
+      "source": "/en/race-pages/maraton_gredzinski/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "sk"
     }
   ]
 }

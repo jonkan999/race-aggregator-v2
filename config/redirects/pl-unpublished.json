@@ -8066,6 +8066,42 @@
       "destination": "/en/race-calendar/cities/czestochowa/",
       "permanent": true,
       "market": "pl"
+    },
+    {
+      "source": "/strony_biegow/maraton_gredzinski",
+      "destination": "/kalendarz-biegow/",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
+      "source": "/strony_biegow/maraton_gredzinski/",
+      "destination": "/kalendarz-biegow/",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
+      "source": "/strony_biegow/maraton_gredzinski/:path*",
+      "destination": "/kalendarz-biegow/",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
+      "source": "/en/race-pages/maraton_gredzinski",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
+      "source": "/en/race-pages/maraton_gredzinski/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
+      "source": "/en/race-pages/maraton_gredzinski/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "pl"
     }
   ]
 }
