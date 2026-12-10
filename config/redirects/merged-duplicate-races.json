@@ -1467,6 +1467,18 @@
       "market": "dk"
     },
     {
+      "source": "/lobsider/hyggehalv_10_2026/:path*",
+      "destination": "/lobsider/hyggehalv_12_2026/:path*",
+      "permanent": true,
+      "market": "dk"
+    },
+    {
+      "source": "/en/race-pages/hyggehalv_10_2026/:path*",
+      "destination": "/en/race-pages/hyggehalv_12_2026/:path*",
+      "permanent": true,
+      "market": "dk"
+    },
+    {
       "source": "/lobsider/julelobet_2026/:path*",
       "destination": "/lobsider/julelobet_skamling_et_anderledes_juleeventyr/:path*",
       "permanent": true,
@@ -4492,13 +4504,25 @@
     },
     {
       "source": "/lopssider/htb_valestrandsmarka_rundt_julelop/:path*",
-      "destination": "/lopssider/htb_valestrandsmarka_rundt_julelop_valestrandsmarka/:path*",
+      "destination": "/lopssider/valestrandsmarka_rundt/:path*",
       "permanent": true,
       "market": "no"
     },
     {
       "source": "/en/race-pages/htb_valestrandsmarka_rundt_julelop/:path*",
-      "destination": "/en/race-pages/htb_valestrandsmarka_rundt_julelop_valestrandsmarka/:path*",
+      "destination": "/en/race-pages/valestrandsmarka_rundt/:path*",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/lopssider/htb_valestrandsmarka_rundt_julelop_valestrandsmarka/:path*",
+      "destination": "/lopssider/valestrandsmarka_rundt/:path*",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-pages/htb_valestrandsmarka_rundt_julelop_valestrandsmarka/:path*",
+      "destination": "/en/race-pages/valestrandsmarka_rundt/:path*",
       "permanent": true,
       "market": "no"
     },
@@ -5439,6 +5463,18 @@
       "market": "no"
     },
     {
+      "source": "/lopssider/tunnellopet_bergen_5_km_2027/:path*",
+      "destination": "/lopssider/tunnellopet/:path*",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-pages/tunnellopet_bergen_5_km_2027/:path*",
+      "destination": "/en/race-pages/tunnellopet/:path*",
+      "permanent": true,
+      "market": "no"
+    },
+    {
       "source": "/lopssider/tveide_rundt_2027/:path*",
       "destination": "/lopssider/tveide_rundt/:path*",
       "permanent": true,
@@ -5459,18 +5495,6 @@
     {
       "source": "/en/race-pages/ulfstindmila_2027/:path*",
       "destination": "/en/race-pages/ulfstindmila/:path*",
-      "permanent": true,
-      "market": "no"
-    },
-    {
-      "source": "/lopssider/valestrandsmarka_rundt/:path*",
-      "destination": "/lopssider/htb_valestrandsmarka_rundt_julelop_valestrandsmarka/:path*",
-      "permanent": true,
-      "market": "no"
-    },
-    {
-      "source": "/en/race-pages/valestrandsmarka_rundt/:path*",
-      "destination": "/en/race-pages/htb_valestrandsmarka_rundt_julelop_valestrandsmarka/:path*",
       "permanent": true,
       "market": "no"
     },
@@ -5907,6 +5931,18 @@
       "market": "pl"
     },
     {
+      "source": "/strony_biegow/bieg_charytatywny_po_prostu_bieg/:path*",
+      "destination": "/strony_biegow/bieg_charytatywny_wroclaw/:path*",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
+      "source": "/en/race-pages/bieg_charytatywny_po_prostu_bieg/:path*",
+      "destination": "/en/race-pages/bieg_charytatywny_wroclaw/:path*",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
       "source": "/strony_biegow/bieg_do_herbacianego_domku_346_warszawa/:path*",
       "destination": "/strony_biegow/bieg_do_herbacianego_domku_346/:path*",
       "permanent": true,
@@ -6203,6 +6239,18 @@
     {
       "source": "/en/race-pages/festiwal_biegowy_szpot/:path*",
       "destination": "/en/race-pages/5_polmaraton_szpot_swarzedz/:path*",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
+      "source": "/strony_biegow/festiwal_gorski_maraton_trzech_jezior/:path*",
+      "destination": "/strony_biegow/maraton_trzech_jezior/:path*",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
+      "source": "/en/race-pages/festiwal_gorski_maraton_trzech_jezior/:path*",
+      "destination": "/en/race-pages/maraton_trzech_jezior/:path*",
       "permanent": true,
       "market": "pl"
     },
@@ -6555,6 +6603,18 @@
       "market": "pl"
     },
     {
+      "source": "/strony_biegow/maraton_3_jezior_three_lakes_marathon/:path*",
+      "destination": "/strony_biegow/maraton_trzech_jezior/:path*",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
+      "source": "/en/race-pages/maraton_3_jezior_three_lakes_marathon/:path*",
+      "destination": "/en/race-pages/maraton_trzech_jezior/:path*",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
       "source": "/strony_biegow/nocna_piatka/:path*",
       "destination": "/strony_biegow/7_szamotulska_nocna_piatka/:path*",
       "permanent": true,
@@ -6652,13 +6712,13 @@
     },
     {
       "source": "/strony_biegow/szczecinska_dobranocka_28_etap_3/:path*",
-      "destination": "/strony_biegow/szczecinska_dobranocka_28_etap_4/:path*",
+      "destination": "/strony_biegow/szczecinska_dobranocka_28_final/:path*",
       "permanent": true,
       "market": "pl"
     },
     {
       "source": "/en/race-pages/szczecinska_dobranocka_28_etap_3/:path*",
-      "destination": "/en/race-pages/szczecinska_dobranocka_28_etap_4/:path*",
+      "destination": "/en/race-pages/szczecinska_dobranocka_28_final/:path*",
       "permanent": true,
       "market": "pl"
     },

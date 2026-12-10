@@ -1,82 +1,5 @@
 [
   {
-    "domain_name": "lichtjesloop_hardloopclub_engelen",
-    "name": "Lichtjesloop Hardloopclub Engelen",
-    "type": "road",
-    "type_local": "Wegwedstrijd",
-    "race_dates": [
-      [
-        "20261209",
-        "20261209"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Golfbaan Burggolf Haverleij, Engelen, 's-Hertogenbosch, Netherlands",
-    "latitude": 51.7244796,
-    "longitude": 5.2551801,
-    "county": "Noord-Brabant",
-    "nearest_city": "'s-Hertogenbosch",
-    "nearby_cities": [
-      "'s-Hertogenbosch",
-      "Tiel",
-      "Tilburg",
-      "Eindhoven",
-      "Breda"
-    ],
-    "distances": "[\"5\"]",
-    "distance_m": [
-      5000
-    ],
-    "distance_keywords": [
-      "5 km"
-    ],
-    "distance_verbose": "5 km",
-    "organizer": "Hardloopclub Engelen",
-    "contact": null,
-    "website": "https://hardloopclubengelen.nl/lichtjesloop/",
-    "fb_link": "https://www.facebook.com/Hardloopclubengenlen/?locale=nl_NL",
-    "ig_link": null,
-    "price_range": "€ 8",
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": "https://hardloopclubengelen.nl/inschrijfformulier/",
-    "race_info_url": "https://hardloopclubengelen.nl/lichtjesloop/#content",
-    "presumed_organizer_email": "info@hardloopclubengelen.nl",
-    "website_emails_found": [
-      "info@hardloopclubengelen.nl",
-      "penningmeester@hardloopclubengelen.nl"
-    ],
-    "description": "The Lichtjesloop by Hardloopclub Engelen is a unique and atmospheric 5-kilometer running race held in the dark on the Burggolf Haverleij golf course. Lights along the route create a romantic and welcoming atmosphere. There are no cups or medals, but prizes are awarded to the man and woman with the best lighting. A headlamp is required because the race takes place in the dark, making it a special experience for runners who enjoy an atmospheric evening run.",
-    "course_highlights": [
-      "5 kilometers on the Burggolf Haverleij golf course",
-      "Running in the dark with atmospheric lights along the route",
-      "A unique, romantic and welcoming atmosphere without traditional prizes"
-    ],
-    "additional": "The event is organized by enthusiastic volunteers from Hardloopclub Engelen. The Lichtjesloop is an annual event known for its warm atmosphere and conviviality. A headlamp is available to buy on site for € 7.50.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.94,
-    "sources": [
-      "https://uitslagen.nl/evenement.php?id=2026120915363"
-    ],
-    "consolidated_ids": [
-      "6e58872f-a2fb-4908-896d-9da9e016b279"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261012",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
     "domain_name": "run2day_santa_run_den_haag",
     "name": "Run2Day Santa Run Den Haag",
     "type": "road",
@@ -4304,10 +4227,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "'t Veld, Hollands Kroon, Netherlands",
-    "latitude": 52.7398968,
-    "longitude": 4.8548368,
+    "start_time": "10:30",
+    "location": "Sportcomplex De Kogge, 't Veld, Hollands Kroon, Netherlands",
+    "latitude": 52.7405635,
+    "longitude": 4.86378,
     "county": "Noord-Holland",
     "nearest_city": "Alkmaar",
     "nearby_cities": [
@@ -4315,9 +4238,9 @@
       "Hoorn",
       "Den Helder"
     ],
-    "distances": "[\"16\", \"10\", \"5\"]",
+    "distances": "[\"16.1\", \"10\", \"5\"]",
     "distance_m": [
-      16000,
+      16100,
       10000,
       5000
     ],
@@ -4325,28 +4248,96 @@
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "16 km, 10 km, 5 km",
-    "organizer": null,
+    "distance_verbose": "16.1 km, 10 km, 5 km",
+    "organizer": "TAV’80",
     "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
+    "website": "https://tav80.nl/index.php/snertloop/",
+    "fb_link": "https://www.facebook.com/tav80",
+    "ig_link": "https://www.instagram.com/tav80",
+    "price_range": "€12,50–€15 voor 5 km; €17,50–€20 voor 10 km en 16,1 km",
+    "price_tiers": [
+      {
+        "distance": "Hardlopen 5 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "12,50 €",
+            "deadline": "20261031",
+            "description": "Tot 31 oktober 23.59 uur kunt u aan de Snertloop deelnemen voor het gereduceerde tarief van €12,50 voor de 5 km"
+          },
+          {
+            "label": "tier_2",
+            "price": "15,00 €",
+            "deadline": "20261203",
+            "description": "Na deze datum worden de tarieven met €2,50 verhoogd naar respectievelijk €15,00 voor de 5 km"
+          }
+        ],
+        "late_fee": {
+          "price": null,
+          "deadline": "20261203"
+        }
+      },
+      {
+        "distance": "Hardlopen 10 km en 16,1 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "17,50 €",
+            "deadline": "20261031",
+            "description": "Tot 31 oktober 23.59 uur kunt u aan de Snertloop deelnemen voor het gereduceerde tarief van €17,50 voor de 10 en 16,1 km"
+          },
+          {
+            "label": "tier_2",
+            "price": "20,00 €",
+            "deadline": "20261203",
+            "description": "Na deze datum worden de tarieven met €2,50 verhoogd naar respectievelijk €20,00 voor de 10 en 16,1 km"
+          }
+        ],
+        "late_fee": {
+          "price": null,
+          "deadline": "20261203"
+        }
+      },
+      {
+        "distance": "Wandelen",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "7,50 €",
+            "deadline": "20261031",
+            "description": "Tot 31 oktober 23.59 uur kunt u aan de Snertloop deelnemen voor het gereduceerde tarief van €7,50"
+          },
+          {
+            "label": "tier_2",
+            "price": "10,00 €",
+            "deadline": "20261203",
+            "description": "Na deze datum worden de tarieven met €2,50 verhoogd naar €10,00"
+          }
+        ],
+        "late_fee": {
+          "price": null,
+          "deadline": "20261203"
+        }
+      }
+    ],
+    "registration_close_date": "20261203",
+    "registration_url": "https://tav80.nl/index.php/snertloop/#sitemain",
+    "race_info_url": "https://tav80.nl/index.php/parcours-snertloop/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "The Snertloop 2026 takes place on Sunday, December 13, at Sportcomplex de Kogge in 't Veld. This running race offers distances of 5 km, 10 km and 16.1 km, as well as a walking event. The start and finish are on the TAV80 athletics track, and participants receive a bucket of snert after finishing. The race is run on public roads with volunteer traffic marshals, and prizes are awarded to the top runners in each distance and age category.",
+    "course_highlights": [
+      "Start and finish on the athletics track at Sportcomplex de Kogge",
+      "Distances of 5 km, 10 km and 16.1 km on public roads",
+      "Timekeeping via a MyLaps chip in the race bib"
+    ],
+    "additional": "Race bibs can be collected on Saturday, December 12, between 19:00 and 20:00, or on race day from 09:00 at the canteen of Sporthal de Kogge. The race bib contains a timekeeping chip and also serves as a lottery ticket. Prizes are presented immediately after the finish. Walkers start between 8:30 and 9:30. Participants will receive final information by email beforehand. Walking events are also available. After the finish, there is a get-together at Sportcafé de Kogge.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.97,
     "sources": [
       "https://www.hardlopen.nl/evenementen/59538-tav80-snertloop-2026/"
     ],
@@ -4375,10 +4366,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Delft, South Holland, Netherlands",
-    "latitude": 52.01157689999999,
-    "longitude": 4.3570677,
+    "start_time": "11:00",
+    "location": "Korfbalvereniging Excelsior, Bieslandse Pad, Delft, Netherlands",
+    "latitude": 52.017167,
+    "longitude": 4.3719288,
     "county": "Zuid-Holland",
     "nearest_city": "Den Haag",
     "nearby_cities": [
@@ -4398,27 +4389,56 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "Atletiek Vereniging De Koplopers (AV De Koplopers)",
     "contact": null,
-    "website": null,
+    "website": "https://dekoplopers.nl/home/evenementen/kopjesloop-info/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_range": "€3",
+    "price_tiers": [
+      {
+        "distance": "5 km en 10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "3 euro",
+            "deadline": "20261212",
+            "description": "Het inschrijfgeld voor de 5 km en 10 km bedraagt € 3,-."
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20261212",
+    "registration_url": "https://dekoplopers.nl/inschrijfformulier-kopjesloop/",
+    "race_info_url": "https://dekoplopers.nl/home/evenementen/kopjesloop-info/",
+    "presumed_organizer_email": "kopjesloop@dekoplopers.nl",
+    "website_emails_found": [
+      "kopjesloop@dekoplopers.nl",
+      "av@dekoplopers.nl",
+      "voorzitter@dekoplopers.nl",
+      "penningmeester@dekoplopers.nl",
+      "secretaris@dekoplopers.nl",
+      "ledenadministratie@dekoplopers.nl",
+      "privacy@dekoplopers.nl",
+      "kopstuk@dekoplopers.nl",
+      "uitslagen@dekoplopers.nl",
+      "bedrijvenloop@dekoplopers.nl",
+      "info@goldentenloop.nl"
+    ],
+    "description": "The Kopjesloop is a friendly recreational running race in the green, almost car-free De Delftse Hout recreation area. The race offers 5 km and 10 km distances, suitable for everyone from curious beginners to top regional runners. The start and finish are near korfbal club Excelsior, with facilities such as changing rooms and showers in the nearby canteen of korfbal club DES. The Kopjesloop takes place on the second Sunday of every month from September through June and donates part of the entry fees to a good cause.",
+    "course_highlights": [
+      "Fully paved course with kilometre markers",
+      "Located in the green, almost car-free De Delftse Hout recreation area",
+      "5 km and 10 km distances"
+    ],
+    "additional": "Race numbers can be collected from approximately 9:45 in the DES canteen, about 150 metres from the start/finish. On-the-day registration is available until 10:45; payment is by cash or QR code only. The korfbal club DES canteen offers changing rooms, showers and refreshments (card payments accepted). Volunteers are welcome for various tasks, such as course marshalling, processing results and first aid. The start and finish are at korfbal club Excelsior on Bieslandse Pad. There is a water station halfway through the 10 km race. The minimum age is 12 for the 5 km and 14 for the 10 km.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": true,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://www.hardlopen.nl/evenementen/59542-kopjesloop/"
     ],
@@ -4436,8 +4456,8 @@
   {
     "domain_name": "nijverdalsebergcross_nijverdal",
     "name": "Nijverdalsebergcross",
-    "type": "terrain",
-    "type_local": "Cross",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20261213",
@@ -4447,10 +4467,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Nijverdal, Hellendoorn, Overijssel, Netherlands",
-    "latitude": 52.3638863,
-    "longitude": 6.4627523,
+    "start_time": "08:30",
+    "location": "Manege ’t Oale Spoor, Nijverdal, Netherlands",
+    "latitude": 52.3800168,
+    "longitude": 6.450116299999999,
     "county": "Overijssel",
     "nearest_city": "Deventer",
     "nearby_cities": [
@@ -4470,27 +4490,33 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km, 2.5 km",
-    "organizer": null,
+    "organizer": "ASV Atletics",
     "contact": null,
-    "website": null,
+    "website": "https://nijverdalsebergcross.nl/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_close_date": "20261205",
+    "registration_url": "https://www.inschrijven.nl",
+    "race_info_url": "https://nijverdalsebergcross.nl/",
+    "presumed_organizer_email": "nijverdalsebergcross@atletics.nl",
+    "website_emails_found": [
+      "nijverdalsebergcross@atletics.nl"
+    ],
+    "description": "The Nijverdalsebergcross is a challenging cross-country race organised by ASV Atletics in Nijverdal. The race is part of the national Cross Country Series of the Atletiekunie and takes place at Manege ’t Oale Spoor, right next to the Sallandse Heuvelrug. The course consists of several laps, all entirely off-road, making it ideal for runners who enjoy natural, technical terrain. The race attracts both recreational runners and licensed competitive athletes, and offers prizes for various age groups and categories.",
+    "course_highlights": [
+      "Start location at Manege ’t Oale Spoor next to the Sallandse Heuvelrug",
+      "Several laps on a 100% off-road course",
+      "Course suitable for spikes"
+    ],
+    "additional": "Race numbers can be collected from 8:30 at the race office in the riding school’s canteen. Youth aged 13 to 16 start at the same time as the competitive athletes. There is ample parking nearby, with directions from traffic marshals. The Masters men start at the same time as the Masters women at 14:30 instead of 15:15. The start location is at Manege ’t Oale Spoor, on the edge of the Sallandse Heuvelrug.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://www.runinfo.nl/loopagenda.htm"
     ],
@@ -4508,8 +4534,8 @@
   {
     "domain_name": "spado_cross",
     "name": "SPADO Cross",
-    "type": "other",
-    "type_local": "Overig",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20261213",
@@ -4520,43 +4546,102 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Bergen op Zoom, Netherlands",
-    "latitude": 51.49457580000001,
-    "longitude": 4.2871622,
+    "location": "Lievensberg woods near ’t Appeltje and Brasserie BOZlust, Bergen op Zoom, Netherlands",
+    "latitude": 51.4877487,
+    "longitude": 4.3267479,
     "county": "Noord-Brabant",
     "nearest_city": "Roosendaal",
     "nearby_cities": [
       "Roosendaal",
       "Goes",
       "Breda",
-      "Terneuzen",
-      "Nissewaard"
+      "Nissewaard",
+      "Terneuzen"
     ],
     "distances": "[]",
     "distance_m": [],
     "distance_keywords": [],
     "distance_verbose": "Gemengde afstand",
-    "organizer": null,
+    "organizer": "AV SPADO",
     "contact": null,
-    "website": null,
+    "website": "https://spado.nl/wedstrijden/wegatletiek/spado-cross",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_range": "€ 2-5; SPADO-leden gratis",
+    "price_tiers": [
+      {
+        "distance": "SPADO Cross",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "4,00 €",
+            "deadline": "20261206",
+            "description": "Senioren/Masters € 4,00"
+          },
+          {
+            "label": "tier_2",
+            "price": "4,00 €",
+            "deadline": "20261206",
+            "description": "U18-U20 € 4,00"
+          },
+          {
+            "label": "tier_3",
+            "price": "4,00 €",
+            "deadline": "20261206",
+            "description": "Prestatieloop € 4,00"
+          },
+          {
+            "label": "tier_4",
+            "price": "2,00 €",
+            "deadline": "20261206",
+            "description": "U8-U16 € 2,00"
+          },
+          {
+            "label": "tier_5",
+            "price": "gratis",
+            "deadline": "20261206",
+            "description": "SPADO Leden gratis"
+          }
+        ],
+        "late_fee": {
+          "price": "5,00 €",
+          "deadline": "20261213"
+        }
+      }
+    ],
+    "registration_close_date": "20261213",
+    "registration_url": "https://www.inschrijven.nl",
+    "race_info_url": "https://spado.nl/wedstrijden/wegatletiek/spado-cross",
+    "presumed_organizer_email": "wedstrijdsecretariaat@spado.nl",
+    "website_emails_found": [
+      "info@spado.nl",
+      "info@phanos.amsterdam.nl",
+      "wedstrijdsecretariaat@spado.nl",
+      "VCP1@spado.nl",
+      "VCP2@spado.nl",
+      "kievitlopen@spado.nl",
+      "brabantsewalmarathon@spado.nl",
+      "woc@spado.nl",
+      "evenementen@spado.nl",
+      "juco@spado.nl",
+      "kivietlopen@spado.nl",
+      "sponsoring@spado.nl",
+      "accommodatiebeheer@spado.nl",
+      "materiaalbeheer@spado.nl"
+    ],
+    "description": "The SPADO Cross is an annual cross-country race held in the Lievensberg woods near ’t Appeltje and Brasserie BOZlust in Bergen op Zoom. The race features a challenging course in an off-leash area for dogs and is open to various age categories, from U8 to Masters. The cross is part of the ARWB Cross Competition 2026-2027 and has a friendly atmosphere, with prize ceremonies for each category. Pre-registration is open until 6 December, with on-the-day registration available until 30 minutes before the start of the relevant category.",
+    "course_highlights": [
+      "Course in the Lievensberg woods, an off-leash area for dogs",
+      "Various categories from U8 to Masters, with club championships",
+      "Part of the ARWB Cross Competition 2026-2027"
+    ],
+    "additional": "On-the-day registration is available via inschrijven.nl until 30 minutes before the relevant start. There are no shower facilities. U8 to U16 participants may take part only in club kit. Dogs may run off-leash in the cross-country area.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.97,
     "sources": [
       "https://uitslagen.nl/evenement.php?id=2026121312334"
     ],
@@ -4585,10 +4670,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Delft, Netherlands",
-    "latitude": 52.01157689999999,
-    "longitude": 4.3570677,
+    "start_time": "14:00",
+    "location": "Burgwal, tegenover de Maria van Jessekerk, Delft, Netherlands",
+    "latitude": 52.0113108,
+    "longitude": 4.3610928,
     "county": "Zuid-Holland",
     "nearest_city": "Den Haag",
     "nearby_cities": [
@@ -4598,31 +4683,41 @@
       "Nissewaard",
       "Dordrecht"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Gemengde afstand",
-    "organizer": null,
+    "distances": "[\"3\"]",
+    "distance_m": [
+      3000
+    ],
+    "distance_keywords": [
+      "3000 meter"
+    ],
+    "distance_verbose": "3000 meter",
+    "organizer": "Stichting Community Service Rotary Club Delft-Vermeer",
     "contact": null,
-    "website": null,
+    "website": "https://rotarysantarundelft.nl/",
     "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
+    "ig_link": "https://www.instagram.com/santa_run_delft/",
+    "price_range": "€10-€17,50",
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://rotarysantarundelft.nl/inschrijven/",
+    "race_info_url": "https://rotarysantarundelft.nl/informatie/",
+    "presumed_organizer_email": "info@rotarysantarundelft.nl",
+    "website_emails_found": [
+      "info@rotarysantarundelft.nl"
+    ],
+    "description": "The Rotary Santa Run Delft is an annual 3 km Christmas fun run through Delft’s atmospheric, decorated old town. The event attracts more than 750 participants, who run or walk along the canals and over bridges dressed as Santa Claus. The run takes place on the busiest shopping Sunday in December and is a festive activity for residents of Delft and surrounding municipalities. Proceeds go to local charities Fietsmaatjes Delft and School's Cool Delft, supporting community engagement.",
+    "course_highlights": [
+      "3 km route through Delft’s historic, decorated city centre",
+      "The route passes canals, bridges and the Christmas tree on the Markt",
+      "Start and finish on Burgwal, opposite the Maria van Jessekerk"
+    ],
+    "additional": "Santa suits can be collected at Kantoorboekhandel Prins on Choorstraat. There is a warm-up at 13:45, and runners gather at 13:15. After the finish, the event concludes with closing remarks at 15:30. Participants can collect sponsorship through a personal fundraising link. Prizes are awarded to participants who raise the most sponsorship money. Entry includes a Santa suit and race number. Every participant receives a medal after the event, and they can keep the Santa suit.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.97,
     "sources": [
       "https://uitslagen.nl/evenement.php?id=2026121351555"
     ],
@@ -5298,48 +5393,97 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Haarlem, Netherlands",
-    "latitude": 52.3873878,
-    "longitude": 4.6462194,
+    "start_time": "19:30",
+    "location": "Grote Markt, Haarlem, Netherlands",
+    "latitude": 52.3813315,
+    "longitude": 4.6363168,
     "county": "Noord-Holland",
     "nearest_city": "Haarlem",
     "nearby_cities": [
       "Haarlem",
       "Amsterdam",
       "Leiden",
-      "Alkmaar",
-      "Hoorn"
+      "Alkmaar"
     ],
-    "distances": "[\"6\"]",
+    "distances": "[\"3\"]",
     "distance_m": [
-      6000
+      3000
     ],
     "distance_keywords": [
-      "5 km"
+      "3000 meter"
     ],
-    "distance_verbose": "6 km",
-    "organizer": null,
+    "distance_verbose": "3000 meter",
+    "organizer": "Stichting Rotary Haarlem KennemerLaat",
     "contact": null,
-    "website": null,
+    "website": "https://santarunhaarlem.nl/home/",
     "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "ig_link": "https://www.instagram.com/santarunhaarlem/",
+    "price_range": "€20-30",
+    "price_tiers": [
+      {
+        "distance": "SantaRun Haarlem",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "20,00 €",
+            "deadline": "20261217",
+            "description": "Je kunt t/m 17 december (tot 23:59 uur) de normale startbewijzen online bestellen (a 20,- pp)."
+          }
+        ],
+        "late_fee": {
+          "price": "25,00 €",
+          "deadline": "20261218"
+        }
+      },
+      {
+        "distance": "Team inschrijven SantaRun",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "175,00 €",
+            "deadline": "20261217",
+            "description": "Team inschrijving voor maximaal 11 personen, online bestellen t/m 17 december."
+          }
+        ],
+        "late_fee": {
+          "price": "22,50 € p.p.",
+          "deadline": "20261218"
+        }
+      },
+      {
+        "distance": "Santapak deelname",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "30,00 €",
+            "deadline": "20261217",
+            "description": "Ik loop mee in een Santapak! Deelname Santarun+ 1x SantaPak"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20261217",
+    "registration_url": "https://santarunhaarlem.nl/product/santarun-haarlem/",
+    "race_info_url": "https://santarunhaarlem.nl/santarun-haarlem/",
+    "presumed_organizer_email": "info@santarunhaarlem.nl",
+    "website_emails_found": [
+      "info@santarunhaarlem.nl",
+      "css@45-153-34-52.sslip.io"
+    ],
+    "description": "SantaRun Haarlem is an atmospheric fun run taking place on Friday, 18 December 2026, in Haarlem’s historic city centre. Organised by Rotaryclub Haarlem KennemerLaat, this festive evening sees participants run, walk, roll or skip through illuminated streets in Christmas outfits. Proceeds go to local initiatives tackling child poverty, so every participant helps make a tangible difference in the city. The course is approximately three kilometres long, and participants can complete multiple laps. Alongside the run, there will be music, an outdoor bar and a cosy winter atmosphere on the Grote Markt.",
+    "course_highlights": [
+      "Approximately three-kilometre course through the atmospheric, illuminated historic city centre",
+      "Start and finish on the Grote Markt in Haarlem",
+      "This year, the route goes via Nieuwe Kerksplein instead of Hortusplein"
+    ],
+    "additional": "Race bibs and Santa suits can be collected from 16 to 18 December at RunX, Kruisstraat 7, and from 16:00 on the Grote Markt on the day of the event. There will be an outdoor bar and several food trucks. Changing space is limited and there are no lockers; belongings are left at your own risk. Christmas outfits can be put together yourself or rented. Santa suits are available to buy at RunX or from the organisers’ cabin on the day for €12,50, of which €9,- goes to the charity. You can participate individually or in teams of up to eleven people.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.96,
     "sources": [
       "https://www.runinfo.nl/loopagenda.htm"
     ],
@@ -6593,8 +6737,8 @@
   {
     "domain_name": "sv_puttenloop_wintereditie",
     "name": "SV Puttenloop wintereditie",
-    "type": "other",
-    "type_local": "Overig",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20261219",
@@ -6604,10 +6748,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Putten, Netherlands",
-    "latitude": 52.25867599999999,
-    "longitude": 5.605372699999999,
+    "start_time": "10:00",
+    "location": "Landgoed Schovenhorst, Putten, Netherlands",
+    "latitude": 52.2490227,
+    "longitude": 5.632920599999999,
     "county": "Gelderland",
     "nearest_city": "Harderwijk",
     "nearby_cities": [
@@ -6617,34 +6761,83 @@
       "Almere",
       "Lelystad",
       "Arnhem",
-      "Utrecht",
-      "Deventer"
+      "Deventer",
+      "Utrecht"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Gemengde afstand",
-    "organizer": null,
+    "distances": "[\"10\"]",
+    "distance_m": [
+      10000
+    ],
+    "distance_keywords": [
+      "10 km"
+    ],
+    "distance_verbose": "10 km",
+    "organizer": "SV Putten Triathlon",
     "contact": null,
-    "website": null,
+    "website": "https://www.sv-putten-triathlon.nl/svputtenloop/wintereditie/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_range": "5 km: €12,50; 10 km: €15,00; halve marathon: €17,50",
+    "price_tiers": [
+      {
+        "distance": "5 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "12,50 euro",
+            "deadline": "20261217",
+            "description": "Het inschrijfgeld is vastgesteld op: 5 km 12,50 euro"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "15,00 euro",
+            "deadline": "20261217",
+            "description": "Het inschrijfgeld is vastgesteld op: 10 km 15,00 euro"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "Halve Marathon",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "17,50 euro",
+            "deadline": "20261217",
+            "description": "Het inschrijfgeld is vastgesteld op: Halve Marathon 17,50 euro"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20261217",
+    "registration_url": "https://www.inschrijven.nl",
+    "race_info_url": "https://www.sv-putten-triathlon.nl/svputtenloop/wintereditie/#content",
+    "presumed_organizer_email": "Svputtenloop@gmail.com",
+    "website_emails_found": [
+      "Svputtenloop@gmail.com",
+      "RWP130578@gmail.com",
+      "erozendaal@solcon.nl"
+    ],
+    "description": "The SV Puttenloop Winter Edition takes place at Landgoed Schovenhorst in Putten and offers three forest-running distances: 5 km, 10 km and a half marathon. The routes pass through the ancient Sprielderbosch and Speulderbosch forests, with the 10 km and half marathon passing the legendary Solse Gat. The half marathon also includes a section of the Garderense dunes and has approximately 150 metres of elevation gain. The race starts in the morning, with well-marked routes and lead cyclists, and the awards ceremony is around 12:00. Participation is limited to 400 runners, so early registration is essential.",
+    "course_highlights": [
+      "Routes through the ancient Sprielderbosch and Speulderbosch forests",
+      "The 10 km and half marathon pass the legendary Solse Gat, where a monastery sank into the ground",
+      "The half marathon includes a section of the Garderense dunes, with approximately 150 metres of elevation gain"
+    ],
+    "additional": "Race numbers can be collected from 09:15. There is no water station on the course, but water will be available at the finish. First aid, including an AED, will be available at the start/finish from the first start and can be contacted via the emergency number on each race number. A drinks voucher for the Brasserie is included. Parking is available in the large car park at Landgoed Schovenhorst, but participants are asked to come by bicycle wherever possible because spaces are limited. The routes are marked, and lead cyclists are provided.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.95,
     "sources": [
       "https://uitslagen.nl/evenement.php?id=2026121921428"
     ],
@@ -6662,8 +6855,8 @@
   {
     "domain_name": "solstice_ultra_netherlands",
     "name": "Solstice Ultra Netherlands",
-    "type": "other",
-    "type_local": "Overig",
+    "type": "road",
+    "type_local": "Wegwedstrijd",
     "race_dates": [
       [
         "20261219",
@@ -6673,10 +6866,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Groningen, Netherlands",
-    "latitude": 53.2193835,
-    "longitude": 6.566501799999999,
+    "start_time": "08:45",
+    "location": "Stadspark, Groningen, Netherlands",
+    "latitude": 53.1993279,
+    "longitude": 6.528712700000001,
     "county": "Groningen",
     "nearest_city": "Groningen",
     "nearby_cities": [
@@ -6688,27 +6881,33 @@
     "distance_m": [],
     "distance_keywords": [],
     "distance_verbose": "Gemengde afstand",
-    "organizer": null,
+    "organizer": "Solstice Ultra",
     "contact": null,
-    "website": null,
+    "website": "https://solsticeultra.com/nl",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://solsticeultra.com/nl",
+    "presumed_organizer_email": "thesolsticeultra@gmail.com",
+    "website_emails_found": [
+      "thesolsticeultra@gmail.com"
+    ],
+    "description": "Solstice Ultra Netherlands is a unique fixed-time ultra race held on a one-kilometer asphalt loop in Groningen's Stadspark. The race takes place on the shortest day of the year, from first light to last, with a total duration of seven and a half hours of winter daylight. Participants run as many laps as possible within this time frame, with the winner being the one who covers the most distance. The event emphasizes endurance and strategy, with no cutoffs or disqualifications, ensuring that everyone who starts also finishes.",
+    "course_highlights": [
+      "One-kilometer asphalt loop in Stadspark, Groningen",
+      "Race duration matches the shortest day of the year: 08:45 to 16:15",
+      "All race activity is concentrated along a long straight, allowing runners to pass their own spot every lap"
+    ],
+    "additional": "No cutoffs or DNF; everyone who starts finishes. The race is sold out for 2026, with a waitlist open for cancellations. Check-in includes a bib, timing chip, and liability waiver. A recovery zone is available before the briefing. Participants can run or walk; resting is also allowed. There is a waiting list for race entries.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.96,
     "sources": [
       "https://uitslagen.nl/evenement.php?id=2026121951760"
     ],
@@ -6726,8 +6925,8 @@
   {
     "domain_name": "kerstmannenrun",
     "name": "Kerstmannenrun",
-    "type": "other",
-    "type_local": "Overig",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20261219",
@@ -6737,7 +6936,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
+    "start_time": "12:00",
     "location": "Schoorl, Bergen, North Holland, Netherlands",
     "latitude": 52.7054779,
     "longitude": 4.705314599999999,
@@ -6750,31 +6949,57 @@
       "Haarlem",
       "Amsterdam"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Gemengde afstand",
+    "distances": "[\"10\", \"5\", \"2\"]",
+    "distance_m": [
+      10000,
+      5000,
+      2000
+    ],
+    "distance_keywords": [
+      "10 km",
+      "5 km"
+    ],
+    "distance_verbose": "10 km, 5 km, 2 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://kerstmannenrun.nl/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
+    "price_range": "€17,50",
+    "price_tiers": [
+      {
+        "distance": "De run",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "17,50 euro",
+            "deadline": null,
+            "description": "De kosten voor de run zijn 17.50 euro. Dit is inclusief kerstmannenpak."
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://kerstmannenrun.nl/",
+    "presumed_organizer_email": "schoorl@lions.nl",
+    "website_emails_found": [
+      "schoorl@lions.nl"
+    ],
+    "description": "The Santa Claus Run in Schoorl is a festive running and walking event taking place on 19 December 2026. Participants run or walk in a Santa suit through the beautiful Schoorl Dunes, with fun and a friendly atmosphere at the heart of the event. There is also a kids’ run for children up to and including 12 years old, as well as a walking event at your own pace. The run concludes with an awards ceremony and an after-party at the Honky Tonk restaurant.",
+    "course_highlights": [
+      "Festive route through the Schoorl Dunes",
+      "Warm-up included for all participants",
+      "Option to order personal finish-line photos"
+    ],
+    "additional": "Race bibs and Santa suits can be collected from 12:00. The awards ceremony and after-party are at 16:00 at Honky Tonk, Duinvoetweg 11, Schoorl. Parking is available at Paardenmarkt. There is a warm-up for all participants. Finish-line photos can be ordered via Sport-in-Beeld. Participants in the run receive a Santa suit. The Kids’ Run is 2 km and is intended for children up to and including 12 years old.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.89,
     "sources": [
       "https://uitslagen.nl/evenement.php?id=2026121951764"
     ],
@@ -6803,10 +7028,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Bergen op Zoom, Netherlands",
-    "latitude": 51.49457580000001,
-    "longitude": 4.2871622,
+    "start_time": "15:00",
+    "location": "Grote Markt, Bergen op Zoom, Netherlands",
+    "latitude": 51.4942703,
+    "longitude": 4.2869309,
     "county": "Noord-Brabant",
     "nearest_city": "Roosendaal",
     "nearby_cities": [
@@ -6816,31 +7041,81 @@
       "Terneuzen",
       "Nissewaard"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Gemengde afstand",
-    "organizer": null,
+    "distances": "[\"3\"]",
+    "distance_m": [
+      3000
+    ],
+    "distance_keywords": [
+      "3000 meter"
+    ],
+    "distance_verbose": "3000 meter",
+    "organizer": "Rotary",
     "contact": null,
-    "website": null,
+    "website": "https://bergen-op-zoom.rotarysantarun.nl/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "4Kids! (tot en met 12 jaar)",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "14,- €",
+            "deadline": "20261218",
+            "description": "Voor € 14,- kunnen kinderen tot en met 12 jaar deelnemen aan de Bourgondische Santarun."
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "Run & Fun! (13 tot 18 jaar)",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "18,- €",
+            "deadline": "20261218",
+            "description": "Deelnemers van 13 tot 18 jaar doen voor € 18,- mee aan de Bourgondische Santarun."
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "Run & Fun! (18 jaar en ouder)",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "24,- €",
+            "deadline": "20261218",
+            "description": "Voor € 24,– neem je deel aan de Bourgondische Santarun."
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20261218",
+    "registration_url": "https://bergen-op-zoom.rotarysantarun.nl/inschrijven/",
+    "race_info_url": "https://bergen-op-zoom.rotarysantarun.nl/informatie/",
+    "presumed_organizer_email": "santa@santarunbergenopzoom.nl",
+    "website_emails_found": [
+      "info@santarunbergenopzoom.nl",
+      "volker72@xs4all.nl",
+      "ad.horsten@mulix.nl",
+      "santa@santarunbergenopzoom.nl"
+    ],
+    "description": "The Bourgondische Rotary Santarun in Bergen op Zoom is a festive Santa run of approximately 3 kilometres. It is not a race and starts and finishes at the Grote Markt, by the Christmas ice rink. The route goes through the city, with several stops offering snacks, drinks and music, making it an enjoyable event for young and old, individuals, businesses and groups. After the run, there is an après-ski party with a DJ and live music at the Christmas ice rink. Every participant receives a full Santa suit, a race number and a medal to remember this special day.",
+    "course_highlights": [
+      "Start and finish at the Grote Markt, by the Christmas ice rink",
+      "Route of approximately 3 kilometres, with several stops in the city",
+      "Festive atmosphere with snacks, drinks and music along the way"
+    ],
+    "additional": "Participants receive a full Santa suit with a race number, which can be collected in advance at the Christmas ice rink from 10 to 18 December. Participation is entirely at your own risk. Participants under 14 must be accompanied by an adult aged at least 18. Participants receive a Santa suit with accessories and a race number. Participants under 14 must be accompanied by someone aged at least 18; participation is at their own risk.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.97,
     "sources": [
       "https://uitslagen.nl/evenement.php?id=2026121951769"
     ],
@@ -6869,10 +7144,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Middelburg, Zeeland, Netherlands",
-    "latitude": 51.4987962,
-    "longitude": 3.610998,
+    "start_time": "15:00",
+    "location": "Kloveniersdoelen, Middelburg, Netherlands",
+    "latitude": 51.4971621,
+    "longitude": 3.6064311,
     "county": "Zeeland",
     "nearest_city": "Vlissingen",
     "nearby_cities": [
@@ -6880,31 +7155,66 @@
       "Goes",
       "Terneuzen"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Gemengde afstand",
-    "organizer": null,
+    "distances": "[\"3\"]",
+    "distance_m": [
+      3000
+    ],
+    "distance_keywords": [
+      "3000 meter"
+    ],
+    "distance_verbose": "3000 meter",
+    "organizer": "Rotaryclub Middelburg",
     "contact": null,
-    "website": null,
+    "website": "https://middelburg.rotarysantarun.nl/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
+    "price_range": "Kinderen: €10; volwassenen: €15",
+    "price_tiers": [
+      {
+        "distance": "Deelname kinderen",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "10 €",
+            "deadline": "20261219",
+            "description": "Deelname kinderen: €10"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "Deelname volwassenen",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "15 €",
+            "deadline": "20261219",
+            "description": "Deelname volwassenen: €15"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20261219",
+    "registration_url": "https://middelburg.rotarysantarun.nl/inschrijven/",
+    "race_info_url": "https://middelburg.rotarysantarun.nl/informatie/",
     "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "website_emails_found": [
+      "SUN-Middelburg@4x-300x180.jpg"
+    ],
+    "description": "The Rotary Santa Run Middelburg takes place on Saturday, December 19, 2026, and is a fun run and walk of approximately three kilometres through Middelburg’s atmospheric, festively illuminated city centre. Everyone can take part, young or old, trained or untrained, alone or in a group. Participants wear an included Santa suit and receive a medal afterwards. The event is about having fun together and raising money for Stichting Urgente Noden Middelburg (SUN), which provides rapid assistance to residents in need.",
+    "course_highlights": [
+      "Approximately 3 kilometres through Middelburg’s atmospheric, festively illuminated city centre",
+      "Start and finish at the Kloveniersdoelen",
+      "Course suitable for running or walking"
+    ],
+    "additional": "There is a warm-up beforehand at 14:45 in the garden of the Houttuinen. After the finish, there is a party with music, a DJ, drinks and a hot snack, called Fun at the Santa Run. The event is not a competition; walking is allowed, and additional donations to the SUN charity can be made during registration. A Santa suit and medal are included with participation.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.98,
     "sources": [
       "https://uitslagen.nl/evenement.php?id=2026121951776"
     ],
@@ -17804,10 +18114,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Delft, South Holland, Netherlands",
-    "latitude": 52.01157689999999,
-    "longitude": 4.3570677,
+    "start_time": "11:00",
+    "location": "Delftse Hout, Delft, Netherlands",
+    "latitude": 52.01823479999999,
+    "longitude": 4.378642,
     "county": "Zuid-Holland",
     "nearest_city": "Den Haag",
     "nearby_cities": [
@@ -17827,27 +18137,59 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "Atletiek Vereniging De Koplopers",
     "contact": null,
-    "website": null,
+    "website": "https://dekoplopers.nl/home/evenementen/kopjesloop-info/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_range": "€3",
+    "price_tiers": [
+      {
+        "distance": "5 km en 10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "3 euro",
+            "deadline": "20270109",
+            "description": "Het inschrijfgeld bedraagt 3 euro . Je kunt je maximaal een maand van te voren vooraf in te schrijven en online te betalen. Je kunt dit doen tot de dag voor het evenement tot 20:00!"
+          }
+        ],
+        "late_fee": {
+          "price": "3 euro",
+          "deadline": "20270110"
+        }
+      }
+    ],
+    "registration_close_date": "20270110",
+    "registration_url": "https://dekoplopers.nl/inschrijfformulier-kopjesloop/",
+    "race_info_url": "https://dekoplopers.nl/home/evenementen/kopjesloop-info/",
+    "presumed_organizer_email": "kopjesloop@dekoplopers.nl",
+    "website_emails_found": [
+      "kopjesloop@dekoplopers.nl",
+      "av@dekoplopers.nl",
+      "voorzitter@dekoplopers.nl",
+      "penningmeester@dekoplopers.nl",
+      "secretaris@dekoplopers.nl",
+      "ledenadministratie@dekoplopers.nl",
+      "privacy@dekoplopers.nl",
+      "kopstuk@dekoplopers.nl",
+      "uitslagen@dekoplopers.nl",
+      "bedrijvenloop@dekoplopers.nl",
+      "info@goldentenloop.nl"
+    ],
+    "description": "The Kopjesloop is a friendly recreational running race in the green, car-free De Delftse Hout recreational area in Delft. The race offers 5 km and 10 km distances and is suitable for everyone, from curious beginners to leading regional runners. The start is at 11:00, and the event is organized by Atletiek Vereniging De Koplopers. The canteen of korfbalvereniging DES serves as the meeting point for race-number collection, changing rooms, and socializing. Part of the entry fees will be donated to charity.",
+    "course_highlights": [
+      "Fully paved course with kilometre markers",
+      "Located in the car-free De Delftse Hout recreational area",
+      "Distances of 5 km and 10 km"
+    ],
+    "additional": "Race numbers can be collected from approximately 9:45 at the DES canteen, about 150 metres from the start/finish. Late registration is possible until 10:45 on the day of the event at the canteen; payment is by cash or QR code only. The canteen offers changing rooms, showers, and refreshments (PIN only). AV De Koplopers is looking for volunteers for various tasks during the event. There is a water station halfway through the 10 km race. You can register online in advance or at the DES canteen on the day.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": true,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.84,
     "sources": [
       "https://www.hardlopen.nl/evenementen/59543-kopjesloop/"
     ],
@@ -28898,10 +29240,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Delft, South Holland, Netherlands",
-    "latitude": 52.01157689999999,
-    "longitude": 4.3570677,
+    "start_time": "11:00",
+    "location": "Delftse Hout, Delft, Netherlands",
+    "latitude": 52.01823479999999,
+    "longitude": 4.378642,
     "county": "Zuid-Holland",
     "nearest_city": "Den Haag",
     "nearby_cities": [
@@ -28921,27 +29263,56 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "AV De Koplopers",
     "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "website": "https://dekoplopers.nl/home/evenementen/kopjesloop-info/",
+    "fb_link": "https://www.facebook.com/AVDeKoplopers",
+    "ig_link": "https://www.instagram.com/avdekoplopers/",
+    "price_range": "€3",
+    "price_tiers": [
+      {
+        "distance": "5 km en 10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "3 euro",
+            "deadline": "20270213",
+            "description": "Het inschrijfgeld voor de 5 km en 10 km bedraagt € 3,-."
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20270213",
+    "registration_url": "https://dekoplopers.nl/inschrijfformulier-kopjesloop/",
+    "race_info_url": "https://dekoplopers.nl/home/evenementen/kopjesloop-info/",
+    "presumed_organizer_email": "kopjesloop@dekoplopers.nl",
+    "website_emails_found": [
+      "kopjesloop@dekoplopers.nl",
+      "av@dekoplopers.nl",
+      "voorzitter@dekoplopers.nl",
+      "penningmeester@dekoplopers.nl",
+      "secretaris@dekoplopers.nl",
+      "ledenadministratie@dekoplopers.nl",
+      "privacy@dekoplopers.nl",
+      "kopstuk@dekoplopers.nl",
+      "uitslagen@dekoplopers.nl",
+      "bedrijvenloop@dekoplopers.nl",
+      "info@goldentenloop.nl"
+    ],
+    "description": "The Kopjesloop is a friendly recreational running race held in the green, almost car-free De Delftse Hout recreation area in Delft. The race offers 5 km and 10 km distances and is suitable for everyone, from curious beginners to top regional runners. The start is at 11:00, and the course is fully paved with clear kilometre markers. The organisers donate part of the entry fees to charity and provide a welcoming atmosphere, with facilities such as changing rooms, showers and refreshments in the nearby canteen.",
+    "course_highlights": [
+      "Fully paved course with kilometre markers",
+      "Located in the green, car-free De Delftse Hout recreation area",
+      "5 km and 10 km distances, suitable for all levels"
+    ],
+    "additional": "Race numbers can be collected from around 9:45 in the DES canteen, approximately 150 metres from the start/finish. Late registration is possible until 10:45 on race day; payment is by cash or QR code only. The canteen of korfbalvereniging DES has changing rooms, showers and refreshments (PIN only). The organisers welcome volunteers for various tasks and donate part of the entry fees to charity. The 5 km is open to runners aged 12 and over, and the 10 km to runners aged 14 and over. Part of the entry fees goes to charity.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": true,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://www.hardlopen.nl/evenementen/59544-kopjesloop/"
     ],
@@ -35367,10 +35738,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Delft, South Holland, Netherlands",
-    "latitude": 52.01157689999999,
-    "longitude": 4.3570677,
+    "start_time": "11:00",
+    "location": "Recreatiegebied De Delftse Hout, Delft, Netherlands",
+    "latitude": 52.01823479999999,
+    "longitude": 4.378642,
     "county": "Zuid-Holland",
     "nearest_city": "Den Haag",
     "nearby_cities": [
@@ -35390,27 +35761,56 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "AV De Koplopers",
     "contact": null,
-    "website": null,
+    "website": "https://dekoplopers.nl/home/evenementen/kopjesloop-info/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_range": "€3",
+    "price_tiers": [
+      {
+        "distance": "5 km en 10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "3 euro",
+            "deadline": "20270313",
+            "description": "Het inschrijfgeld voor de 5 km en 10 km bedraagt € 3,-."
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20270313",
+    "registration_url": "https://dekoplopers.nl/inschrijfformulier-kopjesloop/",
+    "race_info_url": "https://dekoplopers.nl/home/evenementen/kopjesloop-info/",
+    "presumed_organizer_email": "kopjesloop@dekoplopers.nl",
+    "website_emails_found": [
+      "kopjesloop@dekoplopers.nl",
+      "av@dekoplopers.nl",
+      "voorzitter@dekoplopers.nl",
+      "penningmeester@dekoplopers.nl",
+      "secretaris@dekoplopers.nl",
+      "ledenadministratie@dekoplopers.nl",
+      "privacy@dekoplopers.nl",
+      "kopstuk@dekoplopers.nl",
+      "uitslagen@dekoplopers.nl",
+      "bedrijvenloop@dekoplopers.nl",
+      "info@goldentenloop.nl"
+    ],
+    "description": "The Kopjesloop is a friendly recreational running event over 5 and 10 km, suitable for everyone from curious beginners to regional top runners. The race takes place in the green, almost car-free De Delftse Hout recreation area in Delft. The start is near korfbal club Excelcio, with facilities such as changing rooms and showers in the canteen of korfbal club DES. The Kopjesloop is held on the second Sunday of every month from September through June and supports a good cause.",
+    "course_highlights": [
+      "Fully paved course with kilometre markers",
+      "Located in the green, car-free De Delftse Hout recreation area",
+      "Distances: 5 km and 10 km"
+    ],
+    "additional": "Race numbers can be collected from around 9:45 in the DES canteen, approximately 150 metres from the start/finish. Same-day registration is available until 10:45; payment can be made in cash or via QR code. The korfbal club DES canteen offers changing rooms, showers and refreshments (PIN only). Parking is available next to DES via Bieslandse Kade, but cycling is recommended. AV De Koplopers donates part of the entry fees to a good cause. Volunteers are welcome for various tasks, such as course marshalling and processing results. The race starts at 11:00. Race numbers can be collected at the DES canteen at Bieslandse Pad 10. The minimum age is 12 for the 5 km and 14 for the 10 km. Part of the entry fee goes to a good cause.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.78,
     "sources": [
       "https://www.hardlopen.nl/evenementen/59545-kopjesloop/"
     ],
@@ -44244,10 +44644,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Delft, South Holland, Netherlands",
-    "latitude": 52.01157689999999,
-    "longitude": 4.3570677,
+    "start_time": "11:00",
+    "location": "De Delftse Hout, Delft, Netherlands",
+    "latitude": 52.0100634,
+    "longitude": 4.391850799999999,
     "county": "Zuid-Holland",
     "nearest_city": "Den Haag",
     "nearby_cities": [
@@ -44267,27 +44667,56 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "AV De Koplopers",
     "contact": null,
-    "website": null,
+    "website": "https://dekoplopers.nl/home/evenementen/kopjesloop-info/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_range": "€3",
+    "price_tiers": [
+      {
+        "distance": "5 km en 10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "3 euro",
+            "deadline": "20270410",
+            "description": "Het inschrijfgeld voor de 5 km en 10 km bedraagt € 3,-."
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20270410",
+    "registration_url": "https://dekoplopers.nl/inschrijfformulier-kopjesloop/",
+    "race_info_url": "https://dekoplopers.nl/home/evenementen/kopjesloop-info/",
+    "presumed_organizer_email": "kopjesloop@dekoplopers.nl",
+    "website_emails_found": [
+      "kopjesloop@dekoplopers.nl",
+      "av@dekoplopers.nl",
+      "voorzitter@dekoplopers.nl",
+      "penningmeester@dekoplopers.nl",
+      "secretaris@dekoplopers.nl",
+      "ledenadministratie@dekoplopers.nl",
+      "privacy@dekoplopers.nl",
+      "kopstuk@dekoplopers.nl",
+      "uitslagen@dekoplopers.nl",
+      "bedrijvenloop@dekoplopers.nl",
+      "info@goldentenloop.nl"
+    ],
+    "description": "The Kopjesloop is a friendly recreational running race held in the green, car-free De Delftse Hout recreation area in Delft. The race offers 5 km and 10 km distances and is suitable for everyone, from curious beginners to top regional runners. The start is at 11:00, and the course is fully paved, with clear kilometre markers. The organisers donate part of the entry fees to charity and provide a welcoming atmosphere, with facilities such as changing rooms, showers and refreshments in the nearby canteen of korfball club DES.",
+    "course_highlights": [
+      "Fully paved course in the De Delftse Hout recreation area",
+      "Green, car-free course with kilometre markers",
+      "5 km and 10 km distances, suitable for recreational runners and top runners"
+    ],
+    "additional": "Race numbers can be collected from around 9:45 in the DES canteen, approximately 150 metres from the start/finish. Late registration is available until 10:45 on the day, with payment by cash or QR code only. The korfball club DES canteen offers changing rooms, showers and refreshments (PIN only). The start/finish is near korfball club Excelcio on Bieslandse Pad. AV De Koplopers is looking for volunteers to help with various tasks during the event. The 5 km is open to participants aged 12 and over; the minimum age for the 10 km is 14. There is a water station halfway through the 10 km.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": true,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://www.hardlopen.nl/evenementen/59547-kopjesloop/"
     ],
@@ -96466,10 +96895,10 @@
     "upcoming_dates": [],
     "date_status": "estimated",
     "estimated_dates": true,
-    "start_time": null,
-    "location": "Delft, South Holland, Netherlands",
-    "latitude": 52.01157689999999,
-    "longitude": 4.3570677,
+    "start_time": "11:00",
+    "location": "Korfbalvereniging Excelsior, Bieslandse Pad, Delft, Netherlands",
+    "latitude": 52.017167,
+    "longitude": 4.3719288,
     "county": "Zuid-Holland",
     "nearest_city": "Den Haag",
     "nearby_cities": [
@@ -96489,27 +96918,56 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "AV De Koplopers",
     "contact": null,
-    "website": null,
+    "website": "https://dekoplopers.nl/home/evenementen/kopjesloop-info/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_range": "€3",
+    "price_tiers": [
+      {
+        "distance": "5 km en 10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "3 euro",
+            "deadline": "20271106",
+            "description": "Het inschrijfgeld voor de 5 km en 10 km bedraagt € 3,-."
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20271106",
+    "registration_url": "https://dekoplopers.nl/inschrijfformulier-kopjesloop/",
+    "race_info_url": "https://dekoplopers.nl/home/evenementen/kopjesloop-info/",
+    "presumed_organizer_email": "kopjesloop@dekoplopers.nl",
+    "website_emails_found": [
+      "kopjesloop@dekoplopers.nl",
+      "av@dekoplopers.nl",
+      "voorzitter@dekoplopers.nl",
+      "penningmeester@dekoplopers.nl",
+      "secretaris@dekoplopers.nl",
+      "ledenadministratie@dekoplopers.nl",
+      "privacy@dekoplopers.nl",
+      "kopstuk@dekoplopers.nl",
+      "uitslagen@dekoplopers.nl",
+      "bedrijvenloop@dekoplopers.nl",
+      "info@goldentenloop.nl"
+    ],
+    "description": "The Kopjesloop is a friendly recreational running race in the green, almost car-free De Delftse Hout recreation area. The race offers distances of 5 and 10 kilometres and is suitable for everyone, from curious beginners to top regional runners. The start and finish are near korfball club Excelsior, with facilities such as changing rooms and showers in the canteen of korfball club DES. The Kopjesloop is organised by AV De Koplopers and donates part of the entry fees to charity.",
+    "course_highlights": [
+      "Fully paved course with kilometre markers",
+      "Located in the green, car-free De Delftse Hout recreation area",
+      "Distances of 5 km and 10 km"
+    ],
+    "additional": "Race numbers can be collected from approximately 9:45 in the DES canteen, about 150 metres from the start/finish. Late registration is available until 10:45 on the day of the race; payment is by cash or QR code only. The canteen of korfball club DES has changing rooms, showers and refreshments (PIN only). AV De Koplopers is looking for volunteers for various tasks during the Kopjesloop. The start and finish are at korfball club Excelsior on Bieslandse Pad. There is a water station halfway through the 10 km race.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": true,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://www.hardlopen.nl/evenementen/59540-kopjesloop/"
     ],
@@ -108696,6 +109154,83 @@
     ],
     "consolidated_ids": [
       "8d8e2155-08e3-41c5-9439-a8d68e6eaf53"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261012",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null
+  },
+  {
+    "domain_name": "lichtjesloop_hardloopclub_engelen",
+    "name": "Lichtjesloop Hardloopclub Engelen",
+    "type": "road",
+    "type_local": "Wegwedstrijd",
+    "race_dates": [
+      [
+        "20261209",
+        "20261209"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": null,
+    "location": "Golfbaan Burggolf Haverleij, Engelen, 's-Hertogenbosch, Netherlands",
+    "latitude": 51.7244796,
+    "longitude": 5.2551801,
+    "county": "Noord-Brabant",
+    "nearest_city": "'s-Hertogenbosch",
+    "nearby_cities": [
+      "'s-Hertogenbosch",
+      "Tiel",
+      "Tilburg",
+      "Eindhoven",
+      "Breda"
+    ],
+    "distances": "[\"5\"]",
+    "distance_m": [
+      5000
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "5 km",
+    "organizer": "Hardloopclub Engelen",
+    "contact": null,
+    "website": "https://hardloopclubengelen.nl/lichtjesloop/",
+    "fb_link": "https://www.facebook.com/Hardloopclubengenlen/?locale=nl_NL",
+    "ig_link": null,
+    "price_range": "€ 8",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": "https://hardloopclubengelen.nl/inschrijfformulier/",
+    "race_info_url": "https://hardloopclubengelen.nl/lichtjesloop/#content",
+    "presumed_organizer_email": "info@hardloopclubengelen.nl",
+    "website_emails_found": [
+      "info@hardloopclubengelen.nl",
+      "penningmeester@hardloopclubengelen.nl"
+    ],
+    "description": "The Lichtjesloop by Hardloopclub Engelen is a unique and atmospheric 5-kilometre race held in the dark on the Burggolf Haverleij golf course. The route is illuminated by lights along the course, creating a romantic and welcoming atmosphere. There are no cups or medals, but prizes are awarded to the man and woman with the most brightly lit outfits. A headlamp is required because the race takes place in the dark, making this a special experience for runners who enjoy an atmospheric evening run.",
+    "course_highlights": [
+      "5 kilometres on the Burggolf Haverleij golf course",
+      "Running in the dark with atmospheric lights along the course",
+      "A unique, romantic and welcoming atmosphere without traditional prizes"
+    ],
+    "additional": "A headlamp is required because the race takes place in the dark. There are no cups or medals, only prizes for the man and woman with the most brightly lit outfits. The event is organised by enthusiastic volunteers from Hardloopclub Engelen. The Lichtjesloop is an atmospheric annual event full of conviviality. A headlamp is available to buy on site for € 7,50.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.94,
+    "sources": [
+      "https://uitslagen.nl/evenement.php?id=2026120915363"
+    ],
+    "consolidated_ids": [
+      "6e58872f-a2fb-4908-896d-9da9e016b279"
     ],
     "supplied_ids": [],
     "supplied_at": null,
