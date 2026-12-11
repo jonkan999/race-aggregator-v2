@@ -123,7 +123,7 @@ supabase_auth_email:
     body: Zatražili ste promenu email adrese za nalog na {site_name}. Potvrdite promenu klikom na dugme ispod.
     button_label: Potvrdi novu email adresu
     ignore_note: Ako niste tražili ovu promenu, slobodno zanemarite poruku.
-title: Sve o trčanju u Srbiji
+title: Sve o trčanju u
 country_native: Srbija
 country: Serbia
 meta_description: Najpotpuniji kalendar trka i trkačka zajednica u Srbiji
@@ -345,62 +345,62 @@ seo_templates:
   title_parts:
     category: '{category} trke'
     race_type: '{race_type}'
-    location: '{location_in}'
+    location: u {location}
     default: Sve trke
   paragraph_templates:
-    category_race_location: Pronađi {category} {race_type} trke {location_in}.
+    category_race_location: Pronađi {category} {race_type} trke u {location}.
     category_race: Istraži {category} {race_type} trke širom Srbije.
-    category_location: Otkrij {category} trke {location_in}.
-    race_location: Pogledaj sve {race_type} trke {location_in}.
+    category_location: Otkrij {category} trke u {location}.
+    race_location: Pogledaj sve {race_type} trke u {location}.
     category_only: Pronađi {category} trke širom Srbije.
     race_only: Istraži {race_type} trke u svim okruzima.
-    location_only: Pogledaj sve vrste trka {location_in}.
+    location_only: Pogledaj sve vrste trka u {location}.
     default_suffix: Ovde ćeš pronaći termine, distance i praktične informacije za planiranje svoje sledeće trke.
   browse_page_templates:
     county:
-      title: Trke {label_in} | {site_name}
-      meta_description: Pregledaj trke {label_in}. Uporedi datume, distance, format trke i praktične detalje pre nego što izabereš sledeću trku.
-      h1: Trke {label_in}
-      paragraph: Ova stranica okuplja trke {label_in} kako bi bilo lakše da na jednom mestu uporediš datume, distance, format trke i praktične informacije.
+      title: '{label} trke | {site_name}'
+      meta_description: Pregledaj trke u {label}. Uporedi datume, distance, format trke i praktične detalje pre nego što izabereš sledeću trku.
+      h1: Trke u {label}
+      paragraph: Ova stranica okuplja trke u {label} kako bi bilo lakše da na jednom mestu uporediš datume, distance, format trke i praktične informacije.
     city:
-      title: Trke {label_in} | {site_name}
+      title: '{label} trke | {site_name}'
       meta_description: Pronađi trke povezane sa {label}. Uporedi datume, distance, obližnje opcije i praktične detalje pre izbora sledeće trke.
-      h1: Trke {label_near}
+      h1: Trke u blizini {label}
       paragraph: Ova gradska stranica pomaže da pregledaš trke povezane sa {label}, uključujući obližnje alternative koje imaju smisla kada planiraš trkački dan ili put.
     month:
-      title: Trke {label_in} | {site_name}
-      meta_description: Pregledaj trke {label_in} {market_in}. Uporedi datume, distance, vrste trka i praktične detalje dok planiraš sezonu.
-      h1: Trke {label_in}
-      paragraph: Ova stranica pomaže trkačima da kalendar pregledaju mesec po mesec i brže vide šta se dešava {label_in} pre nego što suze izbor po distanci, podlozi ili mestu.
+      title: '{label} trke | {site_name}'
+      meta_description: Pregledaj trke u {label_lower} u {market}. Uporedi datume, distance, vrste trka i praktične detalje dok planiraš sezonu.
+      h1: Trke u {label}
+      paragraph: Ova stranica pomaže trkačima da kalendar pregledaju mesec po mesec i brže vide šta se dešava u {label_lower} pre nego što suze izbor po distanci, podlozi ili mestu.
     race_type:
-      title: '{label} trke {market_in} | {site_name}'
-      meta_description: Pregledaj {label_lower} trke {market_in}. Uporedi datume, distance, lokacije i praktične detalje pre nego što izabereš trku koja ti odgovara.
-      h1: '{label} trke {market_in}'
+      title: '{label} trke u {market} | {site_name}'
+      meta_description: Pregledaj {label_lower} trke u {market}. Uporedi datume, distance, lokacije i praktične detalje pre nego što izabereš trku koja ti odgovara.
+      h1: '{label} trke u {market}'
       paragraph: Ova stranica je fokusirana na {label_lower} trke i daje jasniji pregled kada je format trke podjednako važan kao i distanca.
     category:
-      title: '{label} trke {market_in} | {site_name}'
-      meta_description: Pregledaj {label} trke {market_in}. Uporedi datume, vrste trka, lokacije i praktične detalje pre izbora sledećeg događaja.
-      h1: '{label} trke {market_in}'
-      paragraph: Ova stranica po distanci i kategoriji okuplja trke koje odgovaraj{label_in}, kako bi relevantne opcije bilo lakše uporediti na jednom mestu.
+      title: '{label} trke u {market} | {site_name}'
+      meta_description: Pregledaj {label} trke u {market}. Uporedi datume, vrste trka, lokacije i praktične detalje pre izbora sledećeg događaja.
+      h1: '{label} trke u {market}'
+      paragraph: Ova stranica po distanci i kategoriji okuplja trke koje odgovaraju {label}, kako bi relevantne opcije bilo lakše uporediti na jednom mestu.
     race_type_category:
-      title: '{label} {secondary_label} trke {market_in} | {site_name}'
-      meta_description: Pregledaj {label} trke {market_in} unutar vrste trke {secondary_label_lower}. Uporedi datume, lokacije i praktične detalje pre nego što izabereš sledeći događaj.
-      h1: '{label} trke {market_in} ({secondary_label})'
+      title: '{label} {secondary_label} trke u {market} | {site_name}'
+      meta_description: Pregledaj {label} trke u {market} unutar vrste trke {secondary_label_lower}. Uporedi datume, lokacije i praktične detalje pre nego što izabereš sledeći događaj.
+      h1: '{label} trke u {market} ({secondary_label})'
       paragraph: Ova stranica sužava kalendar na {label} trke unutar vrste {secondary_label_lower}, što pomaže kada izbor zavisi i od distance i od formata trke.
     race_type_county:
-      title: '{secondary_label} trke {label_in} | {site_name}'
-      meta_description: Pregledaj {secondary_label_lower} trke {label_in}. Uporedi datume, distance i praktične detalje pre izbora sledeće trke.
-      h1: '{secondary_label} trke {label_in}'
-      paragraph: Ova stranica je fokusirana na {secondary_label_lower} trke {label_in}, pa je lakše uporediti najrelevantnije opcije u okviru istog okruga.
+      title: '{secondary_label} trke u {label} | {site_name}'
+      meta_description: Pregledaj {secondary_label_lower} trke u {label}. Uporedi datume, distance i praktične detalje pre izbora sledeće trke.
+      h1: '{secondary_label} trke u {label}'
+      paragraph: Ova stranica je fokusirana na {secondary_label_lower} trke u {label}, pa je lakše uporediti najrelevantnije opcije u okviru istog okruga.
     race_type_month:
-      title: '{secondary_label} trke {label_in} | {site_name}'
-      meta_description: Pregledaj {secondary_label_lower} trke {label_in}. Uporedi datume, distance i praktične detalje dok planiraš sezonu.
-      h1: '{secondary_label} trke {label_in}'
-      paragraph: Ova stranica okuplja {secondary_label_lower} trke {label_in} za trkače koji prvo planiraju po kalendaru.
+      title: '{secondary_label} trke u {label} | {site_name}'
+      meta_description: Pregledaj {secondary_label_lower} trke u {label_lower}. Uporedi datume, distance i praktične detalje dok planiraš sezonu.
+      h1: '{secondary_label} trke u {label}'
+      paragraph: Ova stranica okuplja {secondary_label_lower} trke u {label_lower} za trkače koji prvo planiraju po kalendaru.
     race_type_city:
-      title: '{secondary_label} trke {label_near} | {site_name}'
+      title: '{secondary_label} trke u blizini {label} | {site_name}'
       meta_description: Pregledaj {secondary_label_lower} trke povezane sa {label}. Uporedi datume, distance i obližnje opcije pre izbora sledeće trke.
-      h1: '{secondary_label} trke {label_near}'
+      h1: '{secondary_label} trke u blizini {label}'
       paragraph: Ova stranica okuplja {secondary_label_lower} trke povezane sa {label} kako bi lokalno otkrivanje trka bilo brže i jasnije za poređenje.
 seo_generation:
   browse_model: gpt-5-mini
