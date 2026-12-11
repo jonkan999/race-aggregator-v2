@@ -124,7 +124,7 @@ supabase_auth_email:
     body: Tu pieprasīji mainīt e-pasta adresi savam kontam vietnē {site_name}. Apstiprini izmaiņas, nospiežot pogu zemāk.
     button_label: Apstiprināt jauno e-pasta adresi
     ignore_note: Ja tu neesi pieprasījis šo izmaiņu, šo e-pastu vari ignorēt.
-title: 'Viss par skriešanu Latvijā'
+title: 'Viss par skriešanu:'
 country_native: Latvija
 country: Latvia
 meta_description: Visaptverošākais skrējienu kalendārs un skriešanas kopiena Latvijā
@@ -385,19 +385,19 @@ seo_templates:
     default_suffix: Šeit atradīsi datumus, distances un visu nepieciešamo informāciju, lai plānotu nākamo skrējienu.
   browse_page_templates:
     county:
-      title: 'Skrējieni {label_in} | {site_name}'
-      meta_description: 'Skrējieni {label_in}. Salīdzini datumus, distances, formātus un praktiskās detaļas, pirms izvēlies nākamo skrējienu.'
-      h1: 'Skrējieni {label_in}'
-      paragraph: 'Šajā lapā apkopoti skrējieni, kas notiek {label_in}. Salīdzini datumus, distances, formātus un praktiskās detaļas vienuviet un saplāno nākamo skrējienu.'
+      title: 'Skrējieni: {label} | {site_name}'
+      meta_description: 'Skrējieni: {label}. Salīdzini datumus, distances, formātus un praktiskās detaļas, pirms izvēlies nākamo skrējienu.'
+      h1: 'Skrējieni: {label}'
+      paragraph: 'Šajā lapā apkopoti skrējieni, kas notiek šeit: {label}. Salīdzini datumus, distances, formātus un praktiskās detaļas vienuviet un saplāno nākamo skrējienu.'
     city:
-      title: 'Skrējieni {label_near} | {site_name}'
-      meta_description: 'Skrējieni {label_near}. Salīdzini datumus, distances un tuvākās iespējas, pirms izvēlies nākamo skrējienu.'
-      h1: 'Skrējieni {label_near}'
-      paragraph: Šī pilsētas lapa palīdz atrast skrējienus, kas saistīti ar {label_in}, kā arī tuvumā esošas alternatīvas, kas noder, plānojot sacensību dienu vai braucienu.
+      title: 'Skrējieni: {label} un apkārtne | {site_name}'
+      meta_description: 'Skrējieni: {label} un apkārtne. Salīdzini datumus, distances un tuvākās iespējas, pirms izvēlies nākamo skrējienu.'
+      h1: 'Skrējieni: {label} un apkārtne'
+      paragraph: Šī pilsētas lapa palīdz atrast skrējienus, kas saistīti ar pilsētu {label}, kā arī tuvumā esošas alternatīvas, kas noder, plānojot sacensību dienu vai braucienu.
     month:
-      title: 'Skrējieni {label_in} | {site_name}'
-      meta_description: 'Skrējieni Latvijā, {label_in}. Salīdzini datumus, distances, skrējienu veidus un praktiskās detaļas, plānojot sezonu.'
-      h1: 'Skrējieni {label_in}'
+      title: 'Skrējieni: {label} | {site_name}'
+      meta_description: 'Skrējieni Latvijā, mēnesis: {label}. Salīdzini datumus, distances, skrējienu veidus un praktiskās detaļas, plānojot sezonu.'
+      h1: 'Skrējieni: {label}'
       paragraph: Šī lapa domāta skrējējiem, kuri plāno pa mēnešiem. Tā palīdz ātri salīdzināt šī mēneša skrējienus, pirms iedziļinies distancēs, segumos un norises vietās.
     race_type:
       title: '{label}: skrējieni Latvijā | {site_name}'
