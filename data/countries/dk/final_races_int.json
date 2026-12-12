@@ -172,7 +172,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": "09:30",
-    "location": "Spektrum Odder, Parkvej 5, Odder",
+    "location": "Spektrum Odder, Parkvej 5, Odder, Denmark",
     "latitude": 55.9783752,
     "longitude": 10.1524615,
     "county": "Midtjylland",
@@ -195,29 +195,44 @@
     "distance_verbose": "Halvmarathon, 15.83 km, 10.55 km, 5.28 km",
     "organizer": "Odder Atletik & Motion",
     "contact": null,
-    "website": "https://www.odderatletik.dk/vores-lob/x-mas-loebet/",
-    "fb_link": null,
+    "website": "https://lobeklubben.dk/run-events/x-mas-loebet-2026/",
+    "fb_link": "https://www.facebook.com/groups/odderatletikxmas/",
     "ig_link": null,
-    "price_range": "195 kr. + gebyr",
-    "price_tiers": [],
-    "registration_close_date": "20261206",
-    "registration_url": null,
-    "race_info_url": "https://www.odderatletik.dk/vores-lob/x-mas-loebet/",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "X-Mas løbet is the Christmas race of Odder Atletik & Motion in Odder, closing the running season with a run and a social get-together. The race is run on a 5.275 km loop, and runners choose one, two, three or four laps up to a half marathon. Flexible start times let everyone finish in time for the shared Christmas lunch. The race is part of the Martinsen Midtjysk Mini Major series.",
-    "course_highlights": [
-      "5.275 km loop with start and finish at Spektrum Odder",
-      "Distances of 5.28, 10.55, 15.83 and 21.1 km",
-      "Refreshment station after each lap"
+    "price_range": "195 kr. pr. distance + gebyr",
+    "price_tiers": [
+      {
+        "distance": "alle distancer",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "195,00 DKK",
+            "deadline": "20261206",
+            "description": "195,00 DKK + gebyr"
+          }
+        ],
+        "late_fee": null
+      }
     ],
-    "additional": "Bibs are handed out from 9:00. The early start is at 9:30, then starts every half hour until 12:00, each with a maximum duration so everyone finishes before the joint closing at 13:00. After the race there is a Christmas meal and a cold beer or water, and the Mini Major medals are presented at 13:30. Showers and toilets are available in the Spektrum hall.",
+    "registration_close_date": "20261206",
+    "registration_url": "https://lobeklubben.dk/tilmeld-lob/",
+    "race_info_url": "https://lobeklubben.dk/run-events/x-mas-loebet-2026/",
+    "presumed_organizer_email": "kontakt@xn--lbeklubben-0cb.dk",
+    "website_emails_found": [
+      "kontakt@xn--lbeklubben-0cb.dk"
+    ],
+    "description": "X-Mas Run 2026 in Odder is a festive Christmas race organized by Odder Atletik & Motion, welcoming both beginners and experienced runners. The event is a lap race on a 5.275 km loop, with distances of 5.28 km, 10.55 km, 15.83 km and a half marathon of 21.1 km. It’s a great chance to take a break from the busy Christmas season and celebrate the year’s running season with exercise and socializing. Refreshments are available at the start/finish area, and Martinsen Midtjysk Mini Major medals are awarded. The start is at Spektrum Odder, Parkvej 5.",
+    "course_highlights": [
+      "Lap race on a 5.275 km loop",
+      "Refreshments at the start/finish area",
+      "Distances from 5.28 km to a half marathon"
+    ],
+    "additional": "Race numbers can be collected from 09:00. There are several start times, each with a maximum duration: Early start at 09:30 (3h 15m), 1st start at 10:00 (2h 45m), 2nd start at 10:30 (2h 15m), 3rd start at 11:00 (1h 45m), 4th start at 11:30 (1h 15m), 5th start at 12:00 (45m). Handling fee: DKK 16.00 + 0.8% per participant. The start and finish are at Spektrum Odder, Parkvej 5. Refreshments are included, and the race is part of Martinsen Midtjysk Mini Major.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://www.sportstiming.dk/event/17010"
     ],
@@ -228,7 +243,14 @@
     "supplied_at": null,
     "created_date": "20260914",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-12T09:13:51.328505+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -247,9 +269,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Design & Idrætsefterskolen Skamling, 6093 Sjølund",
-    "latitude": 55.4071154,
-    "longitude": 9.550510899999999,
+    "location": "Design & Idrætsefterskolen Skamling",
+    "latitude": 55.407391934688434,
+    "longitude": 9.549458026885986,
     "county": "Syddanmark",
     "nearest_city": "Kolding",
     "nearby_cities": [
@@ -275,20 +297,16 @@
     "website": "https://xmas.skamlingraces.dk/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "50-250 kr.",
+    "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
+    "registration_url": "https://xmas.skamlingraces.dk/",
     "race_info_url": "https://xmas.skamlingraces.dk/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Juleløbet Skamling is a Christmas race on and around Skamlingsbanken, starting from Design & Idrætsefterskolen Skamling near Sjølund. There are routes for everyone, from an orienteering run for small children to a cross-country half marathon. The routes are mostly on grass, gravel and forest paths with some asphalt, and the hills make it tough. After the race there is mulled wine, juice and æbleskiver in the hall.",
-    "course_highlights": [
-      "Rudolf is a 10 km cross race with more than 350 m of climbing",
-      "Julemanden is a half marathon running the 10 km route twice, the second time in reverse",
-      "Fine views over Skamlingsbanken and the water"
-    ],
-    "additional": "Routes are Nissepus (orienteering for children up to 8-9), Kaneturen (5 km cross), Kravlenissen (5 km walk), Nissekompasset (6 km orienteering), Rudolf (10 km) and Julemanden (half marathon). Prices start at DKK 50 for Nissepus and are DKK 150 or 250 on the longer routes, under 15s pay half. Trail shoes are recommended.",
+    "description": "Held since 2012 in historic, hilly surroundings on and around Skamlingsbanken, with routes for the whole family. From the family route to",
+    "course_highlights": [],
+    "additional": "The race is organized in collaboration with Kolding Orienteering Club. There are several distances and race types, including a children’s race, cross-country running, orienteering, and a walk. Julemandens Købmandsgård and merchandise are part of the event. The terrain may be snowy or muddy, and the routes offer challenging elevation and beautiful views.",
     "images": [
       {
         "number": 1,
@@ -311,7 +329,7 @@
       "description"
     ],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.0,
     "sources": [
       "ranking_bridge",
       "https://www.sportstiming.dk/event/18720",
@@ -326,7 +344,14 @@
     "supplied_at": "20260914",
     "created_date": "20260914",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-12T09:13:41.383218+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -709,10 +734,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Værløse, Furesø Municipality, Denmark",
-    "latitude": 55.7835017,
-    "longitude": 12.3709858,
+    "start_time": "10:00",
+    "location": "Shelter 214, Flyvestation Værløse, Denmark",
+    "latitude": 55.7708558,
+    "longitude": 12.3409949,
     "county": "Hovedstaden",
     "nearest_city": "København",
     "nearby_cities": [
@@ -728,27 +753,64 @@
       "5 km"
     ],
     "distance_verbose": "11.4 km, 6 km, 2.5 km",
-    "organizer": null,
+    "organizer": "Ballerup Atletikklub og Alugod Gang og Motion",
     "contact": null,
-    "website": null,
+    "website": "https://lobeklubben.dk/run-events/juleloeb-soendersoe-rundt-2026/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_range": "50-175 kr",
+    "price_tiers": [
+      {
+        "distance": "6 km og 11,4 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "150 kr.",
+            "deadline": "20261218",
+            "description": "150 kr. til og med 18. december"
+          },
+          {
+            "label": "tier_2",
+            "price": "175 kr.",
+            "deadline": "20261225",
+            "description": "175 kr. fra 19. december"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "Børneløb",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "50 kr.",
+            "deadline": "20261225",
+            "description": "Børneløb uden tidtagning 50 kr."
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20261226",
+    "registration_url": "https://lobeklubben.dk/tilmeld-lob/",
+    "race_info_url": "https://lobeklubben.dk/run-events/juleloeb-soendersoe-rundt-2026/",
+    "presumed_organizer_email": "kontakt@xn--lbeklubben-0cb.dk",
+    "website_emails_found": [
+      "kontakt@xn--lbeklubben-0cb.dk"
+    ],
+    "description": "The Christmas Run - Søndersø Rundt 2026 is organized by Ballerup Athletics Club together with Alugod Walking and Fitness. It takes place on Boxing Day, December 26, at Shelter 214 at the former Værløse Air Base. The event offers family-friendly distances, including an untimed children’s race and 6 km and 11.4 km routes around Søndersø, available for running or walking. The start and finish are at Shelter 214, which also has toilets and a café. Parking is available nearby, and participants are encouraged to follow the organizer’s instructions on the day.",
+    "course_highlights": [
+      "Family-friendly distances around Søndersø",
+      "Start and finish at Shelter 214, with facilities including toilets and a café",
+      "Options to run or walk 6 km, or run 11.4 km"
+    ],
+    "additional": "Race numbers can be collected from 9:00 a.m. There is no in-person registration on the day; registration is online only. The café at Shelter 214 will be open on race day. Parking is available at the end of Sandet, near Kirke Værløse. The race starts at 10:00 a.m., and the children’s race is untimed. Shelter 214 has toilets and a café; parking is available at the end of Sandet, near Kirke Værløse.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.94,
     "sources": [
       "https://www.sportstiming.dk/event/19933"
     ],
@@ -795,27 +857,40 @@
       "5 km"
     ],
     "distance_verbose": "5 km, 2 km",
-    "organizer": null,
+    "organizer": "RIMO Ringsted Motionsklub",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://rimo.dk/Julel%C3%B8bet",
+    "fb_link": "https://www.facebook.com/events/ringsted/rimo-julel%C3%B8b-2026/2058002521579193/",
     "ig_link": null,
-    "price_range": null,
+    "price_range": "50 kr.",
     "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_close_date": "20261226",
+    "registration_url": "https://www.sportstiming.dk/event/20163",
+    "race_info_url": "https://rimo.dk/Julel%C3%B8bet",
+    "presumed_organizer_email": "jytte@haak.dk",
+    "website_emails_found": [
+      "jytte@haak.dk",
+      "info@standoutmedia.dk",
+      "soerennielsen.rimo@gmail.com",
+      "camillabrandi@hotmail.com",
+      "formand@rimo.dk",
+      "urzula.larsen@icloud.com",
+      "anettefog@gmail.com",
+      "vandre@rimo.dk"
+    ],
+    "description": "The RIMO Christmas Run is held every year on Boxing Day in Ringsted and attracts many running enthusiasts and walkers. The event has a fantastic atmosphere and is known for its large turnout, with race bibs quickly selling out. There is a tradition of celebrating the fastest participants in several categories with prizes such as cinema tickets and RIMO memberships. The event is run by dedicated volunteers who ensure a great experience for all participants.",
+    "course_highlights": [
+      "The race takes place in Ringsted and offers a festive Christmas experience",
+      "Suitable for both runners and walkers, with room for all levels",
+      "Traditionally large turnout and a strong sense of community among participants"
+    ],
+    "additional": "Race bibs have sold out in previous years. Prizes are awarded to the fastest woman, man, young woman, young man, girl and boy. Contact by phone at +45 22456481 or by email at jytte@haak.dk. RIMO Ringsted Motionsklub is located at Klosteråsen 55, 4100 Ringsted. Start times are 10:00 for 2 km and 10:05 for 5 km. Registration takes place via Sportstiming.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.87,
     "sources": [
       "https://www.sportstiming.dk/event/20163"
     ],
@@ -22018,6 +22093,265 @@
     "nearby_foreign_cities": null
   },
   {
+    "domain_name": "dgi_crosslob_midt_og_vestsjaelland_26_27_hedehusene",
+    "name": "DGI Crossløb Midt- og Vestsjælland 26/27",
+    "type": "trail",
+    "type_local": "Trailløb",
+    "race_dates": [
+      [
+        "20261205",
+        "20261205"
+      ],
+      [
+        "20271204",
+        "20271204"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "estimated",
+    "estimated_dates": true,
+    "start_time": null,
+    "location": "Nordskoven, Sofiendalsvej, 4690 Faxe",
+    "latitude": 55.3345716,
+    "longitude": 11.9779118,
+    "county": "Sjælland",
+    "nearest_city": "Næstved",
+    "nearby_cities": [
+      "Næstved"
+    ],
+    "distances": "[\"9\", \"6\", \"3\"]",
+    "distance_m": [
+      9000,
+      6000,
+      3000
+    ],
+    "distance_keywords": [
+      "10 km",
+      "5 km",
+      "3000 meter"
+    ],
+    "distance_verbose": "9 km, 6 km, 3000 meter",
+    "organizer": "DGI Midt- og Vestsjælland",
+    "contact": null,
+    "website": "https://www.sportstiming.dk/event/19119",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": "135 kr. (eftertilmelding 175 kr.), hele serien 475 kr.",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/19119",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "DGI Cross Country Mid- and West Zealand 26/27 is a series of five winter races in natural areas in Mid- and West Zealand. The second race takes place in Nordskoven near Haslev, with small forest trails, plenty of nature, and a high chance of mud and wet shoes. For each race, you can choose between three distances: 3, 6, and 9 km. You can sign up for individual races or the whole series.",
+    "course_highlights": [
+      "Forest trails in Nordskoven near Haslev",
+      "3, 6, and 9 km",
+      "The second of five races in the DGI Cross Country Series 26/27"
+    ],
+    "additional": "Bib pickup and late registration from 9:30 a.m. The longest distances start in groups, with the fastest runners at the front. All runners use electronic timing and a bib with their name and chip, and results are posted online immediately after the race. Water and cordial are available at the finish area, with hot drinks and light refreshments available to buy.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.9,
+    "sources": [
+      "https://www.sportstiming.dk/event/19119"
+    ],
+    "consolidated_ids": [
+      "6ddacf8b-9fa1-4114-b7cc-e663126b0b1c"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261212",
+    "editors_uid": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-07T08:55:20.858203+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
+    "origin_country": null,
+    "nearby_foreign_cities": null
+  },
+  {
+    "domain_name": "sydvest_crosslob_2026_27_afd_4_blabjerg_plantage",
+    "name": "Sydvest Crossløb 2026/27 - afd. 4 - Blåbjerg Plantage",
+    "type": "trail",
+    "type_local": "Trailløb",
+    "race_dates": [
+      [
+        "20261205",
+        "20261205"
+      ],
+      [
+        "20271204",
+        "20271204"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "estimated",
+    "estimated_dates": true,
+    "start_time": null,
+    "location": "Blåbjerg Plantage, Himmelvejen, 6830 Nørre Nebel, Denmark",
+    "latitude": 55.7498626,
+    "longitude": 8.2448136,
+    "county": "Syddanmark",
+    "nearest_city": "Esbjerg",
+    "nearby_cities": [
+      "Esbjerg"
+    ],
+    "distances": "[\"7.5\", \"5\", \"2.5\"]",
+    "distance_m": [
+      7500,
+      5000,
+      2500
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "7.5 km, 5 km, 2.5 km",
+    "organizer": "DGI",
+    "contact": null,
+    "website": "https://www.dgi.dk/arrangementer/202613064104",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://www.dgi.dk/arrangementer/202613064104",
+    "presumed_organizer_email": "christian.hvass.ronfeldt@dgi.dk",
+    "website_emails_found": [
+      "christian.hvass.ronfeldt@dgi.dk",
+      "info@dgi.dk",
+      "Adam.Holmegaard@dgi.dk",
+      "Alex.Chris.Haislund@dgi.dk",
+      "alexander.eckerdal@dgi.dk",
+      "alexander.krummel.nielsen@dgi.dk",
+      "alexander.soegaard.sten@dgi.dk",
+      "alice.l.bjerregaard@dgi.dk",
+      "allan.friis@dgi.dk",
+      "allan.jensen@dgi.dk",
+      "allan.zachariasen@dgi.dk",
+      "amalie.larsen@dgi.dk",
+      "amanda.virklund@dgi.dk",
+      "anders.baerentsen@dgi.dk"
+    ],
+    "description": "Sydvest Crossløb 2026/27 - Round 4 offers cross-country running in Blåbjerg Plantation near Nørre Nebel. Choose between 2.5, 5 or 7.5 km, or join a walk of 2.5 or 5 km. An event for both runners and walkers, where you can choose the distance that suits you.",
+    "course_highlights": [
+      "Run in Blåbjerg Plantation",
+      "Distances of 2.5, 5 and 7.5 km",
+      "Walk of 2.5 or 5 km"
+    ],
+    "additional": "The start is at Himmelvejen, Blåbjergvej 100, 6830 Nørre Nebel. Walkers can choose one or two laps of the 2.5 km route. The event is part of Sydvest Crossløb 2026/27, with the option to sign up for the full cup.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.91,
+    "sources": [
+      "https://www.sportstiming.dk/event/18952"
+    ],
+    "consolidated_ids": [
+      "b92dd103-66ed-46b7-bd40-7d38bd11d1b1"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261212",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null
+  },
+  {
+    "domain_name": "ferslev_julelob_2026",
+    "name": "Ferslev Juleløb 2026",
+    "type": "road",
+    "type_local": "Landevej",
+    "race_dates": [
+      [
+        "20261205",
+        "20261205"
+      ],
+      [
+        "20271204",
+        "20271204"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "estimated",
+    "estimated_dates": true,
+    "start_time": null,
+    "location": "Ferslev Forsamlingshus, Hoppevænget 8, Svenstrup J",
+    "latitude": 56.9511309,
+    "longitude": 9.8945673,
+    "county": "Nordjylland",
+    "nearest_city": "Aalborg",
+    "nearby_cities": [
+      "Aalborg"
+    ],
+    "distances": "[\"12\", \"6\", \"1\"]",
+    "distance_m": [
+      12000,
+      6000,
+      1000
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "12 km, 6 km, 1 km",
+    "organizer": null,
+    "contact": null,
+    "website": "https://www.sportstiming.dk/event/19992",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": "85-145 kr + gebyr",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/19992",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Ferslev Christmas Run is a Christmas race at Ferslev Community Hall in Svenstrup J. You can run or walk 6 km, run 12 km as a double loop, or take the 1 km family route. Everyone receives a medal at the finish, and there are draw prizes as well as prizes for the fastest man and woman in the 6 km and 12 km races. Participants time themselves.",
+    "course_highlights": [
+      "Start and finish at Ferslev Community Hall, Hoppevænget 8",
+      "6 km run or walk, 12 km double loop, and 1 km family run",
+      "Medal for everyone who finishes"
+    ],
+    "additional": "After the run, enjoy some Christmas cheer and festive treats at the community hall, which also has toilets. Parking is not available in the community hall’s car park, as it is used as the start and finish area.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.9,
+    "sources": [
+      "https://www.sportstiming.dk/event/19992"
+    ],
+    "consolidated_ids": [
+      "3973769a-bbaf-448c-8ead-cf0a9246ad7b"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261212",
+    "editors_uid": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-08T09:00:38.742009+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
+    "origin_country": null,
+    "nearby_foreign_cities": null
+  },
+  {
     "domain_name": "kongelunden_trails",
     "name": "Kongelunden Trails",
     "type": "trail",
@@ -22090,85 +22424,6 @@
     ],
     "supplied_ids": [
       "3aa0cb7c-8f57-5609-a782-7af3c58b38f8"
-    ],
-    "supplied_at": "20260914",
-    "created_date": "20260914",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
-    "domain_name": "gronbrolobet_julespecial",
-    "name": "Grønbroløbet - Julespecial",
-    "type": "terrain",
-    "type_local": "Terræn",
-    "race_dates": [
-      [
-        "20261205",
-        "20261205"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": "08:00",
-    "location": "Grønbrovej 1, 4262 Sandved",
-    "latitude": 55.255315,
-    "longitude": 11.519459,
-    "county": "Sjælland",
-    "nearest_city": "Næstved",
-    "nearby_cities": [
-      "Næstved"
-    ],
-    "distances": "[\"7\", \"5\"]",
-    "distance_m": [
-      7000,
-      5000
-    ],
-    "distance_keywords": [
-      "5 km"
-    ],
-    "distance_verbose": "7 km, 5 km",
-    "organizer": "Sandved Tornemark IF",
-    "contact": null,
-    "website": "https://stif.dk/afdelinger/loeb/juleloeb/",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": "100 kr.",
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "https://stif.dk/afdelinger/loeb/juleloeb/",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Grønbroløbet - Christmas Special takes place on December 2, 2023, with a start at 9:00 a.m. from Grønbrovej 1, 4262 Sandved (Grønbrohallen). The route is a bla",
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": true,
-    "supplied_fields": [
-      "location",
-      "type",
-      "name",
-      "county",
-      "race_dates",
-      "distances",
-      "latitude",
-      "longitude",
-      "description"
-    ],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "ranking_bridge"
-    ],
-    "consolidated_ids": [
-      "25bd7403-f023-5afd-8c45-d9f297c9ff9d"
-    ],
-    "supplied_ids": [
-      "0ea00623-3cc4-5a59-8011-be00622ac561"
     ],
     "supplied_at": "20260914",
     "created_date": "20260914",
@@ -22341,174 +22596,6 @@
     ],
     "consolidated_ids": [
       "f18b314f-bc04-4920-a8f3-2f956dac388a"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20260914",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
-    "domain_name": "dgi_crosslob_midt_og_vestsjaelland_26_27_hedehusene",
-    "name": "DGI Crossløb Midt- og Vestsjælland 26/27",
-    "type": "trail",
-    "type_local": "Trailløb",
-    "race_dates": [
-      [
-        "20261205",
-        "20261205"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Nordskoven, Sofiendalsvej, 4690 Faxe",
-    "latitude": 55.3345716,
-    "longitude": 11.9779118,
-    "county": "Sjælland",
-    "nearest_city": "Næstved",
-    "nearby_cities": [
-      "Næstved"
-    ],
-    "distances": "[\"9\", \"6\", \"3\"]",
-    "distance_m": [
-      9000,
-      6000,
-      3000
-    ],
-    "distance_keywords": [
-      "10 km",
-      "5 km",
-      "3000 meter"
-    ],
-    "distance_verbose": "9 km, 6 km, 3000 meter",
-    "organizer": "DGI Midt- og Vestsjælland",
-    "contact": null,
-    "website": "https://www.sportstiming.dk/event/19119",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": "135 kr. (eftertilmelding 175 kr.), hele serien 475 kr.",
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "https://www.sportstiming.dk/event/19119",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "DGI Crossløb Midt- og Vestsjælland 26/27 is a series of five winter races in nature areas across mid and west Zealand. Leg 2 is on Saturday 5 December 2026 in Nordskoven near Haslev, with small forest paths, lots of nature and a good chance of mud and wet shoes. Each race offers three distances, 3, 6 and 9 km, and you can enter single races or the whole series.",
-    "course_highlights": [
-      "Forest paths in Nordskoven near Haslev",
-      "3, 6 and 9 km",
-      "Leg 2 of five in the DGI cross country series 26/27"
-    ],
-    "additional": "Bib pickup and late entry from 9:30. The longest distances start in waves with the fastest runners at the front. Everyone runs with electronic chip timing and a named bib, and results are online right after the race. Water and squash at the finish, with hot drinks and light food for sale.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.9,
-    "sources": [
-      "https://www.sportstiming.dk/event/19119"
-    ],
-    "consolidated_ids": [
-      "d97da022-e83d-45a5-8ee5-0bd7a8fbc874"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20260914",
-    "editors_uid": [],
-    "pipeline_log": [
-      {
-        "at": "2026-12-07T08:55:20.858203+00:00",
-        "source": "bot_enrichment",
-        "kind": "bot_enrichment_released",
-        "reason": "official_content_changed"
-      }
-    ],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
-    "domain_name": "sydvest_crosslob_2026_27_afd_4_blabjerg_plantage",
-    "name": "Sydvest Crossløb 2026/27 - afd. 4 - Blåbjerg Plantage",
-    "type": "trail",
-    "type_local": "Trailløb",
-    "race_dates": [
-      [
-        "20261205",
-        "20261205"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Blåbjerg Plantage, Himmelvejen, 6830 Nørre Nebel, Denmark",
-    "latitude": 55.7498626,
-    "longitude": 8.2448136,
-    "county": "Syddanmark",
-    "nearest_city": "Esbjerg",
-    "nearby_cities": [
-      "Esbjerg"
-    ],
-    "distances": "[\"7.5\", \"5\", \"2.5\"]",
-    "distance_m": [
-      7500,
-      5000,
-      2500
-    ],
-    "distance_keywords": [
-      "5 km"
-    ],
-    "distance_verbose": "7.5 km, 5 km, 2.5 km",
-    "organizer": "DGI",
-    "contact": null,
-    "website": "https://www.dgi.dk/arrangementer/202613064104",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "https://www.dgi.dk/arrangementer/202613064104",
-    "presumed_organizer_email": "christian.hvass.ronfeldt@dgi.dk",
-    "website_emails_found": [
-      "christian.hvass.ronfeldt@dgi.dk",
-      "info@dgi.dk",
-      "Adam.Holmegaard@dgi.dk",
-      "Alex.Chris.Haislund@dgi.dk",
-      "alexander.eckerdal@dgi.dk",
-      "alexander.krummel.nielsen@dgi.dk",
-      "alexander.soegaard.sten@dgi.dk",
-      "alice.l.bjerregaard@dgi.dk",
-      "allan.friis@dgi.dk",
-      "allan.jensen@dgi.dk",
-      "allan.zachariasen@dgi.dk",
-      "amalie.larsen@dgi.dk",
-      "amanda.virklund@dgi.dk",
-      "anders.baerentsen@dgi.dk"
-    ],
-    "description": "Sydvest Crossløb 2026/27 - Round 4 offers cross-country running in Blåbjerg Plantation near Nørre Nebel. Choose between 2.5, 5 or 7.5 km, or join a walk of 2.5 or 5 km. An event for both runners and walkers, where you can choose the distance that suits you.",
-    "course_highlights": [
-      "Run in Blåbjerg Plantation",
-      "Distances of 2.5, 5 and 7.5 km",
-      "Walk of 2.5 or 5 km"
-    ],
-    "additional": "The start is at Himmelvejen, Blåbjergvej 100, 6830 Nørre Nebel. Walkers can choose one or two laps of the 2.5 km route. The event is part of Sydvest Crossløb 2026/27, with the option to sign up for the full cup.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.91,
-    "sources": [
-      "https://www.sportstiming.dk/event/18952"
-    ],
-    "consolidated_ids": [
-      "0387d725-5c73-4b30-aca9-14f5d3ae2f11"
     ],
     "supplied_ids": [],
     "supplied_at": null,
@@ -24191,85 +24278,6 @@
     "nearby_foreign_cities": null
   },
   {
-    "domain_name": "ferslev_julelob_2026",
-    "name": "Ferslev Juleløb 2026",
-    "type": "road",
-    "type_local": "Landevej",
-    "race_dates": [
-      [
-        "20261205",
-        "20261205"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Ferslev Forsamlingshus, Hoppevænget 8, Svenstrup J",
-    "latitude": 56.9511309,
-    "longitude": 9.8945673,
-    "county": "Nordjylland",
-    "nearest_city": "Aalborg",
-    "nearby_cities": [
-      "Aalborg"
-    ],
-    "distances": "[\"12\", \"6\", \"1\"]",
-    "distance_m": [
-      12000,
-      6000,
-      1000
-    ],
-    "distance_keywords": [
-      "5 km"
-    ],
-    "distance_verbose": "12 km, 6 km, 1 km",
-    "organizer": null,
-    "contact": null,
-    "website": "https://www.sportstiming.dk/event/19992",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": "85-145 kr + gebyr",
-    "price_tiers": [],
-    "registration_close_date": "20261204",
-    "registration_url": null,
-    "race_info_url": "https://www.sportstiming.dk/event/19992",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Ferslev Juleløb is a Christmas run at Ferslev village hall in Svenstrup J on Saturday 5 December 2026. You can run or walk 6 km, run 12 km as a double lap, or take the 1 km family route. Every finisher gets a medal, and there are prize draws plus a prize for the fastest man and woman over 6 and 12 km. Participants time themselves.",
-    "course_highlights": [
-      "Start and finish at Ferslev Forsamlingshus, Hoppevænget 8",
-      "6 km run or walk, 12 km double lap and 1 km family run",
-      "Medal for every finisher"
-    ],
-    "additional": "After the race there is Christmas cheer and treats in the village hall, which also has toilets. Parking is not possible in the village hall car park, as it is used as the start and finish area. Registration is via Sportstiming and closes on 4 December 2026 at 23:59.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.9,
-    "sources": [
-      "https://www.sportstiming.dk/event/19992"
-    ],
-    "consolidated_ids": [
-      "8753d1f3-047b-445c-a878-cc152545e999"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261024",
-    "editors_uid": [],
-    "pipeline_log": [
-      {
-        "at": "2026-12-08T09:00:38.742009+00:00",
-        "source": "bot_enrichment",
-        "kind": "bot_enrichment_released",
-        "reason": "official_content_changed"
-      }
-    ],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
     "domain_name": "fynske_ol_rute_marathon",
     "name": "Fynske Øl-Rute Marathon",
     "type": "other",
@@ -25372,6 +25380,85 @@
     ],
     "supplied_at": "20260914",
     "created_date": "20261128",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null
+  },
+  {
+    "domain_name": "gronbrolobet_julespecial",
+    "name": "Grønbroløbet - Julespecial",
+    "type": "terrain",
+    "type_local": "Terræn",
+    "race_dates": [
+      [
+        "20261205",
+        "20261205"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "estimated",
+    "estimated_dates": true,
+    "start_time": "08:00",
+    "location": "Grønbrovej 1, 4262 Sandved",
+    "latitude": 55.255315,
+    "longitude": 11.519459,
+    "county": "Sjælland",
+    "nearest_city": "Næstved",
+    "nearby_cities": [
+      "Næstved"
+    ],
+    "distances": "[\"7\", \"5\"]",
+    "distance_m": [
+      7000,
+      5000
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "7 km, 5 km",
+    "organizer": "Sandved Tornemark IF",
+    "contact": null,
+    "website": "https://stif.dk/afdelinger/loeb/juleloeb/",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": "100 kr.",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://stif.dk/afdelinger/loeb/juleloeb/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Grønbroløbet - Christmas Special takes place on December 2, 2023, with a start at 9:00 a.m. from Grønbrovej 1, 4262 Sandved (Grønbrohallen). The route is a bla",
+    "course_highlights": [],
+    "additional": null,
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": true,
+    "supplied_fields": [
+      "location",
+      "type",
+      "name",
+      "county",
+      "race_dates",
+      "distances",
+      "latitude",
+      "longitude",
+      "description"
+    ],
+    "is_series": false,
+    "max_description_relevance": 0.0,
+    "sources": [
+      "ranking_bridge"
+    ],
+    "consolidated_ids": [
+      "7c62400f-73f4-4b7f-ac33-cb8882a837cc"
+    ],
+    "supplied_ids": [
+      "0ea00623-3cc4-5a59-8011-be00622ac561"
+    ],
+    "supplied_at": "20260914",
+    "created_date": "20261212",
     "editors_uid": [],
     "pipeline_log": [],
     "origin_country": null,
