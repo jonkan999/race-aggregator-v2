@@ -1,60 +1,6 @@
 {
-  "note": "Intentional same-locale calendar pairs whose race-id sets are at least 0.9 identical (Jaccard) on the current snapshot. Paths include the trailing slash. Native and English translations are not compared. A pair is also skipped when one page canonicalises or 308-redirects to the other. County/city overlap is issue #21. Synonym category slugs are merged instead of listed here.",
+  "note": "Intentional same-locale calendar pairs whose race-id sets are at least 0.9 identical (Jaccard) on the current snapshot. Paths include the trailing slash. Native and English translations are not compared. A pair is also skipped when one page canonicalises or 308-redirects to the other. Same-slug county/city pairs 308 via config/redirects/region-city-overlap.json. Synonym category slugs are merged instead of listed here.",
   "pairs": [
-    {
-      "market": "bg",
-      "locale": "en",
-      "paths": [
-        "/en/race-calendar/burgas/",
-        "/en/race-calendar/cities/burgas/"
-      ],
-      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
-    },
-    {
-      "market": "bg",
-      "locale": "en",
-      "paths": [
-        "/en/race-calendar/cities/pazardzhik/",
-        "/en/race-calendar/pazardzhik/"
-      ],
-      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
-    },
-    {
-      "market": "bg",
-      "locale": "native",
-      "paths": [
-        "/kalendar/burgas/",
-        "/kalendar/gradove/burgas/"
-      ],
-      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
-    },
-    {
-      "market": "bg",
-      "locale": "native",
-      "paths": [
-        "/kalendar/gradove/pazardzhik/",
-        "/kalendar/pazardzhik/"
-      ],
-      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
-    },
-    {
-      "market": "bg",
-      "locale": "en",
-      "paths": [
-        "/en/race-calendar/cities/plovdiv/",
-        "/en/race-calendar/plovdiv/"
-      ],
-      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
-    },
-    {
-      "market": "bg",
-      "locale": "native",
-      "paths": [
-        "/kalendar/gradove/plovdiv/",
-        "/kalendar/plovdiv/"
-      ],
-      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
-    },
     {
       "market": "cz",
       "locale": "native",
@@ -90,33 +36,6 @@
         "/en/race-calendar/moravian-silesian-region/"
       ],
       "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
-    },
-    {
-      "market": "de",
-      "locale": "en",
-      "paths": [
-        "/en/race-calendar/all-federal-states/backyard-ultra/",
-        "/en/race-calendar/all-federal-states/backyard/backyard-ultra/"
-      ],
-      "reason": "English backyard category slug and the backyard race-type page list the same races. Native URLs already share one path. Left for a follow-up so this change does not retarget backyard hreflang in every market."
-    },
-    {
-      "market": "de",
-      "locale": "en",
-      "paths": [
-        "/en/race-calendar/all-federal-states/backyard-ultra/",
-        "/en/race-calendar/all-federal-states/backyard/"
-      ],
-      "reason": "English backyard category slug and the backyard race-type page list the same races. Native URLs already share one path. Left for a follow-up so this change does not retarget backyard hreflang in every market."
-    },
-    {
-      "market": "de",
-      "locale": "en",
-      "paths": [
-        "/en/race-calendar/all-federal-states/backyard/",
-        "/en/race-calendar/all-federal-states/backyard/backyard-ultra/"
-      ],
-      "reason": "English backyard category slug and the backyard race-type page list the same races. Native URLs already share one path. Left for a follow-up so this change does not retarget backyard hreflang in every market."
     },
     {
       "market": "dk",
@@ -318,15 +237,6 @@
     },
     {
       "market": "ro",
-      "locale": "native",
-      "paths": [
-        "/calendar-alergari/arad/",
-        "/calendar-alergari/orase/arad/"
-      ],
-      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
-    },
-    {
-      "market": "ro",
       "locale": "en",
       "paths": [
         "/en/race-calendar/arad-county/",
@@ -369,51 +279,6 @@
         "/kalendar-trka/kolubarski-okrug/trail/"
       ],
       "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
-    },
-    {
-      "market": "se",
-      "locale": "en",
-      "paths": [
-        "/en/race-calendar/all-regions/backyard-ultra/",
-        "/en/race-calendar/all-regions/backyard/backyard-ultra/"
-      ],
-      "reason": "English backyard category slug and the backyard race-type page list the same races. Native URLs already share one path. Left for a follow-up so this change does not retarget backyard hreflang in every market."
-    },
-    {
-      "market": "se",
-      "locale": "en",
-      "paths": [
-        "/en/race-calendar/all-regions/backyard-ultra/",
-        "/en/race-calendar/all-regions/backyard/"
-      ],
-      "reason": "English backyard category slug and the backyard race-type page list the same races. Native URLs already share one path. Left for a follow-up so this change does not retarget backyard hreflang in every market."
-    },
-    {
-      "market": "se",
-      "locale": "en",
-      "paths": [
-        "/en/race-calendar/all-regions/backyard/",
-        "/en/race-calendar/all-regions/backyard/backyard-ultra/"
-      ],
-      "reason": "English backyard category slug and the backyard race-type page list the same races. Native URLs already share one path. Left for a follow-up so this change does not retarget backyard hreflang in every market."
-    },
-    {
-      "market": "se",
-      "locale": "en",
-      "paths": [
-        "/en/race-calendar/cities/stockholm/",
-        "/en/race-calendar/stockholm/"
-      ],
-      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
-    },
-    {
-      "market": "se",
-      "locale": "native",
-      "paths": [
-        "/loppkalender/stader/stockholm/",
-        "/loppkalender/stockholm/"
-      ],
-      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
     },
     {
       "market": "se",

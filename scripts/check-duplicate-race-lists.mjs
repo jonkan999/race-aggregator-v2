@@ -34,6 +34,7 @@ import {
   getRaceListBaseHref,
   getScopedRaceTypeEntries,
   listCategorySynonymRedirects,
+  listRegionCityOverlapRedirectsForLocale,
   qualifiedCityAliases,
 } from '../src/lib/raceBrowse.ts';
 
@@ -182,6 +183,29 @@ function loadAllowlist(market) {
   });
 }
 
+export async function missingRegionCityOverlapRedirects(countryCode) {
+  const locales = hasEnglishMerge(countryCode) ? ['native', 'en'] : ['native'];
+  const expected = [];
+  for (const locale of locales) {
+    const content = loadIndexYaml(countryCode, locale);
+    const redirects = await listRegionCityOverlapRedirectsForLocale({ countryCode, locale, content });
+    for (const redirect of redirects) {
+      expected.push({ locale, ...redirect });
+    }
+  }
+  const redirectTo = redirectDestinationMap(
+    filterConfigsForMarket(loadRedirectConfigs(path.join(repoRoot, 'config', 'redirects')), countryCode).flatMap(
+      (config) => config.redirects,
+    ),
+  );
+  return expected.filter((redirect) => {
+    if (String(redirect.source).includes(':path*')) return false;
+    const source = normalizeCalendarPath(redirect.source);
+    const destination = normalizeCalendarPath(redirect.destination);
+    return redirectTo.get(source) !== destination;
+  });
+}
+
 export async function missingCategorySynonymRedirects(countryCode) {
   const locales = hasEnglishMerge(countryCode) ? ['native', 'en'] : ['native'];
   const expected = [];
@@ -239,6 +263,16 @@ async function main() {
   });
   console.log(formatDuplicateReport(market, pages, duplicates));
 
+  const missingRegionCity = await missingRegionCityOverlapRedirects(market);
+  if (missingRegionCity.length === 0) {
+    console.log(`region-city overlap redirects (${market}): covered`);
+  } else {
+    console.error(`region-city overlap redirects (${market}): ${missingRegionCity.length} missing 308(s):`);
+    for (const redirect of missingRegionCity) {
+      console.error(`  ${redirect.locale}  ${redirect.source}  ->  ${redirect.destination}`);
+    }
+  }
+
   const missingRedirects = await missingCategorySynonymRedirects(market);
   if (missingRedirects.length === 0) {
     console.log(`category synonym redirects (${market}): covered`);
@@ -249,7 +283,7 @@ async function main() {
     }
   }
 
-  if (duplicates.length > 0 || missingRedirects.length > 0) {
+  if (duplicates.length > 0 || missingRedirects.length > 0 || missingRegionCity.length > 0) {
     process.exitCode = 1;
   }
 }

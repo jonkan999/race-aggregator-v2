@@ -12,7 +12,7 @@ import {
 } from '../src/lib/listHeading.js';
 import listHeadingConfig from '../config/list-heading.json' with { type: 'json' };
 import { renderListHeading } from '../src/lib/listPageHeading.ts';
-import { findListHeadingProblems } from '../scripts/check-list-headings.mjs';
+import { findListHeadingProblems, isRaceDetailIndexPath } from '../scripts/check-list-headings.mjs';
 
 const windowBounds = { dateFrom: '2026-12-08', dateTo: '2027-12-08' };
 const spanningRows = [{ race_dates: [['20261220']] }, { race_dates: [['20270601']] }];
@@ -222,4 +222,69 @@ test('list heading check fails duplicates, missing years and titles over 70', ()
   assert.equal(problems.some((problem) => problem.reason === 'duplicate-h1'), true);
   assert.equal(problems.some((problem) => problem.reason === 'missing-year'), true);
   assert.equal(problems.some((problem) => problem.reason === 'title-length'), true);
+});
+
+test('indexable pages in the same locale fail when two share the same title', () => {
+  const shared = 'Om oss | Loppkartan';
+  const problems = findListHeadingProblems([
+    { path: '/om-oss/', title: shared, h1: 'Om oss', listPage: false },
+    { path: '/kontakta-oss/', title: shared, h1: 'Kontakta oss', listPage: false },
+    { path: '/en/about-us/', title: shared, h1: 'About us', listPage: false },
+    { path: '/loppkalender/', title: 'Lopp i Sverige 2027 (40 lopp) | Loppkartan', h1: 'Lopp i Sverige', listPage: true },
+  ]);
+  assert.ok(
+    problems.some(
+      (problem) => problem.reason === 'duplicate-title' && problem.path === '/om-oss/' && problem.detail === shared,
+    ),
+  );
+  assert.ok(
+    problems.some(
+      (problem) => problem.reason === 'duplicate-title' && problem.path === '/kontakta-oss/' && problem.detail === shared,
+    ),
+  );
+  assert.equal(
+    problems.some((problem) => problem.path === '/en/about-us/' && problem.reason === 'duplicate-title'),
+    false,
+  );
+  assert.equal(
+    problems.some((problem) => problem.path === '/loppkalender/' && problem.reason === 'duplicate-title'),
+    false,
+  );
+});
+
+test('race detail paths are excluded from locale-wide duplicate title scans', () => {
+  const folders = new Set(['loppsidor', 'race-pages']);
+  assert.equal(isRaceDetailIndexPath('/loppsidor/foo/', folders), true);
+  assert.equal(isRaceDetailIndexPath('/en/race-pages/foo/', folders), true);
+  assert.equal(isRaceDetailIndexPath('/loppkalender/', folders), false);
+  const shared = 'Samma titel 2027';
+  const problems = findListHeadingProblems(
+    [
+      { path: '/loppsidor/a/', title: shared, h1: 'A', listPage: false },
+      { path: '/loppsidor/b/', title: shared, h1: 'B', listPage: false },
+    ],
+    { racePageFolders: folders },
+  );
+  assert.equal(problems.some((problem) => problem.reason === 'duplicate-title'), false);
+});
+
+test('list pages fail when their title matches an indexable non-list page', () => {
+  const clash = 'Populärt kalendernamn | Loppkartan';
+  const problems = findListHeadingProblems([
+    { path: '/static-hub/', title: clash, h1: 'Populärt kalendernamn', listPage: false },
+    {
+      path: '/loppkalender/foo/',
+      title: clash,
+      h1: 'Lopp i Foo',
+      listPage: true,
+    },
+  ]);
+  assert.ok(
+    problems.some(
+      (problem) =>
+        problem.path === '/loppkalender/foo/' &&
+        problem.reason === 'duplicate-title' &&
+        problem.detail.includes('/static-hub/'),
+    ),
+  );
 });

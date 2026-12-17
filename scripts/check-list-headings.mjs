@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-// Fail the build when indexable calendar/list pages share a title or H1,
-// or when a list title is longer than 70 characters.
+// Fail the build when indexable pages share a title or H1 within a locale,
+// when a list page clashes with a non-list page, or when a list title is over 70 characters.
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -49,6 +49,21 @@ export function extractListHeading(html) {
   };
 }
 
+/** Native vs `/en/` bucket; duplicate titles are compared within one locale only. */
+function indexableLocaleBucket(path) {
+  return String(path ?? '').startsWith('/en/') ? 'en' : 'native';
+}
+
+/** Indexed race-detail URLs under native or `/en/{folder}/` (excluded from market-wide title deduping). */
+export function isRaceDetailIndexPath(pagePath, racePageFolders) {
+  const folders = racePageFolders instanceof Set ? racePageFolders : new Set();
+  if (folders.size === 0) return false;
+  const parts = String(pagePath ?? '').split('/').filter(Boolean);
+  if (parts.length < 2) return false;
+  const segment = parts[0] === 'en' ? parts[1] : parts[0];
+  return folders.has(segment);
+}
+
 function pageName(countriesRoot, countryCode, file) {
   const full = path.join(countriesRoot, countryCode, file);
   if (!fs.existsSync(full)) return '';
@@ -56,7 +71,10 @@ function pageName(countriesRoot, countryCode, file) {
   return clean(doc?.page_name);
 }
 
-export function findListHeadingProblems(pages, { brands = [], hardMax = HARD_MAX } = {}) {
+export function findListHeadingProblems(
+  pages,
+  { brands = [], hardMax = HARD_MAX, racePageFolders = new Set() } = {},
+) {
   const indexable = pages.filter((page) => !page.noindex);
   const lists = indexable.filter((page) => page.listPage);
   const problems = [];
@@ -64,11 +82,18 @@ export function findListHeadingProblems(pages, { brands = [], hardMax = HARD_MAX
   const h1s = new Map();
   const otherTitles = new Map();
   const otherH1s = new Map();
+  const allTitles = new Map();
 
   for (const page of indexable) {
-    if (page.listPage) continue;
     const title = clean(page.title);
     const h1 = clean(page.h1);
+    if (title && !isRaceDetailIndexPath(page.path, racePageFolders)) {
+      const bucketKey = `${indexableLocaleBucket(page.path)}\u0000${title}`;
+      const seen = allTitles.get(bucketKey) ?? [];
+      seen.push(page.path);
+      allTitles.set(bucketKey, seen);
+    }
+    if (page.listPage) continue;
     if (title && !otherTitles.has(title)) otherTitles.set(title, page.path);
     if (h1 && !otherH1s.has(h1)) otherH1s.set(h1, page.path);
   }
@@ -122,6 +147,13 @@ export function findListHeadingProblems(pages, { brands = [], hardMax = HARD_MAX
     if (paths.length < 2) continue;
     for (const where of paths) problems.push({ path: where, reason: 'duplicate-h1', detail: h1 });
   }
+  for (const [bucketKey, paths] of allTitles) {
+    if (paths.length < 2) continue;
+    const title = bucketKey.slice(bucketKey.indexOf('\u0000') + 1);
+    for (const where of paths) {
+      problems.push({ path: where, reason: 'duplicate-title', detail: title });
+    }
+  }
   return problems;
 }
 
@@ -144,6 +176,14 @@ function main() {
   const countryCode = getActiveMarketCode();
   const countriesRoot = resolveCountriesRoot(root);
   const brands = [pageName(countriesRoot, countryCode, 'index.yaml'), pageName(countriesRoot, countryCode, 'merged_index_int.yaml')];
+  const racePageFolders = new Set();
+  for (const file of ['index.yaml', 'merged_index_int.yaml']) {
+    const full = path.join(countriesRoot, countryCode, file);
+    if (!fs.existsSync(full)) continue;
+    const folder = String(yaml.load(fs.readFileSync(full, 'utf8'))?.race_page_folder_name ?? '').trim();
+    if (folder) racePageFolders.add(folder);
+  }
+  if (!racePageFolders.has('race-pages')) racePageFolders.add('race-pages');
   const pages = walkHtml(dist).map((file) => {
     const html = fs.readFileSync(file, 'utf8');
     const extracted = extractListHeading(html);
@@ -154,7 +194,7 @@ function main() {
     return { path: pagePath.replace(/\/{2,}/g, '/'), ...extracted };
   });
   const lists = pages.filter((page) => page.listPage && !page.noindex);
-  const problems = findListHeadingProblems(pages, { brands });
+  const problems = findListHeadingProblems(pages, { brands, racePageFolders });
   const longest = lists.reduce((best, page) => (page.title.length > best ? page.title.length : best), 0);
   if (problems.length === 0) {
     console.log(`list headings ${countryCode}: ${lists.length} indexable list pages, longest ${longest}, 0 problems`);
