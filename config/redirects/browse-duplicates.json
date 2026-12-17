@@ -1,6 +1,6 @@
 {
   "id": "browse-duplicates",
-  "note": "Retired duplicate browse pages: a race type nested under a category with the same slug (type/category = backyard-ultra/backyard-ultra) listed exactly the category page. See isRedundantTypeCategoryCombination in src/lib/browseSeoIndexing.js. Hand-maintained.",
+  "note": "Retired duplicate browse pages: a race type nested under a category with the same slug (type/category = backyard-ultra/backyard-ultra) listed exactly the category page. See isRedundantTypeCategoryCombination in src/lib/browseSeoIndexing.js. Hand-maintained. Also: English backyard race-type page /all-regions/backyard/ and the backyard/backyard-ultra combination list exactly the backyard-ultra category page (NO, once NO published new backyard ultras); they 308 to the category page.",
   "redirects": [
     {
       "source": "/loppkalender/alla-lan/backyard-ultra/backyard-ultra",
@@ -37,6 +37,42 @@
       "destination": "/laufkalender/alle-bundeslaender/backyard-ultra/",
       "permanent": true,
       "market": "de"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/backyard",
+      "destination": "/en/race-calendar/all-regions/backyard-ultra/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/backyard/",
+      "destination": "/en/race-calendar/all-regions/backyard-ultra/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/backyard/:path*",
+      "destination": "/en/race-calendar/all-regions/backyard-ultra/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/backyard/backyard-ultra",
+      "destination": "/en/race-calendar/all-regions/backyard-ultra/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/backyard/backyard-ultra/",
+      "destination": "/en/race-calendar/all-regions/backyard-ultra/",
+      "permanent": true,
+      "market": "no"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/backyard/backyard-ultra/:path*",
+      "destination": "/en/race-calendar/all-regions/backyard-ultra/",
+      "permanent": true,
+      "market": "no"
     }
   ]
 }
