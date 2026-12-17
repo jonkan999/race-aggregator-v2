@@ -4,6 +4,15 @@ selection_rule:
   min_eligible_races: 3
   similarity_distance_km: 40.0
   similarity_jaccard: 0.85
+  anchor_population_fraction: 0.05
+  anchor_min_population: 50000
+  anchor_min_races: 5
+  embedded_radius_km: 15.0
+  embedded_jaccard: 0.8
+  embedded_population_ratio: 3.0
+  new_city_overlap_jaccard: 0.85
+  retain_existing_cities: true
+  population_anchors: applied
 cities:
 - name: Helsinki
   original_name: Helsinki
@@ -11,81 +20,135 @@ cities:
   latitude: 60.1695
   longitude: 24.9354
   nearby_race_count: 68
+  qualification: population_anchor
 - name: Jyväskylä
   original_name: Jyvaeskylae
   population: 85026
   latitude: 62.2415
   longitude: 25.7209
   nearby_race_count: 35
+  qualification: population_anchor
 - name: Tampere
   original_name: Tampere
   population: 202687
   latitude: 61.4991
   longitude: 23.7871
   nearby_race_count: 26
+  qualification: population_anchor
 - name: Salo
   original_name: Salo
   population: 24900
   latitude: 60.3833
   longitude: 23.1333
   nearby_race_count: 17
-- name: Lahti
-  original_name: Lahti
-  population: 98826
-  latitude: 60.9827
-  longitude: 25.6615
-  nearby_race_count: 13
+  qualification: coverage
 - name: Seinäjoki
   original_name: Seinaejoki
   population: 32149
   latitude: 62.7945
   longitude: 22.8282
   nearby_race_count: 13
+  qualification: coverage
+- name: Lahti
+  original_name: Lahti
+  population: 98826
+  latitude: 60.9827
+  longitude: 25.6615
+  nearby_race_count: 13
+  qualification: population_anchor
 - name: Lappeenranta
   original_name: Lappeenranta
   population: 59276
   latitude: 61.0587
   longitude: 28.1887
   nearby_race_count: 7
+  qualification: population_anchor
 - name: Mikkeli
   original_name: Mikkeli
   population: 46550
   latitude: 61.6886
   longitude: 27.2723
   nearby_race_count: 7
-- name: Rauma
-  original_name: Rauma
-  population: 36550
-  latitude: 61.1272
-  longitude: 21.5113
-  nearby_race_count: 7
+  qualification: coverage
 - name: Kotka
   original_name: Kotka
   population: 54616
   latitude: 60.4664
   longitude: 26.9458
   nearby_race_count: 6
+  qualification: population_anchor
 - name: Joensuu
   original_name: Joensuu
   population: 53388
   latitude: 62.6012
   longitude: 29.7632
   nearby_race_count: 6
+  qualification: population_anchor
+- name: Rauma
+  original_name: Rauma
+  population: 36550
+  latitude: 61.1272
+  longitude: 21.5113
+  nearby_race_count: 7
+  qualification: coverage
 - name: Oulu
   original_name: Oulu
   population: 128618
   latitude: 65.0124
   longitude: 25.4682
   nearby_race_count: 5
+  qualification: population_anchor
 - name: Kajaani
   original_name: Kajaani
   population: 35375
   latitude: 64.2273
   longitude: 27.7285
   nearby_race_count: 5
+  qualification: coverage
 - name: Kokkola
   original_name: Kokkola
   population: 35586
   latitude: 63.8385
   longitude: 23.1307
   nearby_race_count: 4
+  qualification: coverage
+- name: Turku
+  original_name: Turku
+  population: 175945
+  latitude: 60.4515
+  longitude: 22.2687
+  nearby_race_count: 12
+  qualification: population_anchor
+- name: Pori
+  original_name: Pori
+  population: 76772
+  latitude: 61.4833
+  longitude: 21.7833
+  nearby_race_count: 7
+  qualification: population_anchor
+- name: Vaasa
+  original_name: Vasa
+  population: 57014
+  latitude: 63.096
+  longitude: 21.6158
+  nearby_race_count: 5
+  qualification: population_anchor
+skipped_cities:
+- name: Espoo
+  original_name: Espoo
+  population: 256760
+  latitude: 60.2052
+  longitude: 24.6522
+  nearby_race_count: 66
+  qualification: skipped_overlap
+  overlaps: Helsinki
+  overlap_jaccard: 0.9143
+- name: Vantaa
+  original_name: Vantaa
+  population: 190058
+  latitude: 60.2941
+  longitude: 25.041
+  nearby_race_count: 70
+  qualification: skipped_overlap
+  overlaps: Helsinki
+  overlap_jaccard: 0.9714

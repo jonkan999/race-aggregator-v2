@@ -4,6 +4,15 @@ selection_rule:
   min_eligible_races: 3
   similarity_distance_km: 40.0
   similarity_jaccard: 0.85
+  anchor_population_fraction: 0.05
+  anchor_min_population: 50000
+  anchor_min_races: 5
+  embedded_radius_km: 15.0
+  embedded_jaccard: 0.8
+  embedded_population_ratio: 3.0
+  new_city_overlap_jaccard: 0.85
+  retain_existing_cities: true
+  population_anchors: applied
 cities:
 - name: Frankfurt am Main
   original_name: Frankfurt am Main
@@ -11,381 +20,553 @@ cities:
   latitude: 50.1155
   longitude: 8.68417
   nearby_race_count: 107
+  qualification: population_anchor
 - name: Stuttgart
   original_name: Stuttgart
   population: 589793
   latitude: 48.7823
   longitude: 9.17702
   nearby_race_count: 98
+  qualification: population_anchor
 - name: Hannover
   original_name: Hannover
   population: 515140
   latitude: 52.3705
   longitude: 9.73322
   nearby_race_count: 75
+  qualification: population_anchor
 - name: Hamburg
   original_name: Hamburg
   population: 1739117
   latitude: 53.5753
   longitude: 10.0153
   nearby_race_count: 70
+  qualification: population_anchor
 - name: Essen
   original_name: Essen
   population: 593085
   latitude: 51.4566
   longitude: 7.01228
   nearby_race_count: 60
+  qualification: population_anchor
 - name: Berlin
   original_name: Berlin
   population: 3426354
   latitude: 52.5244
   longitude: 13.4105
   nearby_race_count: 57
+  qualification: population_anchor
 - name: Köln
   original_name: Koeln
   population: 963395
   latitude: 50.9333
   longitude: 6.95
   nearby_race_count: 55
+  qualification: population_anchor
 - name: Kassel
   original_name: Kassel
   population: 194501
   latitude: 51.3167
   longitude: 9.5
   nearby_race_count: 55
+  qualification: population_anchor
 - name: Karlsruhe
   original_name: Karlsruhe
   population: 283799
   latitude: 49.0094
   longitude: 8.40444
   nearby_race_count: 52
+  qualification: population_anchor
 - name: Saarbrücken
   original_name: Saarbruecken
   population: 181227
   latitude: 49.2326
   longitude: 7.00982
   nearby_race_count: 50
+  qualification: population_anchor
 - name: Trier
   original_name: Trier
   population: 100129
   latitude: 49.7556
   longitude: 6.63935
   nearby_race_count: 47
+  qualification: coverage
 - name: Bielefeld
   original_name: Bielefeld
   population: 331906
   latitude: 52.0333
   longitude: 8.53333
   nearby_race_count: 45
+  qualification: population_anchor
 - name: Mannheim
   original_name: Mannheim
   population: 307960
   latitude: 49.4891
   longitude: 8.46694
   nearby_race_count: 39
+  qualification: population_anchor
 - name: Koblenz
   original_name: Koblenz
   population: 107319
   latitude: 50.3536
   longitude: 7.57883
   nearby_race_count: 39
+  qualification: coverage
 - name: Aachen
   original_name: Aachen
   population: 265208
   latitude: 50.7766
   longitude: 6.08342
   nearby_race_count: 36
+  qualification: population_anchor
 - name: Bremen
   original_name: Bremen
   population: 546501
   latitude: 53.0752
   longitude: 8.80777
   nearby_race_count: 35
+  qualification: population_anchor
 - name: Münster
   original_name: Muenster
   population: 270184
   latitude: 51.9624
   longitude: 7.62571
   nearby_race_count: 35
+  qualification: population_anchor
 - name: Nürnberg
   original_name: Nuernberg
   population: 499237
   latitude: 49.4542
   longitude: 11.0775
   nearby_race_count: 34
+  qualification: population_anchor
 - name: Braunschweig
   original_name: Braunschweig
   population: 244715
   latitude: 52.2659
   longitude: 10.5267
   nearby_race_count: 32
+  qualification: population_anchor
 - name: Aalen
   original_name: Aalen
   population: 67085
   latitude: 48.8378
   longitude: 10.0933
   nearby_race_count: 31
+  qualification: coverage
 - name: München
   original_name: Munich
   population: 1260391
   latitude: 48.1374
   longitude: 11.5755
   nearby_race_count: 29
+  qualification: population_anchor
 - name: Osnabrück
   original_name: Osnabrueck
   population: 166462
   latitude: 52.2726
   longitude: 8.0498
   nearby_race_count: 29
+  qualification: coverage
 - name: Kiel
   original_name: Kiel
   population: 232758
   latitude: 54.3213
   longitude: 10.1349
   nearby_race_count: 26
+  qualification: population_anchor
 - name: Oldenburg
   original_name: Oldenburg
   population: 159218
   latitude: 53.1412
   longitude: 8.21467
   nearby_race_count: 26
+  qualification: coverage
 - name: Marburg an der Lahn
   original_name: Marburg an der Lahn
   population: 78895
   latitude: 50.809
   longitude: 8.77069
   nearby_race_count: 24
+  qualification: coverage
 - name: Freiburg
   original_name: Freiburg
   population: 215966
   latitude: 47.9959
   longitude: 7.85222
   nearby_race_count: 22
+  qualification: population_anchor
 - name: Bremerhaven
   original_name: Bremerhaven
   population: 117446
   latitude: 53.5502
   longitude: 8.57673
   nearby_race_count: 20
+  qualification: coverage
 - name: Kaiserslautern
   original_name: Kaiserslautern
   population: 98732
   latitude: 49.443
   longitude: 7.77161
   nearby_race_count: 19
+  qualification: coverage
 - name: Lübeck
   original_name: Luebeck
   population: 212207
   latitude: 53.8689
   longitude: 10.6873
   nearby_race_count: 18
-- name: Offenburg
-  original_name: Offenburg
-  population: 59238
-  latitude: 48.4738
-  longitude: 7.94495
-  nearby_race_count: 17
+  qualification: population_anchor
 - name: Emden
   original_name: Emden
   population: 51526
   latitude: 53.3675
   longitude: 7.20778
   nearby_race_count: 17
+  qualification: coverage
 - name: Halberstadt
   original_name: Halberstadt
   population: 39729
   latitude: 51.8956
   longitude: 11.0562
   nearby_race_count: 17
+  qualification: coverage
 - name: Augsburg
   original_name: Augsburg
   population: 259196
   latitude: 48.3715
   longitude: 10.8985
   nearby_race_count: 16
+  qualification: population_anchor
 - name: Magdeburg
   original_name: Magdeburg
   population: 229826
   latitude: 52.1277
   longitude: 11.6292
   nearby_race_count: 16
+  qualification: population_anchor
 - name: Regensburg
   original_name: Regensburg
   population: 129151
   latitude: 49.0151
   longitude: 12.1016
   nearby_race_count: 16
-- name: Siegen
-  original_name: Siegen
-  population: 107242
-  latitude: 50.8748
-  longitude: 8.02431
-  nearby_race_count: 16
+  qualification: coverage
 - name: Würzburg
   original_name: Wuerzburg
   population: 133731
   latitude: 49.7939
   longitude: 9.95121
   nearby_race_count: 15
+  qualification: coverage
+- name: Siegen
+  original_name: Siegen
+  population: 107242
+  latitude: 50.8748
+  longitude: 8.02431
+  nearby_race_count: 16
+  qualification: coverage
+- name: Offenburg
+  original_name: Offenburg
+  population: 59238
+  latitude: 48.4738
+  longitude: 7.94495
+  nearby_race_count: 17
+  qualification: coverage
 - name: Erfurt
   original_name: Erfurt
   population: 203254
   latitude: 50.9787
   longitude: 11.0328
   nearby_race_count: 14
+  qualification: population_anchor
 - name: Ulm
   original_name: Ulm
   population: 120451
   latitude: 48.3984
   longitude: 9.99155
   nearby_race_count: 14
+  qualification: coverage
 - name: Dresden
   original_name: Dresden
   population: 486854
   latitude: 51.0509
   longitude: 13.7383
   nearby_race_count: 13
+  qualification: population_anchor
 - name: Bayreuth
   original_name: Bayreuth
   population: 75061
   latitude: 49.9478
   longitude: 11.5789
   nearby_race_count: 13
+  qualification: coverage
 - name: Flensburg
   original_name: Flensburg
   population: 85838
   latitude: 54.7843
   longitude: 9.43961
   nearby_race_count: 12
+  qualification: coverage
 - name: Coburg
   original_name: Coburg
   population: 41901
   latitude: 50.2594
   longitude: 10.9638
   nearby_race_count: 12
+  qualification: coverage
 - name: Lörrach
   original_name: Loerrach
   population: 47002
   latitude: 47.615
   longitude: 7.66457
   nearby_race_count: 11
+  qualification: coverage
 - name: Nordhausen
   original_name: Nordhausen
   population: 43912
   latitude: 51.5018
   longitude: 10.7957
   nearby_race_count: 11
-- name: Rosenheim
-  original_name: Rosenheim
-  population: 60167
-  latitude: 47.8564
-  longitude: 12.1225
-  nearby_race_count: 10
+  qualification: coverage
 - name: Ingolstadt
   original_name: Ingolstadt
   population: 120658
   latitude: 48.7651
   longitude: 11.4237
   nearby_race_count: 9
+  qualification: coverage
+- name: Rosenheim
+  original_name: Rosenheim
+  population: 60167
+  latitude: 47.8564
+  longitude: 12.1225
+  nearby_race_count: 10
+  qualification: coverage
 - name: Rostock
   original_name: Rostock
   population: 198293
   latitude: 54.0887
   longitude: 12.1405
   nearby_race_count: 8
+  qualification: population_anchor
 - name: Fulda
   original_name: Fulda
   population: 63760
   latitude: 50.5516
   longitude: 9.67518
   nearby_race_count: 8
+  qualification: coverage
 - name: Amberg
   original_name: Amberg
   population: 44737
   latitude: 49.4429
   longitude: 11.8627
   nearby_race_count: 8
+  qualification: coverage
 - name: Stendal
   original_name: Stendal
   population: 37722
   latitude: 52.6069
   longitude: 11.8587
   nearby_race_count: 8
+  qualification: coverage
 - name: Leipzig
   original_name: Leipzig
   population: 504971
   latitude: 51.3396
   longitude: 12.3713
   nearby_race_count: 7
+  qualification: population_anchor
 - name: Passau
   original_name: Passau
   population: 50560
   latitude: 48.5665
   longitude: 13.4312
   nearby_race_count: 7
+  qualification: coverage
 - name: Kaufbeuren
   original_name: Kaufbeuren
   population: 42505
   latitude: 47.8824
   longitude: 10.6219
   nearby_race_count: 7
+  qualification: coverage
 - name: Chemnitz
   original_name: Chemnitz
   population: 247220
   latitude: 50.8357
   longitude: 12.9292
   nearby_race_count: 6
+  qualification: population_anchor
 - name: Konstanz
   original_name: Konstanz
   population: 81275
   latitude: 47.6603
   longitude: 9.17582
   nearby_race_count: 6
+  qualification: coverage
 - name: Dessau
   original_name: Dessau
   population: 77315
   latitude: 51.8386
   longitude: 12.2456
   nearby_race_count: 6
+  qualification: coverage
 - name: Hof
   original_name: Hof
   population: 49239
   latitude: 50.313
   longitude: 11.9126
   nearby_race_count: 6
+  qualification: coverage
 - name: Landshut
   original_name: Landshut
   population: 60488
   latitude: 48.5296
   longitude: 12.1618
   nearby_race_count: 5
+  qualification: coverage
 - name: Neubrandenburg
   original_name: Neubrandenburg
   population: 68082
   latitude: 53.5641
   longitude: 13.2753
   nearby_race_count: 4
+  qualification: coverage
 - name: Stralsund
   original_name: Stralsund
   population: 58976
   latitude: 54.3091
   longitude: 13.0818
   nearby_race_count: 4
+  qualification: coverage
 - name: Riesa
   original_name: Riesa
   population: 37156
   latitude: 51.3078
   longitude: 13.2917
   nearby_race_count: 4
+  qualification: coverage
 - name: Schwerin
   original_name: Schwerin
   population: 96641
   latitude: 53.6294
   longitude: 11.4132
   nearby_race_count: 3
+  qualification: coverage
 - name: Cottbus
   original_name: Cottbus
   population: 84754
   latitude: 51.7577
   longitude: 14.3289
   nearby_race_count: 3
+  qualification: coverage
+- name: Dortmund
+  original_name: Dortmund
+  population: 588462
+  latitude: 51.5149
+  longitude: 7.466
+  nearby_race_count: 46
+  qualification: population_anchor
+- name: Düsseldorf
+  original_name: Duesseldorf
+  population: 573057
+  latitude: 51.2217
+  longitude: 6.77616
+  nearby_race_count: 66
+  qualification: population_anchor
+- name: Duisburg
+  original_name: Duisburg
+  population: 504358
+  latitude: 51.4325
+  longitude: 6.76516
+  nearby_race_count: 63
+  qualification: population_anchor
+- name: Bochum
+  original_name: Bochum
+  population: 385729
+  latitude: 51.4817
+  longitude: 7.21648
+  nearby_race_count: 56
+  qualification: population_anchor
+- name: Wuppertal
+  original_name: Wuppertal
+  population: 360797
+  latitude: 51.2563
+  longitude: 7.14816
+  nearby_race_count: 59
+  qualification: population_anchor
+- name: Bonn
+  original_name: Bonn
+  population: 313125
+  latitude: 50.7344
+  longitude: 7.09549
+  nearby_race_count: 46
+  qualification: population_anchor
+- name: Wiesbaden
+  original_name: Wiesbaden
+  population: 272432
+  latitude: 50.0826
+  longitude: 8.24932
+  nearby_race_count: 62
+  qualification: population_anchor
+- name: Gelsenkirchen
+  original_name: Gelsenkirchen
+  population: 270028
+  latitude: 51.5051
+  longitude: 7.09654
+  nearby_race_count: 58
+  qualification: population_anchor
+- name: Mönchengladbach
+  original_name: Moenchengladbach
+  population: 261742
+  latitude: 51.1854
+  longitude: 6.44172
+  nearby_race_count: 33
+  qualification: population_anchor
+- name: Krefeld
+  original_name: Krefeld
+  population: 237984
+  latitude: 51.3364
+  longitude: 6.55381
+  nearby_race_count: 48
+  qualification: population_anchor
+- name: Oberhausen
+  original_name: Oberhausen
+  population: 219176
+  latitude: 51.4781
+  longitude: 6.8625
+  nearby_race_count: 60
+  qualification: population_anchor
+- name: Hagen
+  original_name: Hagen
+  population: 198972
+  latitude: 51.3608
+  longitude: 7.47168
+  nearby_race_count: 34
+  qualification: population_anchor
+- name: Hamm
+  original_name: Hamm
+  population: 185327
+  latitude: 51.6803
+  longitude: 7.82089
+  nearby_race_count: 44
+  qualification: population_anchor
+- name: Mainz
+  original_name: Mainz
+  population: 184997
+  latitude: 49.9842
+  longitude: 8.2791
+  nearby_race_count: 73
+  qualification: population_anchor
+skipped_cities:
+- name: Herne
+  original_name: Herne
+  population: 172108
+  latitude: 51.5388
+  longitude: 7.22572
+  nearby_race_count: 55
+  qualification: skipped_overlap
+  overlaps: Bochum
+  overlap_jaccard: 0.8814
