@@ -28,32 +28,50 @@ function fold(value) {
   return clean(value).toLocaleLowerCase();
 }
 
-export function nounForCount(count, template) {
-  const nouns = template?.nouns ?? {};
-  const n = Math.abs(Number(count) || 0);
-  const rule = template?.plural || 'one-other';
+/** CLDR-style plural category for count nouns (locale rule ids from list-heading.json). */
+export function pluralCategory(rule, count) {
+  const n = Math.abs(Math.trunc(Number(count) || 0));
   const mod10 = n % 10;
   const mod100 = n % 100;
-  if (rule === 'slavic') {
-    if (mod10 === 1 && mod100 !== 11) return nouns.one;
-    if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return nouns.few;
-    return nouns.many;
+  switch (rule) {
+    case 'pl':
+      if (n === 1) return 'one';
+      if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return 'few';
+      return 'many';
+    case 'cs':
+    case 'sk':
+      if (n === 1) return 'one';
+      if (n >= 2 && n <= 4) return 'few';
+      return 'many';
+    case 'sr':
+    case 'ru':
+    case 'slavic':
+      if (mod10 === 1 && mod100 !== 11) return 'one';
+      if (mod10 >= 2 && mod10 <= 4 && (mod100 < 12 || mod100 > 14)) return 'few';
+      return 'many';
+    case 'lt':
+      if (mod10 === 1 && mod100 !== 11) return 'one';
+      if (mod10 >= 2 && mod10 <= 9 && (mod100 < 11 || mod100 > 19)) return 'few';
+      return 'many';
+    case 'lv':
+      if (mod10 === 0 || (mod100 >= 11 && mod100 <= 19)) return 'zero';
+      if (mod10 === 1 && mod100 !== 11) return 'one';
+      return 'other';
+    case 'ro':
+      if (n === 1) return 'one';
+      if (n === 0 || (n % 100 >= 1 && n % 100 <= 19)) return 'few';
+      return 'many';
+    default:
+      return n === 1 ? 'one' : 'other';
   }
-  if (rule === 'lt') {
-    if (mod10 === 1 && mod100 !== 11) return nouns.one;
-    if (mod10 >= 2 && mod10 <= 9 && (mod100 < 11 || mod100 > 19)) return nouns.few;
-    return nouns.many;
-  }
-  if (rule === 'ro') {
-    if (n === 1) return nouns.one;
-    if (n === 0 || (n % 100 >= 1 && n % 100 <= 19)) return nouns.few;
-    return nouns.many;
-  }
-  if (rule === 'lv') {
-    if (mod10 === 1 && mod100 !== 11) return nouns.one;
-    return nouns.other;
-  }
-  return n === 1 ? nouns.one : nouns.other;
+}
+
+export function nounForCount(count, template) {
+  const nouns = template?.nouns ?? {};
+  const rule = template?.plural || 'one-other';
+  const category = pluralCategory(rule, count);
+  if (category === 'zero' && nouns.zero) return nouns.zero;
+  return nouns[category] ?? nouns.other ?? nouns.many;
 }
 
 export function countClause(count, template) {
