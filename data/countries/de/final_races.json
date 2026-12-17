@@ -34611,8 +34611,8 @@
   {
     "domain_name": "6_stundenlauf_der_skv_morfelden",
     "name": "6-Stundenlauf der SKV Mörfelden",
-    "type": "road",
-    "type_local": "Straße",
+    "type": "other",
+    "type_local": "Sonstiges",
     "race_dates": [
       [
         "20270411",
@@ -34623,39 +34623,45 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Mörfelden-Walldorf, Hesse, Deutschland",
-    "latitude": 49.980722,
-    "longitude": 8.561487,
+    "location": "Waldstadion Mörfelden, Mörfelden-Walldorf, Deutschland",
+    "latitude": 49.973098,
+    "longitude": 8.546998,
     "county": "Hessen",
     "nearest_city": "Frankfurt am Main",
     "nearby_cities": [
       "Frankfurt am Main"
     ],
-    "distances": "[]",
-    "distance_m": [],
+    "distances": "[\"2.8\"]",
+    "distance_m": [
+      2800
+    ],
     "distance_keywords": [],
-    "distance_verbose": "Gemischte Distanz",
-    "organizer": null,
+    "distance_verbose": "2.8 km",
+    "organizer": "LG Mörfelden-Walldorf",
     "contact": null,
-    "website": null,
+    "website": "https://lg-mw.de/6-stundenlauf/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://lg-mw.de/6-stundenlauf/#main",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Der 6-Stundenlauf der LG Mörfelden-Walldorf ist ein einzigartiges Ultra-Lauferlebnis, das seit 2017 im Waldstadion Mörfelden stattfindet. Ziel des Laufs ist es, innerhalb von sechs Stunden möglichst viele Runden zu absolvieren. Die Strecke ist 2,8 Kilometer lang und führt neben der Stadionbahn auch durch den angrenzenden Mörfelder Wald, was eine abwechslungsreiche Laufumgebung bietet. Die Veranstaltung richtet sich an Langstreckenläufer, die ihre Ausdauer und Taktik testen möchten.",
+    "course_highlights": [
+      "Runde von 2,8 km Länge",
+      "Verlauf neben der Stadionbahn",
+      "Abschnitt im angrenzenden Mörfelder Wald"
+    ],
+    "additional": "Die Ausschreibung und Online-Anmeldung sind ab Dezember verfügbar. Die Veranstaltung ist noch nicht vom Hessischen Leichtathletik-Verband (HLV) eigeplant. Die Verpflegung befindet sich im Stadion und ist nach jeder Runde erreichbar. Die Rundenzählung erfolgt elektronisch per Transponder; Restmeter nach dem Schlusssignal werden manuell vermessen.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.87,
     "sources": [
       "https://www.laufen.de/laufkalender/details/9-6-stundenlauf-der-skv-mörfelden"
     ],
@@ -34684,10 +34690,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Hannover, Deutschland",
-    "latitude": 52.3758916,
-    "longitude": 9.732010400000002,
+    "start_time": "09:00",
+    "location": "Friedrichswall am Neuen Rathaus, Hannover, Deutschland",
+    "latitude": 52.36726789999999,
+    "longitude": 9.737423099999999,
     "county": "Niedersachsen",
     "nearest_city": "Hannover",
     "nearby_cities": [
@@ -34701,27 +34707,119 @@
       "Marathon"
     ],
     "distance_verbose": "Marathon",
-    "organizer": null,
+    "organizer": "Niedersächsischer Leichtathletik-Verband",
     "contact": null,
-    "website": null,
+    "website": "https://www.marathon-hannover.de/dm-marathon.html",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "Marathon",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "39,00 €",
+            "deadline": "20270131",
+            "description": "Frühbucherpreis bis 31.01.2027"
+          },
+          {
+            "label": "tier_2",
+            "price": "49,00 €",
+            "deadline": "20270331",
+            "description": "Normalpreis bis 31.03.2027"
+          }
+        ],
+        "late_fee": {
+          "price": "59,00 €",
+          "deadline": "20270407"
+        }
+      },
+      {
+        "distance": "Halbmarathon",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "29,00 €",
+            "deadline": "20270131",
+            "description": "Frühbucherpreis bis 31.01.2027"
+          },
+          {
+            "label": "tier_2",
+            "price": "39,00 €",
+            "deadline": "20270331",
+            "description": "Normalpreis bis 31.03.2027"
+          }
+        ],
+        "late_fee": {
+          "price": "49,00 €",
+          "deadline": "20270407"
+        }
+      },
+      {
+        "distance": "Staffel-Marathon",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "79,00 €",
+            "deadline": "20270131",
+            "description": "Frühbucherpreis bis 31.01.2027"
+          },
+          {
+            "label": "tier_2",
+            "price": "99,00 €",
+            "deadline": "20270331",
+            "description": "Normalpreis bis 31.03.2027"
+          }
+        ],
+        "late_fee": {
+          "price": "119,00 €",
+          "deadline": "20270407"
+        }
+      },
+      {
+        "distance": "10 km Lauf",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "19,00 €",
+            "deadline": "20270131",
+            "description": "Frühbucherpreis bis 31.01.2027"
+          },
+          {
+            "label": "tier_2",
+            "price": "25,00 €",
+            "deadline": "20270331",
+            "description": "Normalpreis bis 31.03.2027"
+          }
+        ],
+        "late_fee": {
+          "price": "30,00 €",
+          "deadline": "20270407"
+        }
+      }
+    ],
+    "registration_close_date": "20270407",
+    "registration_url": "https://www.marathon-hannover.de/anmeldung/anmeldung.html",
+    "race_info_url": "https://www.marathon-hannover.de/dm-marathon.html",
+    "presumed_organizer_email": "michael.kramer@anouvis.de",
+    "website_emails_found": [
+      "michael.kramer@anouvis.de",
+      "legal@sportograf.com"
+    ],
+    "description": "Der DM Marathon in Hannover ist Teil des ADAC Marathon Hannover und dient als Rahmen für die Deutschen Marathonmeisterschaften. Die Strecke ist eine der flachsten Deutschlands mit nur 19 Metern Höhenunterschied, was schnelle Zeiten ermöglicht. Das Event bietet ein vielfältiges Programm mit einer Marathon-EXPO, einer Power-Party zum Carbo-Loading und einer Finisherparty im Brauhaus. Die Veranstaltung findet in der Innenstadt von Hannover statt und verbindet urbanes Flair mit sportlicher Herausforderung.",
+    "course_highlights": [
+      "Flache Strecke mit nur 19 m Höhenunterschied",
+      "Strecke führt durch Alt- und Innenstadt von Hannover",
+      "Interaktive Karte mit Verpflegungs- und Wechselzonen"
+    ],
+    "additional": "Das Rahmenprogramm umfasst eine Marathon-EXPO mit Startunterlagenausgabe von Freitag bis Sonntag, eine ROSSMANN Power-Party zum Carbo-Loading am Tag vor dem Marathon sowie eine Finisherparty im Brauhaus. Die Strecke ist in sechs Staffelabschnitte unterteilt mit Wechselzonen. Die Veranstaltung empfiehlt die Anwendung des PAPS-Tests zur Gesundheitsvorsorge. Für die Teilnahme gelten die Bedingungen des ADAC Marathon Hannover sowie die Ausschreibung der Deutschen Marathonmeisterschaften und die allgemeinen Ausschreibungsbedingungen des DLV.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.55,
     "sources": [
       "https://www.laufen.de/laufkalender/details/dm-marathon"
     ],
@@ -34751,7 +34849,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Geiß-Nidda, Nidda, Hesse, Deutschland",
+    "location": "Turnhalle Geiß-Nidda, Geiß-Nidda, Nidda, Hesse, Deutschland",
     "latitude": 50.40498789999999,
     "longitude": 8.9689059,
     "county": "Hessen",
@@ -34761,27 +34859,33 @@
     "distance_m": [],
     "distance_keywords": [],
     "distance_verbose": "Gemischte Distanz",
-    "organizer": null,
+    "organizer": "Turnverein 1907 e.V. Geiß-Nidda",
     "contact": null,
-    "website": null,
+    "website": "http://www.dorflauf.tv-geissnidda.de/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "http://www.dorflauf.tv-geissnidda.de/info.html",
+    "presumed_organizer_email": "info@tv-geissnidda.de",
+    "website_emails_found": [
+      "info@tv-geissnidda.de"
+    ],
+    "description": "Der Dorflauf Geiß-Nidda ist ein Lauf des TV 07 Geiß-Nidda und Teil des Oberhessen-Cups. Start und Ziel befinden sich an der Turnhalle in Geiß-Nidda. Die Strecken führen in den Park nach Bad Salzhausen und sind überwiegend flach. Läuferinnen und Läufer erwartet ein sportlicher Tag in freundlicher Dorflauf-Atmosphäre.",
+    "course_highlights": [
+      "Start und Ziel an der Turnhalle in Geiß-Nidda",
+      "Streckenverlauf in Richtung des Parks von Bad Salzhausen",
+      "Überwiegend flache Laufstrecken"
+    ],
+    "additional": "Ein Kuchenbuffet wird angeboten.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://www.laufen.de/laufkalender/details/37-dorflauf-geiß-nidda"
     ],
@@ -34811,44 +34915,50 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Brunsbüttel, Schleswig-Holstein, Deutschland",
-    "latitude": 53.8988902,
-    "longitude": 9.1338853,
+    "location": "Freibad Ulitzhörn, Brunsbüttel, Schleswig-Holstein, Deutschland",
+    "latitude": 53.8888889,
+    "longitude": 9.1297222,
     "county": "Schleswig-Holstein",
     "nearest_city": "Bremerhaven",
     "nearby_cities": [],
-    "distances": "[\"10\", \"5\", \"0.4\"]",
+    "distances": "[\"21.1\", \"10\", \"5\", \"0.4\"]",
     "distance_m": [
+      21100,
       10000,
       5000,
       400
     ],
     "distance_keywords": [
+      "Halbmarathon",
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "10 km, 5 km, 0.4 km",
-    "organizer": null,
+    "distance_verbose": "Halbmarathon, 10 km, 5 km, 0.4 km",
+    "organizer": "TSV Brunsbüttel e.V.",
     "contact": null,
-    "website": null,
+    "website": "https://www.elbelauf.de/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
+    "registration_url": "https://www.stgk.de",
+    "race_info_url": "https://www.elbelauf.de/index.php/ausschreibung",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Der Elbelauf in Brunsbüttel ist eine Laufveranstaltung direkt an der Elbe mit einzigartigem Blick auf die Schleusenanlagen des Nord-Ostsee-Kanals. Es werden drei Distanzen angeboten: ein 5 km Lauf entlang der Deichlinie, ein 10 km Lauf mit Blick auf die Schleusentore und den ehemaligen Fähranleger, sowie ein Halbmarathon, der bis nach Neufeld führt. Die Strecke ist asphaltierte Wendepunktstrecke und bietet Läufern die Möglichkeit, sich mit anderen Teilnehmern und den großen Schiffen zu messen. Die Veranstaltung ist offen für alle und findet am Freibad Ulitzhörn statt.",
+    "course_highlights": [
+      "5 km Lauf entlang der Deichlinie mit Blick auf die Schleusen",
+      "10 km Lauf durch Schrebergärten und entlang der Elbe mit Blick auf Schleusentore und Schiffe",
+      "Halbmarathon mit Wendepunkt in Neufeld und Blick auf die Mole 1"
+    ],
+    "additional": "Startunterlagen können am Veranstaltungstag ab 09:00 Uhr am Freibad Ulitzhörn abgeholt werden. Nachmeldungen sind bis 45 Minuten vor dem jeweiligen Start möglich, sofern die maximale Teilnehmerzahl nicht erreicht ist. Die Zeitnahme erfolgt mittels Fußtransponder, der mit den Startunterlagen ausgegeben und im Ziel eingesammelt wird. Bei Nichtrückgabe wird eine Gebühr von 40 € fällig. Die Veranstaltung wird vom TSV Brunsbüttel organisiert. Die Strecken sind amtlich vermessen. Die Anmeldung erfolgt online; für den Minilauf ist eine Anmeldung am Veranstaltungstag vorgesehen.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.96,
     "sources": [
       "https://www.laufen.de/laufkalender/details/19-elbelauf-brunsbüttel"
     ],
@@ -34878,37 +34988,51 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "40225 Düsseldorf, Deutschland",
-    "latitude": 51.19743750000001,
-    "longitude": 6.7898817,
+    "location": "Sportanlage der TG 1881 im Volksgarten, Düsseldorf, Deutschland",
+    "latitude": 51.2061237,
+    "longitude": 6.8042207,
     "county": "Nordrhein-Westfalen",
-    "nearest_city": "Köln",
+    "nearest_city": "Essen",
     "nearby_cities": [],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Gemischte Distanz",
-    "organizer": null,
+    "distances": "[\"10\", \"5\", \"2\", \"0.5\"]",
+    "distance_m": [
+      10000,
+      5000,
+      2000,
+      500
+    ],
+    "distance_keywords": [
+      "10 km",
+      "5 km"
+    ],
+    "distance_verbose": "10 km, 5 km, 2 km, 0.5 km",
+    "organizer": "Turngemeinde von 1881 e.V. Düsseldorf",
     "contact": null,
-    "website": null,
+    "website": "https://www.tg1881.de/lauf-im-fruehjahr-in-duesseldorf/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "1,50–15 €",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.tg1881.de/lauf-im-fruehjahr-in-duesseldorf/",
+    "presumed_organizer_email": "info@tg81.de",
+    "website_emails_found": [
+      "info@tg81.de"
+    ],
+    "description": "Der Frühjahrslauf ist einer der ältesten Läufe in Düsseldorf und findet im schönen Volksgarten statt. Die Veranstaltung wird von der Turngemeinde von 1881 e.V. Düsseldorf organisiert und bietet Läufern eine angenehme Laufstrecke in einer grünen Umgebung. Der Lauf richtet sich an alle Laufbegeisterten und ist eine beliebte Gelegenheit, gemeinsam sportlich aktiv zu sein und die Laufsaison zu starten.",
+    "course_highlights": [
+      "Lauf im Volksgarten Düsseldorf",
+      "Grüne und naturnahe Laufstrecke",
+      "Traditionsreicher Lauf in Düsseldorf"
+    ],
+    "additional": "Die Kilometer sind auf der Strecke ausgeschildert. Nachmeldungen sind bis 30 Minuten vor dem jeweiligen Lauf möglich.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.97,
     "sources": [
       "https://www.laufen.de/laufkalender/details/58-frühjahrslauf"
     ],
@@ -34937,7 +35061,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
+    "start_time": "10:00",
     "location": "96231 Bad Staffelstein, Deutschland",
     "latitude": 50.1024127,
     "longitude": 11.0330064,
@@ -34946,35 +35070,85 @@
     "nearby_cities": [
       "Coburg"
     ],
-    "distances": "[\"42.195\"]",
+    "distances": "[\"21.1\"]",
     "distance_m": [
-      42195
+      21100
     ],
     "distance_keywords": [
-      "Marathon"
+      "Halbmarathon"
     ],
-    "distance_verbose": "Marathon",
+    "distance_verbose": "Halbmarathon",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.obermain-marathon.de/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "Marathon",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "49 €",
+            "deadline": "20270131",
+            "description": "Frühbucher bis 31.01.2027"
+          },
+          {
+            "label": "tier_2",
+            "price": "59 €",
+            "deadline": "20270331",
+            "description": "Regulär bis 31.03.2027"
+          }
+        ],
+        "late_fee": {
+          "price": "69 €",
+          "deadline": "20270410"
+        }
+      },
+      {
+        "distance": "Halbmarathon",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "29 €",
+            "deadline": "20270131",
+            "description": "Frühbucher bis 31.01.2027"
+          },
+          {
+            "label": "tier_2",
+            "price": "39 €",
+            "deadline": "20270331",
+            "description": "Regulär bis 31.03.2027"
+          }
+        ],
+        "late_fee": {
+          "price": "49 €",
+          "deadline": "20270410"
+        }
+      }
+    ],
+    "registration_close_date": "20270410",
+    "registration_url": "https://www.obermain-marathon.de/onanmel/anmeldung.php",
+    "race_info_url": "https://www.obermain-marathon.de/index.php?dom=omm&year=27",
+    "presumed_organizer_email": "info@obermain-marathon.de",
+    "website_emails_found": [
+      "vorstand@tsv-staffelstein.de",
+      "info@obermain-marathon.de"
+    ],
+    "description": "Der Obermain-Marathon ist ein traditionsreicher Landschaftslauf in Bad Staffelstein, der durch die malerische Obermain-Region führt. Die Strecke bietet abwechslungsreiche Abschnitte mit herrlichen Ausblicken auf das Maintal und die umliegenden Berge. Der Lauf richtet sich an ambitionierte Marathonläufer sowie an Freizeitläufer, die eine anspruchsvolle und zugleich landschaftlich reizvolle Strecke suchen. Die Veranstaltung ist bekannt für ihre familiäre Atmosphäre und die professionelle Organisation.",
+    "course_highlights": [
+      "Landschaftlich reizvolle Strecke entlang des Obermains",
+      "Panoramablicke auf das Maintal und die umliegenden Berge",
+      "Abwechslungsreiche Streckenführung mit anspruchsvollen Passagen"
+    ],
+    "additional": "Die Veranstaltung bietet eine professionelle Zeitmessung und eine Verpflegung entlang der Strecke. Es gibt eine begrenzte Teilnehmerzahl, um die Qualität des Laufs zu gewährleisten. Nach dem Lauf findet eine Siegerehrung mit attraktiven Preisen statt.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.55,
     "sources": [
       "https://www.laufen.de/laufkalender/details/21-obermain-marathon"
     ],
