@@ -1,7 +1,7 @@
 ---
 // Shared canonical / hreflang / Open Graph / Twitter tags for every layout.
 import { loadIndexYaml, type IndexYaml, type Locale } from '../lib/content';
-import { buildHreflangLinks } from '../lib/seoMeta.js';
+import { buildHreflangLinks, robotsMetaContent } from '../lib/seoMeta.js';
 
 interface Props {
   country: string;
@@ -14,9 +14,11 @@ interface Props {
   disableCanonical?: boolean;
   image?: string | null;
   ogType?: string;
+  noindex?: boolean;
 }
 
-const { country, locale, content, title, description = '', currentUrl, alternateUrl, disableCanonical = false, image, ogType = 'website' } = Astro.props;
+const { country, locale, content, title, description = '', currentUrl, alternateUrl, disableCanonical = false, image, ogType = 'website', noindex = false } = Astro.props;
+const robotsContent = robotsMetaContent({ noindex });
 const nativeContent = locale === 'en' ? loadIndexYaml(country, 'native') : content;
 const nativeLang = String(nativeContent.country_language_code ?? country).trim() || country;
 const baseUrl = String(content.base_url ?? '').replace(/\/$/, '');
@@ -29,6 +31,7 @@ const ogImage = image ? (/^https?:/.test(image) ? image : `${baseUrl}${image.sta
 const siteName = String(nativeContent.page_name ?? '').trim();
 const ogLocale = locale === 'en' ? 'en_GB' : `${nativeLang}_${country.toUpperCase()}`;
 ---
+{robotsContent && <meta name="robots" content={robotsContent} />}
 {!disableCanonical && absoluteCurrent && <link rel="canonical" href={absoluteCurrent} />}
 {hreflangs.map((entry) => <link rel="alternate" hreflang={entry.hreflang} href={entry.href} />)}
 <meta property="og:type" content={ogType} />

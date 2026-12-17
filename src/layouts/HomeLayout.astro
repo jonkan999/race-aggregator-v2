@@ -1,7 +1,7 @@
 ---
 import '../styles/fonts.css';
 import SeoHead from '../components/SeoHead.astro';
-import { fitMetaDescription } from '../lib/seoMeta.js';
+import { fitMetaDescription, organizationSameAsUrls } from '../lib/seoMeta.js';
 import '../styles/legacy/legacy-race-list.css';
 import '../styles/home.css';
 import Analytics from '@vercel/analytics/astro';
@@ -47,6 +47,22 @@ const siteName = String(content.page_name ?? '').trim();
 const siteRoot = baseUrl ? `${baseUrl}/` : '/';
 const websiteId = `${siteRoot}#website`;
 const organizationId = `${siteRoot}#organization`;
+const organizationSameAs = organizationSameAsUrls(content.footer?.social_links);
+const organizationNode: Record<string, unknown> = {
+  '@type': 'Organization',
+  '@id': organizationId,
+  name: siteName || title,
+  url: siteRoot,
+  logo: {
+    '@type': 'ImageObject',
+    url: baseUrl ? `${baseUrl}/common_images/logo512.png` : '/common_images/logo512.png',
+    width: 512,
+    height: 512,
+  },
+};
+if (organizationSameAs.length > 0) {
+  organizationNode.sameAs = organizationSameAs;
+}
 const pageSchema = JSON.stringify({
   '@context': 'https://schema.org',
   '@graph': [
@@ -58,18 +74,7 @@ const pageSchema = JSON.stringify({
       inLanguage: lang,
       publisher: { '@id': organizationId },
     },
-    {
-      '@type': 'Organization',
-      '@id': organizationId,
-      name: siteName || title,
-      url: siteRoot,
-      logo: {
-        '@type': 'ImageObject',
-        url: baseUrl ? `${baseUrl}/common_images/logo512.png` : '/common_images/logo512.png',
-        width: 512,
-        height: 512,
-      },
-    },
+    organizationNode,
     {
       '@type': 'WebPage',
       name: title,
@@ -96,8 +101,7 @@ const newsletterContext: NewsletterPopupContext = {
     <meta name="description" content={metaDescription} />
     <link rel="icon" href="/common_images/logo.svg" type="image/svg+xml" />
     <title>{title}</title>
-    <SeoHead country={country} locale={locale} content={content} title={title} description={metaDescription} currentUrl={currentUrl} alternateUrl={alternateUrl} disableCanonical={disableCanonical} />
-    {noindex && <meta name="robots" content="noindex" />}
+    <SeoHead country={country} locale={locale} content={content} title={title} description={metaDescription} currentUrl={currentUrl} alternateUrl={alternateUrl} disableCanonical={disableCanonical} noindex={noindex} />
     <link rel="preload" href="/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />
     <GoogleAdsConsent />
     <script type="application/ld+json" set:html={pageSchema} />

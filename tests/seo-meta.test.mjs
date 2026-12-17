@@ -1,8 +1,42 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { buildHreflangLinks, fitMetaDescription, marketCurrency, parsePriceAmount, truncateAtWord } from '../src/lib/seoMeta.js';
+import {
+  buildHreflangLinks,
+  fitMetaDescription,
+  INDEXABLE_ROBOTS_CONTENT,
+  marketCurrency,
+  organizationSameAsUrls,
+  parsePriceAmount,
+  robotsMetaContent,
+  truncateAtWord,
+} from '../src/lib/seoMeta.js';
+import { loadIndexYaml } from '../src/lib/content.ts';
 import { toServingBaseUrl } from '../scripts/generate-sitemap.mjs';
 import { filterUpcomingMarkers } from '../scripts/export-markers.mjs';
+
+test('robots meta: indexable pages request large image previews', () => {
+  assert.equal(robotsMetaContent({ noindex: false }), INDEXABLE_ROBOTS_CONTENT);
+  assert.equal(robotsMetaContent(), INDEXABLE_ROBOTS_CONTENT);
+  assert.equal(robotsMetaContent({ noindex: true }), 'noindex');
+});
+
+test('organization sameAs: only https profiles from the market footer', () => {
+  const se = loadIndexYaml('se', 'native');
+  const urls = organizationSameAsUrls(se.footer?.social_links);
+  assert.ok(urls.length >= 2);
+  assert.ok(urls.every((u) => u.startsWith('https://')));
+  assert.ok(urls.some((u) => u.includes('facebook.com')));
+  const empty = organizationSameAsUrls({ facebook: '', instagram: 'http://insecure.example' });
+  assert.deepEqual(empty, []);
+});
+
+test('organization sameAs: dedupes identical profile URLs', () => {
+  const urls = organizationSameAsUrls({
+    facebook: 'https://www.facebook.com/example',
+    instagram: 'https://www.facebook.com/example',
+  });
+  assert.deepEqual(urls, ['https://www.facebook.com/example']);
+});
 
 test('hreflang: native page lists self, en and x-default', () => {
   assert.deepEqual(
