@@ -73,6 +73,7 @@ async function main() {
     });
 
     await runNodeScript('./scripts/check-html-size-budget.mjs');
+    await runNodeScript('./scripts/check-lcp-card-image.mjs');
     await runNodeScript(
       './scripts/check-calendar-scope-links.mjs',
       [],

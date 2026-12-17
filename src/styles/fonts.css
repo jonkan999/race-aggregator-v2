@@ -1,5 +1,26 @@
 /* Self-hosted copies of Montserrat (400-700, italic 400) and New Amsterdam from Google Fonts (SIL OFL 1.1).
-   Replaces the render-blocking @import of fonts.googleapis.com. */
+   Replaces the render-blocking @import of fonts.googleapis.com.
+   Fallback faces use Arial metrics so font-display:swap does not reflow the page. */
+@font-face {
+  font-family: 'Montserrat Fallback';
+  font-style: normal;
+  font-weight: 400 700;
+  src: local('Arial'), local('Arimo'), local('Liberation Sans');
+  size-adjust: 108%;
+  ascent-override: 89.63%;
+  descent-override: 23.24%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: 'New Amsterdam Fallback';
+  font-style: normal;
+  font-weight: 400;
+  src: local('Arial'), local('Arimo'), local('Liberation Sans');
+  size-adjust: 67.22%;
+  ascent-override: 137.62%;
+  descent-override: 40.91%;
+  line-gap-override: 0%;
+}
 @font-face {
   font-family: 'Montserrat';
   font-style: italic;

@@ -26,7 +26,7 @@ html {
   }
 }
 body {
-  font-family: 'Montserrat', sans-serif;
+  font-family: 'Montserrat', 'Montserrat Fallback', sans-serif;
   line-height: 1.4;
   font-weight: 400;
   background-color: var(--color-background-patterned);
@@ -115,7 +115,7 @@ h2.section-header {
   text-align: center;
 }
 .new-amsterdam {
-  font-family: 'New Amsterdam', sans-serif;
+  font-family: 'New Amsterdam', 'New Amsterdam Fallback', sans-serif;
   font-weight: 400;
   font-style: normal;
   letter-spacing: 0.2rem;

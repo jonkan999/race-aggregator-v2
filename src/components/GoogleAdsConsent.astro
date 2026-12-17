@@ -1,4 +1,7 @@
 ---
+/** Funding Choices must stay in <head> before AdSense so consent is ready before ad requests.
+ *  The European regulations dialog (and its Google Symbols icon font) is served by Google;
+ *  there is no supported site-side switch to drop that font without breaking the CMP UI. */
 import { getGoogleAdsConfig } from '../lib/googleAds';
 
 const ads = getGoogleAdsConfig();
