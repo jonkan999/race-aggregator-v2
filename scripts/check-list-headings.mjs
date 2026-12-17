@@ -6,6 +6,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { getActiveMarketCode, resolveCountriesRoot } from './lib/market-config.mjs';
+import { collapseHeadingSpaces, findRaceListH2SpacingProblems } from './lib/race-list-h2-spacing.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..');
@@ -35,11 +36,16 @@ export function extractListHeading(html) {
   const listMeta = /<meta\b[^>]*name=["']list-page["'][^>]*>/i.exec(source)?.[0] ?? '';
   const title = decode(/<title\b[^>]*>([\s\S]*?)<\/title>/i.exec(source)?.[1] ?? '');
   const h1 = decode(/<h1\b[^>]*>([\s\S]*?)<\/h1>/i.exec(source)?.[1] ?? '');
+  const h2Match =
+    /<h2\b[^>]*id=["']race-cards-subtitle["'][^>]*>([\s\S]*?)<\/h2>/i.exec(source) ??
+    /<h2\b[^>]*class=["'][^"']*phone-min-height-51rem[^"']*["'][^>]*>([\s\S]*?)<\/h2>/i.exec(source);
+  const h2 = collapseHeadingSpaces(decode(h2Match?.[1] ?? ''));
   return {
     noindex: /noindex/i.test(robots),
     listPage: /content=["']1["']/i.test(listMeta),
     title,
     h1,
+    h2,
   };
 }
 
@@ -67,9 +73,12 @@ export function findListHeadingProblems(pages, { brands = [], hardMax = HARD_MAX
     if (h1 && !otherH1s.has(h1)) otherH1s.set(h1, page.path);
   }
 
+  const headingSpace = (value) => findRaceListH2SpacingProblems(String(value ?? ''));
+
   for (const page of lists) {
     const title = clean(page.title);
     const h1 = clean(page.h1);
+    const h2 = clean(page.h2);
     const where = page.path;
     if (!title) problems.push({ path: where, reason: 'missing-title', detail: '' });
     if (!h1) problems.push({ path: where, reason: 'missing-h1', detail: '' });
@@ -77,6 +86,14 @@ export function findListHeadingProblems(pages, { brands = [], hardMax = HARD_MAX
     if (title && !/\b20\d{2}\b/.test(title)) problems.push({ path: where, reason: 'missing-year', detail: title });
     if (title && h1 && title === h1) problems.push({ path: where, reason: 'title-matches-h1', detail: title });
     if (/—/.test(title) || /—/.test(h1)) problems.push({ path: where, reason: 'missing-locative', detail: title || h1 });
+    if (headingSpace(h1).includes('double-space')) {
+      problems.push({ path: where, reason: 'h1-spacing', detail: h1 });
+    }
+    if (h2) {
+      for (const reason of headingSpace(h2)) {
+        problems.push({ path: where, reason: `h2-${reason}`, detail: h2 });
+      }
+    }
     for (const brand of brands.map(clean).filter((brand) => brand.length >= 3)) {
       if (h1.includes(brand)) problems.push({ path: where, reason: 'brand-in-h1', detail: h1 });
       if (title.startsWith(brand)) problems.push({ path: where, reason: 'brand-first', detail: title });
