@@ -8,7 +8,8 @@ import {
   raceListSlug,
 } from '../../../lib/content';
 import { slugify } from '../../../lib/slugify';
-import { getAllRaceListRows, getRaceListFirstPageSnapshot } from '../../../lib/raceListSsg';
+import { renderListHeading } from '../../../lib/listPageHeading';
+import { defaultUpcomingRaceListFilters, getAllRaceListRows, getRaceListFirstPageSnapshot, getRaceListScopeRows } from '../../../lib/raceListSsg';
 import { categoryFilterOptionsFromYaml } from '../../../lib/categoryFilterOptions';
 import { getNeighboringCountryOptions } from '../../../lib/neighboringCountryOptions';
 import { getListMapView } from '../../../lib/mapDefaults';
@@ -32,10 +33,22 @@ if (raceList !== expectedSlug) {
 }
 
 const translationLocale = 'en';
-const title = `${content.race_list_title ?? content.race_list_name} — ${content.page_name ?? ''}`;
 const desc = `${content.race_list_meta_description_1 ?? ''} ${content.race_list_meta_description_2 ?? ''}`.trim();
 
+const listBounds = defaultUpcomingRaceListFilters();
 const listSnapshot = await getRaceListFirstPageSnapshot(country);
+const listScope = await getRaceListScopeRows(country, listBounds);
+const listHeading = renderListHeading({
+  countryCode: country,
+  locale: 'en',
+  content,
+  kind: 'country',
+  count: listSnapshot.total,
+  rows: listScope.rows,
+  bounds: listBounds,
+});
+const title = listHeading.title;
+const listH1 = listHeading.h1;
 const highlightedRows = (await getAllRaceListRows(country)).rows.filter((row) => {
   const payload = row.payload ?? {};
   return (
@@ -111,7 +124,7 @@ const itemListJson = JSON.stringify({
     initialTotal={listSnapshot.total}
     highlightedRows={toIslandListRows(highlightedRows)}
     pagination={content.pagination ?? {}}
-    raceListTitle={String(content.race_list_title ?? '')}
+    raceListTitle={listH1}
     raceListMeta1={String(content.race_list_meta_description_1 ?? '')}
     raceListMeta2={String(content.race_list_meta_description_2 ?? '')}
     filterDateFrom={String(content.filter_date_from ?? '')}

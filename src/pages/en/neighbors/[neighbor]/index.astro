@@ -18,7 +18,8 @@ import {
 } from '../../../../lib/raceBrowse';
 import { categoryFilterOptionsFromYaml } from '../../../../lib/categoryFilterOptions';
 import { getScopedSeoCopy } from '../../../../lib/seoPageCopy';
-import { orderIslandRowsForDefaultWindow, prepareLocalDataset } from '../../../../lib/raceListIslandData.js';
+import { defaultIslandDateWindow, orderIslandRowsForDefaultWindow, prepareLocalDataset } from '../../../../lib/raceListIslandData.js';
+import { renderListHeading } from '../../../../lib/listPageHeading';
 import { RACE_LIST_PAGE_SIZE } from '../../../../lib/raceListConfig';
 
 export async function getStaticPaths() {
@@ -65,6 +66,16 @@ const neighboringCountryOptions = await getNeighboringCountryOptions({
 const verboseLocalDistanceMapping =
   (content.verbose_local_distance_mapping as Record<string, string> | undefined) ?? {};
 const listMap = getListMapView(country, content);
+const composed = renderListHeading({
+  countryCode: country,
+  locale,
+  content,
+  kind: 'neighbor',
+  label: entry.label,
+  count: orderedRows.length,
+  rows: orderedRows,
+  bounds: defaultIslandDateWindow(),
+});
 const seoCopy = getScopedSeoCopy({
   countryCode: country,
   locale,
@@ -111,7 +122,8 @@ const alternateRaceListHref = (
 ---
 
 <BrowseLayout
-  title={seoCopy.title}
+  title={composed.title}
+  listPage={true}
   description={seoCopy.metaDescription}
   lang="en"
   country={country}
@@ -143,7 +155,7 @@ const alternateRaceListHref = (
     autoPopulateDateRange={true}
     showIntroHeader={true}
     pagination={content.pagination ?? {}}
-    raceListTitle={seoCopy.h1}
+    raceListTitle={composed.h1}
     raceListMeta1={seoCopy.paragraph}
     raceListMeta2=""
     filterDateFrom={String(content.filter_date_from ?? '')}
