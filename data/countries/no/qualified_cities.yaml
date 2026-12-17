@@ -4,6 +4,15 @@ selection_rule:
   min_eligible_races: 3
   similarity_distance_km: 40.0
   similarity_jaccard: 0.85
+  anchor_population_fraction: 0.05
+  anchor_min_population: 50000
+  anchor_min_races: 5
+  embedded_radius_km: 15.0
+  embedded_jaccard: 0.8
+  embedded_population_ratio: 3.0
+  new_city_overlap_jaccard: 0.85
+  retain_existing_cities: true
+  population_anchors: applied
 cities:
 - name: Oslo
   original_name: Oslo
@@ -11,105 +20,149 @@ cities:
   latitude: 59.9127
   longitude: 10.7461
   nearby_race_count: 195
+  qualification: population_anchor
 - name: Bergen
   original_name: Bergen
   population: 213585
   latitude: 60.393
   longitude: 5.32415
   nearby_race_count: 168
+  qualification: population_anchor
 - name: Stavanger
   original_name: Stavanger
   population: 121610
   latitude: 58.9701
   longitude: 5.73332
   nearby_race_count: 69
+  qualification: population_anchor
 - name: Kongsvinger
   original_name: Kongsvinger
   population: 11181
   latitude: 60.1905
   longitude: 11.9977
   nearby_race_count: 63
+  qualification: coverage
 - name: Fredrikstad
   original_name: Fredrikstad
   population: 72760
   latitude: 59.2181
   longitude: 10.9298
   nearby_race_count: 56
+  qualification: population_anchor
 - name: Kristiansand
   original_name: Kristiansand
   population: 63814
   latitude: 58.1467
   longitude: 7.9956
   nearby_race_count: 53
+  qualification: population_anchor
 - name: Trondheim
   original_name: Trondheim
   population: 147139
   latitude: 63.4305
   longitude: 10.3951
   nearby_race_count: 52
+  qualification: population_anchor
 - name: Hamar
   original_name: Hamar
   population: 29479
   latitude: 60.7945
   longitude: 11.068
   nearby_race_count: 49
+  qualification: coverage
 - name: Lillehammer
   original_name: Lillehammer
   population: 19096
   latitude: 61.1151
   longitude: 10.4663
   nearby_race_count: 49
+  qualification: coverage
 - name: Ålesund
   original_name: Alesund
   population: 44096
   latitude: 62.4723
   longitude: 6.15492
   nearby_race_count: 48
+  qualification: coverage
 - name: Skien
   original_name: Skien
   population: 50595
   latitude: 59.2096
   longitude: 9.60897
   nearby_race_count: 44
+  qualification: population_anchor
 - name: Molde
   original_name: Molde
   population: 18594
   latitude: 62.7375
   longitude: 7.15912
   nearby_race_count: 34
+  qualification: coverage
 - name: Leirvik
   original_name: Leirvik
   population: 11028
   latitude: 59.7798
   longitude: 5.50051
   nearby_race_count: 34
+  qualification: coverage
 - name: Arendal
   original_name: Arendal
   population: 30916
   latitude: 58.4615
   longitude: 8.77253
   nearby_race_count: 22
+  qualification: coverage
 - name: Tromsø
   original_name: Tromso
   population: 52436
   latitude: 69.6489
   longitude: 18.9551
   nearby_race_count: 21
+  qualification: population_anchor
 - name: Bodø
   original_name: Bodo
   population: 34073
   latitude: 67.28
   longitude: 14.405
   nearby_race_count: 8
+  qualification: coverage
 - name: Steinkjer
   original_name: Steinkjer
   population: 20000
   latitude: 64.0149
   longitude: 11.4954
   nearby_race_count: 8
+  qualification: coverage
 - name: Svolvær
   original_name: Svolvaer
   population: 4720
   latitude: 68.2335
   longitude: 14.5684
   nearby_race_count: 7
+  qualification: coverage
+- name: Drammen
+  original_name: Drammen
+  population: 90722
+  latitude: 59.7439
+  longitude: 10.2045
+  nearby_race_count: 166
+  qualification: population_anchor
+skipped_cities:
+- name: Sandnes
+  original_name: Sandnes
+  population: 63032
+  latitude: 58.8524
+  longitude: 5.73521
+  nearby_race_count: 70
+  qualification: skipped_overlap
+  overlaps: Stavanger
+  overlap_jaccard: 0.9041
+- name: Sarpsborg
+  original_name: Sarpsborg
+  population: 52159
+  latitude: 59.2839
+  longitude: 11.1096
+  nearby_race_count: 51
+  qualification: skipped_overlap
+  overlaps: Fredrikstad
+  overlap_jaccard: 0.8772

@@ -4528,25 +4528,25 @@
     },
     {
       "source": "/lopssider/htb_valestrandsmarka_rundt_julelop/:path*",
-      "destination": "/terminliste/",
+      "destination": "/lopssider/valestrandsmarka_rundt/:path*",
       "permanent": true,
       "market": "no"
     },
     {
       "source": "/en/race-pages/htb_valestrandsmarka_rundt_julelop/:path*",
-      "destination": "/en/race-calendar/",
+      "destination": "/en/race-pages/valestrandsmarka_rundt/:path*",
       "permanent": true,
       "market": "no"
     },
     {
       "source": "/lopssider/htb_valestrandsmarka_rundt_julelop_valestrandsmarka/:path*",
-      "destination": "/terminliste/",
+      "destination": "/lopssider/valestrandsmarka_rundt/:path*",
       "permanent": true,
       "market": "no"
     },
     {
       "source": "/en/race-pages/htb_valestrandsmarka_rundt_julelop_valestrandsmarka/:path*",
-      "destination": "/en/race-calendar/",
+      "destination": "/en/race-pages/valestrandsmarka_rundt/:path*",
       "permanent": true,
       "market": "no"
     },
@@ -5788,25 +5788,37 @@
     },
     {
       "source": "/strony_biegow/5_pietrasze_cross_country_1_5/:path*",
-      "destination": "/strony_biegow/5_pietrasze_cross_country_2_5/:path*",
+      "destination": "/strony_biegow/5_pietrasze_cross_country_3_5/:path*",
       "permanent": true,
       "market": "pl"
     },
     {
       "source": "/en/race-pages/5_pietrasze_cross_country_1_5/:path*",
-      "destination": "/en/race-pages/5_pietrasze_cross_country_2_5/:path*",
+      "destination": "/en/race-pages/5_pietrasze_cross_country_3_5/:path*",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
+      "source": "/strony_biegow/5_pietrasze_cross_country_2_5/:path*",
+      "destination": "/strony_biegow/5_pietrasze_cross_country_3_5/:path*",
+      "permanent": true,
+      "market": "pl"
+    },
+    {
+      "source": "/en/race-pages/5_pietrasze_cross_country_2_5/:path*",
+      "destination": "/en/race-pages/5_pietrasze_cross_country_3_5/:path*",
       "permanent": true,
       "market": "pl"
     },
     {
       "source": "/strony_biegow/5_pietrasze_cross_country_5_5/:path*",
-      "destination": "/strony_biegow/5_pietrasze_cross_country_2_5/:path*",
+      "destination": "/strony_biegow/5_pietrasze_cross_country_3_5/:path*",
       "permanent": true,
       "market": "pl"
     },
     {
       "source": "/en/race-pages/5_pietrasze_cross_country_5_5/:path*",
-      "destination": "/en/race-pages/5_pietrasze_cross_country_2_5/:path*",
+      "destination": "/en/race-pages/5_pietrasze_cross_country_3_5/:path*",
       "permanent": true,
       "market": "pl"
     },

@@ -432,6 +432,42 @@
         "/loppkalender/alla-lan/trail/50-km/"
       ],
       "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "fi",
+      "locale": "native",
+      "paths": [
+        "/juoksukalenteri/kaupungit/helsinki/",
+        "/juoksukalenteri/uusimaa/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "fi",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/helsinki/",
+        "/en/race-calendar/uusimaa/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "rs",
+      "locale": "native",
+      "paths": [
+        "/kalendar-trka/jul/",
+        "/kalendar-trka/jul/trail/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "rs",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/july/",
+        "/en/race-calendar/july/trail/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
     }
   ]
 }
