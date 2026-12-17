@@ -27,7 +27,8 @@ import {
   getBrowsePageSeoCopy,
   getRaceTypeCategorySeoCacheKeys,
 } from '../../../../../lib/seoPageCopy';
-import { orderIslandRowsForDefaultWindow, prepareLocalDataset } from '../../../../../lib/raceListIslandData.js';
+import { defaultIslandDateWindow, orderIslandRowsForDefaultWindow, prepareLocalDataset } from '../../../../../lib/raceListIslandData.js';
+import { renderListHeading } from '../../../../../lib/listPageHeading';
 import { RACE_LIST_PAGE_SIZE } from '../../../../../lib/raceListConfig';
 
 export async function getStaticPaths() {
@@ -99,6 +100,18 @@ const snapshot = {
   total: orderedRows.length,
 };
 
+const islandBounds = defaultIslandDateWindow();
+const composed = renderListHeading({
+  countryCode: country,
+  locale: 'native',
+  content,
+  kind: 'race_type_category',
+  label: category.label,
+  secondaryLabel: raceTypeLabel,
+  count: snapshot.total,
+  rows: orderedRows,
+  bounds: islandBounds,
+});
 const seoCopy = getBrowsePageSeoCopy({
   countryCode: country,
   locale: 'native',
@@ -156,7 +169,8 @@ const alternateRaceListHref = await getCalendarAlternateHref({
 ---
 
 <BrowseLayout
-  title={seoCopy.title}
+  title={composed.title}
+  listPage={true}
   description={seoCopy.metaDescription}
   lang={translationLocale}
   country={country}
@@ -189,7 +203,7 @@ const alternateRaceListHref = await getCalendarAlternateHref({
     autoPopulateDateRange={true}
     showIntroHeader={true}
     pagination={content.pagination ?? {}}
-    raceListTitle={seoCopy.h1}
+    raceListTitle={composed.h1}
     raceListMeta1={seoCopy.paragraph}
     raceListMeta2=""
     filterDateFrom={String(content.filter_date_from ?? '')}

@@ -20,6 +20,7 @@
     "build-auth-email-templates": "node scripts/build-supabase-auth-templates.mjs",
     "validate:content": "node scripts/validate-content-contract.mjs",
     "check:html-size": "node scripts/check-html-size-budget.mjs",
+    "check:lcp-card": "node scripts/check-lcp-card-image.mjs",
     "check:event-schema": "node scripts/check-event-schema.mjs",
     "check:calendar-links": "node --experimental-strip-types --import ./tests/register-ts-resolver.mjs scripts/check-calendar-scope-links.mjs",
     "seed-races": "node scripts/seed-races.mjs",

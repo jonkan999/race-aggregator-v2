@@ -8,6 +8,7 @@ import '../styles/v2-race-list-bridge.css';
 import Analytics from '@vercel/analytics/astro';
 import SpeedInsights from '@vercel/speed-insights/astro';
 import GoogleAdsConsent from '../components/GoogleAdsConsent.astro';
+import { getGoogleAdsConfig } from '../lib/googleAds';
 import NewsletterPopupConfig from '../components/NewsletterPopupConfig.astro';
 import SiteHeader from '../components/SiteHeader.astro';
 import SiteFooter from '../components/SiteFooter.astro';
@@ -39,6 +40,7 @@ const currentUrl = baseUrl ? `${baseUrl}${currentPath}` : currentPath;
 const alternateUrl =
   alternateRaceListHref && baseUrl ? `${baseUrl}${alternateRaceListHref}` : alternateRaceListHref;
 const metaDescription = fitMetaDescription(description, [title, String(content.page_name ?? '')]);
+const adsEnabled = getGoogleAdsConfig(country).enabled;
 ---
 
 <!doctype html>
@@ -49,16 +51,18 @@ const metaDescription = fitMetaDescription(description, [title, String(content.p
     <meta name="description" content={metaDescription} />
     <link rel="icon" href="/common_images/logo.svg" type="image/svg+xml" />
     <title>{title}</title>
+    <meta name="list-page" content="1" />
     <SeoHead country={country} locale={locale} content={content} title={title} description={metaDescription} currentUrl={currentUrl} alternateUrl={alternateUrl} disableCanonical={disableCanonical} />
     {noindex && <meta name="robots" content="noindex" />}
     <link rel="preload" href="/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/new-amsterdam-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preconnect" href="https://api.mapbox.com" crossorigin />
     <GoogleAdsConsent />
     <script is:inline set:html={`window.__MARKET_ROUTE_TARGETS__ = ${marketRouteTargetsJson};`} />
     <slot name="head" />
     <NewsletterPopupConfig country={country} locale={locale} content={content} />
   </head>
-  <body class="race-list-page v2-race-list loaded">
+  <body class:list={['race-list-page', 'v2-race-list', 'loaded', adsEnabled && 'ads-enabled']}>
     <div id="page-wrapper">
       <main>
         <SiteHeader
@@ -68,6 +72,11 @@ const metaDescription = fitMetaDescription(description, [title, String(content.p
           alternateRaceListHref={alternateRaceListHref}
           raceListPage={true}
         />
+        {adsEnabled ? (
+          <div class="ad-banner" aria-hidden="true">
+            <div class="ad-container" />
+          </div>
+        ) : null}
         <slot />
       </main>
       <SiteFooter country={country} locale={locale} content={content} />

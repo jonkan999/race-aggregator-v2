@@ -1,4 +1,14 @@
 /* Bridge legacy layout to React islands (Mapbox, hydration). */
+
+body.race-list-page.ads-enabled {
+  padding-bottom: var(--ad-banner-height);
+}
+
+body.race-list-page.ads-enabled .ad-banner {
+  display: block;
+  height: var(--ad-banner-height);
+  min-height: var(--ad-banner-height);
+}
 .race-list-error {
   color: var(--color-warning, #b91c1c);
   grid-column: 1 / -1;

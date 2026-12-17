@@ -24,6 +24,7 @@ import {
   splitDistanceVerbose,
   supportedFlagCode,
 } from '../lib/raceCardDisplay';
+import { cardImageAttrs } from '../lib/raceCardImage';
 import { cityNamesMatch } from '../lib/cityNames';
 import { formatDateRange, regionHeading, type PlaceForms } from '../lib/placePhrases';
 import {
@@ -252,20 +253,26 @@ function rowMatchesDateRange(row: RaceListRow, dateFrom: string, dateTo: string)
 const PLACEHOLDER_GIF =
   'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
 
-function LazyCardImg(
-  props: ImgHTMLAttributes<HTMLImageElement> & { src: string; fallbackSrc?: string },
+function CardImg(
+  props: ImgHTMLAttributes<HTMLImageElement> & {
+    src: string;
+    fallbackSrc?: string;
+    index: number;
+  },
 ) {
-  const { src, fallbackSrc, alt, className, ...rest } = props;
+  const { src, fallbackSrc, alt, className, index, ...rest } = props;
+  const image = cardImageAttrs(src, index);
 
   return (
     <img
       src={src || PLACEHOLDER_GIF}
       alt={alt}
       className={className}
-      width={600}
-      height={400}
-      loading="lazy"
-      decoding="async"
+      width={image.width}
+      height={image.height}
+      loading={image.loading}
+      fetchPriority={image.fetchPriority}
+      decoding={image.decoding}
       onError={(e) => {
         const el = e.currentTarget;
         el.onerror = null;
@@ -1534,11 +1541,12 @@ export default function RaceListPageIsland(props: {
                       ) : null}
                       <div className="race-card-upper-box background-container">
                         <picture>
-                          <LazyCardImg
+                          <CardImg
                             src={img}
                             fallbackSrc={img}
                             alt={`${altPrefix}${name}`}
                             className="background-img"
+                            index={index}
                           />
                         </picture>
                         <div className="race-card-content">

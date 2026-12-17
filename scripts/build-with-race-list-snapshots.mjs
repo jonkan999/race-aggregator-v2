@@ -72,7 +72,9 @@ async function main() {
       RACE_LIST_BUILD_SNAPSHOT_DIR: snapshotDir,
     });
 
+    await runNodeScript('./scripts/check-list-headings.mjs');
     await runNodeScript('./scripts/check-html-size-budget.mjs');
+    await runNodeScript('./scripts/check-lcp-card-image.mjs');
     await runNodeScript(
       './scripts/check-calendar-scope-links.mjs',
       [],
