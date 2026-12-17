@@ -70,8 +70,9 @@ test('CLDR plural categories for list-count edge cases', () => {
     else if (n >= 2 && n <= 4) assert.equal(cat, 'few', `sk ${n}`);
     else assert.equal(cat, 'many', `sk ${n}`);
   }
-  assert.equal(pluralCategory('sr', 141), 'many');
+  assert.equal(pluralCategory('sr', 141), 'one');
   assert.equal(pluralCategory('sr', 22), 'few');
+  assert.equal(pluralCategory('sr', 112), 'many');
 
   const fiTpl = listHeadingConfig.markets.fi.native;
   assert.equal(nounForCount(141, fiTpl), 'kilpailua');
