@@ -54,8 +54,7 @@ const alternateUrl = alternateHref && rdBaseUrl ? `${rdBaseUrl}${alternateHref}`
     <meta name="description" content={description} />
     <link rel="icon" href="/common_images/logo.svg" type="image/svg+xml" />
     <title>{title}</title>
-    <SeoHead country={country} locale={locale} content={content} title={title} description={description} currentUrl={canonicalUrl} alternateUrl={alternateUrl} disableCanonical={disableCanonical} image={ogImage} />
-    {noindex && <meta name="robots" content="noindex" />}
+    <SeoHead country={country} locale={locale} content={content} title={title} description={description} currentUrl={canonicalUrl} alternateUrl={alternateUrl} disableCanonical={disableCanonical} image={ogImage} noindex={noindex} />
     <link rel="preload" href="/fonts/montserrat-latin.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preconnect" href="https://storage.googleapis.com" crossorigin />
     <GoogleAdsConsent />

@@ -3,9 +3,9 @@
   "type": "module",
   "version": "0.0.1",
   "scripts": {
-    "dev": "node --experimental-strip-types --import ./tests/register-ts-resolver.mjs scripts/sync-region-city-redirects.mjs && node scripts/merge-vercel-redirects.mjs && node scripts/generate-market-routes.mjs && rm -rf node_modules/.vite && astro dev",
-    "build": "node --experimental-strip-types --import ./tests/register-ts-resolver.mjs scripts/sync-region-city-redirects.mjs && node scripts/merge-vercel-redirects.mjs && node scripts/generate-market-routes.mjs && node scripts/build-with-race-list-snapshots.mjs",
-    "build:astro": "node --experimental-strip-types --import ./tests/register-ts-resolver.mjs scripts/sync-region-city-redirects.mjs && node scripts/merge-vercel-redirects.mjs && node scripts/generate-market-routes.mjs && astro build",
+    "dev": "node scripts/merge-vercel-redirects.mjs && node scripts/generate-market-routes.mjs && rm -rf node_modules/.vite && astro dev",
+    "build": "node scripts/merge-vercel-redirects.mjs && node scripts/generate-market-routes.mjs && node scripts/build-with-race-list-snapshots.mjs",
+    "build:astro": "node scripts/merge-vercel-redirects.mjs && node scripts/generate-market-routes.mjs && astro build",
     "sync:region-city-redirects": "node --experimental-strip-types --import ./tests/register-ts-resolver.mjs scripts/sync-region-city-redirects.mjs",
     "merge-vercel-redirects": "node scripts/merge-vercel-redirects.mjs",
     "generate-sitemap": "node scripts/generate-sitemap.mjs",

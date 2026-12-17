@@ -58,6 +58,37 @@ export function fitMetaDescription(primary, extras = [], { min = 120, max = 160 
   return truncateAtWord(value, max);
 }
 
+/** Robots meta content for indexable pages (Google Discover / large image previews). */
+export const INDEXABLE_ROBOTS_CONTENT = 'max-image-preview:large';
+
+/**
+ * `meta name="robots"` content. Indexable pages get large image previews; noindex stays unchanged.
+ * @param {{ noindex?: boolean }} options
+ * @returns {string | null}
+ */
+export function robotsMetaContent({ noindex = false } = {}) {
+  if (noindex) return 'noindex';
+  return INDEXABLE_ROBOTS_CONTENT;
+}
+
+/**
+ * Organization schema.org `sameAs` URLs from a market's `footer.social_links` (https only, non-empty).
+ * @param {Record<string, string> | null | undefined} socialLinks
+ * @returns {string[]}
+ */
+export function organizationSameAsUrls(socialLinks) {
+  const links = socialLinks && typeof socialLinks === 'object' ? socialLinks : {};
+  const urls = [];
+  const seen = new Set();
+  for (const href of Object.values(links)) {
+    const url = clean(href);
+    if (!url || !/^https:\/\//i.test(url) || seen.has(url)) continue;
+    seen.add(url);
+    urls.push(url);
+  }
+  return urls;
+}
+
 /** hreflang entries for a page with a native and an English variant. */
 export function buildHreflangLinks({ locale, nativeLang, currentUrl, alternateUrl }) {
   if (!currentUrl) return [];
