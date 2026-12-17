@@ -26,7 +26,8 @@ import {
 } from '../lib/raceCardDisplay';
 import { cardImageAttrs } from '../lib/raceCardImage';
 import { cityNamesMatch } from '../lib/cityNames';
-import { formatDateRange, regionHeading, type PlaceForms } from '../lib/placePhrases';
+import type { PlaceForms } from '../lib/placePhrases';
+import { buildRaceListH2 } from '../lib/raceListH2';
 import {
   ALL_NEIGHBORING_COUNTIES_VALUE,
   isDomesticOrigin,
@@ -1185,58 +1186,40 @@ export default function RaceListPageIsland(props: {
     typeOptions,
   ]);
 
-  const dateRangeTitle = useMemo(() => {
-    if (!dateFrom || !dateTo) return '';
-    const read = (value: string) => {
-      const match = /^(\d{4})-(\d{2})-(\d{2})/.exec(value);
-      if (match) return { year: Number(match[1]), month: match[2] };
-      const date = new Date(value);
-      if (Number.isNaN(date.getTime())) return null;
-      return { year: date.getFullYear(), month: String(date.getMonth() + 1).padStart(2, '0') };
-    };
-    const from = read(dateFrom);
-    const to = read(dateTo);
-    if (!from || !to) return '';
-    const localeCode = routeLocale === 'en' ? 'en' : translationLocale || 'sv';
-    const text = formatDateRange({
-      forms: placeForms,
-      locale: routeLocale,
-      yearFrom: from.year,
-      monthFrom: from.month,
-      yearTo: to.year,
-      monthTo: to.month,
-      fromParticle: sectionRaceCardHeaderDateRangeFrom,
-      toParticle: sectionRaceCardHeaderDateRangeTo,
-      singleParticle: sectionRaceCardHeaderDateRangeSingle,
-      monthName: (monthKey) => {
-        const stored = monthMapping[monthKey];
-        if (stored) return stored;
-        const date = new Date(Date.UTC(2026, Number(monthKey) - 1, 1));
-        return date.toLocaleString(localeCode, { month: 'long', timeZone: 'UTC' });
-      },
-    });
-    return text ? ` ${text}` : '';
-  }, [
-    dateFrom,
-    dateTo,
-    routeLocale,
-    translationLocale,
-    sectionRaceCardHeaderDateRangeFrom,
-    sectionRaceCardHeaderDateRangeTo,
-    sectionRaceCardHeaderDateRangeSingle,
-    placeForms,
-    monthMapping,
-  ]);
-
-  const regionHeadingParts = useMemo(
+  const raceListH2 = useMemo(
     () =>
-      regionHeading({
-        forms: placeForms,
+      buildRaceListH2({
+        placeForms,
         locale: routeLocale,
-        name: selectedRegionTitle,
-        separator: sectionRaceCardHeaderSeparator,
+        categoryPrefix: sectionRaceCardCategoryPrefix,
+        categoryLabel: selectedCategoryTitle,
+        categorySuffix: sectionRaceCardCategorySuffix,
+        regionSeparator: sectionRaceCardHeaderSeparator,
+        regionName: selectedRegionTitle,
+        dateFrom,
+        dateTo,
+        fromParticle: sectionRaceCardHeaderDateRangeFrom,
+        toParticle: sectionRaceCardHeaderDateRangeTo,
+        singleParticle: sectionRaceCardHeaderDateRangeSingle,
+        monthMapping,
+        translationLocale: translationLocale || 'sv',
       }),
-    [placeForms, routeLocale, selectedRegionTitle, sectionRaceCardHeaderSeparator],
+    [
+      placeForms,
+      routeLocale,
+      sectionRaceCardCategoryPrefix,
+      selectedCategoryTitle,
+      sectionRaceCardCategorySuffix,
+      sectionRaceCardHeaderSeparator,
+      selectedRegionTitle,
+      dateFrom,
+      dateTo,
+      sectionRaceCardHeaderDateRangeFrom,
+      sectionRaceCardHeaderDateRangeTo,
+      sectionRaceCardHeaderDateRangeSingle,
+      monthMapping,
+      translationLocale,
+    ],
   );
 
   const highlightInsertionIndex = rows.length > 1 ? 1 : 0;
@@ -1450,25 +1433,8 @@ export default function RaceListPageIsland(props: {
             <p className="section-description static-description">
               {raceListMeta1} {raceListMeta2}
             </p>
-            <h2 className="section-header phone-min-height-51rem">
-              {sectionRaceCardCategoryPrefix}{' '}
-              {selectedCategoryTitle ? (
-                <>
-                  <span id="race-cards-title-category">{selectedCategoryTitle}</span>{' '}
-                </>
-              ) : (
-                <span id="race-cards-title-category" />
-              )}
-              {sectionRaceCardCategorySuffix}{' '}
-              {regionHeadingParts.separator ? (
-                <>
-                  <span id="race-cards-title-separator">{regionHeadingParts.separator}</span>{' '}
-                </>
-              ) : (
-                <span id="race-cards-title-separator" />
-              )}
-              <span id="race-cards-title-region">{regionHeadingParts.region}</span>
-              <span id="date-range">{dateRangeTitle}</span>
+            <h2 className="section-header phone-min-height-51rem" id="race-cards-subtitle">
+              {raceListH2}
             </h2>
           </div>
         ) : null}
