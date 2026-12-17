@@ -41,6 +41,12 @@ import { filterRowsToUpcomingWindow } from './upcomingRaceWindow';
 import { localeBasePrefix, raceListSlug, slugify } from './content';
 import { rowMatchesDistanceRange } from './raceDistances.js';
 import { locationForLocale } from './locationLabel.js';
+import {
+  findRegionCitySlugOverlaps,
+  listRegionCityOverlapRedirects,
+  mergedRegionCitySlugs,
+  type RegionCitySlugOverlap,
+} from './regionCityOverlap';
 
 export const BROWSE_CATEGORIES_SEGMENT = 'categories';
 export const BROWSE_TYPES_SEGMENT = 'types';
@@ -48,6 +54,12 @@ export const BROWSE_COUNTIES_SEGMENT = 'counties';
 export const BROWSE_MONTHS_SEGMENT = 'months';
 export const BROWSE_CITIES_SEGMENT = 'cities';
 export const BROWSE_NEIGHBORING_SEGMENT = 'neighboring';
+
+export {
+  findRegionCitySlugOverlaps,
+  listRegionCityOverlapRedirects,
+  type RegionCitySlugOverlap,
+};
 
 const BROWSE_CITY_LIMIT = 36;
 
@@ -82,6 +94,8 @@ export type BrowseOverviewData = {
   months: BrowseOverviewSectionEntry[];
   cities: BrowseOverviewSectionEntry[];
   neighboring: BrowseOverviewSectionEntry[];
+  /** County/city calendar pairs with the same slug; the city URL 308s to the county URL. */
+  regionCityOverlaps: RegionCitySlugOverlap[];
 };
 
 export type BrowseNavigationEntry = {
@@ -805,6 +819,29 @@ export async function getBrowseOverviewData(args: {
             .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'sv'))
             .slice(0, BROWSE_CITY_LIMIT);
 
+    const countyEntries = [...countyCounts.entries()]
+      .filter(([, data]) => isBrowseStandaloneAllowed(policy, 'county', { count: data.count }))
+      .map(([key, data]) => ({
+        key,
+        label: data.label,
+        slug: slugify(data.label, countryCode),
+        href: getBrowseCountyPageHref({
+          countryCode,
+          locale,
+          content,
+          countyLabel: data.label,
+        }),
+        count: data.count,
+      }))
+      .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'sv'));
+
+    const regionCityOverlaps = findRegionCitySlugOverlaps({
+      counties: countyEntries,
+      cities: cityEntries,
+    });
+    const mergedCitySlugs = mergedRegionCitySlugs(regionCityOverlaps);
+    const visibleCities = cityEntries.filter((entry) => !mergedCitySlugs.has(entry.slug));
+
     return {
       categories: categoryEntries.map((entry) => ({
         key: entry.slug,
@@ -833,21 +870,7 @@ export async function getBrowseOverviewData(args: {
           count,
         }))
         .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'sv')),
-      counties: [...countyCounts.entries()]
-        .filter(([, data]) => isBrowseStandaloneAllowed(policy, 'county', { count: data.count }))
-        .map(([key, data]) => ({
-          key,
-          label: data.label,
-          slug: slugify(data.label, countryCode),
-          href: getBrowseCountyPageHref({
-            countryCode,
-            locale,
-            content,
-            countyLabel: data.label,
-          }),
-          count: data.count,
-        }))
-        .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'sv')),
+      counties: countyEntries,
       months: [...monthCounts.entries()]
         .filter(([, count]) => isBrowseStandaloneAllowed(policy, 'month', { count }))
         .map(([label, count]) => ({
@@ -863,13 +886,23 @@ export async function getBrowseOverviewData(args: {
           count,
         }))
         .sort((a, b) => compareBrowseMonthKeys(a.key, b.key)),
-      cities: cityEntries,
+      cities: visibleCities,
       neighboring,
+      regionCityOverlaps,
     };
   })();
 
   browseOverviewDataCache.set(cacheKey, pending);
   return pending;
+}
+
+export async function listRegionCityOverlapRedirectsForLocale(args: {
+  countryCode: string;
+  locale: Locale;
+  content: IndexYaml;
+}): Promise<Array<{ source: string; destination: string; permanent: true }>> {
+  const overview = await getBrowseOverviewData(args);
+  return listRegionCityOverlapRedirects(overview.regionCityOverlaps);
 }
 
 export async function getBrowseCityRows(

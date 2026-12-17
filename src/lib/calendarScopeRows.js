@@ -194,6 +194,7 @@ async function loadChildScopeLinks(query) {
   });
   const cities = [];
   for (const city of overview.cities) {
+    if (city.slug === county.slug) continue;
     const cityRows = await getBrowseCityRows(countryCode, city.key);
     const count = cityRows.filter((row) => (row.county ?? '') === county.key).length;
     if (count > 0) cities.push({ href: city.href, label: city.label, count });

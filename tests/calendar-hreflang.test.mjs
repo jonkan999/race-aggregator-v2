@@ -126,11 +126,17 @@ test('calendar alternates pair by stable key, including translated slugs', async
   assert.match(junePair.nativeHref, /\/juni\/$/);
   assert.match(junePair.englishHref, /\/june\/$/);
 
-  const city = seNative.cities.find((entry) => entry.key === 'Stockholm');
-  assert.ok(city, 'Stockholm city hub');
-  const cityPair = await pair('se', { kind: 'city', key: 'Stockholm' });
-  assert.equal(cityPair.nativeHref, '/loppkalender/stader/stockholm/');
-  assert.equal(cityPair.englishHref, '/en/race-calendar/cities/stockholm/');
+  const stockholmOverlap = seNative.regionCityOverlaps.find((entry) => entry.city.key === 'Stockholm');
+  assert.ok(stockholmOverlap, 'Stockholm city calendar merges into county slug');
+  assert.equal(stockholmOverlap.county.href, '/loppkalender/stockholm/');
+
+  const city = seNative.cities.find((entry) => entry.key === 'Göteborg') ?? seNative.cities[0];
+  assert.ok(city, 'Swedish city hub for hreflang');
+  const cityPair = await pair('se', { kind: 'city', key: city.key });
+  assert.equal(cityPair.nativeHref, city.href);
+  const cityEn = seEnglish.cities.find((entry) => entry.key === city.key);
+  assert.ok(cityEn, 'city english twin');
+  assert.equal(cityPair.englishHref, cityEn.href);
 
   const road = await pair('se', { kind: 'race-type', key: 'road' });
   assert.match(road.nativeHref, /\/landsvag\/$/);

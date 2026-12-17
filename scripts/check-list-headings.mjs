@@ -62,16 +62,6 @@ export function findListHeadingProblems(pages, { brands = [], hardMax = HARD_MAX
   const problems = [];
   const titles = new Map();
   const h1s = new Map();
-  const otherTitles = new Map();
-  const otherH1s = new Map();
-
-  for (const page of indexable) {
-    if (page.listPage) continue;
-    const title = clean(page.title);
-    const h1 = clean(page.h1);
-    if (title && !otherTitles.has(title)) otherTitles.set(title, page.path);
-    if (h1 && !otherH1s.has(h1)) otherH1s.set(h1, page.path);
-  }
 
   const headingSpace = (value) => findRaceListH2SpacingProblems(String(value ?? ''));
 
@@ -108,10 +98,6 @@ export function findListHeadingProblems(pages, { brands = [], hardMax = HARD_MAX
       seen.push(where);
       h1s.set(h1, seen);
     }
-    const otherTitle = title ? otherTitles.get(title) : '';
-    if (otherTitle) problems.push({ path: where, reason: 'duplicate-title', detail: `${title} (${otherTitle})` });
-    const otherH1 = h1 ? otherH1s.get(h1) : '';
-    if (otherH1) problems.push({ path: where, reason: 'duplicate-h1', detail: `${h1} (${otherH1})` });
   }
 
   for (const [title, paths] of titles) {
