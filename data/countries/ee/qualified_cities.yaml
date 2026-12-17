@@ -4,70 +4,91 @@ selection_rule:
   min_eligible_races: 3
   similarity_distance_km: 40.0
   similarity_jaccard: 0.85
+  anchor_population_fraction: 0.05
+  anchor_min_population: 50000
+  anchor_min_races: 5
+  embedded_radius_km: 15.0
+  embedded_jaccard: 0.8
+  embedded_population_ratio: 3.0
+  new_city_overlap_jaccard: 0.85
+  retain_existing_cities: true
+  population_anchors: applied
 cities:
-- name: Tallinna
-  original_name: Tallinn
+- name: Tallinn
+  original_name: Tallinna
   population: 394024
   latitude: 59.437
   longitude: 24.7535
   nearby_race_count: 68
+  qualification: population_anchor
 - name: Rakvere
   original_name: Rakvere
   population: 16736
   latitude: 59.3464
   longitude: 26.3558
   nearby_race_count: 33
+  qualification: coverage
 - name: Viljandi
   original_name: Viljandi
   population: 20309
   latitude: 58.3639
   longitude: 25.59
   nearby_race_count: 29
+  qualification: coverage
 - name: Tartu
   original_name: Tartu
   population: 101092
   latitude: 58.3806
   longitude: 26.7251
   nearby_race_count: 27
+  qualification: population_anchor
 - name: Pärnu
   original_name: Paernu
   population: 44192
   latitude: 58.3859
   longitude: 24.4971
   nearby_race_count: 21
+  qualification: coverage
 - name: Võru
   original_name: Voru
   population: 14631
   latitude: 57.8339
   longitude: 27.0194
   nearby_race_count: 19
+  qualification: coverage
 - name: Kohtla-Järve
   original_name: Kohtla-Jaerve
   population: 46060
   latitude: 59.3986
   longitude: 27.2731
   nearby_race_count: 14
+  qualification: coverage
 - name: Narva
   original_name: Narva
   population: 66980
   latitude: 59.3772
   longitude: 28.1903
   nearby_race_count: 11
+  qualification: population_anchor
 - name: Valga
   original_name: Valga
   population: 13945
   latitude: 57.7778
   longitude: 26.0473
   nearby_race_count: 10
+  qualification: coverage
 - name: Kuressaare
   original_name: Kuressaare
   population: 14921
   latitude: 58.2481
   longitude: 22.5039
   nearby_race_count: 5
+  qualification: coverage
 - name: Haapsalu
   original_name: Haapsalu
   population: 11805
   latitude: 58.9431
   longitude: 23.5414
   nearby_race_count: 5
+  qualification: coverage
+skipped_cities: []
