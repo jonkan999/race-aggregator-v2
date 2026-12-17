@@ -4,160 +4,212 @@ selection_rule:
   min_eligible_races: 3
   similarity_distance_km: 40.0
   similarity_jaccard: 0.85
+  anchor_population_fraction: 0.05
+  anchor_min_population: 50000
+  anchor_min_races: 5
+  embedded_radius_km: 15.0
+  embedded_jaccard: 0.8
+  embedded_population_ratio: 3.0
+  new_city_overlap_jaccard: 0.85
+  retain_existing_cities: true
+  population_anchors: applied
 cities:
 - name: Stockholm
   original_name: Stockholm
   population: 1515017
   latitude: 59.3326
   longitude: 18.0649
-  nearby_race_count: 98
+  nearby_race_count: 99
+  qualification: population_anchor
 - name: Göteborg
   original_name: Goeteborg
   population: 572799
   latitude: 57.7072
   longitude: 11.9668
   nearby_race_count: 50
+  qualification: population_anchor
 - name: Malmö
   original_name: Malmoe
   population: 301706
   latitude: 55.6059
   longitude: 13.0007
   nearby_race_count: 31
+  qualification: population_anchor
 - name: Örebro
   original_name: OErebro
   population: 115765
   latitude: 59.2741
   longitude: 15.2066
-  nearby_race_count: 23
+  nearby_race_count: 24
+  qualification: population_anchor
 - name: Trollhättan
   original_name: Trollhaettan
   population: 48573
   latitude: 58.2836
   longitude: 12.2886
   nearby_race_count: 19
+  qualification: coverage
 - name: Helsingborg
   original_name: Helsingborg
   population: 104250
   latitude: 56.0467
   longitude: 12.6944
-  nearby_race_count: 17
+  nearby_race_count: 18
+  qualification: population_anchor
 - name: Kristianstad
   original_name: Kristianstad
   population: 39762
   latitude: 56.0313
   longitude: 14.1524
   nearby_race_count: 17
+  qualification: coverage
 - name: Västerås
   original_name: Vaesteras
   population: 117746
   latitude: 59.6162
   longitude: 16.5528
   nearby_race_count: 16
+  qualification: population_anchor
 - name: Borås
   original_name: Boras
   population: 71700
   latitude: 57.721
   longitude: 12.9401
   nearby_race_count: 15
+  qualification: coverage
 - name: Linköping
   original_name: Linkoeping
   population: 106502
   latitude: 58.4109
   longitude: 15.6216
   nearby_race_count: 14
+  qualification: population_anchor
 - name: Karlstad
   original_name: Karlstad
   population: 61492
   latitude: 59.3793
   longitude: 13.5036
   nearby_race_count: 14
+  qualification: coverage
 - name: Uppsala
   original_name: Uppsala
   population: 149245
   latitude: 59.8588
   longitude: 17.6389
   nearby_race_count: 13
+  qualification: population_anchor
 - name: Jönköping
   original_name: Joenkoeping
   population: 93797
   latitude: 57.7814
   longitude: 14.1562
   nearby_race_count: 13
+  qualification: population_anchor
 - name: Skövde
   original_name: Skoevde
   population: 36842
   latitude: 58.3912
   longitude: 13.8451
   nearby_race_count: 13
+  qualification: coverage
 - name: Varberg
   original_name: Varberg
   population: 34248
   latitude: 57.1056
   longitude: 12.2508
   nearby_race_count: 13
+  qualification: coverage
 - name: Växjö
   original_name: Vaexjoe
   population: 65383
   latitude: 56.8777
   longitude: 14.8091
   nearby_race_count: 12
+  qualification: coverage
 - name: Halmstad
   original_name: Halmstad
   population: 66124
   latitude: 56.6745
   longitude: 12.8568
   nearby_race_count: 11
+  qualification: coverage
 - name: Kalmar
   original_name: Kalmar
   population: 38408
   latitude: 56.6616
   longitude: 16.3616
   nearby_race_count: 11
+  qualification: coverage
 - name: Umeå
   original_name: Umea
   population: 83249
   latitude: 63.8284
   longitude: 20.2597
   nearby_race_count: 8
+  qualification: population_anchor
 - name: Borlänge
   original_name: Borlaenge
   population: 41955
   latitude: 60.4858
   longitude: 15.4371
   nearby_race_count: 8
+  qualification: coverage
 - name: Karlskrona
   original_name: Karlskrona
   population: 36477
   latitude: 56.1616
   longitude: 15.5866
   nearby_race_count: 8
+  qualification: coverage
 - name: Sundsvall
   original_name: Sundsvall
   population: 57606
   latitude: 62.3913
   longitude: 17.3063
   nearby_race_count: 7
+  qualification: coverage
 - name: Nyköping
   original_name: Nykoeping
   population: 32224
   latitude: 58.753
   longitude: 17.0079
   nearby_race_count: 7
+  qualification: coverage
 - name: Västervik
   original_name: Vaestervik
   population: 21178
   latitude: 57.7584
   longitude: 16.6373
   nearby_race_count: 6
+  qualification: coverage
 - name: Gävle
   original_name: Gaevle
   population: 74884
   latitude: 60.6745
   longitude: 17.1417
   nearby_race_count: 5
+  qualification: coverage
 - name: Piteå
   original_name: Pitea
   population: 23067
   latitude: 65.3172
   longitude: 21.4794
   nearby_race_count: 4
+  qualification: coverage
+- name: Norrköping
+  original_name: Norrkoeping
+  population: 93765
+  latitude: 58.5942
+  longitude: 16.1826
+  nearby_race_count: 21
+  qualification: population_anchor
+skipped_cities:
+- name: Lund
+  original_name: Lund
+  population: 87244
+  latitude: 55.7058
+  longitude: 13.1932
+  nearby_race_count: 28
+  qualification: skipped_overlap
+  overlaps: Malmö
+  overlap_jaccard: 0.9032

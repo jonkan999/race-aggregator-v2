@@ -4,6 +4,15 @@ selection_rule:
   min_eligible_races: 3
   similarity_distance_km: 40.0
   similarity_jaccard: 0.85
+  anchor_population_fraction: 0.05
+  anchor_min_population: 50000
+  anchor_min_races: 5
+  embedded_radius_km: 15.0
+  embedded_jaccard: 0.8
+  embedded_population_ratio: 3.0
+  new_city_overlap_jaccard: 0.85
+  retain_existing_cities: true
+  population_anchors: applied
 cities:
 - name: Vilnius
   original_name: Vilnius
@@ -11,51 +20,61 @@ cities:
   latitude: 54.6871555
   longitude: 25.2796514
   nearby_race_count: 56
+  qualification: population_anchor
 - name: Kaunas
   original_name: Kaunas
   population: 298753
   latitude: 54.8985207
   longitude: 23.9035965
   nearby_race_count: 36
+  qualification: population_anchor
 - name: Klaipėda
   original_name: Klaipeda
   population: 158420
   latitude: 55.7032948
   longitude: 21.1442794
   nearby_race_count: 12
+  qualification: population_anchor
 - name: Alytus
   original_name: Alytus
   population: 51140
   latitude: 54.3960558
   longitude: 24.0460597
   nearby_race_count: 10
+  qualification: population_anchor
 - name: Šiauliai
   original_name: Siauliai
   population: 104000
   latitude: 55.9349085
   longitude: 23.3136823
   nearby_race_count: 5
+  qualification: population_anchor
 - name: Panevėžys
   original_name: Panevezys
   population: 85500
   latitude: 55.7347915
   longitude: 24.3574773
   nearby_race_count: 5
+  qualification: population_anchor
 - name: Marijampolė
   original_name: Marijampole
   population: 36130
   latitude: 54.5553929
   longitude: 23.3626146
   nearby_race_count: 5
+  qualification: coverage
 - name: Utena
   original_name: Utena
   population: 26900
   latitude: 55.5000404
   longitude: 25.609385
   nearby_race_count: 5
+  qualification: coverage
 - name: Druskininkai
   original_name: Druskininkai
   population: 12300
   latitude: 54.0159
   longitude: 23.9866
   nearby_race_count: 4
+  qualification: coverage
+skipped_cities: []

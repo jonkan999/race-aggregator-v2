@@ -4,6 +4,15 @@ selection_rule:
   min_eligible_races: 3
   similarity_distance_km: 40.0
   similarity_jaccard: 0.85
+  anchor_population_fraction: 0.05
+  anchor_min_population: 50000
+  anchor_min_races: 5
+  embedded_radius_km: 15.0
+  embedded_jaccard: 0.8
+  embedded_population_ratio: 3.0
+  new_city_overlap_jaccard: 0.85
+  retain_existing_cities: true
+  population_anchors: applied
 cities:
 - name: København
   original_name: Copenhagen
@@ -11,63 +20,110 @@ cities:
   latitude: 55.6761
   longitude: 12.5683
   nearby_race_count: 68
+  qualification: population_anchor
 - name: Aalborg
   original_name: Aalborg
   population: 122000
   latitude: 57.0488
   longitude: 9.9217
   nearby_race_count: 46
+  qualification: population_anchor
 - name: Aarhus
   original_name: Aarhus
   population: 367000
   latitude: 56.1629
   longitude: 10.2039
   nearby_race_count: 45
+  qualification: population_anchor
 - name: Herning
   original_name: Herning
   population: 51000
   latitude: 56.1394
   longitude: 8.9766
   nearby_race_count: 45
+  qualification: population_anchor
 - name: Kolding
   original_name: Kolding
   population: 62000
   latitude: 55.4904
   longitude: 9.4722
   nearby_race_count: 26
+  qualification: population_anchor
 - name: Hjørring
   original_name: Hjoerring
   population: 25000
   latitude: 57.464
   longitude: 9.9823
   nearby_race_count: 19
+  qualification: coverage
 - name: Esbjerg
   original_name: Esbjerg
   population: 72000
   latitude: 55.4765
   longitude: 8.4594
   nearby_race_count: 18
+  qualification: population_anchor
 - name: Odense
   original_name: Odense
   population: 183000
   latitude: 55.4038
   longitude: 10.4024
   nearby_race_count: 14
+  qualification: population_anchor
 - name: Svendborg
   original_name: Svendborg
   population: 27000
   latitude: 55.0598
   longitude: 10.6068
   nearby_race_count: 13
+  qualification: coverage
 - name: Næstved
   original_name: Naestved
   population: 44000
   latitude: 55.2299
   longitude: 11.761
   nearby_race_count: 11
+  qualification: coverage
 - name: Sønderborg
   original_name: Soenderborg
   population: 28000
   latitude: 54.9138
   longitude: 9.7922
   nearby_race_count: 8
+  qualification: coverage
+- name: Randers
+  original_name: Randers
+  population: 64000
+  latitude: 56.4607
+  longitude: 10.0364
+  nearby_race_count: 58
+  qualification: population_anchor
+- name: Horsens
+  original_name: Horsens
+  population: 61000
+  latitude: 55.8607
+  longitude: 9.8505
+  nearby_race_count: 50
+  qualification: population_anchor
+- name: Vejle
+  original_name: Vejle
+  population: 61000
+  latitude: 55.709
+  longitude: 9.536
+  nearby_race_count: 29
+  qualification: population_anchor
+- name: Roskilde
+  original_name: Roskilde
+  population: 52000
+  latitude: 55.6415
+  longitude: 12.0804
+  nearby_race_count: 69
+  qualification: population_anchor
+- name: Silkeborg
+  original_name: Silkeborg
+  population: 50000
+  latitude: 56.1697
+  longitude: 9.5451
+  nearby_race_count: 68
+  qualification: population_anchor
+skipped_cities: []
