@@ -14,7 +14,7 @@ import {
 } from '../src/lib/placePhrases.ts';
 import { getBrowsePageSeoCopy } from '../src/lib/seoPageCopy.ts';
 import { loadRedirectConfigs, redirectToRoute } from '../scripts/merge-vercel-redirects.mjs';
-import { getBrowseCityRows, getBrowseOverviewData, rowMatchesCityAliases } from '../src/lib/raceBrowse.ts';
+import { getBrowseCityRows, getBrowseOverviewData, qualifiedCityAliases, rowMatchesCityAliases } from '../src/lib/raceBrowse.ts';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 
@@ -178,8 +178,14 @@ test('renamed city pages keep the pre-change race count for the old spelling', a
     assert.equal(byNewName.length, byOldName.length, `${label} vs ${oldName}`);
     assert.equal(byBoth.length, byNewName.length, `${label} aliases`);
     assert.equal(byNewName.length, city.count, `${label} page vs overview`);
+    // Both spellings must resolve to the same alias list (label + original_name), so rows
+    // stored under either spelling land on the same city page, whatever the live data stores.
+    const aliases = qualifiedCityAliases(code, label);
+    assert.ok(aliases.includes(label) && aliases.includes(oldName), `${label} aliases ${aliases}`);
+    assert.deepEqual(qualifiedCityAliases(code, oldName), aliases, `${oldName} resolves to ${label} aliases`);
+    assert.equal(rowMatchesCityAliases({ payload: { nearest_city: oldName } }, aliases), true, `${oldName} row matches ${label}`);
+    assert.equal(rowMatchesCityAliases({ payload: { nearest_city: label } }, qualifiedCityAliases(code, oldName)), true, `${label} row matches ${oldName}`);
     const oldRows = byNewName.filter((row) => row.payload?.nearest_city === oldName);
-    assert.ok(oldRows.length > 3, `${label} only matched ${oldRows.length} old-name rows`);
     console.log(`${label}: ${byNewName.length} races (${oldRows.length} still stored as ${oldName})`);
   }
 });
