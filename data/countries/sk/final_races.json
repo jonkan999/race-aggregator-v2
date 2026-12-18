@@ -2,8 +2,8 @@
   {
     "domain_name": "vianocny_beh_a_zimne_plavanie",
     "name": "Vianočný beh a zimné plávanie",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20261219",
@@ -13,7 +13,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
+    "start_time": "08:30",
     "location": "Vodné dielo Žilina – hlavné parkovisko, Žilina, Slovensko",
     "latitude": 49.2163002,
     "longitude": 18.7791468,
@@ -37,25 +37,108 @@
     "distance_verbose": "Maratón, Polmaratón, 8.3 km, 1 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://pretekaj.sk/vianocnybehzilina",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "Maratón",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "17 €",
+            "deadline": "20261130",
+            "description": "17 € - pri registrácii do 30.11.2026"
+          },
+          {
+            "label": "tier_2",
+            "price": "34 €",
+            "deadline": "20261115",
+            "description": "34 € - s jedinečným tématickým funkčným tričkom zn. MUSAI pri registrácii do 15.11.2026"
+          }
+        ],
+        "late_fee": {
+          "price": "25 €",
+          "deadline": "20261217"
+        }
+      },
+      {
+        "distance": "Polmaratón",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "17 €",
+            "deadline": "20261130",
+            "description": "17 € - pri registrácii do 30.11.2026"
+          },
+          {
+            "label": "tier_2",
+            "price": "34 €",
+            "deadline": "20261115",
+            "description": "34 € - s jedinečným tématickým funkčným tričkom zn. MUSAI pri registrácii do 15.11.2026"
+          }
+        ],
+        "late_fee": {
+          "price": "25 €",
+          "deadline": "20261217"
+        }
+      },
+      {
+        "distance": "Stredná trať",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "17 €",
+            "deadline": "20261130",
+            "description": "17 € - pri registrácii do 30.11.2026"
+          },
+          {
+            "label": "tier_2",
+            "price": "34 €",
+            "deadline": "20261115",
+            "description": "34 € - s jedinečným tématickým funkčným tričkom zn. MUSAI pri registrácii do 15.11.2026"
+          }
+        ],
+        "late_fee": {
+          "price": "25 €",
+          "deadline": "20261217"
+        }
+      },
+      {
+        "distance": "Krátka trať",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "0 €",
+            "deadline": "20261130",
+            "description": "0 € - Krátka trať (limit 100 bežcov/do 15 rokov)"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20261217",
+    "registration_url": "https://pretekaj.sk/sk/podujatia/vianocnybehzilina/registration",
+    "race_info_url": "https://pretekaj.sk/sk/podujatia/vianocnybehzilina/info/propozicie",
+    "presumed_organizer_email": "info@pretekaj.sk",
+    "website_emails_found": [
+      "info@pretekaj.sk",
+      "nieco@domena.sk"
+    ],
+    "description": "Vianočný beh Žilina 2026 je tradičný bežecký závod, ktorý sa uskutoční 19. decembra na Vodnom diele Žilina. Podujatie ponúka štyri bežecké trate rôznych dĺžok vrátane maratónu, polmaratónu, strednej trate a krátkej trate pre mladších bežcov. Organizátorom je Žilinská komunitná nadácia v spolupráci s mestom Žilina a Cyklistickou Detskou Tour. Pretekári môžu očakávať kvalitnú organizáciu, občerstvenie na trati a vianočnú atmosféru s možnosťou získať poháre, medaily a vecné ceny.",
+    "course_highlights": [
+      "Štart a cieľ na Vodnom diele Žilina - hlavné parkovisko",
+      "Trate: maratón (42 195 m), polmaratón (21 098 m), stredná trať (8 300 m), krátka trať (1 000 m)",
+      "Pitný režim zabezpečený pre maratóncov a polmaratóncov, vianočná kapustnica pre prihlásených účastníkov"
+    ],
+    "additional": "Prezentácia pretekárov prebieha v dňoch 16.12. a 17.12. na Mestskom úrade Žilina a v deň pretekov v stane pri reštaurácii Na vodnom. Štart maratónu je o 8:30, ostatné trate štartujú o 10:30. Prihlásení účastníci majú rezervovanú vianočnú kapustnicu. Prihlasovacia kapacita na ročník 2026 je naplnená.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.78,
     "sources": [
       "https://beh.sk/pretek/vianocny-beh-a-zimne-plavanie-4/"
     ],
@@ -74,8 +157,8 @@
   {
     "domain_name": "seria_adventnych_behov_3_kolo",
     "name": "Séria Adventných behov 3. kolo",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20261219",
@@ -85,7 +168,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
+    "start_time": "11:45",
     "location": "Futbalové ihrisko, Medzev, Slovensko",
     "latitude": 48.70150109999999,
     "longitude": 20.8922303,
@@ -104,27 +187,53 @@
       "5 km"
     ],
     "distance_verbose": "10.4 km, 4.9 km",
-    "organizer": null,
+    "organizer": "Time4fun, o. z.",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://vsetkybehy.sk/podujatie/seria-adventnych-behov-2026-2",
+    "fb_link": "https://www.facebook.com/events/3-kolo-s%C3%A9ria-adventn%C3%BDch-behov-2026-medzev/1105927612230220/",
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
+    "price_tiers": [
+      {
+        "distance": "Detské behy 800 m",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "6 €",
+            "deadline": null,
+            "description": "Štartovné KIDS 6 €"
+          },
+          {
+            "label": "tier_2",
+            "price": "10 €",
+            "deadline": null,
+            "description": "Štartovné HOBBY 10 €"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://vsetkybehy.sk/register",
+    "race_info_url": "https://vsetkybehy.sk/podujatie/seria-adventnych-behov-2026-2",
+    "presumed_organizer_email": "kontakt@vsetkybehy.sk",
+    "website_emails_found": [
+      "kontakt@vsetkybehy.sk",
+      "privacy@vsetkybehy.sk"
+    ],
+    "description": "Séria Adventných behov - 3. kolo je bežecké podujatie konané 19. decembra 2026 v Medzeve v Košickom kraji. Organizátorom je Time4fun, o. z. Pretekári si môžu vybrať z tratí 4,9 km a 10,4 km, ktoré vedú po asfalte, šotoline a trailoch. Súčasťou sú aj detské behy na 800 m pre rôzne vekové kategórie. Podujatie je súčasťou série Adventných behov, ktorá združuje bežecké podujatia v obciach Košického kraja s bodovaným poradím.",
+    "course_highlights": [
+      "Trať vedie po asfalte, šotoline a trailoch",
+      "Dve hlavné trate: 4,9 km a 10,4 km",
+      "Pre deti sú pripravené behy na 800 m v rôznych vekových kategóriách"
+    ],
+    "additional": "Prezentácia a prevzatie štartových balíčkov je na mieste. Trať nemá občerstvovacie stanice. Vekové kategórie sú rozdelené podľa pohlavia a veku. Tempo a odhadovaný čas na trati sú uvedené pre obe hlavné trate.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.93,
     "sources": [
       "https://beh.sk/pretek/seria-adventnych-behov-3-kolo-4/"
     ],
@@ -143,8 +252,8 @@
   {
     "domain_name": "vianocny_beh_zilina",
     "name": "Vianočný beh Žilina",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20261219",
@@ -154,60 +263,132 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Teplička nad Váhom, Žilina District, Žilina Region, Slovensko",
-    "latitude": 49.2243653,
-    "longitude": 18.7936895,
+    "start_time": "08:30",
+    "location": "Vodné dielo Žilina, Žilina, Slovensko",
+    "latitude": 49.2027723,
+    "longitude": 18.8069316,
     "county": "Region of Žilina",
     "nearest_city": "Žilina",
     "nearby_cities": [
       "Žilina",
       "Martin"
     ],
-    "distances": "[\"118\", \"42.2\", \"21.1\", \"20\", \"13.7\", \"11\", \"10\", \"8.3\", \"7\", \"5\", \"3\", \"1\"]",
+    "distances": "[\"42.2\", \"21.1\", \"8.3\", \"1\"]",
     "distance_m": [
-      118000,
       42200,
       21100,
-      20000,
-      13700,
-      11000,
-      10000,
       8300,
-      7000,
-      5000,
-      3000,
       1000
     ],
     "distance_keywords": [
       "Maratón",
-      "Polmaratón",
-      "10 km",
-      "5 km",
-      "3000 meter"
+      "Polmaratón"
     ],
-    "distance_verbose": "118 km, Maratón, Polmaratón, 20 km, 13.7 km, 11 km, 10 km, 8.3 km, 7 km, 5 km, 3000 meter, 1 km",
-    "organizer": null,
+    "distance_verbose": "Maratón, Polmaratón, 8.3 km, 1 km",
+    "organizer": "Žilinská komunitná nadácia",
     "contact": null,
-    "website": null,
+    "website": "https://pretekaj.sk/vianocnybehzilina",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_range": "Krátka trať zdarma; ostatné trate 34 € s tematickým funkčným tričkom",
+    "price_tiers": [
+      {
+        "distance": "Maratón",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "17 €",
+            "deadline": "20261130",
+            "description": "17 € - pri registrácii do 30.11.2026"
+          },
+          {
+            "label": "tier_2",
+            "price": "34 €",
+            "deadline": "20261115",
+            "description": "34 € - s jedinečným tématickým funkčným tričkom zn. MUSAI pri registrácii do 15.11.2026"
+          }
+        ],
+        "late_fee": {
+          "price": "25 €",
+          "deadline": "20261217"
+        }
+      },
+      {
+        "distance": "Polmaratón",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "17 €",
+            "deadline": "20261130",
+            "description": "17 € - pri registrácii do 30.11.2026"
+          },
+          {
+            "label": "tier_2",
+            "price": "34 €",
+            "deadline": "20261115",
+            "description": "34 € - s jedinečným tématickým funkčným tričkom zn. MUSAI pri registrácii do 15.11.2026"
+          }
+        ],
+        "late_fee": {
+          "price": "25 €",
+          "deadline": "20261217"
+        }
+      },
+      {
+        "distance": "Stredná trať",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "17 €",
+            "deadline": "20261130",
+            "description": "17 € - pri registrácii do 30.11.2026"
+          },
+          {
+            "label": "tier_2",
+            "price": "34 €",
+            "deadline": "20261115",
+            "description": "34 € - s jedinečným tématickým funkčným tričkom zn. MUSAI pri registrácii do 15.11.2026"
+          }
+        ],
+        "late_fee": {
+          "price": "25 €",
+          "deadline": "20261217"
+        }
+      },
+      {
+        "distance": "Krátka trať",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "0 €",
+            "deadline": "20261130",
+            "description": "0 € - Krátka trať (limit 100 bežcov/do 15 rokov)"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20261217",
+    "registration_url": "https://pretekaj.sk/sk/podujatia/vianocnybehzilina/registration",
+    "race_info_url": "https://pretekaj.sk/sk/podujatia/vianocnybehzilina/info/propozicie",
+    "presumed_organizer_email": "info@pretekaj.sk",
+    "website_emails_found": [
+      "info@pretekaj.sk",
+      "nieco@domena.sk"
+    ],
+    "description": "Vianočný beh Žilina je tradičný bežecký závod, ktorý sa koná na Vodnom diele Žilina. Tento 25. ročník ponúka rôzne trate vrátane maratónu, polmaratónu, strednej a krátkej trate, vhodné pre širokú škálu bežcov. Podujatie organizuje Žilinská komunitná nadácia v spolupráci s mestom Žilina a Cyklistickou Detskou Tour. Bežci môžu očakávať kvalitnú organizáciu, občerstvenie na trati a hodnotné ceny pre najlepších v kategóriách. Atmosféra podujatia je priateľská a vhodná pre športových nadšencov všetkých vekových kategórií.",
+    "course_highlights": [
+      "Trate vedú okolo Vodného diela Žilina",
+      "Štart maratónu o 8:30, ostatné trate štartujú o 10:30",
+      "Pitný režim zabezpečený pre maratóncov a polmaratóncov"
+    ],
+    "additional": "Registrácia bola ukončená z dôvodu naplnenia účastníckeho limitu a nebude možná ani na mieste. Prihlásení účastníci majú rezervovanú vianočnú kapustnicu. Káva a čaj sú k dispozícii za symbolickú cenu v stane. Štart maratónu je o 8:30, ostatné trate štartujú o 10:30. Štart a prezentácia prebieha v stane pri reštaurácii Na vodnom - Extreme Park. Pre vopred prihlásených účastníkov je pripravená vianočná kapustnica. Pitný režim na trati je zabezpečený pre polmaratóncov a maratóncov.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.96,
     "sources": [
       "https://www.bezeckypretek.sk/vianocny-beh-zilina-teplicka-nad-vahom-2026/"
     ],
@@ -326,16 +507,16 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Bratislava I, Bratislava, Slovensko",
-    "latitude": 48.147136,
-    "longitude": 17.1023435,
+    "start_time": "11:00",
+    "location": "Eurovea Promenade, Bratislava, Slovensko",
+    "latitude": 48.1405418,
+    "longitude": 17.1200429,
     "county": "Region of Bratislava",
     "nearest_city": "Bratislava",
     "nearby_cities": [
       "Bratislava"
     ],
-    "distances": "[\"534\", \"50\", \"42.2\", \"22\", \"21.098\", \"16\", \"11.6\", \"11.5\", \"11\", \"10\", \"6\", \"5\", \"3\", \"1\"]",
+    "distances": "[\"534\", \"50\", \"42.2\", \"22\", \"21.098\", \"16\", \"11.6\", \"11.5\", \"11\", \"10\", \"6\", \"5\", \"3\", \"1\", \"0.8\", \"0.1\"]",
     "distance_m": [
       534000,
       50000,
@@ -350,7 +531,9 @@
       6000,
       5000,
       3000,
-      1000
+      1000,
+      800,
+      100
     ],
     "distance_keywords": [
       "50 km",
@@ -360,28 +543,60 @@
       "5 km",
       "3000 meter"
     ],
-    "distance_verbose": "534 km, 50 km, Maratón, 22 km, Polmaratón, 16 km, 11.6 km, 11.5 km, 11 km, 10 km, 6 km, 5 km, 3000 meter, 1 km",
-    "organizer": null,
+    "distance_verbose": "534 km, 50 km, Maratón, 22 km, Polmaratón, 16 km, 11.6 km, 11.5 km, 11 km, 10 km, 6 km, 5 km, 3000 meter, 1 km, 0.8 km, 0.1 km",
+    "organizer": "Rozbehaj sa",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://www.rozbehajsa.sk/nase-behy/christmas-run/christmas-run-propozicie/",
+    "fb_link": "https://www.facebook.com/events/eurovea/christmasrun-bratislava-2026/1700213278420419/",
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_range": "25 € online; 30 € na mieste pri voľnej kapacite; detské behy zdarma",
+    "price_tiers": [
+      {
+        "distance": "5 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "25 €",
+            "deadline": null,
+            "description": "25 € – registrácia online"
+          },
+          {
+            "label": "tier_2",
+            "price": "30 €",
+            "deadline": null,
+            "description": "30 € – registrácia na mieste (v prípade voľnej kapacity)"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20261218",
+    "registration_url": "https://www.rozbehajsa.sk/nase-behy/christmas-run/christmas-run-propozicie/",
+    "race_info_url": "https://www.rozbehajsa.sk/nase-behy/christmas-run/christmas-run-propozicie/",
+    "presumed_organizer_email": "christmasrun@rozbehajsa.sk",
+    "website_emails_found": [
+      "christmasrun@rozbehajsa.sk",
+      "ChristmasRun-Logo@2x.png",
+      "ChristmasRun-Logo@2x-300x48.png",
+      "NitraNightRun-Logo@2x.png",
+      "NitraNightRun-Logo@2x-300x40.png",
+      "NewtonRun-Logo@2x.png",
+      "HalloweenRun-Logo@2x.png",
+      "HalloweenRun-Logo@2x-300x32.png"
+    ],
+    "description": "Christmas Run Bratislava je najvianočnejší beh v Bratislave, ktorý sa koná priamo na Eurovea promenáde pri Dunaji. Tento 5 km beh spája športový zážitok s dobročinným účelom, pričom výťažok z podujatia je venovaný občianskemu združeniu Pre detský život. Okrem hlavného behu sú pripravené aj detské behy pre rôzne vekové kategórie, ktoré sú zadarmo a bez registrácie. Podujatie ponúka profesionálne meranie času, občerstvenie v cieli a originálnu účastnícku medailu.",
+    "course_highlights": [
+      "Trasa je čiastočne asfaltová",
+      "Štart a cieľ na Eurovea promenáde pri Dunaji",
+      "Detské behy pre rôzne vekové kategórie zadarmo"
+    ],
+    "additional": "Prezentácia a výdaj štartových čísiel je v deň preteku od 8:30 do 10:30 v priestore štartu. Počas podujatia je zabezpečená úschovňa a šatne, zdravotná a záchranná služba. Meranie času zabezpečuje Big-agency Slovakia s.r.o. pomocou čipovej technológie. Po behu je tombola, ktorej výťažok ide na dobročinný účel. Prepis účastníka na inú osobu je možný do 18.12.2026 za poplatok 5 €. Štartovné na 5 km zahŕňa čipové meranie času, občerstvenie v cieli, medailu, úschovňu, šatne a zdravotnú službu.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.96,
     "sources": [
       "https://www.bezeckypretek.sk/christmas-run-bratislava-bratislava-i-2026/"
     ],
@@ -984,8 +1199,8 @@
   {
     "domain_name": "stefansky_beh",
     "name": "Štefanský beh",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20261226",
@@ -995,49 +1210,70 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "CSS Toplianska, Bardejov, Slovensko",
-    "latitude": 49.1502422,
-    "longitude": 21.3216383,
-    "county": "Region of Prešov",
-    "nearest_city": "Prešov",
+    "start_time": "13:00",
+    "location": "Hotel Kultúra, Mostová ulica, Ružomberok, Slovensko",
+    "latitude": 49.0826305,
+    "longitude": 19.3023511,
+    "county": "Region of Žilina",
+    "nearest_city": "Liptovský Mikuláš",
     "nearby_cities": [
-      "Prešov"
+      "Liptovský Mikuláš",
+      "Martin"
     ],
-    "distances": "[\"10\", \"3\"]",
+    "distances": "[\"10\", \"5\"]",
     "distance_m": [
       10000,
-      3000
+      5000
     ],
     "distance_keywords": [
       "10 km",
-      "3000 meter"
+      "5 km"
     ],
-    "distance_verbose": "10 km, 3000 meter",
-    "organizer": null,
+    "distance_verbose": "10 km, 5 km",
+    "organizer": "Mesto Ružomberok a Občianske združenie Ružomberok v pohybe",
     "contact": null,
-    "website": null,
+    "website": "https://www.ruzomberok.sk/podujatia/liptovsky-stefansky-beh/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "všetky trate",
+        "tiers": [],
+        "late_fee": {
+          "price": "8,00€",
+          "deadline": "20261226"
+        }
+      }
+    ],
+    "registration_close_date": "20261226",
+    "registration_url": "https://casomierapt.com/2024/12/liptovsky-stefansky-beh-2024-registracia/",
+    "race_info_url": "https://www.ruzomberok.sk/podujatia/liptovsky-stefansky-beh/",
+    "presumed_organizer_email": "info@ruzomberok.eu",
+    "website_emails_found": [
+      "info@ruzomberok.eu",
+      "tomas.gazdarica@gmail.com",
+      "icon@180.png",
+      "icon@48.png",
+      "icon@192.png"
+    ],
+    "description": "Mesto Ružomberok a Občianske združenie Ružomberok v pohybe vás srdečne pozývajú na VII. ročník Liptovského Štefanského behu, ktorý sa uskutoční 26. decembra 2026. Pretekári si môžu vybrať medzi krátkou hobby traťou 5 km a hlavnou traťou 10 km, obe vedené po asfaltovom povrchu s hromadným štartom pred Hotelom Kultúra v Ružomberku. Podujatie je vhodné pre širokú verejnosť vrátane rôznych vekových kategórií a hobby bežcov. Prezentácia pretekárov prebehne v Kultúrnom dome A. Hlinku v deň pretekov od 11:00 do 12:30 hod., pričom štart je o 13:00 hodine.",
+    "course_highlights": [
+      "Dve trate: hobby 5 km a hlavná 10 km",
+      "Povrch asfaltový, štart a cieľ pred Hotelom Kultúra",
+      "Prezentácia v Kultúrnom dome A. Hlinku"
+    ],
+    "additional": "Štartovné je potrebné uhradiť bankovým prevodom na účet uvedený na stránke s poznámkou meno a priezvisko. Vyhlásenie výsledkov je o 14:30 a ukončenie pretekov o 15:00.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.82,
     "sources": [
       "https://beh.sk/pretek/stefansky-beh-11/",
-      "https://beh.sk/pretek/stefansky-beh-11-2/"
+      "https://beh.sk/pretek/stefansky-beh-11-2/",
+      "https://www.bezeckypretek.sk/liptovsky-stefansky-ruzomberok-2026/"
     ],
     "consolidated_ids": [
       "716acdb7-938f-4102-87bc-5f5b12ba158b"
@@ -1049,7 +1285,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261218"
   },
   {
     "domain_name": "zimny_beh_zdravia_trnava",
@@ -1253,79 +1489,6 @@
     ],
     "consolidated_ids": [
       "166139c3-c284-4d2f-9902-6140755379d7"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261218",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
-  },
-  {
-    "domain_name": "liptovsky_stefansky_beh",
-    "name": "Liptovský štefanský beh",
-    "type": "other",
-    "type_local": "Ostatné",
-    "race_dates": [
-      [
-        "20261226",
-        "20261226"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Ružomberok, Okres Ružomberok, Žilinský kraj, Slovensko",
-    "latitude": 49.0066812,
-    "longitude": 19.2875904,
-    "county": "Region of Žilina",
-    "nearest_city": "Liptovský Mikuláš",
-    "nearby_cities": [
-      "Liptovský Mikuláš",
-      "Martin"
-    ],
-    "distances": "[\"50\", \"18\", \"10\", \"5\"]",
-    "distance_m": [
-      50000,
-      18000,
-      10000,
-      5000
-    ],
-    "distance_keywords": [
-      "50 km",
-      "10 km",
-      "5 km"
-    ],
-    "distance_verbose": "50 km, 18 km, 10 km, 5 km",
-    "organizer": null,
-    "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://www.bezeckypretek.sk/liptovsky-stefansky-ruzomberok-2026/"
-    ],
-    "consolidated_ids": [
-      "01a89af1-c390-4aec-bd4e-b1c7b7d2e404"
     ],
     "supplied_ids": [],
     "supplied_at": null,
@@ -6358,8 +6521,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Kuchajda Swimming Pool Grounds, Bratislava, Slovensko",
+    "start_time": "10:00",
+    "location": "Kuchajda swimming-pool complex, Bratislava, Slovensko",
     "latitude": 48.1691036,
     "longitude": 17.1446742,
     "county": "Region of Bratislava",
@@ -6367,33 +6530,38 @@
     "nearby_cities": [
       "Bratislava"
     ],
-    "distances": "[\"3.218\"]",
+    "distances": "[\"3.22\", \"0.2\"]",
     "distance_m": [
-      3218
+      3220,
+      200
     ],
     "distance_keywords": [],
-    "distance_verbose": "3.22 km",
-    "organizer": null,
+    "distance_verbose": "3.22 km, 0.2 km",
+    "organizer": "Sri Chinmoy Marathon Team",
     "contact": null,
-    "website": null,
+    "website": "https://sk.srichinmoyraces.org/2mile_bratislava/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "Zdarma",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://sk.srichinmoyraces.org/2mile_bratislava/#race-info",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Beh 2 míle Bratislava je pravidelný bežecký závod organizovaný Sri Chinmoy Marathon Team v areáli kúpaliska Kuchajda. Preteká sa na trati dlhé 2 míle (3,218 km) s kategóriami pre deti, juniorov, ženy, mužov a veteránov. Registrácia prebieha priamo na mieste pred štartom a účasť je bezplatná. Pretekári sú bodovaní podľa počtu účastníkov v kategóriách a môžu získať bonusové body za zlepšenie svojho najlepšieho času v roku. Podujatie podporuje komunitu a sebaprekonávanie.",
+    "course_highlights": [
+      "Trať dlhá 2 míle (3,218 km)",
+      "Preteky sa konajú v areáli kúpaliska Kuchajda v Bratislave",
+      "Kategórie pre deti, juniorov, ženy, mužov a veteránov"
+    ],
+    "additional": "Registrácia prebieha priamo na mieste pri volejbalovom ihrisku od 9:30 hod. Štart je o 10:00 hod. Na konci roka sa vyhlási \"amnestia\", kedy sa zrušia 2 mesiace s najnižším počtom bodov. Pri rovnosti bodov rozhoduje rok narodenia a najlepší čas v danom roku. Detské behy majú približne 200 m a sú určené deťom do 13 rokov vrátane. Prezentácia a registrácia na mieste prebiehajú pri volejbalovom ihrisku.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://beh.sk/pretek/beh-2-mile-bratislava-4-kolo-17/"
     ],
@@ -8520,8 +8688,8 @@
   {
     "domain_name": "ultra_kras",
     "name": "Ultra Kras",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270424",
@@ -8531,47 +8699,59 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Cieľ sa nachádza na parkovisku vedľa kina Hviezda v Turni nad Bodvou",
+    "start_time": "07:00",
+    "location": "Parkovisko pri kine Hviezda, Turňa nad Bodvou, Slovensko",
     "latitude": 48.6004957,
     "longitude": 20.8775607,
     "county": "Region of Košice",
     "nearest_city": "Košice",
     "nearby_cities": [],
-    "distances": "[\"57\", \"55\", \"10\", \"5\"]",
+    "distances": "[\"57\"]",
     "distance_m": [
-      57000,
-      55000,
-      10000,
-      5000
+      57000
     ],
-    "distance_keywords": [
-      "50 km",
-      "10 km",
-      "5 km"
-    ],
-    "distance_verbose": "57 km, 55 km, 10 km, 5 km",
+    "distance_keywords": [],
+    "distance_verbose": "57 km",
     "organizer": "OZ Cassovia Trail Runners",
     "contact": null,
     "website": "https://www.cassoviatrailrunners.sk/preteky/ultra-kras-55/",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
+    "fb_link": "https://www.facebook.com/CassoviaTrailRunners",
+    "ig_link": "https://www.instagram.com/cassoviatrailrunners",
+    "price_range": "65 EUR",
+    "price_tiers": [
+      {
+        "distance": "Ultra Kras 57 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "65 EUR",
+            "deadline": null,
+            "description": "65 EUR za jedného účastníka"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Ultra Kras je horský ultramaratón s dĺžkou 57 km a prevýšením 2400 metrov, ktorý vedie Národným parkom Slovenský kras. Štart aj cieľ sú v Turni nad Bodvou, pričom pretek má časový limit 12 hodín. Pretek je súčasťou Slovenskej Ultratrailovej Ligy a ponúka náročnú trasu s viacerými občerstvovacími a kontrolnými bodmi. Prezentácia pretekárov prebieha deň pred štartom a v deň preteku, pričom štart je spoločný o 7:00 ráno.",
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.cassoviatrailrunners.sk/preteky/ultra-kras-55/",
+    "presumed_organizer_email": "info@cassoviatrailrunners.sk",
+    "website_emails_found": [
+      "info@cassoviatrailrunners.sk"
+    ],
+    "description": "Ultra Kras je horský ultramaratón s dĺžkou 57 km a prevýšením 2400 metrov, ktorý vedie Národným parkom Slovenský kras. Štart aj cieľ sú v Turni nad Bodvou, pričom trať ponúka náročný terén s časovým limitom 12 hodín. Pretek je súčasťou Slovenskej Ultratrailovej Ligy a je určený pre mužov aj ženy. Organizátori kladú dôraz na povinnú výbavu a elektronickú časomiery na kontrolných bodoch a občerstvovacích staniciach. Limit účastníkov je 250 bežcov.",
+    "course_highlights": [
+      "57 km dlhá horská trať s prevýšením +2400 m",
+      "Vedie Národným parkom Slovenský kras",
+      "Elektronická časomiera na kontrolných bodoch a občerstvovacích staniciach"
+    ],
+    "additional": "Prezentácia pretekárov je v piatok večer a v sobotu ráno pred štartom. Časový limit na dokončenie je 12 hodín, cieľ je na parkovisku vedľa kina Hviezda v Turni nad Bodvou. Trať bola mierne upravená kvôli nepriechodnosti zelenej turistickej značky, GPX súbor a profil trate sú aktualizované. Kapacita je obmedzená na 250 účastníkov. Pretek je určený bežcom od 18 rokov a časový limit trate je 12 hodín.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://www.cassoviatrailrunners.sk/preteky/ultra-kras-55/"
     ],
@@ -9715,8 +9895,8 @@
   {
     "domain_name": "mintal_nemciansky_beh",
     "name": "Mintal Nemčiansky beh",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270501",
@@ -9727,44 +9907,50 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Nemce (BB), Nemce (BB), OÚ Nemce",
-    "latitude": 48.7646331,
-    "longitude": 19.1844937,
+    "location": "Obecný úrad Nemce, Nemce, Slovensko",
+    "latitude": 48.7640454,
+    "longitude": 19.1838394,
     "county": "Region of Banská Bystrica",
     "nearest_city": "Banská Bystrica",
     "nearby_cities": [
       "Banská Bystrica"
     ],
-    "distances": "[\"10.6\", \"1\"]",
+    "distances": "[\"10.6\", \"5.15\", \"1\"]",
     "distance_m": [
       10600,
+      5150,
       1000
     ],
     "distance_keywords": [
-      "10 km"
+      "10 km",
+      "5 km"
     ],
-    "distance_verbose": "10.6 km, 1 km",
-    "organizer": "Marathon Banska Bystrica, s.r.o., ON-POINT o.z.",
+    "distance_verbose": "10.6 km, 5.15 km, 1 km",
+    "organizer": "Marathon Banská Bystrica, s.r.o., ON-POINT o.z., Nemciansky Beh OZ",
     "contact": null,
-    "website": "https://beh.sk/pretek/adrim-nemciansky-beh-13/",
+    "website": "https://www.nemcianskybeh.sk",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.nemcianskybeh.sk",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Mintal Nemčiansky beh je bežecké podujatie v obci Nemce, ktoré ponúka trate pre deti aj dospelých. Preteky sa konajú na rôznych vzdialenostiach od 1 000 m pre deti až po 10,6 km pre dospelých. Trať vedie po poľnej ceste a spevnenom turistickom chodníku, čo zabezpečuje príjemný zážitok z behu v prírode. Podujatie je organizované Marathon Banská Bystrica, s.r.o., ON-POINT o.z. a Nemciansky Beh OZ a je vhodné pre širokú vekovú kategóriu bežcov.",
-    "course_highlights": [],
-    "additional": null,
+    "description": "Mintal Nemčiansky beh je bežecké podujatie v obci Nemce s trasami pre deti aj dospelých. Detské preteky vedú na 1 000 m, dospelí si môžu vybrať z tratí dlhých 5 150 m a 10 600 m. Beží sa po poľnej ceste a spevnenom turistickom chodníku v prírodnom prostredí. Podujatie pripravujú Marathon Banská Bystrica, s.r.o., ON-POINT o.z. a Nemciansky Beh OZ.",
+    "course_highlights": [
+      "Detská trať s dĺžkou 1 000 m",
+      "Dospelé trate na 5 150 m a 10 600 m",
+      "Poľná cesta a spevnený turistický chodník"
+    ],
+    "additional": "Kapacita podujatia je 1 000 účastníkov. Na tratiach nie sú povolené bežecké paličky ani beh so psom.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.83,
     "sources": [
       "https://beh.sk/pretek/adrim-nemciansky-beh-14/",
       "https://beh.sk/pretek/adrim-nemciansky-beh-13/"
@@ -10284,8 +10470,8 @@
   {
     "domain_name": "charitativny_beh_liskovskym_chotarom",
     "name": "Charitatívny beh Liskovským chotárom",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270501",
@@ -10295,10 +10481,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Lisková, Lisková, Základná škola, ul. Pod Chočom 550",
-    "latitude": 49.094612,
-    "longitude": 19.3574684,
+    "start_time": "10:45",
+    "location": "Základná škola, Pod Chočom 550, Lisková, Slovensko",
+    "latitude": 49.0890007,
+    "longitude": 19.3468557,
     "county": "Region of Žilina",
     "nearest_city": "Liptovský Mikuláš",
     "nearby_cities": [
@@ -10314,27 +10500,34 @@
       "5 km"
     ],
     "distance_verbose": "11 km, 5 km",
-    "organizer": "KST Lisková, Obec Lisková",
+    "organizer": "KST Lisková",
     "contact": null,
-    "website": "https://beh.sk/pretek/charitativny-beh-liskovskym-chotarom/",
+    "website": "https://vsetkybehy.sk/podujatie/charitativny-beh-liskovskym-chotarom-2027",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://vsetkybehy.sk/podujatie/charitativny-beh-liskovskym-chotarom-2027",
     "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Charitatívny beh Liskovským chotárom je bežecké podujatie v Liskovej, ktoré ponúka kategórie pre deti, dorast, juniorov, dospelých a hobby bežcov vrátane Nordic Walkingu. Štartuje sa pri Základnej škole na ulici Pod Chočom 550, pričom žiaci štartujú o 9:00 a hlavný a hobby beh o 10:45. Preteky sú vhodné pre širokú verejnosť a podporujú charitatívne účely. Organizátorom je Jozef Bukový, ktorý poskytuje informácie o podujatí.",
-    "course_highlights": [],
-    "additional": null,
+    "website_emails_found": [
+      "kontakt@vsetkybehy.sk",
+      "privacy@vsetkybehy.sk"
+    ],
+    "description": "Charitatívny beh Liskovským chotárom je bežecké podujatie konané v Liskovej, ktoré ponúka trať v dĺžkach 5 km a 11 km. Trate vedú po asfalte a terénnych cestách, čo zabezpečuje kombináciu pevného povrchu a prírodného terénu. Podujatie organizuje KST Lisková a štart je naplánovaný na 1. mája 2027 o 10:45 pri Základnej škole na ulici Pod Chočom 550. Beh je vhodný pre bežcov, ktorí hľadajú príjemný trailový zážitok v Žilinskom kraji.",
+    "course_highlights": [
+      "Trate vedú po asfalte a terénnych cestách",
+      "Dve disciplíny: 5 km a 11 km trail",
+      "Štart a cieľ pri Základnej škole v Liskovej"
+    ],
+    "additional": "Pretek sa koná pri Základnej škole, ul. Pod Chočom 550 v Liskovej. Povrch trate je kombináciou asfaltu a terénnych ciest. Spôsob prihlásenia nie je zverejnený, odporúča sa overiť u organizátora. Podujatie má charitatívny charakter; predchádzajúci ročník podporil Materské centrum Nevedko Ružomberok.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.86,
     "sources": [
       "https://beh.sk/pretek/charitativny-beh-liskovskym-chotarom-3/",
       "https://beh.sk/pretek/charitativny-beh-liskovskym-chotarom-2/"
@@ -10767,8 +10960,8 @@
   {
     "domain_name": "beh_2_mile_bratislava_4_kolo",
     "name": "Beh 2 míle Bratislava – 4. kolo",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20270502",
@@ -10782,8 +10975,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Kuchajda, Bratislava, Slovensko",
+    "start_time": "10:00",
+    "location": "Kuchajda Swimming Pool Grounds, Bratislava, Slovensko",
     "latitude": 48.1691036,
     "longitude": 17.1446742,
     "county": "Region of Bratislava",
@@ -10799,25 +10992,29 @@
     "distance_verbose": "3.22 km",
     "organizer": "Sri Chinmoy Marathon Team",
     "contact": null,
-    "website": "https://cs.srichinmoyraces.org/beh-2-m%C3%ADle-bratislava",
+    "website": "https://sk.srichinmoyraces.org/2mile_bratislava/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "Zdarma",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://sk.srichinmoyraces.org/2mile_bratislava/#race-info",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Beh 2 míle Bratislava je pravidelný bežecký závod na vzdialenosť 2 míle (3,218 km), ktorý sa koná v areáli kúpaliska Kuchajda v Bratislave. Organizuje ho Sri Chinmoy Marathon Team a je určený pre širokú verejnosť vrátane detí, juniorov, žien, mužov a veteránov. Registrácia prebieha priamo na mieste v deň preteku od 9:30, štart je o 10:00. Súťaž je súčasťou série pretekov, kde bežci zbierajú body do putovného pohára podľa kategórií a výkonov.",
-    "course_highlights": [],
-    "additional": null,
+    "description": "Beh 2 míle Bratislava je pravidelný bežecký závod organizovaný Sri Chinmoy Marathon Team v areáli kúpaliska Kuchajda. Pretek je určený pre širokú verejnosť vrátane detí, juniorov, žien, mužov a veteránov. Trať má dĺžku 2 míle (3,218 km) a deti bežia približne 200 metrov. Registrácia prebieha priamo na mieste pred štartom a štart je o 10:00 hodine. Súťaž je súčasťou série pretekov s bodovaním podľa kategórií a počtu účastníkov.",
+    "course_highlights": [
+      "Trať dlhá 2 míle (3,218 km)",
+      "Prezentácia a štart v areáli kúpaliska Kuchajda pri volejbalovom ihrisku",
+      "Kategórie pre deti, juniorov, ženy, mužov a veteránov"
+    ],
+    "additional": "Registrácia prebieha priamo na mieste pri volejbalovom ihrisku od 9:30 hod. Štart je o 10:00 hod. Pretekári sú bodovaní podľa počtu účastníkov v kategóriách. Juniori a juniorky sú bodovaní samostatne. Na konci roka sa vyhlasuje amnestia, ktorá ruší dva mesiace s najnižším počtom bodov. Pri rovnosti bodov rozhoduje rok narodenia a najlepší čas v danom roku. Prezentácia a registrácia prebiehajú na mieste.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.78,
     "sources": [
       "https://beh.sk/pretek/beh-2-mile-bratislava-5-kolo-16/",
       "https://beh.sk/pretek/beh-2-mile-bratislava-5-kolo-17/",
@@ -11311,8 +11508,8 @@
   {
     "domain_name": "kosice_peace_half_marathon",
     "name": "Košice Peace Half marathon",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20270508",
@@ -11323,19 +11520,19 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Dolná brána, Hlavná ulica, Košice, Slovensko",
-    "latitude": 48.7189066,
-    "longitude": 21.2589859,
+    "location": "Immaculata, Hlavná ulica, Košice, Slovensko",
+    "latitude": 48.72280199999999,
+    "longitude": 21.2568058,
     "county": "Region of Košice",
     "nearest_city": "Košice",
     "nearby_cities": [
-      "Košice"
+      "Košice",
+      "Prešov"
     ],
-    "distances": "[\"21.1\", \"10\", \"5\", \"4.2\"]",
+    "distances": "[\"21.1\", \"10.55\", \"4.2\"]",
     "distance_m": [
       21100,
-      10000,
-      5000,
+      10550,
       4200
     ],
     "distance_keywords": [
@@ -11343,28 +11540,37 @@
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "Polmaratón, 10 km, 5 km, 4.2 km",
-    "organizer": "Maratónsky klub Košice, Progress Promotion Košice",
+    "distance_verbose": "Polmaratón, 10.55 km, 4.2 km",
+    "organizer": "Košice Marathon Events (KEME)",
     "contact": null,
     "website": "https://www.kosicemarathon.com/kphm/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "27–30 €",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Košice Peace Half Marathon je tradičný polmaratónsky beh, ktorý sa koná v historickom centre Košíc. Trať vedie po malebných uliciach mesta, vrátane Dolnej brány a Hlavnej ulice, a ponúka bežcom jedinečný zážitok v atmosfére mieru a športového ducha. Podujatie je súčasťou série bežeckých akcií v Košiciach a je organizované s dôrazom na kvalitu a bezpečnosť pre všetkých účastníkov.",
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.kosicemarathon.com/kphm/",
+    "presumed_organizer_email": "info@kosicemarathon.com",
+    "website_emails_found": [
+      "info@kosicemarathon.com",
+      "progress@progress.sk",
+      "KPHM-2026-plagat-210x300@2x.png",
+      "BAUERNEBLOV-DOM-foto_1280x757-300x177@2x.jpg"
+    ],
+    "description": "Košice Peace Half Marathon je tradičný polmaratónsky beh, ktorý sa koná v historickom centre Košíc. Trať vedie po mestských uliciach, ponúkajúc bežcom možnosť zažiť atmosféru mesta a zároveň si užiť kvalitný športový zážitok. Podujatie je súčasťou Košice Marathon Events a je známe svojou organizáciou a priaznivou atmosférou pre bežcov všetkých úrovní.",
+    "course_highlights": [
+      "Trať vedie historickým centrom Košíc",
+      "Mestské ulice s výhľadmi na významné pamiatky",
+      "Kvalitne zabezpečená a značená trasa"
+    ],
+    "additional": "Registrácia prebieha online. Pre polmaratón platí časový limit 2 hodiny a 45 minút; k dispozícii je úschovňa osobných vecí.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.87,
     "sources": [
       "https://www.bezeckypretek.sk/kosice-peace-half-marathon-2026/",
       "https://beh.sk/pretek/kosice-peace-half-marathon-8/",
@@ -14453,8 +14659,8 @@
   {
     "domain_name": "nize_linca",
     "name": "Niže Linča",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "terrain",
+    "type_local": "Terén",
     "race_dates": [
       [
         "20270522",
@@ -14465,7 +14671,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Zeleneč,, okr. rnava, Zeleneč,, okr. rnava, Vinohrady Zeleneč",
+    "location": "Vinohrady Zeleneč, Zeleneč, Trnava District, Slovensko",
     "latitude": 48.3313974,
     "longitude": 17.5984515,
     "county": "Region of Trnava",
@@ -14473,13 +14679,16 @@
     "nearby_cities": [
       "Trnava"
     ],
-    "distances": "[\"8\"]",
+    "distances": "[\"8\", \"3\"]",
     "distance_m": [
-      8000
+      8000,
+      3000
     ],
-    "distance_keywords": [],
-    "distance_verbose": "8 km",
-    "organizer": "Dobrovoľníci z obce Zeleneč, Obecný úrad Zeleneč, Vinársky spolok vinárov a vinohradníkov Zeleneč, DHZ Zeleneč, Zdravotnícka služba Zeleneč",
+    "distance_keywords": [
+      "3000 meter"
+    ],
+    "distance_verbose": "8 km, 3000 meter",
+    "organizer": null,
     "contact": null,
     "website": "https://beh.sk/pretek/nize-linca/",
     "fb_link": null,
@@ -14488,12 +14697,20 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Niže Linča je bežecké podujatie v Zeleneči, ktoré organizujú dobrovoľníci z obce spolu s miestnymi spolkami a zdravotníckou službou. Pretek je určený pre mužov, ženy a juniorov do 18 rokov, pričom súťaží sa aj o najrýchlejšieho linčana a linčanku. Štartovné zahŕňa vstup na degustáciu vína počas SvätoUrbanských slávností, čo podujatiu dodáva jedinečnú atmosféru a spája šport s kultúrou. Online registrácia bude spustená a pretek sa uskutoční.",
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://beh.sk/pretek/nize-linca/",
+    "presumed_organizer_email": "nizelinca@gmail.com",
+    "website_emails_found": [
+      "nizelinca@gmail.com",
+      "logo-beh-with-claim@2x.png",
+      "logo-beh-no-claim@2x.png"
+    ],
+    "description": "Niže Linča je bežecký pretek v Zeleneči, okr. Trnava, ktorý ponúka hlavný beh na 8 km a kratší 3 km beh zdravia cez vinohrady. Pretek je organizovaný dobrovoľníkmi z obce Zeleneč spolu s miestnymi spolkami a zdravotníckou službou. Súťažiť môžu muži a ženy v rôznych vekových kategóriách, pričom trať vedie malebným prostredím vinohradov. Pretek je vhodný pre bežcov rôznych úrovní a podporuje komunitného ducha a zdravý životný štýl.",
+    "course_highlights": [
+      "Hlavný beh na 8 km cez vinohrady",
+      "3 km beh zdravia cez vinohrady",
+      "Malebné prostredie Zeleneča a vinohradov"
+    ],
+    "additional": "Kategórie: Muži / Ženy do 39r., Muži / Ženy nad 40r., Najrýchlejší Linčan / Najrýchlejšia linčanka. Organizátori: Dobrovoľníci z obce Zeleneč, Obecný úrad Zeleneč, Vinársky spolok vinárov a vinohradníkov Zeleneč, DHZ Zeleneč, Zdravotnícka služba Zeleneč.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -15969,8 +16186,8 @@
   {
     "domain_name": "banskobystricky_maraton",
     "name": "Banskobystrický maratón",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20270605",
@@ -15981,7 +16198,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Banská Bystrica, Okres Banská Bystrica, Banskobystrický kraj",
+    "location": "Námestie pred Europa SC, Banská Bystrica, Slovensko",
     "latitude": 48.7304162,
     "longitude": 19.1361991,
     "county": "Region of Banská Bystrica",
@@ -15989,21 +16206,15 @@
     "nearby_cities": [
       "Banská Bystrica"
     ],
-    "distances": "[\"42\", \"21\", \"10\", \"5\"]",
+    "distances": "[\"10\"]",
     "distance_m": [
-      42000,
-      21000,
-      10000,
-      5000
+      10000
     ],
     "distance_keywords": [
-      "Maratón",
-      "Polmaratón",
-      "10 km",
-      "5 km"
+      "10 km"
     ],
-    "distance_verbose": "Maratón, Polmaratón, 10 km, 5 km",
-    "organizer": "Marathon Banska Bystrica s.r.o.",
+    "distance_verbose": "10 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.marathonbb.com/",
     "fb_link": null,
@@ -16012,12 +16223,21 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Banskobystrický maratón je najväčšie periodické športové podujatie na strednom Slovensku, ktoré ponúka magickú večernú atmosféru a rýchlu, zážitkovú trať s certifikáciou. Pretekári si môžu vybrať z viacerých disciplín vrátane maratónu, polmaratónu, desiatky, päťkilometrového behu STEFE a štafety. Trať je dobre zabezpečená s občerstvovacími stanicami a ozvučením, čo zaručuje kvalitný zážitok pre všetkých účastníkov. Podujatie je vhodné pre aktívnych bežcov aj rodiny, ktoré si chcú užiť pohyb a športovú atmosféru.",
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.marathonbb.com/",
+    "presumed_organizer_email": "peter@marathonbb.com",
+    "website_emails_found": [
+      "peter@marathonbb.com",
+      "miro@marathonbb.com",
+      "saska@marathonbb.com",
+      "lukas@marathonbb.com"
+    ],
+    "description": "Banskobystrický maratón je najväčšie periodické športové podujatie na strednom Slovensku, ktoré ponúka magickú, večernú a rýchlu trať s certifikáciou. Pretekári si môžu vybrať z viacerých disciplín vrátane maratónu, polmaratónu, štafety, desiatky a päťkilometrovej trate STEFE PÄŤKA, vhodnej pre všetkých aktívnych a rodiny. Trať je ozvučená a zabezpečuje zážitok s viacerými občerstvovacími stanicami. Podujatie je známe svojou atmosférou \"jeden za všetkých, všetci za jedného\" a kvalitnou organizáciou.",
+    "course_highlights": [
+      "Magický, večerný a rýchly maratón s certifikovanou traťou",
+      "Polmaratón s tromi rýchlymi okruhmi a 12 občerstvovacími stanicami",
+      "Superrýchla desiatka s minimálnym prevýšením"
+    ],
+    "additional": "Polmaratón je celá trať ozvučená. Štafeta pozostáva z 3 x 7 km úsekov. STEFE PÄŤKA je určená pre rodiny a aktívnych bežcov.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -16992,8 +17212,8 @@
   {
     "domain_name": "strecnianska_masla",
     "name": "Strečnianska mašľa",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270612",
@@ -17003,8 +17223,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Strečno, Žilina, Slovensko",
+    "start_time": "07:00",
+    "location": "Strečno, Žilina District, Slovensko",
     "latitude": 49.1865286,
     "longitude": 18.8673363,
     "county": "Region of Žilina",
@@ -17021,21 +17241,53 @@
       "50 km"
     ],
     "distance_verbose": "51 km",
-    "organizer": "Klub slovenských turistov UHLÍK Strečno",
+    "organizer": null,
     "contact": null,
     "website": "https://masla.strecno.eu/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
+    "price_tiers": [
+      {
+        "distance": "50 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "40 €",
+            "deadline": null,
+            "description": "50 km trasa – 40,- eur"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "25 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "28 €",
+            "deadline": null,
+            "description": "25 km trasa – 28,- eur"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Strečnianska mašľa je horský ultramaratón a diaľkový pochod okolo Strečna. Pretek ponúka dve trasy - náročnú 50 km trasu s prevýšením približne 2985 metrov a kratšiu 25 km trasu, ktorá je vhodná aj pre bežcov so psom. Trasy vedú po turisticky značených chodníkoch cez obe časti Malej Fatry a časťou národného parku, pričom štart a cieľ sú na futbalovom ihrisku Radinové v Strečne. Organizátori zabezpečujú štartovné balíčky, ceny pre najlepších a kvalitné podmienky pre účastníkov.",
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://terminovka.sk/registracia/strecnia-ma-sla",
+    "race_info_url": "https://masla.strecno.eu/informacie/",
+    "presumed_organizer_email": "dusan@durco.eu",
+    "website_emails_found": [
+      "dusan@durco.eu",
+      "poberta1@gmail.com"
+    ],
+    "description": "Strečnianska mašľa je horský ultramaratón a diaľkový pochod okolo Strečna, ktorý vedie cez obe časti Malej Fatry. Pretekári môžu súťažiť na trasách dlhých 50 km a 25 km, pričom trasa prechádza po turisticky značených chodníkoch a časťou národného parku. Podujatie ponúka kvalitné podmienky a štartovné balíčky pre účastníkov, pričom najlepší pretekári získavajú vecné a finančné ceny. Súčasťou programu je aj detský beh pre najmenších od 3 do 8 rokov na trávnatom ihrisku s prekážkami. Štart a cieľ všetkých trás je na futbalovom ihrisku Radinové v Strečne.",
+    "course_highlights": [
+      "Trasa vedie cez obe časti Malej Fatry s prevýšením približne +2985 m na 50 km trati",
+      "Prechádza po turisticky značených chodníkoch a územím národného parku s dodržiavaním označených chodníkov",
+      "Štart a cieľ na futbalovom ihrisku Radinové v Strečne"
+    ],
+    "additional": "Limit účastníkov: 300 pre 50 km, 300 pre 25 km, 50 pre 25 km so psom. Štartovné číslo a čip sú pridelené organizátorom a musia byť viditeľné počas celej účasti. Na občerstvovacích staniciach je potrebné mať vlastnú nádobu na pitie. Odporúčané vybavenie zahŕňa píšťalku a rolničky, najmä na 50 km trasu. Možnosť prespať v šatniach alebo stanoch na futbalovom ihrisku. Detský beh pre deti 3-8 rokov štartuje o 9:30 hod na trávnatom ihrisku s prekážkami.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -18493,8 +18745,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Kuchajda, Bratislava, Slovensko",
+    "start_time": "10:00",
+    "location": "Kuchajda Lake Swimming Pool Area, Bratislava, Slovensko",
     "latitude": 48.1691036,
     "longitude": 17.1446742,
     "county": "Region of Bratislava",
@@ -18508,21 +18760,38 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "3.22 km",
-    "organizer": "Sri Chinmoy Marathon Team",
+    "organizer": null,
     "contact": null,
     "website": "https://cs.srichinmoyraces.org/beh-2-m%C3%ADle-bratislava",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
+    "price_tiers": [
+      {
+        "distance": "2 míle",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "zdarma",
+            "deadline": null,
+            "description": "Štartovné zdarma."
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://cs.srichinmoyraces.org/beh-2-m%C3%ADle-bratislava",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Beh 2 míle Bratislava je pravidelný 2 míľový beh organizovaný Sri Chinmoy Marathon Teamom v areáli kúpaliska Kuchajda v Bratislave. Pretek je určený pre širokú škálu kategórií vrátane detí, juniorov, žien, mužov a veteránov. Registrácia prebieha priamo na mieste od 9:30 a štart je o 10:00 hod. Súčasťou je aj súťaž o Putovný pohár Sri Chinmoy Marathon Teamu, kde sa bežci bodujú podľa výkonov a účasti v jednotlivých kolách.",
-    "course_highlights": [],
-    "additional": null,
+    "description": "Beh 2 míle Bratislava je pravidelný bežecký závod organizovaný Sri Chinmoy Marathon Team v areáli kúpaliska Kuchajda. Preteká sa na trati dlhé 2 míle (3,218 km) s kategóriami pre deti, juniorov, ženy, mužov a veteránov. Registrácia prebieha priamo na mieste pri volejbalovom ihrisku od 9:30 a štart je o 10:00 hod. Súťaž je bodovaná podľa počtu účastníkov v kategóriách a podporuje sebaprekonávanie a komunitu bežcov.",
+    "course_highlights": [
+      "Trať dlhá 2 míle (3,218 km)",
+      "Prezentácia a štart v areáli kúpaliska Kuchajda pri volejbalovom ihrisku",
+      "Kategórie pre deti, juniorov, ženy, mužov a veteránov"
+    ],
+    "additional": "Pretekári sú bodovaní podľa počtu účastníkov v kategóriách, juniori a juniorky sú bodovaní samostatne. Na konci roka sa zrušia 2 mesiace s najnižším počtom bodov (amnestia). Pri rovnosti bodov rozhoduje rok narodenia a najlepší čas v danom roku.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -18745,8 +19014,8 @@
   {
     "domain_name": "malofatranska_stovka",
     "name": "Malofatranská stovka",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270626",
@@ -18757,25 +19026,26 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Malej Fatre, Žilina, Slovensko",
-    "latitude": 49.1937147,
-    "longitude": 19.0082391,
+    "location": "Terchová, Žilina District, Slovensko",
+    "latitude": 49.2577041,
+    "longitude": 19.0315262,
     "county": "Region of Žilina",
-    "nearest_city": "Martin",
+    "nearest_city": "Žilina",
     "nearby_cities": [
-      "Martin",
-      "Žilina"
+      "Žilina",
+      "Martin"
     ],
-    "distances": "[\"107\", \"56\"]",
+    "distances": "[\"105\", \"56\", \"35\"]",
     "distance_m": [
-      107000,
-      56000
+      105000,
+      56000,
+      35000
     ],
     "distance_keywords": [
       "100 km"
     ],
-    "distance_verbose": "107 km, 56 km",
-    "organizer": "o.z. SLOVAK ULTRA TRAIL",
+    "distance_verbose": "105 km, 56 km, 35 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.mfstovka.eu/",
     "fb_link": null,
@@ -18784,12 +19054,18 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Malofatranská stovka je horský ultramaratón v pohorí Malej Fatry, ktorý ponúka náročné trasy s výraznými stúpaniami a klesaniami. Pretek je určený pre skúsených bežcov s výbornou fyzickou kondíciou a prechádza celým pohorím vrátane Krivánskej a Lúčanskej Fatry. Podujatie je registrovaným členom ITRA a slúži ako kvalifikačný pretek pre ďalšie prestížne ultratraily. Organizátorom je Slovak Ultra Trail v spolupráci s dobrovoľníkmi a partnermi.",
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.mfstovka.eu/propozície",
+    "presumed_organizer_email": "mfstovka@gmail.com",
+    "website_emails_found": [
+      "mfstovka@gmail.com"
+    ],
+    "description": "Malofatranská stovka je amatérsky horský ultramaratón prechádzajúci celým pohorím Malá Fatra, vrátane Krivánskej a Lúčanskej Fatry. Pretek je náročný s výraznými stúpaniami, klesaniami a exponovanými miestami, vyžadujúcimi výbornú fyzickú kondíciu a skúsenosti s horskými pretekmi. Podujatie je registrovaným členom ITRA a uchádza sa o kvalifikačný štatút pre ďalšie prestížne preteky. Organizátorom je Slovak Ultra Trail, o.z., ktorý spolupracuje s dobrovoľníkmi a partnermi.",
+    "course_highlights": [
+      "Trasa vedie cez celé pohorie Malá Fatra (Krivánska a Lúčanská Fatra)",
+      "Výrazné stúpania a klesania s exponovanými miestami",
+      "Náročný horský terén s celkovým prevýšením až 7300 m na najdlhšej trase"
+    ],
+    "additional": "Registrácia na 13. ročník začína 12. januára 2027 o 20:00 hod. Pri registrácii je možné objednať špeciálne poistenie zásahu Horskej záchrannej služby v spolupráci s Allianz. K dispozícii je originálny merch vrátane funkčných tričiek, bavlnených tričiek a mikín s autorskou potlačou. Trasy sú dostupné v GPX formáte pre GPS zariadenia a hodinky.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -19821,8 +20097,8 @@
   {
     "domain_name": "nizkotatranska_stihacka",
     "name": "Nízkotatranská stíhačka",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270710",
@@ -19836,24 +20112,26 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Nízke Tatry, Banská Bystrica, Slovensko",
-    "latitude": 48.9223964,
-    "longitude": 19.6232616,
+    "start_time": "06:00",
+    "location": "Telgárt to Donovaly via the Low Tatras ridge, Slovensko",
+    "latitude": 48.8779231,
+    "longitude": 19.2239295,
     "county": "Region of Banská Bystrica",
-    "nearest_city": "Liptovský Mikuláš",
+    "nearest_city": "Banská Bystrica",
     "nearby_cities": [
-      "Liptovský Mikuláš"
+      "Banská Bystrica"
     ],
-    "distances": "[\"98.5\"]",
+    "distances": "[\"98.5\", \"49\"]",
     "distance_m": [
-      98500
+      98500,
+      49000
     ],
     "distance_keywords": [
-      "50 miles"
+      "50 miles",
+      "50 km"
     ],
-    "distance_verbose": "98.5 km",
-    "organizer": "Time out - OZ",
+    "distance_verbose": "98.5 km, 49 km",
+    "organizer": null,
     "contact": null,
     "website": "https://stihacka.hiking.sk/",
     "fb_link": null,
@@ -19861,13 +20139,19 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Nízkotatranská stíhačka (NTS) je ultra trail pretek jednotlivcov s hlavným okruhom dlhým 98 km vedúcim z Telgártu na Donovaly cez hlavný hrebeň Nízkych Tatier a polovičnou trasou s cieľom na Čertovici. Pretek je kvalifikačným podujatím pre Ultra-Trail du Mont-Blanc a je certifikovaný ITRA. Organizuje ho občianske združenie Time Out - OZ v spolupráci so STS HIKING a Slovak Ultratrail. NTS ponúka náročnú horskú trať s krásnymi výhľadmi a výzvami pre skúsených bežcov horských tratí.",
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://www.terminovka.sk/podujatie/nizkotatranska-stihacka",
+    "race_info_url": "https://stihacka.hiking.sk/o-stihacke/zakladne-info/",
+    "presumed_organizer_email": "stihacka@hiking.sk",
+    "website_emails_found": [
+      "stihacka@hiking.sk"
+    ],
+    "description": "Nízkotatranská stíhačka je náročný ultra trail pretek jednotlivcov, ktorý vedie z Telgártu na Donovaly cez hrebeň Nízkych Tatier. Trať má približne 99 km a pretekári prechádzajú po modro a červeno značených turistických chodníkoch, vrátane výstupu na Kráľovu hoľu. Pretek je určený pre skúsených bežcov, ktorí zvládnu horský terén a dlhé vzdialenosti. Organizátorom je občianske združenie Time out, ktoré zabezpečuje profesionálny priebeh podujatia s limitom 200 účastníkov.",
+    "course_highlights": [
+      "Trasa vedie po modro a červeno značených turistických chodníkoch cez Nízke Tatry",
+      "Výstup na Kráľovu hoľu ako jeden z vrcholov trate",
+      "Celková dĺžka trate približne 99 km s horským terénom a významným prevýšením"
+    ],
+    "additional": "Limit účastníkov je 200. Povinná prezentácia a brífing prebieha deň pred štartom v Telgárte. Prevoz batožiny (dropbag) je zabezpečený. Na trati sú kontrolné stanovištia a občerstvovacie body. Organizátor poskytuje zdravotnú pomoc a bezpečnostné opatrenia. Štart je v Telgárte, cieľ na Donovaloch.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -20240,8 +20524,8 @@
   {
     "domain_name": "kordicky_extrem",
     "name": "Kordícky Extrém",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270717",
@@ -20252,9 +20536,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Kordíky okr. B. Bystrica, Kordíky okr. B. Bystrica, Obecný úrad",
-    "latitude": 48.7717766,
-    "longitude": 19.0222315,
+    "location": "Obecný úrad, Kordíky, Banská Bystrica District, Slovensko",
+    "latitude": 48.7724386,
+    "longitude": 19.0227862,
     "county": "Region of Banská Bystrica",
     "nearest_city": "Banská Bystrica",
     "nearby_cities": [
@@ -20264,7 +20548,7 @@
     "distance_m": [],
     "distance_keywords": [],
     "distance_verbose": "Zmiešané vzdialenosti",
-    "organizer": "Marathon Banska Bystrica, s.r.o., ON-POINT o.z.",
+    "organizer": null,
     "contact": null,
     "website": "https://marathontour.sk/kordicky-extrem/",
     "fb_link": null,
@@ -20272,12 +20556,16 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
+    "registration_url": "https://marathontour.sk/wp-content/uploads/2026/11/propozicie_KE_2027.pdf",
+    "race_info_url": "https://marathontour.sk/wp-content/uploads/2026/11/propozicie_KE_2027.pdf",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Kordícky Extrém je náročný horský beh, ktorý vedie cez malebné okolie Kordíkov v okrese Banská Bystrica. Trať je určená pre bežcov, ktorí hľadajú extrémne výzvy v prírode s výrazným prevýšením a technickými úsekmi. Podujatie je súčasťou série Marathon Tour a ponúka jedinečný zážitok z behu v krásnom horskom prostredí. Organizátori vítajú všetkých bežcov, ktorí chcú otestovať svoju vytrvalosť a odvahu v tomto extrémnom teréne.",
-    "course_highlights": [],
+    "description": "Kordícky Extrém je náročný horský beh v okolí obce Kordíky v okrese Banská Bystrica. Trať vedie cez krásnu prírodu s výrazným prevýšením, ktoré preverí kondíciu a vytrvalosť bežcov. Pretek je určený pre skúsených bežcov, ktorí hľadajú výzvu v extrémnych podmienkach horského terénu. Organizátori zabezpečujú kvalitnú prípravu trate a podporu pretekárov počas celého podujatia.",
+    "course_highlights": [
+      "Horský terén s výrazným prevýšením",
+      "Trasa vedie cez malebnú prírodu okolia Kordíkov",
+      "Náročné úseky preverujúce vytrvalosť a kondíciu"
+    ],
     "additional": null,
     "images": [],
     "supplied_images": false,
@@ -21132,7 +21420,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Porúbka okr. Bardejov, Porúbka okr. Bardejov, Porúbka",
+    "location": "Porúbka, Bardejov District, Prešov Region, Slovensko",
     "latitude": 49.1989459,
     "longitude": 21.4268966,
     "county": "Region of Prešov",
@@ -21149,7 +21437,7 @@
       "5 km"
     ],
     "distance_verbose": "11.4 km, 5.7 km",
-    "organizer": "Spider Porúbka, Obecný úrad Porúbka",
+    "organizer": null,
     "contact": null,
     "website": "http://www.obec-porubka.sk/",
     "fb_link": null,
@@ -21158,9 +21446,12 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
+    "race_info_url": "http://www.obec-porubka.sk/",
+    "presumed_organizer_email": "webmaster@obec-porubka.sk",
+    "website_emails_found": [
+      "webmaster@obec-porubka.sk",
+      "obecporubka@gmail.com"
+    ],
     "description": "Porúbska 11-ka je bežecký pretek konaný v obci Porúbka v okrese Bardejov, ktorý sa vyznačuje mierne zvlneným, pahorkatinným až rovinatým terénom v nadmorskej výške 196 m. Trať vedie cez oblasť Karpatskej sústavy, ktorá ponúka kombináciu rovín a kopcov, ideálnu pre bežcov hľadajúcich príjemný a prírodný beh. Pretek je organizovaný obcou Porúbka a je súčasťou miestnych športových aktivít s tradíciou a komunitným duchom. Podujatie je vhodné pre širokú verejnosť a podporuje aktívny životný štýl v regióne.",
     "course_highlights": [],
     "additional": null,
@@ -21343,8 +21634,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Kuchajda, Bratislava, Slovensko",
+    "start_time": "10:00",
+    "location": "Areál kúpaliska Kuchajda, Bratislava, Slovensko",
     "latitude": 48.1691036,
     "longitude": 17.1446742,
     "county": "Region of Bratislava",
@@ -21358,7 +21649,7 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "3.22 km",
-    "organizer": "Sri Chinmoy Marathon Team",
+    "organizer": null,
     "contact": null,
     "website": "https://cs.srichinmoyraces.org/beh-2-m%C3%ADle-bratislava",
     "fb_link": null,
@@ -21367,12 +21658,16 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://cs.srichinmoyraces.org/beh-2-m%C3%ADle-bratislava",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Beh 2 míle Bratislava je pravidelný bežecký závod organizovaný Sri Chinmoy Marathon Teamom v areáli kúpaliska Kuchajda v Bratislave. Pretek je na vzdialenosť 2 míle (3,218 km) s kategóriami pre deti, juniorov, ženy, mužov a veteránov. Registrácia prebieha priamo na mieste od 9:30 a štart je o 10:00. Súťaž je súčasťou série pretekov, kde bežci zbierajú body do putovného pohára podľa výkonov a účasti v jednotlivých kolách.",
-    "course_highlights": [],
-    "additional": null,
+    "description": "Beh 2 míle Bratislava je pravidelný bežecký závod organizovaný Sri Chinmoy Marathon Team v areáli kúpaliska Kuchajda. Preteká sa na trati dlhé 2 míle (3,218 km) s kategóriami pre deti, juniorov, ženy, mužov a veteránov. Registrácia prebieha priamo na mieste pred štartom a štart je o 10:00 hod. Pretekári sú bodovaní podľa počtu účastníkov v kategóriách s možnosťou získania bonusových bodov za zlepšenie času v roku. Podujatie je otvorené pre širokú bežeckú komunitu a ponúka príležitosť na sebaprekonávanie.",
+    "course_highlights": [
+      "Trať dlhá 2 míle (3,218 km)",
+      "Prezentácia a štart v areáli kúpaliska Kuchajda pri volejbalovom ihrisku",
+      "Kategórie pre deti, juniorov, ženy, mužov a veteránov"
+    ],
+    "additional": "Registrácia prebieha priamo na mieste pri volejbalovom ihrisku od 9:30 hod. Pretekári sú bodovaní podľa počtu účastníkov v kategóriách, juniori a juniorky sú bodovaní samostatne. Na konci roka sa vyhlasuje amnestia, ktorá ruší dva mesiace s najnižším počtom bodov. Pri rovnosti bodov rozhoduje rok narodenia a najlepší čas v danom roku.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -21413,8 +21708,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Kavečany - Košice, Kavečany - Košice, Futbalový štadión",
+    "start_time": "09:00",
+    "location": "Futbalový štadión, Kavečany, Košice, Slovensko",
     "latitude": 48.7754724,
     "longitude": 21.2058968,
     "county": "Region of Košice",
@@ -21432,21 +21727,46 @@
       "Polmaratón"
     ],
     "distance_verbose": "Polmaratón, 7 km",
-    "organizer": "TJ Mladosť Kavečany a MÚ MČ Košice - Kavečany",
+    "organizer": null,
     "contact": null,
     "website": "https://beh.sk/pretek/maly-kaveciansky-maraton-17/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
+    "price_tiers": [
+      {
+        "distance": "21 km",
+        "tiers": [],
+        "late_fee": {
+          "price": "20 €",
+          "deadline": null
+        }
+      },
+      {
+        "distance": "7 km",
+        "tiers": [],
+        "late_fee": {
+          "price": "17 €",
+          "deadline": null
+        }
+      }
+    ],
+    "registration_close_date": "20270807",
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Malý Kavečianský maratón je bežecké podujatie v Kavečanoch pri Košiciach, ktoré ponúka trate 21 km a 7 km, ako aj detské behy. Pretek sa štartuje na futbalovom štadióne a je určený pre širokú škálu kategórií od detí až po veteránov. Organizátorom je TJ Mladosť Kavečany spolu s Mestskou časťou Košice - Kavečany. Podujatie je vhodné pre bežcov rôznych vekových kategórií a výkonnostných úrovní, pričom štartovné je dostupné za priaznivé ceny s možnosťou online registrácie.",
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://beh.sk/pretek/maly-kaveciansky-maraton-17/",
+    "presumed_organizer_email": "semrakova.m@gmail.com",
+    "website_emails_found": [
+      "semrakova.m@gmail.com",
+      "logo-beh-with-claim@2x.png",
+      "logo-beh-no-claim@2x.png"
+    ],
+    "description": "Malý Kavečianský maratón je bežecký pretek v krásnom prostredí Kavečian pri Košiciach, ktorý ponúka trate pre rôzne vekové kategórie vrátane detských behov. Preteky sa konajú na futbalovom štadióne a okolitých trasách, pričom štart je o 9:00 hod. Pretekárov čakajú trate 21 km a 7 km, ktoré sú vhodné pre širokú verejnosť a bežeckých nadšencov. Organizátorom je TJ Mladosť Kavečany spolu s Mestskou časťou Košice - Kavečany, ktorí zabezpečujú príjemnú atmosféru a kvalitnú organizáciu.",
+    "course_highlights": [
+      "Trate vedú okolo futbalového štadióna v Kavečanoch",
+      "Dostupné sú dve hlavné vzdialenosti: 21 km a 7 km",
+      "Preteky sú vhodné pre rôzne vekové kategórie vrátane detí"
+    ],
+    "additional": "Ženy nad 60 rokov a muži nad 70 rokov majú štartovné zdarma. Detské behy štartujú o 9:10 hod. Kategórie zahŕňajú detské, žiacke, dorastenecké a rôzne vekové skupiny mužov a žien.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -21577,8 +21897,8 @@
   {
     "domain_name": "vychodniarska",
     "name": "Východniarska",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270807",
@@ -21588,10 +21908,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Kluknava, parkovisko pred Kaštieľom hotela Biela dáma, čierny rytier – 8.8.2026 o 9:00",
-    "latitude": 48.9277934,
-    "longitude": 20.9417937,
+    "start_time": "09:00",
+    "location": "Kaštieľ hotela Biela dáma a čierny rytier, Kluknava, Slovensko",
+    "latitude": 48.9205695,
+    "longitude": 20.9388709,
     "county": "Region of Košice",
     "nearest_city": "Prešov",
     "nearby_cities": [
@@ -21605,21 +21925,40 @@
       "50 miles"
     ],
     "distance_verbose": "85 km",
-    "organizer": "Cassovia Trail Runners",
+    "organizer": null,
     "contact": null,
     "website": "https://www.cassoviatrailrunners.sk/vychodniarska/",
-    "fb_link": null,
-    "ig_link": null,
+    "fb_link": "https://www.facebook.com/CassoviaTrailRunners",
+    "ig_link": "https://www.instagram.com/cassoviatrailrunners",
     "price_range": null,
-    "price_tiers": [],
+    "price_tiers": [
+      {
+        "distance": "Východniarska",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "70 EUR",
+            "deadline": null,
+            "description": "Poplatok za štart jedného účastníka je 70 EUR."
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Východniarska je horský ultra trail a diaľkový pochod pre jednotlivcov, ktorý nadväzuje na populárnu Východniarsku stovku. Trasa vedie východnou časťou Slovenského rudohoria, prevažne cez Volovské vrchy, a ponúka náročný 85 km dlhý beh s prevýšením +4200 m. Štart je v Kluknave a cieľ v Kysaku, s časovým limitom 22 hodín. Podujatie je otvorené pre verejnosť s minimálnym vekom 18 rokov a vyžaduje riadnu registráciu a úhradu štartovného poplatku.",
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://www.cassoviatrailrunners.sk/prihlasenie/",
+    "race_info_url": "https://www.cassoviatrailrunners.sk/vychodniarska/",
+    "presumed_organizer_email": "info@cassoviatrailrunners.sk",
+    "website_emails_found": [
+      "info@cassoviatrailrunners.sk"
+    ],
+    "description": "Východniarska je ultra trailový a diaľkový pochod pre jednotlivcov, ktorý nadväzuje na populárnu Východniarsku stovku. Trasa vedie východnou časťou Slovenského rudohoria, prevažne cez Volovské vrchy, a ponúka náročný horský ultramaratón s dĺžkou 85 km a prevýšením +4200 m. Štart je v Kluknave a cieľ v Kysaku, s časovým limitom 22 hodín. Podujatie je otvorené pre verejnosť s minimálnym vekom 18 rokov a vyžaduje riadnu registráciu a úhradu štartovného poplatku. Organizátorom je OZ Cassovia Trail Runners.",
+    "course_highlights": [
+      "85 km dlhá trasa s prevýšením +4200 m",
+      "Prechod cez Volovské vrchy v Slovenskom rudohorí",
+      "Kontrolné a občerstvovacie stanice na trase s časovými limitmi"
+    ],
+    "additional": "Prezentácia prebieha vo štvrtok v Košiciach od 16:00 do 20:00 a v piatok 6. augusta 2027 od 18:00 do 23:00 v priestoroch Kaštieľa hotela Biela dáma Čierny rytier. Pred štartom je možnosť prespať v telocvični pri Základnej škole v Kluknave, vlastný karimatka a spacák sú potrebné. Na občerstvovaciu stanicu Vyšný Klátov (56 km) je možné poslať dropbag, ktorý treba odovzdať ráno pred štartom do 8:30 v telocvični ZŠ v Kluknave. Doprava do Kluknavy je možná vlakom a autobusom, odporúča sa prísť vlakom do Margecian a odtiaľ autobusom do Kluknavy.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -22263,8 +22602,8 @@
   {
     "domain_name": "stafetovy_beh_345_km_od_tatier_k_dunaju_jasna_bratislava",
     "name": "Štafetový beh 345 km od Tatier k Dunaju Jasná – Bratislava",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "relay",
+    "type_local": "Štafeta",
     "race_dates": [
       [
         "20270814",
@@ -22275,7 +22614,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Demänovská dolina, Demänovská dolina, Jasná, Demänovská dolina",
+    "location": "Jasná, Demänovská Dolina, Slovensko",
     "latitude": 48.9672697,
     "longitude": 19.5853853,
     "county": "Region of Žilina",
@@ -22291,21 +22630,52 @@
       "200 miles"
     ],
     "distance_verbose": "346 km",
-    "organizer": "Občianske združenie Pohyb ako dar",
+    "organizer": null,
     "contact": null,
     "website": "https://www.odtatierkdunaju.sk",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
+    "price_tiers": [
+      {
+        "distance": "Tímová registrácia",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "1050 €",
+            "deadline": "20261231",
+            "description": "60 tímov v termíne do 31.12.2026, limit na platbu 7 dní, najneskôr však do 31.12.2026."
+          },
+          {
+            "label": "tier_2",
+            "price": "1150 €",
+            "deadline": null,
+            "description": "61 tímov"
+          },
+          {
+            "label": "tier_3",
+            "price": "1250 €",
+            "deadline": null,
+            "description": "60 tímov"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Štafetový beh od Tatier k Dunaju je najväčší štafetový beh na Slovensku s dĺžkou trate 345 km. Tímy pozostávajúce zo 6 alebo 9 až 12 členov štartujú v Jasnej v Nízkych Tatrách a bežia nonstop cez deň aj noc, aby v cieli na nábreží Dunaja v Bratislave ukončili pretek. Trať je prevažne asfaltová s celkovým prevýšením približne 3990 metrov stúpania a 4870 metrov klesania. Bežci absolvujú 36 úsekov rôznej dĺžky a náročnosti, pričom každý člen tímu pri 12-člennom družstve beží tri úseky. Preteky sú výzvou pre tímového ducha a vytrvalosť v krásnom prostredí Slovenska.",
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://www.odtatierkdunaju.sk/index.php/sk/registracia/postup-registracie",
+    "race_info_url": "https://www.odtatierkdunaju.sk/index.php/sk/o-preteku/propozicie-behu",
+    "presumed_organizer_email": "beh345@odtatierkdunaju.sk",
+    "website_emails_found": [
+      "beh345@odtatierkdunaju.sk"
+    ],
+    "description": "Štafetový beh od Tatier k Dunaju je najväčší štafetový beh na Slovensku s dĺžkou trate 345 km. Tímy pozostávajú z 6 alebo 9 až 12 členov, ktorí bežia non-stop, striedajúc sa počas dňa aj noci. Štartuje sa v Jasnej v Nízkych Tatrách a cieľ je na Tyršovom nábreží v Bratislave. Trať vedie prevažne po asfaltových cestách s celkovým prevýšením približne 3990 metrov nahor a stratou 4870 metrov nadol. Bežci absolvujú 36 úsekov rôznej dĺžky a náročnosti, pričom každý člen tímu pri 12-člennom družstve beží tri úseky.",
+    "course_highlights": [
+      "345 km dlhý štafetový beh z Jasnej do Bratislavy",
+      "95 % trate vedie po asfalte, prevažne po cestách 2. a 3. triedy",
+      "Celkové prevýšenie cca +3990 m a strata cca -4870 m"
+    ],
+    "additional": "Trať tvorí 36 úsekov dlhých 7 až 12 km, každý bežec pri 12-člennom tíme absolvuje 3 úseky s odstupom 8-10 hodín, spolu cca 30 km. Organizátor poskytuje podrobný popis úsekov, mapy, výškové profily a charakteristiky pre bežcov aj motorové vozidlá. Kapitán tímu sa registruje ako užívateľ a zastupuje celý tím, členovia tímu nie sú užívateľmi stránky.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -22534,8 +22904,8 @@
   {
     "domain_name": "rusinska_100_a_66",
     "name": "Rusínska 100 a 66",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270821",
@@ -22546,9 +22916,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Stropkov, Stropkov, Námestie SNP",
-    "latitude": 49.2026115,
-    "longitude": 21.6518049,
+    "location": "Námestie SNP, Stropkov, Slovensko",
+    "latitude": 49.2022706,
+    "longitude": 21.652662,
     "county": "Region of Prešov",
     "nearest_city": "Prešov",
     "nearby_cities": [],
@@ -22561,7 +22931,7 @@
       "100 km"
     ],
     "distance_verbose": "110 km, 71 km",
-    "organizer": "Klub bežcov Stropkov",
+    "organizer": null,
     "contact": null,
     "website": "https://www.slovakultratrail.sk/news/rusinska-100-a-66/",
     "fb_link": null,
@@ -22570,12 +22940,18 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Rusínska 100 a 66 je neskoro letný ultrabeh a diaľkový pochod so štartom aj cieľom v meste Stropkov. Trasy vedú Ondavskou vrchovinou v Zemplínskej župe a pokračujú do Šarišskej župy cez mesto Svidník, prechádzajúc regiónom rusínskych obcí a po hranici s Poľskom. Trasa R100 sčasti prechádza chránenou krajinnou oblasťou Východné Karpaty. Podujatie je súčasťou Slovenskej Ultratrailovej Ligy a je certifikované u ITRA, zaradené medzi preteky ITRA National League. Organizátorom je o.z. Klub bežcov Stropkov, ktorý zabezpečuje srdečnú pohostinnosť a kvalitnú organizáciu.",
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.slovakultratrail.sk/news/rusinska-100-a-66/",
+    "presumed_organizer_email": "organizator@stropkovska20.sk",
+    "website_emails_found": [
+      "organizator@stropkovska20.sk"
+    ],
+    "description": "Rusínska 100 a 66 je neskoro letný ultrabeh a diaľkový pochod so štartom aj cieľom v meste Stropkov. Trasy vedú Ondavskou vrchovinou v Zemplínskej župe a pokračujú do susednej Šarišskej župy cez mesto Svidník, prechádzajúc regiónom rusínskych obcí a po hranici s Poľskom. Trasa R100 sčasti prechádza chránenou krajinnou oblasťou Východné Karpaty. Podujatie je súčasťou Slovenskej Ultratrailovej Ligy a je certifikované u ITRA, čo zaručuje vysokú kvalitu a náročnosť trate.",
+    "course_highlights": [
+      "Trasy vedú Ondavskou vrchovinou a cez región rusínskych obcí",
+      "Prechod po hranici s Poľskom a chránenou krajinnou oblasťou Východné Karpaty",
+      "Historické sakrálne stavby, vyhliadkové veže a množstvo národných kultúrnych pamiatok v okolí"
+    ],
+    "additional": "Rusínska 100 a 66 sú súčasťou 12. ročníka Slovenskej Ultratrailovej Ligy a sú zaradené medzi preteky ITRA National League. Trasy sú certifikované u ITRA (R100 za 5 bodov, R66 za 3 body). Podujatie je organizované o.z. Klub bežcov Stropkov a ponúka možnosť spoznať prírodné a kultúrne zaujímavosti regiónu.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -23133,8 +23509,8 @@
   {
     "domain_name": "minimaraton",
     "name": "Minimaratón",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "track",
+    "type_local": "Dráha",
     "race_dates": [
       [
         "20270822",
@@ -23144,8 +23520,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Banská Bystrica, Banská Bystrica, Atletický štadión na Štiavničkách",
+    "start_time": "09:00",
+    "location": "Atletický štadión na Štiavničkách, Banská Bystrica, Slovensko",
     "latitude": 48.7319629,
     "longitude": 19.1310516,
     "county": "Region of Banská Bystrica",
@@ -23159,7 +23535,7 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "0.4 km",
-    "organizer": "Marathon Banska Bystrica, s.r.o., ON-POINT OZ, Minimaratón OZ",
+    "organizer": null,
     "contact": null,
     "website": "https://minimaraton.sk/propozicie/",
     "fb_link": null,
@@ -23167,13 +23543,19 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Minimaratón je jedinečné bežecké podujatie určené výhradne pre rodiny s deťmi, ktoré sa koná na atletickom štadióne na Štiavničkách v Banskej Bystrici. Podujatie ponúka rôzne kategórie podľa veku detí, od najmenších bežcov po staršie deti, vrátane mamičiek s kočíkmi. Trať je prispôsobená vekovým skupinám, s okruhmi 400 m a 200 m. Okrem športového zážitku je pripravený aj sprievodný program s aktivitami pre deti a stretnutiami so športovcami. Každý účastník dostane pamätné štartové číslo, medailu a občerstvenie po dobehu.",
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://minimaraton.sk/",
+    "race_info_url": "https://minimaraton.sk/propozicie/",
+    "presumed_organizer_email": "info@marathonbb.com",
+    "website_emails_found": [
+      "info@marathonbb.com"
+    ],
+    "description": "Minimaratón v Banskej Bystrici je tradičné podujatie pre deti rôznych vekových kategórií, ktoré sa koná na atletickom štadióne na Štiavničkách. Deti bežia na tratiach dlhých 400 metrov alebo 200 metrov podľa veku, pričom súťažia v kategóriách od najmenších až po 12-ročných. Podujatie ponúka sprievodný program s aktivitami pre deti, detskú atletiku a stretnutia so športovcami, čím vytvára príjemnú rodinnú atmosféru. Po dobehnutí dostanú všetci účastníci pamätné medaily a občerstvenie, pričom najlepší v každej kategórii získajú diplomy a hodnotné ceny.",
+    "course_highlights": [
+      "Trať pre deti 11-12 rokov je jeden celý 400m okruh",
+      "Trať pre deti do 5 rokov je skrátená 200m trať",
+      "Prezentácia a štart prebieha na atletickom štadióne na Štiavničkách"
+    ],
+    "additional": "Štartovné zahŕňa pamätné štartové číslo, pamätnú medailu a občerstvenie po dobehu. Zdravotná služba bude k dispozícii v priestore štartu a cieľa. Nebudú k dispozícii úschovňa a šatne. Žrebovanie o hodnotné ceny pre prítomných účastníkov bude o 11:50.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -24542,8 +24924,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Kuchajda, Bratislava, Slovensko",
+    "start_time": "10:00",
+    "location": "Areál kúpaliska Kuchajda, Bratislava, Slovensko",
     "latitude": 48.1691036,
     "longitude": 17.1446742,
     "county": "Region of Bratislava",
@@ -24557,7 +24939,7 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "3.22 km",
-    "organizer": "Sri Chinmoy Marathon Team",
+    "organizer": null,
     "contact": null,
     "website": "https://cs.srichinmoyraces.org/beh-2-m%C3%ADle-bratislava",
     "fb_link": null,
@@ -24566,12 +24948,16 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://cs.srichinmoyraces.org/beh-2-m%C3%ADle-bratislava",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Beh 2 míle Bratislava je pravidelný 2 míľový bežecký závod organizovaný Sri Chinmoy Marathon Teamom v areáli kúpaliska Kuchajda v Bratislave. Preteky sú určené pre širokú verejnosť vrátane detí, juniorov, žien, mužov a veteránov, ktorí sú rozdelení do kategórií. Registrácia prebieha priamo na mieste pri volejbalovom ihrisku od 9:30, štart je o 10:00. Súťaž je súčasťou série pretekov, kde bežci zbierajú body do Putovného pohára Sri Chinmoy Marathon Teamu podľa svojich výkonov a veku.",
-    "course_highlights": [],
-    "additional": null,
+    "description": "Beh 2 míle Bratislava je pravidelný bežecký závod organizovaný Sri Chinmoy Marathon Team v areáli kúpaliska Kuchajda. Preteká sa na trati dlhosti 2 míle (3,218 km) s kategóriami pre deti, juniorov, ženy, mužov a veteránov. Registrácia prebieha priamo na mieste pred štartom a štart je o 10:00 hod. Súťaž je bodovaná podľa počtu účastníkov v kategóriách a podporuje sebaprekonávanie a športového ducha.",
+    "course_highlights": [
+      "Trať dlhá 2 míle (3,218 km)",
+      "Prezentácia a štart v areáli kúpaliska Kuchajda pri volejbalovom ihrisku",
+      "Kategórie pre deti, juniorov, ženy, mužov a veteránov"
+    ],
+    "additional": "Registrácia prebieha priamo na mieste pri volejbalovom ihrisku od 9:30 hod. Štart je o 10:00 hod. Deti bežia cca 200 m. Pretekári sú bodovaní podľa počtu účastníkov v kategóriách, juniori a juniorky sú bodovaní samostatne. Na konci roka sa zrušia 2 mesiace s najnižším počtom bodov (amnestia). Pri rovnosti bodov rozhoduje rok narodenia a najlepší čas v danom roku.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -26738,8 +27124,8 @@
   {
     "domain_name": "u_s_steel_family_run_minimaraton",
     "name": "U.S.Steel Family Run – Minimaratón",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20271002",
@@ -26767,21 +27153,50 @@
       "5 km"
     ],
     "distance_verbose": "4.2 km",
-    "organizer": "U. S. Steel Family Run",
+    "organizer": null,
     "contact": null,
     "website": "https://www.kosicemarathon.com/minimaraton/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "U. S. Steel Family Run - Minimaratón je bežecké podujatie v Košiciach, ktoré je súčasťou tradičného Medzinárodného maratónu mieru. Bežci všetkých vekových kategórií sú vítaní bez vekového obmedzenia. Podujatie sa riadi pravidlami World Athletics a Slovenského atletického zväzu, pričom organizátori zabezpečujú kvalitnú prípravu a organizáciu. Štart a cieľ sú situované na Hlavnej ulici v Košiciach, čo umožňuje atraktívny mestský beh.",
-    "course_highlights": [],
-    "additional": null,
+    "price_tiers": [
+      {
+        "distance": "Minimaratón",
+        "tiers": [
+          {
+            "label": "tier_2",
+            "price": "15 EUR",
+            "deadline": "20271002",
+            "description": "Pri registrácii a úhrade od 1. 7. 2026 : 15 EUR"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
+    "registration_close_date": "20271002",
+    "registration_url": "https://www.kosicemarathon.com/",
+    "race_info_url": "https://www.kosicemarathon.com/minimaraton/",
+    "presumed_organizer_email": "info@kosicemarathon.com",
+    "website_emails_found": [
+      "n-300x175@2x.jpg",
+      "REGISTRACIA-MMM2024-OTVORENA_foto_1280x757-300x177@2x.jpg",
+      "MMM_foto_1280x757-300x177@2x.jpg",
+      "info@kosicemarathon.com",
+      "BAUERNEBLOV-DOM-foto_1280x757-300x177@2x.jpg",
+      "progress@progress.sk",
+      "MINIMARATON_foto_1280x757-300x177@2x.jpg",
+      "Kto-prekona-rekord-21stor_1280x757-300x177@2x.jpg",
+      "KMSR-MMM2026_1280x757-300x177@2x.jpg",
+      "Tromso-AIMS2026_1280x757-300x177@2x.jpg",
+      "1-rok-MarathonPointu-MMM2026_1280x757-300x177@2x.jpg"
+    ],
+    "description": "Minimaratón je súčasťou podujatí Košického maratónu mieru, ktorý sa koná v historickom centre Košíc na Hlavnej ulici. Rodinný beh ponúka príležitosť pre všetky vekové kategórie a je organizovaný s dôrazom na bezpečnosť a pohodlie účastníkov. Trať vedie mestským prostredím s výhľadmi na významné pamiatky mesta, čo robí z behu príjemný zážitok pre bežcov aj ich rodiny. Podujatie je vhodné pre začiatočníkov aj skúsených bežcov, ktorí chcú zažiť atmosféru Košického maratónu.",
+    "course_highlights": [
+      "Trať vedie po Hlavnej ulici v Košiciach",
+      "Bežecký zážitok v historickom centre mesta",
+      "Prístupné pre všetky vekové kategórie a rodiny"
+    ],
+    "additional": "Štart a cieľ sú umiestnené na Hlavnej ulici medzi hotelom DoubleTree by Hilton a obchodným domom Dargov. Súčasťou štartovného je meranie času čipovou technológiou, medaila, občerstvenie, zdravotná služba a úschovňa osobných vecí. Registrovaní účastníci do 15. 8. 2026 môžu získať pamätné tričko.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -27250,8 +27665,8 @@
   {
     "domain_name": "medzinarodny_maraton_mieru",
     "name": "Medzinárodný maratón mieru",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20271003",
@@ -27284,7 +27699,7 @@
       "5 km"
     ],
     "distance_verbose": "Maratón, Polmaratón, 20 km, 4.2 km",
-    "organizer": "Maratónsky klub Košice",
+    "organizer": null,
     "contact": null,
     "website": "https://www.kosicemarathon.com/",
     "fb_link": null,
@@ -27292,13 +27707,28 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Medzinárodný maratón mieru v Košiciach je tradičný bežecký sviatok, ktorý sa koná na Hlavnej ulici. Organizovaný Maratónskym klubom Košice, ponúka maratónsku trať, polmaratón a ďalšie disciplíny, pričom štart a cieľ sú situované v centre mesta. Podujatie je známe svojou dlhou históriou a kvalitnou organizáciou, vrátane Majstrovstiev Slovenska v polmaratóne. Bežci môžu očakávať profesionálnu časomieru a bohatý sprievodný program.",
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "http://registration.kosicemarathon.com",
+    "race_info_url": "https://www.kosicemarathon.com/propozicie-mmm/",
+    "presumed_organizer_email": "info@kosicemarathon.com",
+    "website_emails_found": [
+      "Kto-prekona-rekord-21stor_1280x757-300x177@2x.jpg",
+      "KMSR-MMM2026_1280x757-300x177@2x.jpg",
+      "Tromso-AIMS2026_1280x757-300x177@2x.jpg",
+      "1-rok-MarathonPointu-MMM2026_1280x757-300x177@2x.jpg",
+      "info@kosicemarathon.com",
+      "BAUERNEBLOV-DOM-foto_1280x757-300x177@2x.jpg",
+      "progress@progress.sk",
+      "MMM_foto_1280x757-300x177@2x.jpg",
+      "PROGRAM-MMM-2015-foto_1280x757-300x177@2x.jpg",
+      "PRE-BEZCOV-I-DIVAKOV-foto_1280x757-300x177@2x.jpg"
+    ],
+    "description": "Medzinárodný maratón mieru v Košiciach je najstarším maratónom v Európe, ktorý ponúka rýchlu a technicky nenáročnú trať s minimálnym prevýšením. Trať vedie mestským okruhom s rozdielom výšok len 16,35 metra a celkovým stúpaním 74 metrov, čo umožňuje dosahovať výborné časy. Podujatie je vhodné pre širokú verejnosť vrátane elitných bežcov, štafiet, inline a handbike disciplín. Štart aj cieľ sú situované na Hlavnej ulici v Košiciach, čo vytvára príjemnú atmosféru pre bežcov aj divákov.",
+    "course_highlights": [
+      "Rýchla mestská trať s minimálnym prevýšením (16,35 m rozdiel medzi najnižším a najvyšším bodom)",
+      "Celkové stúpanie na maratónskej trati iba 74 metrov",
+      "Štart a cieľ na Hlavnej ulici medzi hotelom DoubleTree by Hilton a obchodným domom Dargov"
+    ],
+    "additional": "Registrácia prebieha výhradne online cez oficiálnu stránku. Štafety sú štvorčlenné s úsekmi 12 km, 9 km, 12 km a 9 km. Výdaj štartových čísel a kancelária organizačného výboru sú umiestnené v hoteli DoubleTree by Hilton a Kasárňach/Kulturparku v dňoch 2. až 4. októbra. K dispozícii sú aj sprievodné podujatia ako Medal Party, Expo, Košice Marathon Social Run a ďalšie.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -27389,8 +27819,8 @@
   {
     "domain_name": "javornicka_stovka",
     "name": "Javornícka stovka",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20271009",
@@ -27400,8 +27830,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Ubytovanie v Čadci",
+    "start_time": "07:00",
+    "location": "Čadca, Slovensko",
     "latitude": 49.43855509999999,
     "longitude": 18.7897828,
     "county": "Region of Žilina",
@@ -27417,7 +27847,7 @@
       "100 km"
     ],
     "distance_verbose": "105 km",
-    "organizer": "OZ Slovak Ultra Trail",
+    "organizer": null,
     "contact": null,
     "website": "https://www.javornicka100.sk",
     "fb_link": null,
@@ -27425,13 +27855,20 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Javornícka stovka je horský ultramaratón a diaľkový pochod, ktorý sa koná v oblasti Javorníkov. Bežci prechádzajú náročným horským terénom s viacerými kontrolnými bodmi a časovými limitmi. Podujatie je určené pre skúsených bežcov, ktorí hľadajú výzvu v krásnej prírode. Štart aj prezentácia prebiehajú v Čadci, cieľ je v Lysej pod Makytou. Organizátori kladú dôraz na bezpečnosť, povinnú výbavu a zdravotnú pomoc počas celej trasy.",
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://www.vysledkovyservis.sk",
+    "race_info_url": "https://www.javornicka100.sk/info",
+    "presumed_organizer_email": "javorniky100@gmail.com",
+    "website_emails_found": [
+      "javorniky100@gmail.com",
+      "prihlaska@vysledkovyservis.sk"
+    ],
+    "description": "Javornícka stovka je horský ultramaratón a diaľkový pochod, ktorý preverí vašu vôľu a vytrvalosť na 105-kilometrovej trase z Čadce do Lysej pod Makytou. Tento náročný beh je súčasťou Slovenskej Ultratrailovej Ligy a je certifikovaný ITRA s 4 bodmi, zároveň slúži ako kvalifikačný pretek pre Western States Endurance Run. Štartuje sa spoločným štartom z Matičného námestia v Čadci a trasa vedie cez krásne horské oblasti Javorníkov s viacerými občerstvovacími a kontrolnými stanovišťami. Organizátorom je občianske združenie Slovak Ultra Trail, ktoré zabezpečuje kompletný servis vrátane prezentácie, dopravy a ubytovania.",
+    "course_highlights": [
+      "Trasa dlhá 105 km vedúca z Čadce do Lysej pod Makytou cez horské oblasti Javorníkov",
+      "Sedem občerstvovacích staníc s nápojmi a jedlom, ktoré zároveň slúžia ako kontrolné stanovištia s elektronickou časomiery",
+      "Certifikovaná trasa ITRA s 4 bodmi a kvalifikácia na Western States Endurance Run"
+    ],
+    "additional": "Prezentácia účastníkov prebieha 9. októbra od 18:00 do 22:00 a 10. októbra od 5:30 do 6:40 v Dome kultúry v Čadci. Štart je spustený výstrelom štartovacej pištole. Počasie a aktuálne upozornenia sú oznámené pred štartom. Organizátor zabezpečuje dopravu späť z cieľa v Lysej pod Makytou do Čadce pre bežcov, ktorí si túto možnosť zvolia pri registrácii. Celkový časový limit pre dokončenie preteku je 27 hodín.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -28257,8 +28694,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "09:15",
-    "location": "Trnavský amfiteáter, Trnava, Slovensko",
+    "start_time": "09:00",
+    "location": "Trnavský amfiteáter, Halenárska 20, Trnava, Slovensko",
     "latitude": 48.3749043,
     "longitude": 17.593617,
     "county": "Region of Trnava",
@@ -28287,19 +28724,19 @@
     "website_emails_found": [
       "kontakt@behprvehonadychu.sk"
     ],
-    "description": "Beh prvého nádychu je benefičný beh v Trnave, ktorý podporuje Novorodenecké oddelenie Fakultnej nemocnice Trnava. Bežci si môžu vybrať medzi trasou 3,9 km alebo 7,8 km, pričom kratší okruh je možné absolvovať dvakrát. Podujatie ponúka medailu, občerstvenie v cieli a sprievodný program vrátane hudby a tanečných vystúpení. Cieľom je zlepšiť podmienky pre novopečené maminy a ich bábätká a zároveň vytvoriť príjemnú komunitnú atmosféru.",
+    "description": "Beh prvého nádychu je benefičný beh v Trnave, ktorý podporuje Novorodenecké oddelenie Fakultnej nemocnice Trnava. Bežci si môžu vybrať medzi dvoma vzdialenosťami - 3,9 km alebo 7,8 km, pričom kratší okruh je možné absolvovať dvakrát. Podujatie ponúka príjemnú atmosféru s hudbou, rozcvičkou, tanečnými vystúpeniami a sprievodným programom. Okrem športového zážitku bežci získajú medailu a občerstvenie v cieli, pričom prvých troch v kategóriách čakajú aj ceny od partnerov. Cieľom behu je nielen šport, ale aj pomoc a podpora novorodeneckého oddelenia.",
     "course_highlights": [
-      "3,9 km okruh v Parku Bela IV., ktorý je možné absolvovať dvakrát",
-      "Občerstvenie a podpora od basketbalistiek z Trnavskej Slávie na trati",
-      "Sprievodný program s hudbou, rozcvičkou a tanečným vystúpením"
+      "3,9 km okruh v Trnave s možnosťou absolvovania dvakrát pre vytrvalejších",
+      "Občerstvenie a podpora na trati v Parku Bela IV.",
+      "Hudobný a tanečný sprievodný program počas podujatia"
     ],
-    "additional": "Vyzdvihnutie štartovných čísiel od 8:30. Prví traja muži a ženy v kategóriách získajú malé ceny od partnerov. Po dobehu je pripravený sprievodný program a občerstvenie. Hľadá sa dobrovoľnícka pomoc na štarte a popri trati pre ľudí nad 18 rokov. V cieli je pripravené občerstvenie.",
+    "additional": "Vyzdvihnutie štartových čísiel od 8:30. Prví traja muži a ženy v kategóriách získajú ceny od partnerov. Podujatie hľadá dobrovoľníkov starších ako 18 rokov na pomoc pri organizácii. Po dobehu je pripravený sprievodný program a spokojný odchod k nedeľnému obedu. Pri predchádzajúcom ročníku bola účasť určená pre bežcov od 12 rokov a každý účastník dostal medailu.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.68,
+    "max_description_relevance": 0.87,
     "sources": [
       "https://beh.sk/pretek/beh-prveho-nadychu/",
       "https://beh.sk/pretek/beh-prveho-nadychu-2/"
@@ -29969,7 +30406,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Kuchajda, Bratislava, Slovensko",
+    "location": "Kuchajda Swimming Pool Grounds, Bratislava, Slovensko",
     "latitude": 48.1691036,
     "longitude": 17.1446742,
     "county": "Region of Bratislava",
@@ -29983,20 +30420,27 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "3.22 km",
-    "organizer": "Sri Chinmoy Marathon Team",
+    "organizer": null,
     "contact": null,
-    "website": "https://beh.sk/sutaz/beh-2-mile-bratislava-2025/",
+    "website": "https://beh.sk/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://beh.sk/",
     "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Beh 2 míle Bratislava je pravidelná bežecká súťaž na trati dlhosti 2 míle (3,218 km) s kategóriami pre deti, juniorov, ženy, mužov a veteránov. Preteky sa konajú v Bratislave na Kuchajde a organizuje ich Sri Chinmoy Marathon Team. Štart je tradične o 10:00 hod. a súčasťou sú aj detské behy na cca 200 metrov. Beh 2 míle Bratislava je súčasťou série kôl, ktoré sa konajú počas roka a ponúkajú príležitosť pre bežcov rôznych vekových kategórií a výkonnostných úrovní.",
-    "course_highlights": [],
+    "website_emails_found": [
+      "logo-beh-with-claim@2x.png",
+      "logo-beh-no-claim@2x.png"
+    ],
+    "description": "Beh 2 míle Bratislava je tradičný bežecký závod, ktorý sa koná v areáli kúpaliska Kuchajda v Bratislave. Prezentácia pre účastníkov prebieha pri volejbalovom ihrisku. Tento beh ponúka príležitosť pre rekreačných aj profesionálnych bežcov zažiť atmosféru športového podujatia v príjemnom prostredí mesta.",
+    "course_highlights": [
+      "Trať vedie v areáli kúpaliska Kuchajda",
+      "Prezentácia pri volejbalovom ihrisku",
+      "Bežecký závod na vzdialenosť 2 míle"
+    ],
     "additional": null,
     "images": [],
     "supplied_images": false,
@@ -30187,17 +30631,14 @@
     "nearby_cities": [
       "Michalovce"
     ],
-    "distances": "[\"19\", \"10\", \"5\"]",
+    "distances": "[\"10\"]",
     "distance_m": [
-      19000,
-      10000,
-      5000
+      10000
     ],
     "distance_keywords": [
-      "10 km",
-      "5 km"
+      "10 km"
     ],
-    "distance_verbose": "19 km, 10 km, 5 km",
+    "distance_verbose": "10 km",
     "organizer": "Obec Nižný Žipov",
     "contact": null,
     "website": "https://www.niznyzipov.sk/",
@@ -30220,13 +30661,13 @@
       "Pretek na 10 km s možnosťou inline varianty",
       "Atmosféra tradičného obecného športového podujatia"
     ],
-    "additional": "Súčasťou podujatia je aj inline pretek na rovnakej trati. Výsledky pretekov sú zverejňované na oficiálnej stránke obce. Organizátorom je Obec Nižný Žipov, ktorá zabezpečuje aj ďalšie služby a informácie pre účastníkov. V predchádzajúcom ročníku boli šatne v kultúrnom dome.",
+    "additional": "Súčasťou podujatia je aj inline pretek na rovnakej trati. Výsledky pretekov sú zverejňované na oficiálnej stránke obce. Organizátorom je Obec Nižný Žipov, ktorá zabezpečuje aj ďalšie služby a informácie pre účastníkov. Súčasťou podujatia býva aj inline pretek. Pretekári majú k dispozícii šatne v kultúrnom dome.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.77,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://beh.sk/pretek/zipovska-desiatka-19/",
       "https://www.terminovka.sk/podujatie/zipovska-desiatka",
@@ -35872,7 +36313,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": "10:00",
-    "location": "Kuchajda, Bratislava, Slovensko",
+    "location": "Kuchajda Lake, Bratislava, Slovensko",
     "latitude": 48.1691036,
     "longitude": 17.1446742,
     "county": "Region of Bratislava",
@@ -35898,13 +36339,13 @@
     "race_info_url": "https://cs.srichinmoyraces.org/beh-2-m%C3%ADle-bratislava#race-info",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Beh 2 míle Bratislava je pravidelný bežecký závod na vzdialenosť 2 míle (3,218 km) organizovaný Sri Chinmoy Marathon Team v areáli kúpaliska Kuchajda v Bratislave. Pretek sa koná v rôznych kategóriách vrátane detí, juniorov, žien, mužov a veteránov. Registrácia prebieha priamo na mieste pred štartom a štart je o 10:00 hod. Pretekári sú bodovaní podľa počtu účastníkov v kategóriách s možnosťou získania bonusových bodov za zlepšenie času v roku. Podujatie je bez štartovného a je vhodné pre širokú bežeckú komunitu.",
+    "description": "Beh 2 míle Bratislava je pravidelný bežecký závod organizovaný Sri Chinmoy Marathon Team v areáli kúpaliska Kuchajda. Preteká sa na trati dlhosti 2 míle (3,218 km) s kategóriami pre deti, juniorov, ženy, mužov a veteránov. Registrácia prebieha priamo na mieste pred štartom a štart je o 10:00 hod. Súťaž je bodovaná podľa počtu účastníkov v kategóriách a podporuje sebaprekonávanie a športového ducha.",
     "course_highlights": [
-      "Trať dlhá 2 míle (3,218 km) v areáli kúpaliska Kuchajda",
-      "Kategórie pre deti, juniorov, ženy, mužov a veteránov",
-      "Prezentácia a registrácia pri volejbalovom ihrisku"
+      "Trať dlhá 2 míle (3,218 km)",
+      "Prezentácia a štart v areáli kúpaliska Kuchajda pri volejbalovom ihrisku",
+      "Kategórie pre deti, juniorov, ženy, mužov a veteránov"
     ],
-    "additional": "Registrácia prebieha priamo na mieste od 9:30 hod. Štart je o 10:00 hod. Pretekári sú bodovaní podľa počtu účastníkov v kategóriách, juniori a juniorky sú bodovaní samostatne. Na konci roka sa zrušia 2 mesiace s najnižším počtom bodov (amnestia). Pri rovnosti bodov rozhoduje rok narodenia a najlepší čas v danom roku.",
+    "additional": "Registrácia prebieha priamo na mieste pri volejbalovom ihrisku od 9:30 hod. Štart je o 10:00 hod. Deti bežia cca 200 m. Pretekári sú bodovaní podľa počtu účastníkov v kategóriách, juniori a juniorky sú bodovaní samostatne. Na konci roka sa zrušia 2 mesiace s najnižším počtom bodov (amnestia). Pri rovnosti bodov rozhoduje rok narodenia a najlepší čas v danom roku.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -38398,8 +38839,8 @@
   {
     "domain_name": "beh_2_mile_bratislava_12_kolo",
     "name": "Beh 2 míle Bratislava – 12. kolo",
-    "type": "road",
-    "type_local": "Cestný beh",
+    "type": "terrain",
+    "type_local": "Terén",
     "race_dates": [
       [
         "20271205",
@@ -38410,9 +38851,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": "10:00",
-    "location": "Kuchajda, Bratislava, Slovensko",
-    "latitude": 48.1691036,
-    "longitude": 17.1446742,
+    "location": "Kuchajda Lake and Sports Area, Bratislava, Slovensko",
+    "latitude": 48.1477745,
+    "longitude": 17.1071553,
     "county": "Region of Bratislava",
     "nearest_city": "Bratislava",
     "nearby_cities": [
@@ -38424,31 +38865,31 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "3.22 km",
-    "organizer": "Sri Chinmoy Marathon Team",
+    "organizer": null,
     "contact": null,
     "website": "https://sk.srichinmoyraces.org/2mile_bratislava/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "Zdarma",
+    "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
     "race_info_url": "https://sk.srichinmoyraces.org/2mile_bratislava/#race-info",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Beh 2 míle Bratislava je pravidelný bežecký závod organizovaný Sri Chinmoy Marathon Team v areáli kúpaliska Kuchajda. Preteká sa na trati dlhosti 2 míle (3,218 km) s kategóriami pre deti, juniorov, ženy, mužov a veteránov. Registrácia prebieha priamo na mieste pred štartom a štart je o 10:00 hod. Podujatie podporuje športovcov všetkých vekových kategórií a ponúka bodovanie podľa účasti a výkonov v jednotlivých kategóriách.",
+    "description": "Beh 2 míle Bratislava je pravidelný bežecký závod organizovaný Sri Chinmoy Marathon Team v areáli kúpaliska Kuchajda. Pretekári majú na výber trať 2 míle (3,218 km) a detskú trať cca 200 metrov. Registrácia prebieha priamo na mieste pri volejbalovom ihrisku od 9:30, štart je o 10:00 hod. Súťažia kategórie detí, juniorov, žien, mužov a veteránov, pričom pretekári sú bodovaní podľa počtu účastníkov v kategóriách a môžu získať bonusové body za zlepšenie času v roku. Podujatie je otvorené pre všetkých a štartovné je zdarma.",
     "course_highlights": [
-      "Trať dlhá 2 míle (3,218 km)",
-      "Preteky sa konajú v areáli kúpaliska Kuchajda v Bratislave",
-      "Kategórie pre deti, juniorov, ženy, mužov a veteránov"
+      "Trať 2 míle (3,218 km) v areáli kúpaliska Kuchajda",
+      "Detská trať cca 200 metrov",
+      "Prezentácia a registrácia pri volejbalovom ihrisku"
     ],
-    "additional": "Registrácia prebieha priamo na mieste pri volejbalovom ihrisku od 9:30 hod. Štart je o 10:00 hod. Pretekári sú bodovaní podľa počtu účastníkov v kategóriách, juniori a juniorky majú samostatné bodovanie. Na konci roka sa vyhlasuje amnestia, ktorá ruší 2 mesiace s najnižším počtom bodov. Pri rovnosti bodov rozhoduje rok narodenia a najlepší čas v danom roku. Registrácia prebieha na mieste pri volejbalovom ihrisku od 9:30 a štart hlavného behu je o 10:00. Výsledné časy sa pri bodovaní série prepočítavajú podľa vekových koeficientov.",
+    "additional": "Štart je o 10:00 hod. Kategórie: deti (13 rokov a mladší), juniori, ženy, muži, veteránky, veteráni. Bodovanie podľa počtu účastníkov v kategóriách, bonusové body za zlepšenie času, amnestia na dve najhoršie účasti v roku.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.78,
+    "max_description_relevance": 0.0,
     "sources": [
       "https://beh.sk/pretek/beh-2-mile-bratislava-12-kolo-16/",
       "https://beh.sk/pretek/beh-2-mile-bratislava-12-kolo-17/"
@@ -38896,8 +39337,8 @@
   {
     "domain_name": "mikulassky_beh_na_tancovu",
     "name": "Mikulášsky beh na Tancovú",
-    "type": "road",
-    "type_local": "Cestný beh",
+    "type": "other",
+    "type_local": "Ostatné",
     "race_dates": [
       [
         "20271211",
@@ -38907,10 +39348,10 @@
     "upcoming_dates": [],
     "date_status": "estimated",
     "estimated_dates": true,
-    "start_time": "09:00",
-    "location": "Kaplnka, Bytča, Slovensko",
-    "latitude": 49.225524,
-    "longitude": 18.5466254,
+    "start_time": null,
+    "location": "Bytča, Slovensko",
+    "latitude": 49.22252049999999,
+    "longitude": 18.5588046,
     "county": "Region of Žilina",
     "nearest_city": "Žilina",
     "nearby_cities": [
@@ -38925,70 +39366,31 @@
       "5 km"
     ],
     "distance_verbose": "12 km, 5 km",
-    "organizer": "Občianske združenie Behači Bytča a okolie",
+    "organizer": null,
     "contact": null,
     "website": "https://behaci.sk/beh",
-    "fb_link": "https://www.facebook.com/events/byt%C4%8Da-kaplnka/6-mikul%C3%A1%C5%A1sky-beh-na-tancov%C3%BA/1108457651750315/",
+    "fb_link": null,
     "ig_link": null,
-    "price_range": "20–90 €",
-    "price_tiers": [
-      {
-        "distance": "12 km beh",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "20 €",
-            "deadline": null,
-            "description": "Štartovné 20 € pri predregistrácii"
-          }
-        ],
-        "late_fee": null
-      },
-      {
-        "distance": "5 km chôdza",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "20 €",
-            "deadline": null,
-            "description": "Štartovné 20 € pri predregistrácii"
-          }
-        ],
-        "late_fee": null
-      },
-      {
-        "distance": "Beh trojíc",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "20 €",
-            "deadline": null,
-            "description": "Štartovné 20 € pri predregistrácii"
-          }
-        ],
-        "late_fee": null
-      }
-    ],
+    "price_range": null,
+    "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://behaci.sk/beh/propozicie",
-    "race_info_url": "https://behaci.sk/beh/propozicie",
-    "presumed_organizer_email": "behacibo@gmail.com",
-    "website_emails_found": [
-      "behacibo@gmail.com"
-    ],
-    "description": "Mikulášsky beh na Tancovú je každoročný charitatívny beh organizovaný občianskym združením Behači Bytča a okolie, ktorý sa uskutoční v Kaplnke, Bytči. Tento 6. ročník ponúka bežcom a vyznávačom pohybu možnosť zapojiť sa do 12 km behu alebo 5 km chôdze (nordic walking) v príjemnom prostredí starej asfaltovej cesty cez les a lúku. Celý výťažok z pretekov je venovaný na podporu rehabilitácií po ťažkej nehode. Atmosféra podujatia je priateľská a rodinná, s občerstvením na trati aj v cieli a možnosťou zapojiť sa do tomboly.",
+    "registration_url": null,
+    "race_info_url": "https://behaci.sk/beh",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Mikulášsky beh na Tancovú je každoročný dobročinný beh organizovaný Občianskym združením Behači Bytča a okolie. Uskutoční sa 11. decembra 2027 pri Kaplnke v Bytči a je určený pre rekreačných bežcov a vyznávačov pohybu na čerstvom vzduchu. Tento beh má charitatívny charakter, pričom celý výťažok je venovaný na pomoc tým, ktorí to potrebujú. Bežci sa môžu tešiť na príjemnú atmosféru a podporu dobrej veci.",
     "course_highlights": [
-      "12 km beh po starej asfaltovej ceste cez les a lúku",
-      "5 km chôdza (nordic walking) po hrádzi vhodná pre rodiny a seniorov",
-      "Charitatívny charakter s podporou rehabilitácií po ťažkej nehode"
+      "Beh sa koná pri Kaplnke v Bytči",
+      "Charitatívny beh s podporou finančnej pomoci potrebným",
+      "Určený pre rekreačných bežcov a vyznávačov pohybu na čerstvom vzduchu"
     ],
-    "additional": "Registrácia prebieha od 09:00 do 10:30, noví pretekári sa môžu registrovať aj na mieste v deň preteku. Každý účastník dostane pamätnú medailu a občerstvenie na trati aj v cieli. Súčasťou podujatia je tombola s možnosťou zakúpenia lístkov v zázemí pretekov. Parkovanie je zabezpečené na viacerých miestach vrátane Námestia SR, kde je cez víkend zadarmo. Organizátori poskytujú vykurovaný stan na zohrievanie. Podujatie je charitatívne; výťažok poputuje Rudovi Šamánkovi na rehabilitácie po ťažkej nehode. Štafeta trojíc má 12 km.",
+    "additional": "Organizátor informuje o novinkách prostredníctvom pravidelného newslettera. Bežci môžu získať aktuálne informácie a novinky prihlásením sa na odber newslettera na stránke.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.89,
+    "max_description_relevance": 0.0,
     "sources": [
       "https://beh.sk/pretek/mikulassky-beh-na-tancovu-3/",
       "https://www.terminovka.sk/podujatie/mikulassky-beh-na-tancovu"
@@ -39003,13 +39405,13 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261218"
   },
   {
     "domain_name": "krupansky_snow_run",
     "name": "Krupanský Snow Run",
-    "type": "road",
-    "type_local": "Cestný beh",
+    "type": "other",
+    "type_local": "Ostatné",
     "race_dates": [
       [
         "20271211",
@@ -39038,12 +39440,12 @@
       "3000 meter"
     ],
     "distance_verbose": "6 km, 3000 meter",
-    "organizer": "Bežecký klub Dolná Krupá",
+    "organizer": null,
     "contact": null,
     "website": "https://www.bezeckyklubdk.sk/podujatia/krupansky-snow-run/1",
-    "fb_link": "https://www.facebook.com/events/doln%C3%A1-krup%C3%A1/krupansk%C3%BD-snow-run/1447338674255748/",
+    "fb_link": "https://www.facebook.com/BezeckyklubDolnaKrupa",
     "ig_link": "https://www.instagram.com/bk_dolna_krupa",
-    "price_range": "20 €",
+    "price_range": null,
     "price_tiers": [
       {
         "distance": "Krupanský Snow Run - BEH",
@@ -39075,21 +39477,22 @@
     "race_info_url": "https://www.bezeckyklubdk.sk/podujatia/krupansky-snow-run/1",
     "presumed_organizer_email": "bezeckyklub.dolnakrupa@gmail.com",
     "website_emails_found": [
-      "bezeckyklub.dolnakrupa@gmail.com"
+      "bezeckyklub.dolnakrupa@gmail.com",
+      "tombo@tombo.sk"
     ],
-    "description": "Krupanský Snow Run je zimný bežecký a nordic walking pretek konajúci sa v malebnom prostredí Starého mlyna v Dolnej Krupej. Pretek ponúka trať pre beh dlhú 6 km a trať pre nordic walking dlhú 3 km, vhodné pre širokú verejnosť a športových nadšencov. Podujatie organizuje Bežecký klub Dolná Krupá a je známe svojou priateľskou atmosférou a kvalitnou organizáciou. Štart je naplánovaný, pričom účastníci si môžu užiť zimnú prírodu a športové vyžitie.",
+    "description": "Krupanský Snow Run je zimný bežecký a nordic walking pretek konajúci sa v malebnom prostredí Dolnej Krupé. Pretek ponúka trať s dĺžkou 6 km pre bežcov a 3 km pre nordic walking, pričom štart je na mieste Starý mlyn. Podujatie je organizované Bežeckým klubom Dolná Krupá a je vhodné pre širokú verejnosť, ktorá si chce užiť šport v zimnej prírode. Atmosféra je priateľská a podujatie má limitovaný počet účastníkov, čo zaručuje pohodlný priebeh.",
     "course_highlights": [
-      "Beh na 6 km v zimnom prostredí Starého mlyna",
-      "Nordic walking trať dlhá 3 km",
-      "Malebná príroda Dolnej Krupej v zime"
+      "Bežecká trať dlhá 6 km v zimnom prostredí Dolnej Krupé",
+      "Nordic walking trať s dĺžkou 3 km",
+      "Štart a cieľ na lokalite Starý mlyn"
     ],
-    "additional": "Maximálny počet účastníkov je 250 pre každú disciplínu. Štart nordic walking je o 11:45, beh štartuje o 12:00. Miesto štartu je Starý mlyn, Dolná Krupá. V cieli aj na trati je občerstvenie. Štartovací balíček zahŕňa pamätnú medailu, štartovacie číslo s čipom, vianočnú kapustnicu a teplý čaj.",
+    "additional": "Maximálny počet účastníkov je 250 pre obe disciplíny. Štart nordic walking je o 11:45, bežecký štart o 12:00. Podujatie organizuje Bežecký klub Dolná Krupá, občianske združenie Horný Chríb. K dispozícii sú výsledkové listiny a profily tratí z predchádzajúcich ročníkov.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.95,
+    "max_description_relevance": 0.0,
     "sources": [
       "https://beh.sk/pretek/krupansky-snow-run-2/"
     ],
@@ -39103,7 +39506,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261218"
   },
   {
     "domain_name": "vianocny_beh_mesta_zlate_moravce",
@@ -39128,88 +39531,98 @@
     "nearby_cities": [
       "Nitra"
     ],
-    "distances": "[\"10\", \"8.5\", \"5\"]",
+    "distances": "[\"8.5\", \"5\"]",
     "distance_m": [
-      10000,
       8500,
       5000
     ],
     "distance_keywords": [
-      "10 km",
       "5 km"
     ],
-    "distance_verbose": "10 km, 8.5 km, 5 km",
-    "organizer": "Atletický klub Zlaté Moravce, Mesto Zlaté Moravce",
+    "distance_verbose": "8.5 km, 5 km",
+    "organizer": null,
     "contact": null,
     "website": "https://vsetkybehy.sk/podujatie/vianocny-beh-mesta-zlate-moravce-2026",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "10–15 €",
+    "price_range": null,
     "price_tiers": [
       {
-        "distance": "Trail 5 km",
+        "distance": "5 km Bežci",
         "tiers": [
           {
             "label": "tier_1",
             "price": "10 €",
             "deadline": null,
             "description": "Online registrácia 10 €"
-          }
-        ],
-        "late_fee": {
-          "price": "15 €",
-          "deadline": null
-        }
-      },
-      {
-        "distance": "Nordic Walking 5 km",
-        "tiers": [
+          },
           {
-            "label": "tier_1",
-            "price": "10 €",
+            "label": "tier_2",
+            "price": "15 €",
             "deadline": null,
-            "description": "Štartovné Online registrácia 10 €"
+            "description": "Registrácia na mieste 15 €"
           }
         ],
         "late_fee": null
       },
       {
-        "distance": "Trail 8,5 km",
+        "distance": "5 km Nordic Walking",
         "tiers": [
           {
             "label": "tier_1",
             "price": "10 €",
             "deadline": null,
             "description": "Online registrácia 10 €"
+          },
+          {
+            "label": "tier_2",
+            "price": "15 €",
+            "deadline": null,
+            "description": "Registrácia na mieste 15 €"
           }
         ],
-        "late_fee": {
-          "price": "15 €",
-          "deadline": null
-        }
+        "late_fee": null
+      },
+      {
+        "distance": "8,5 km Bežci",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "10 €",
+            "deadline": null,
+            "description": "Online registrácia 10 €"
+          },
+          {
+            "label": "tier_2",
+            "price": "15 €",
+            "deadline": null,
+            "description": "Registrácia na mieste 15 €"
+          }
+        ],
+        "late_fee": null
       }
     ],
-    "registration_close_date": null,
-    "registration_url": "https://vsetkybehy.sk/podujatie/vianocny-beh-mesta-zlate-moravce-2026",
+    "registration_close_date": "20271211",
+    "registration_url": "https://vsetkybehy.sk/register",
     "race_info_url": "https://vsetkybehy.sk/podujatie/vianocny-beh-mesta-zlate-moravce-2026",
     "presumed_organizer_email": "kontakt@vsetkybehy.sk",
     "website_emails_found": [
       "kontakt@vsetkybehy.sk",
       "privacy@vsetkybehy.sk"
     ],
-    "description": "Vianočný beh mesta Zlaté Moravce je tradičné bežecké podujatie, ktoré sa koná na Mestskom štadióne Calex v Zlatých Moravciach. Ponúka trate s prevažne nespevneným, trailovým povrchom v dĺžkach 5 km, 8,5 km a 10 km, vhodné pre rôzne vekové kategórie. Súčasťou podujatia je aj Nordic Walking na 5 km. Pretekári dostanú v cieli medailu a voucher na kapustnicu, pričom prvé tri miesta v každej kategórii sú odmenené vecnými cenami.",
+    "description": "Vianočný beh mesta Zlaté Moravce je tradičný bežecký závod, ktorý sa koná na mestskom štadióne Calex v Zlatých Moravciach. Pretekári si môžu vybrať z tratí 5 km a 8,5 km, ktoré vedú po povrchu z polovice šotoliny a z polovice lesa. Podujatie ponúka kategórie pre deti aj dospelých, pričom bežci dostanú v cieli účastnícku medailu a voucher na kapustnicu. Atmosféra je priateľská a vhodná pre všetky vekové kategórie, s občerstvením počas celého podujatia.",
     "course_highlights": [
-      "Prevažne nespevnená cesta s trailovým povrchom",
-      "Trate 5 km, 8,5 km a 10 km s rôznymi vekovými kategóriami",
-      "Štart a cieľ na Mestskom štadióne Calex v Zlatých Moravciach"
+      "Trať 5 km a 8,5 km s povrchom 50 % šotolina a 50 % les",
+      "Detské behy na dráhe mestského štadióna",
+      "Občerstvovačky s čajom počas celého podujatia"
     ],
-    "additional": "Prezentácia všetkých kategórií začína o 08:00. Registrácia na mieste je možná, ale počet miest pre behy na 5 km a 8,5 km je obmedzený. Vyhlásenie výsledkov žiackych kategórií je o 10:30, výsledky ostatných tratí od 14:30 do 15:00 pod tribúnou štadióna. Na štadióne sú k dispozícii šatne pod tribúnou. Parkovanie je zabezpečené pred zimným štadiónom.",
+    "additional": "Prezentácia všetkých kategórií začína o 08:00, žiacke kategórie štartujú o 10:30 na dráhe štadióna. Počas celého podujatia je k dispozícii čaj. Na štadióne sú šatne pod tribúnou. Vyhlásenie výsledkov pre dospelých kategórií je od 14:30 do 15:00 pod tribúnou štadióna. Každý pretekár dostane voucher na kapustnicu.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.88,
+    "max_description_relevance": 0.0,
     "sources": [
       "https://beh.sk/pretek/vianocny-beh-mesta-zlate-moravce-3/"
     ],
@@ -39223,13 +39636,13 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261218"
   },
   {
     "domain_name": "active_beh_na_luciu",
     "name": "Active beh na Luciu",
-    "type": "road",
-    "type_local": "Cestný beh",
+    "type": "terrain",
+    "type_local": "Terén",
     "race_dates": [
       [
         "20271211",
@@ -39240,56 +39653,102 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": "11:00",
-    "location": "Parkovisko nad konečnou zastávkou MHD Martin-Stráne, Martin, Slovensko",
-    "latitude": 49.083716,
-    "longitude": 18.8654805,
+    "location": "Martin, Žilina Region, Slovensko",
+    "latitude": 49.0616613,
+    "longitude": 18.9190235,
     "county": "Region of Žilina",
     "nearest_city": "Martin",
     "nearby_cities": [
       "Martin",
       "Žilina"
     ],
-    "distances": "[\"9\", \"5\", \"0.8\", \"0.6\", \"0.3\"]",
+    "distances": "[\"9\", \"5\"]",
     "distance_m": [
       9000,
-      5000,
-      800,
-      600,
-      300
+      5000
     ],
     "distance_keywords": [
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "9 km, 5 km, 0.8 km, 0.6 km, 0.3 km",
-    "organizer": "Active Team s.r.o.",
+    "distance_verbose": "9 km, 5 km",
+    "organizer": null,
     "contact": null,
     "website": "https://vsetkybehy.sk/podujatie/active-beh-na-luciu-2026",
-    "fb_link": "https://www.facebook.com/activekidsmt/posts/%EF%B8%8F-active-beh-na-luciu-u%C5%BE-13-decembra-v-martine-%EF%B8%8Fpr%C3%AD%C4%8F-si-zabehn%C3%BA%C5%A5-rozh%C3%BDba%C5%A5-sa-pre/1135805585202763/",
+    "fb_link": null,
     "ig_link": null,
-    "price_range": "Detské behy zdarma; 12 € za 5 km, 9 km alebo Nordic walking; 18 € pri registrácii na mieste",
-    "price_tiers": [],
+    "price_range": null,
+    "price_tiers": [
+      {
+        "distance": "Detské behy",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "0 €",
+            "deadline": null,
+            "description": "Bez štartovného 0 €"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "5 km Beh",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "12 €",
+            "deadline": null,
+            "description": "Od 02.11.2026 12 €"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "Nordic walking 5 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "12 €",
+            "deadline": null,
+            "description": "Od 02.11.2026 12 €"
+          }
+        ],
+        "late_fee": null
+      },
+      {
+        "distance": "9 km Beh",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "12 €",
+            "deadline": null,
+            "description": "Od 02.11.2026 12 €"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
-    "registration_url": null,
+    "registration_url": "https://vsetkybehy.sk/register",
     "race_info_url": "https://vsetkybehy.sk/podujatie/active-beh-na-luciu-2026",
-    "presumed_organizer_email": "kontakt@vsetkybehy.sk",
+    "presumed_organizer_email": null,
     "website_emails_found": [
       "kontakt@vsetkybehy.sk",
       "privacy@vsetkybehy.sk"
     ],
-    "description": "Active beh na Luciu je charitatívny bežecký závod, ktorý sa koná v Martine na parkovisku nad konečnou zastávkou MHD Martin-Stráne. Pretek ponúka rôzne disciplíny vrátane detských behov, 5 km behu, nordic walking a 9 km behu s prevýšením až 200 metrov. Účastníci dostanú štartovné číslo, čelenku a po dobehu kapustnicu. Vyhlásenie výsledkov a tombola sa uskutočnia po dobehnutí posledného účastníka.",
+    "description": "Active beh na Luciu je charitatívny bežecký závod v Martine, ktorý ponúka trate 5 km a 9 km s prevýšením až 200 metrov. Súčasťou podujatia sú aj detské behy s rôznou dĺžkou podľa vekových kategórií. Pretek je súčasťou charitatívnej bežeckej série a organizuje ho Active Team s.r.o. Účastníci získajú štartovné číslo, čelenku a po dobehu kapustnicu. Podujatie je vhodné pre bežcov rôznych vekových kategórií a úrovní.",
     "course_highlights": [
-      "Beh na 9 km s prevýšením 200 m",
-      "Beh na 5 km s prevýšením 160 m",
-      "Trasa vedie po ceste s možnosťou stiahnutia GPX súboru"
+      "Trať 9 km s prevýšením 200 m",
+      "Detské behy od 300 m do 800 m podľa veku",
+      "Trate vedú po ceste s prevýšením 160 až 200 m"
     ],
-    "additional": "Prezentácia pretekárov je v deň pretekov od 09:00 do 10:00. Registrácia na mieste je možná za 18 €. Vyhlásenie výsledkov a tombola sú naplánované na 13:00. Miesto konania je parkovisko nad konečnou zastávkou MHD Martin-Stráne. Štart 9 km a Nordic walkingu je o 11:00, 5 km o 11:15. Prezentácia prebieha v deň pretekov od 09:00 do 10:00. Štartovací balíček obsahuje štartovné číslo a čelenku; po dobehu je pripravená kapustnica. Štart a zázemie sú na parkovisku nad konečnou zastávkou MHD v Martin-Stráňach.",
+    "additional": "Registrácia na mieste možná za 18 €. Program: prezentácia 09:00 - 10:00, detské behy 10:15, štart 9 km a Nordic walking 11:00, štart 5 km 11:15, vyhlásenie výsledkov a tombola o 13:00. Štartovný balíček obsahuje štartovné číslo, čelenku a kapustnicu po dobehu. Parkovanie je zabezpečené na parkovisku nad konečnou zastávkou MHD Martin-Stráne.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.86,
+    "max_description_relevance": 0.0,
     "sources": [
       "https://www.terminovka.sk/podujatie/active-beh-na-luciu"
     ],
@@ -39303,7 +39762,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261218"
   },
   {
     "domain_name": "tony_treadmill_run",
@@ -39320,26 +39779,35 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": null,
-    "location": "PUMP fitness centre, Petržalka, Bratislava, Slovensko",
-    "latitude": 48.1232583,
-    "longitude": 17.133738,
+    "location": "Petržalka, Bratislava, Slovensko",
+    "latitude": 48.11087000000001,
+    "longitude": 17.1115426,
     "county": "Region of Bratislava",
     "nearest_city": "Bratislava",
     "nearby_cities": [
       "Bratislava"
     ],
-    "distances": "[\"5\"]",
+    "distances": "[\"50\", \"42.2\", \"16\", \"11.6\", \"10\", \"5\", \"3.2\"]",
     "distance_m": [
-      5000
+      50000,
+      42200,
+      16000,
+      11600,
+      10000,
+      5000,
+      3200
     ],
     "distance_keywords": [
+      "50 km",
+      "Maratón",
+      "10 km",
       "5 km"
     ],
-    "distance_verbose": "5 km",
-    "organizer": "Športová nadácia Kotrmelec",
+    "distance_verbose": "50 km, Maratón, 16 km, 11.6 km, 10 km, 5 km, 3.2 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.nadaciakotrmelec.sk/tony-treadmill-run",
-    "fb_link": "https://www.facebook.com/sportovanadacia.kotrmelec/posts/-kalend%C3%A1r-podujat%C3%AD-2026-priprav-sa-na-poriadnu-d%C3%A1vku-v%C3%BDziev-v-roku-2026-%EF%B8%8F-%C4%8Dakaj%C3%BA/1222721693258770/",
+    "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
@@ -39350,19 +39818,19 @@
     "website_emails_found": [
       "nadaciakotrmelec@gmail.com"
     ],
-    "description": "Tony Treadmill Run je súťažné podujatie, kde bežci absolvujú 5 kilometrov na bežeckom páse v jednotlivých vlnách, súťažiac o čo najlepší čas. Podujatie je určené pre výkonnostných aj rekreačných bežcov, ktorí chcú vyskúšať svoje schopnosti v netradičnom prostredí. Organizuje ho Športová nadácia Kotrmelec pod záštitou Slovenskej asociácie v behu na bežeckom páse, ktorá zabezpečuje verifikáciu výsledkov. Tony Treadmill Run sa stal významnou súčasťou rozvoja behu na bežeckom páse na Slovensku a v roku 2023 hostil prvé majstrovstvá Slovenska v tejto disciplíne.",
+    "description": "Tony Treadmill Run je súťažné podujatie, kde bežci absolvujú 5 kilometrov na bežeckom páse. Pretekári štartujú v jednotlivých vlnách a súťažia o čo najlepší čas, pričom podujatie je otvorené pre výkonnostných aj rekreačných bežcov. Tento netradičný beh na bežeckom páse sa stal významnou súčasťou športovej scény na Slovensku a poskytuje priestor na oficiálne porovnávanie výkonov a evidenciu slovenských rekordov. Organizuje ho Športová nadácia Kotrmelec pod záštitou Slovenskej asociácie v behu na bežeckom páse.",
     "course_highlights": [
       "Súťaž na 5 kilometrov na bežeckom páse",
       "Štart v jednotlivých vlnách",
       "Oficiálna verifikácia výsledkov Slovenskou asociáciou v behu na bežeckom páse"
     ],
-    "additional": "Pretekári štartujú v jednotlivých vlnách. Podujatie poskytuje priestor pre výkonnostných aj rekreačných bežcov. Tony Treadmill Run je súčasťou charitatívnych aktivít Športovej nadácie Kotrmelec, ktorá podporuje deti a športové projekty. Výsledky verifikuje Slovenská asociácia v behu na bežeckom páse (SABBP).",
+    "additional": "Podujatie má za sebou päť úspešných ročníkov a plánuje sa šiesty ročník v roku 2027 po zabezpečení vhodných priestorov a organizačných podmienok. Bežci súťažia o dosiahnutie čo najlepšieho času v netradičnom prostredí behu na bežeckom páse.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.71,
+    "max_description_relevance": 0.0,
     "sources": [
       "https://www.bezeckypretek.sk/tony-treadmill-run-bratislava-petrzalka-2026/"
     ],
@@ -39376,7 +39844,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261218"
   },
   {
     "domain_name": "vianocny_beh_nova_duchonka",
@@ -39401,45 +39869,39 @@
     "nearby_cities": [
       "Trenčín"
     ],
-    "distances": "[\"23\", \"13\", \"8\", \"6\", \"4\"]",
+    "distances": "[\"13\"]",
     "distance_m": [
-      23000,
-      13000,
-      8000,
-      6000,
-      4000
+      13000
     ],
-    "distance_keywords": [
-      "5 km"
-    ],
-    "distance_verbose": "23 km, 13 km, 8 km, 6 km, 4 km",
-    "organizer": "ATC Nová Duchonka",
+    "distance_keywords": [],
+    "distance_verbose": "13 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.atcnovaduchonka.sk/event/3-vianocny-beh-nova-duchonka-2026/",
-    "fb_link": "https://www.facebook.com/Novaduchonka/",
+    "fb_link": null,
     "ig_link": null,
-    "price_range": "Dobrovoľný príspevok na mieste",
+    "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.atcnovaduchonka.sk/event/3-vianocny-beh-nova-duchonka-2026/#seocrawler-top-anchor",
+    "registration_url": null,
     "race_info_url": "https://www.atcnovaduchonka.sk/event/3-vianocny-beh-nova-duchonka-2026/",
     "presumed_organizer_email": "atcnovaduchonka@gmail.com",
     "website_emails_found": [
       "atcnovaduchonka@gmail.com"
     ],
-    "description": "Vianočný beh - Nová Duchonka je tradičný predvianočný bežecký závod, ktorý sa koná v krásnom prírodnom prostredí ATC Nová Duchonka v Prašiciach. Podujatie ponúka rekreačné aj lesné trasy s dĺžkami 4 km a 6 km, vhodné pre všetky vekové kategórie a úrovne bežeckej kondície. Každý účastník dostane na pamiatku medailu a môže sa zapojiť do vianočnej tomboly. Bežecký deň je sprevádzaný priateľskou atmosférou a je ideálny na spoločné športové zážitky s rodinou a priateľmi.",
+    "description": "Vianočný beh na Novej Duchonke je rekreačné podujatie, ktoré pozýva bežcov všetkých generácií užiť si predvianočnú atmosféru v krásnej prírode. Na výber sú trasy rôznych dĺžok od 4 km rekreačnej trasy až po 23 km náročnej trate na Panskú Javorinu, kde sa zároveň meria čas. Podujatie nie je klasickým pretekom, ale spoločným zážitkom plným pohybu, dobrej nálady a vianočnej atmosféry. Každý účastník dostane medailu a môže sa zapojiť do vianočnej tomboly.",
     "course_highlights": [
-      "4 km rekreačná trasa v prírode",
-      "6 km lesná trasa",
-      "Štart na 23 km trase na Panskú Javorinu"
+      "Trasy vedú cez lesnú a rekreačnú prírodu Novej Duchonky",
+      "23 km trať na Panskú Javorinu s meraním času",
+      "Viacero možností dĺžky trasy: 4 km, 6 km, 8 km, 13 km a 23 km"
     ],
-    "additional": "Registrácia účastníkov začína o 10:30 priamo na mieste. Účasť je bez pevne stanoveného štartovného, dobrovoľné príspevky je možné odovzdať na mieste. Vianočná tombola sa uskutoční približne o 13:30 a je otvorená pre všetkých účastníkov. Podujatie je vhodné aj pre deti a rodiny. Registrácia je možná online aj na mieste. Čas sa meria iba na 23 km trati; účastníci dostanú medailu. Vstup pre peších do areálu je zdarma, parkovanie pri príchode autom stojí 5 €.",
+    "additional": "Registrácia účastníkov začína o 10:30 priamo na mieste. Štart 23 km trate je o 11:00, ostatné trate štartujú o 12:00. Účasť je bez pevného štartovného, dobrovoľné príspevky je možné odovzdať na mieste. Online registrácia je bezplatná, ale medaila je garantovaná len pre registrovaných do 6. decembra. Po tomto termíne je možná registrácia aj na mieste s dodatočným zabezpečením medaily. Po behu sa koná vianočná tombola približne o 13:30. Miesto štartu je pri Obľúbenej kaviarničke v ATC Nová Duchonka.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.97,
+    "max_description_relevance": 0.0,
     "sources": [
       "https://beh.sk/pretek/vianocny-beh-nova-duchonka/"
     ],
@@ -39453,7 +39915,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261218"
   },
   {
     "domain_name": "murat_mikulassky_kros",
@@ -39470,7 +39932,7 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": "11:00",
-    "location": "Vitamín Pub Gallery, Fajgalská 2, Pezinok, Slovensko",
+    "location": "Vitamín Pub Gallery, Pezinok, Slovensko",
     "latitude": 48.29086,
     "longitude": 17.2557349,
     "county": "Region of Bratislava",
@@ -39488,12 +39950,12 @@
       "10 km"
     ],
     "distance_verbose": "14 km, 9.4 km",
-    "organizer": "LucPromotion, s.r.o.",
+    "organizer": null,
     "contact": null,
     "website": "https://www.behpezinkom.com/sk/mikulassky-kros/propozicie",
     "fb_link": null,
-    "ig_link": "https://www.instagram.com/behpezinkom/",
-    "price_range": "14–20 €",
+    "ig_link": null,
+    "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": "https://www.behpezinkom.com/sk/mikulassky-kros/registracia",
@@ -39504,19 +39966,19 @@
       "info@buckleup.sk",
       "logo-mikulasky@2x.png"
     ],
-    "description": "Mikulášsky kros je športová akcia s tématikou sviatku sv. Mikuláša, ktorá sa koná v predvianočnej atmosfére v krásnych lesoch Malých Karpát. Bežci si môžu vybrať z viacerých kategórií vrátane behu v maskách Mikuláš, čert a anjel, behu so psom a Nordic walking. Trasy vedú prevažne lesným terénom s prevýšením, čo ponúka príjemný zážitok v prírode. Organizátorom je spoločnosť LucPromotion, s.r.o., ktorá zabezpečuje kvalitný priebeh podujatia.",
+    "description": "Mikulášsky kros v Pezinku je športová akcia s tématikou sviatku sv. Mikuláša, ktorá zároveň upozorňuje na krásy lesov Malých Karpát v predzimnej atmosfére. Pretek ponúka rôzne kategórie vrátane behu v maskách Mikuláš, čert a anjel, beh so psom a Nordic walking. Trasy vedú prevažne lesným terénom s prevýšením, čo robí pretek atraktívnym pre milovníkov prírody a športu.",
     "course_highlights": [
       "Trasa 14 km s 90 % lesným povrchom a prevýšením 354 m",
       "Trasa 9,4 km s 97 % lesným povrchom a prevýšením 225 m",
       "Špeciálna kategória beh v maskách Mikuláš, čert a anjel"
     ],
-    "additional": "Štart kategórie beh so psom je o 10:50 na trase 14 km. Hlavný beh na 9 km a 14 km spolu s Nordic walking na 9 km štartuje o 11:00. Zaplatené štartovné sa nevracia. Registráciu možno skontrolovať v štartovacej listine. Zázemie podujatia je vo Vitamín Pub Gallery na Fajgalskej 2 v Pezinku.",
+    "additional": "Štart kategórie beh so psom je o 10:50, hlavný beh a Nordic walking štartujú o 11:00. Registrácia je považovaná za platnú až po zaplatení štartovného, ktoré sa nevracia. Kapacita účastníkov je limitovaná.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.93,
+    "max_description_relevance": 0.0,
     "sources": [
       "https://beh.sk/pretek/mikulassky-kros-pezinok-11/"
     ],
@@ -39530,7 +39992,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261218"
   },
   {
     "domain_name": "vcm_zimny_beh",

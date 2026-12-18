@@ -4147,7 +4147,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:10.394974+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261104"
@@ -4219,7 +4226,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:11.258699+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261104"
@@ -4700,7 +4714,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:11.929419+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261104"
@@ -5044,7 +5065,14 @@
     "supplied_at": null,
     "created_date": "20261114",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:24.536652+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261114"
@@ -5192,7 +5220,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:14.473362+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261104"
@@ -5407,7 +5442,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:18.068610+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261104"
@@ -9122,8 +9164,8 @@
   {
     "domain_name": "frontyard_ultra_torshov",
     "name": "Frontyard Ultra Torshov",
-    "type": "terrain",
-    "type_local": "Terreng",
+    "type": "frontyard",
+    "type_local": "Frontyard Ultra",
     "race_dates": [
       [
         "20270403",
@@ -9133,41 +9175,49 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Torshov, Oslo, Norway",
-    "latitude": 59.9338875,
-    "longitude": 10.7638531,
+    "start_time": "10:00",
+    "location": "Torshovdalen Aktivitetshus, Oslo",
+    "latitude": 59.9320834,
+    "longitude": 10.7732797,
     "county": "Oslo",
     "nearest_city": "Oslo",
     "nearby_cities": [
       "Oslo",
       "Drammen"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Blandet distanse",
-    "organizer": null,
+    "distances": "[\"3\"]",
+    "distance_m": [
+      3000
+    ],
+    "distance_keywords": [
+      "3000 meter"
+    ],
+    "distance_verbose": "3000 meter",
+    "organizer": "Backyard Norge",
     "contact": null,
-    "website": null,
+    "website": "https://www.backyardultra.no/torshov/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "600-700 kr + gebyrer",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.backyardultra.no/torshov/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Frontyard Ultra Torshov is a social elimination race in Torshovdalen in Oslo, organized by Backyard Norge. Runners complete a 3 km double loop on the park's walking paths, starting with a 30-minute time limit on the first lap. Each subsequent lap cuts the time limit by one minute, steadily raising the pace until only one runner remains. Everyone who completes seven laps receives a medal, and the event welcomes both casual runners and ultrarunners.",
+    "course_highlights": [
+      "3 km double loop on the park trails in Torshovdalen",
+      "30-minute opening lap cutoff, reduced by one minute each round",
+      "Medal for all runners who complete at least seven laps"
+    ],
+    "additional": "Bib pickup at Torshovdalen Aktivitetshus on Friday 2 April (17:00-18:30) and Saturday 3 April (08:30-09:30), followed by a race briefing at 09:30 and race start at 10:00. Hot and cold drinks are provided, with restrooms in the clubhouse and a festival tent on site. No parking is available at the venue; arrive by bus or tram.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/backyard-thorsov-ultra",
       "https://terminlista.kondis.no/arrangementer/frontyard-ultra-torshov-2027-04-03"
@@ -9440,6 +9490,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "race_dates_changed"
+      },
+      {
+        "at": "2026-12-18T12:45:27.128818+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
       }
     ],
     "origin_country": null,
@@ -9648,7 +9704,14 @@
     "supplied_at": null,
     "created_date": "20261204",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:27.875761+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261217"
@@ -10087,7 +10150,14 @@
     "supplied_at": null,
     "created_date": "20261204",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:28.280619+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261204"
@@ -10587,7 +10657,14 @@
     "supplied_at": null,
     "created_date": "20261204",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:28.708609+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261204"
@@ -10691,10 +10768,14 @@
       "Ålesund",
       "Molde"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Blandet distanse",
+    "distances": "[\"5.3\"]",
+    "distance_m": [
+      5300
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "5.3 km",
     "organizer": null,
     "contact": null,
     "website": null,
@@ -11159,7 +11240,14 @@
     "supplied_at": null,
     "created_date": "20261204",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:29.722691+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261217"
@@ -11529,7 +11617,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:19.008292+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261104"
@@ -12488,7 +12583,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:23.187550+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_url_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261217"
@@ -12729,7 +12831,14 @@
     "supplied_at": null,
     "created_date": "20261204",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:31.067938+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261204"
@@ -14370,8 +14479,8 @@
   {
     "domain_name": "sluselopet_2026",
     "name": "Sluseløpet 2026",
-    "type": "terrain",
-    "type_local": "Terreng",
+    "type": "frontyard",
+    "type_local": "Frontyard Ultra",
     "race_dates": [
       [
         "20270424",
@@ -14381,40 +14490,47 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Nome, Telemark, Norway",
-    "latitude": 59.29435509999999,
-    "longitude": 9.0761345,
+    "start_time": "14:00",
+    "location": "Ulefoss idrettspark, Nome",
+    "latitude": 59.28382300000001,
+    "longitude": 9.264595,
     "county": "Telemark",
     "nearest_city": "Skien",
     "nearby_cities": [
       "Skien"
     ],
-    "distances": "[]",
-    "distance_m": [],
+    "distances": "[\"14\", \"0.7\"]",
+    "distance_m": [
+      14000,
+      700
+    ],
     "distance_keywords": [],
-    "distance_verbose": "Blandet distanse",
-    "organizer": null,
+    "distance_verbose": "14 km, 0.7 km",
+    "organizer": "IL Skade",
     "contact": null,
-    "website": null,
+    "website": "https://ilskade.no/friidrettriathlon/friidrett/sluselopet",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "50 kr (gratis for 12 år og yngre)",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://ilskade.no/friidrettriathlon/friidrett/sluselopet",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Sluseløpet is a backyard-light elimination loop race at Ulefoss idrettspark, organized by IL Skade during Hjernekraftuka in Nome. Runners complete a counter-clockwise loop of about 700 meters and must enter the holding zone at the start and finish area before each cutoff. The first lap allows 6 minutes, with cutoffs tightening across up to 20 laps totaling 14 km. The winner is the runner who completes the most laps, or the first across the line on the first lap nobody finishes within the cutoff.",
+    "course_highlights": [
+      "Approx. 700-meter loop at Ulefoss idrettspark",
+      "Tightening cutoffs from 6:00 down to 1:45 per lap",
+      "Up to 20 laps for a maximum distance of 14 km"
+    ],
+    "additional": "On-site registration runs from 12:30 to 13:30 ahead of the 14:00 start. Entry is 50 NOK and free for children aged 12 and under. Prizes go to the top three women and men, plus raffle prizes on bib numbers and ice cream for under-12s completing the first lap.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/sluseloepet-2026-2027-04-24"
     ],
@@ -20850,6 +20966,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_url_changed"
+      },
+      {
+        "at": "2026-12-18T12:45:27.379536+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
       }
     ],
     "origin_country": null,
@@ -27197,42 +27319,47 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Karasjok, Norway",
-    "latitude": 69.47193500000002,
-    "longitude": 25.510813,
+    "start_time": "10:00",
+    "location": "Karasjok skole, Karasjok",
+    "latitude": 69.470108,
+    "longitude": 25.515529,
     "county": "Finnmark",
     "nearest_city": "Tromsø",
     "nearby_cities": [],
-    "distances": "[\"5\"]",
+    "distances": "[\"12\", \"5\"]",
     "distance_m": [
+      12000,
       5000
     ],
     "distance_keywords": [
       "5 km"
     ],
-    "distance_verbose": "5 km",
-    "organizer": null,
+    "distance_verbose": "12 km, 5 km",
+    "organizer": "IL Nordlys",
     "contact": null,
-    "website": null,
+    "website": "https://nordlys-il.idrettenonline.no/events/p/1000130420/il-nordlys-minneloep",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "20-100 kr (familie 150 kr)",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://nordlys-il.idrettenonline.no/events/p/1000130420/il-nordlys-minneloep",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Minneløpet is organized by IL Nordlys in Karasjok in memory of deceased club members. The event offers both a recreational class and a competitive race, with 5 km and 12 km road race distances heading toward Tana. Recreational participants cover 5 km with at least one loop around Niitonjarga. Gathering, registration, and prize draws take place at Karasjok school.",
+    "course_highlights": [
+      "5 km and 12 km competitive road races toward Tana",
+      "5 km recreational class around Niitonjarga",
+      "Start, registration, and prizes at Karasjok school"
+    ],
+    "additional": "Recreational starts begin at 10:00, followed by the competitive mass start at 11:30. Registration closes 30 minutes before start. Competitors aged 13 and older need an annual license or a 20 NOK one-day license at the start; licensing is optional for recreational participants. Prizes are raffled among participants.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/85423#dashboard"
     ],
@@ -31560,44 +31687,52 @@
     "race_dates": [
       [
         "20270611",
-        "20270611"
+        "20270613"
       ]
     ],
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Lustrafjorden, Luster, Vestland, Norway",
-    "latitude": 61.3313629,
-    "longitude": 7.372445,
+    "location": "Luster, Vestland",
+    "latitude": 61.5937402,
+    "longitude": 7.405970399999999,
     "county": "Vestland",
     "nearest_city": "Ålesund",
     "nearby_cities": [],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Blandet distanse",
-    "organizer": null,
+    "distances": "[\"22\"]",
+    "distance_m": [
+      22000
+    ],
+    "distance_keywords": [
+      "Half Marathon"
+    ],
+    "distance_verbose": "22 km",
+    "organizer": "Lustrafjorden Inn",
     "contact": null,
-    "website": null,
+    "website": "https://www.lustrafjordeninn.no/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.lustrafjordeninn.no/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Lustrafjorden Inn is a mountain and ultratrail event in Luster in Sogn taking place on the weekend of 11 to 13 June 2027. The event features three mountain courses along the fjord: Ultra 100 from Kaupanger to Skjolden, Ultra 50 from Marifjøra to Skjolden, and the 22 km Molden Skyrace from Solvorn to Gaupne. Runners follow Lustrafjorden through alpine terrain with views over Sognefjorden and the Molden summit.",
+    "course_highlights": [
+      "Ultra 100 (100 km) from Kaupanger to Skjolden with approx. 6,000 m elevation gain",
+      "Ultra 50 (50 km) from Marifjøra to Skjolden",
+      "Molden Skyrace (22 km) from Solvorn to Gaupne over Molden"
+    ],
+    "additional": "The event runs across the weekend of 11 to 13 June 2027 in Luster, Sogn.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sidespor.no/terminliste/lustrafjorden-inn"
     ],
@@ -36012,8 +36147,8 @@
   {
     "domain_name": "backyard_ultra_fossum_24_timer",
     "name": "Backyard ultra Fossum 24 timer",
-    "type": "terrain",
-    "type_local": "Terreng",
+    "type": "backyard",
+    "type_local": "Backyard Ultra",
     "race_dates": [
       [
         "20270619",
@@ -36024,7 +36159,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Fossum Idrettsanlegg, Bærum, Akershus, Norway",
+    "location": "Fossum Idrettsanlegg, Bærum",
     "latitude": 59.96022869999999,
     "longitude": 10.6136694,
     "county": "Akershus",
@@ -36033,31 +36168,40 @@
       "Oslo",
       "Drammen"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Blandet distanse",
-    "organizer": null,
+    "distances": "[\"160.8\", \"6.7\"]",
+    "distance_m": [
+      160800,
+      6700
+    ],
+    "distance_keywords": [
+      "100 miles"
+    ],
+    "distance_verbose": "100 miles, 6.7 km",
+    "organizer": "Backyard Norge og Fossum IF",
     "contact": null,
-    "website": null,
+    "website": "https://www.backyardultra.no/fossum/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "250-950 kr + gebyrer",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.backyardultra.no/fossum/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Backyard ultra Fossum 24 timer is organized by Backyard Norge in collaboration with Fossum IF at Fossum Idrettsanlegg in Bærum. Runners complete a 6.7 km loop every hour on the hour, up to a maximum of 24 rounds totaling 160.8 km. The course runs on mixed surfaces, roughly 80 percent gravel, through nearby outdoor recreation areas. Entrants can register for up to 2, 12, or 24 rounds, with everyone starting together on the same loop.",
+    "course_highlights": [
+      "6.7 km hourly loop up to 24 rounds (160.8 km max)",
+      "Mixed-surface course with around 80 percent gravel from Fossum Idrettsanlegg",
+      "Entry tiers for max 2, 12, or 24 rounds"
+    ],
+    "additional": "Bib pickup at the Fossum Idrettsanlegg clubhouse, Ankerveien 245, on Saturday 19 June from 08:00 to 09:30. Capped at 150 participants. Snacks, coffee, sweet tea, broth, and water are provided; bringing your own cup is mandatory and a folding chair is recommended. Medal after seven rounds and mug after twelve. Parking is limited; nearest metro stop is Eiksmarka.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/backyard-sandefjord-ultra-kopi-2027-06-19"
     ],
@@ -36076,8 +36220,8 @@
   {
     "domain_name": "flaekoyhoe_upp",
     "name": "Flækøyhøe Upp",
-    "type": "terrain",
-    "type_local": "Terreng",
+    "type": "trail",
+    "type_local": "Trail/Fjelløp",
     "race_dates": [
       [
         "20270619",
@@ -36087,38 +36231,44 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Skjåk, Innlandet, Norway",
-    "latitude": 61.9467976,
-    "longitude": 7.8281369,
+    "start_time": "11:00",
+    "location": "Bismo, Skjåk",
+    "latitude": 61.8811642,
+    "longitude": 8.2688756,
     "county": "Innlandet",
     "nearest_city": "Molde",
     "nearby_cities": [],
-    "distances": "[]",
-    "distance_m": [],
+    "distances": "[\"3.9\"]",
+    "distance_m": [
+      3900
+    ],
     "distance_keywords": [],
-    "distance_verbose": "Blandet distanse",
-    "organizer": null,
+    "distance_verbose": "3.9 km",
+    "organizer": "Skjåk IL",
     "contact": null,
-    "website": null,
+    "website": "https://skjakil.no/flaekkoyhoe-upp/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://skjakil.no/flaekkoyhoe-upp/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Flækøyhøe Upp is a steep uphill mountain race in Bismo, Skjåk, organized by Skjåk IL. The approximately 3.9 km course starts by Skjåk town hall at around 400 m elevation and climbs to the summit cairn at Flækøyhøe (1,100 m) on the border of Breheimen National Park. The route transitions from asphalt and gravel road onto forest pine-needle trails and an exposed ridge above the treeline. A shorter option, Flækøyhøe Light, finishes at Måsåhåmårn just above 700 m.",
+    "course_highlights": [
+      "Approx. 3.9 km uphill course climbing 700 m (400 m to 1,100 m)",
+      "Starts in central Bismo and finishes at the Breheimen National Park boundary",
+      "Flækøyhøe Light option finishing at Måsåhåmårn above 700 m"
+    ],
+    "additional": "Recreational hikers and runners start between 08:00 and 10:00 (mass start at 10:00, untimed), while the competitive race starts at 11:00. Awards ceremony at 13:30 outside the shopping center. Bib pickup at the town hall canteen Friday 18:00-19:00 or Saturday morning. No mandatory gear; leashed dogs are allowed in the recreational class between 08:00 and 09:45.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/flaekoeyhoee-upp-2027-06-19"
     ],
@@ -36137,8 +36287,8 @@
   {
     "domain_name": "krepselopet_2027",
     "name": "Krepseløpet 2027",
-    "type": "road",
-    "type_local": "Landevei",
+    "type": "terrain",
+    "type_local": "Terreng",
     "race_dates": [
       [
         "20270619",
@@ -36149,41 +36299,47 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Hemnes, Nordland, Norway",
+    "location": "Bråtevangen, Hemnes",
     "latitude": 66.0188766,
     "longitude": 14.1239811,
     "county": "Nordland",
     "nearest_city": "Bodø",
     "nearby_cities": [],
-    "distances": "[\"10\"]",
+    "distances": "[\"10\", \"5\"]",
     "distance_m": [
-      10000
+      10000,
+      5000
     ],
     "distance_keywords": [
-      "10 km"
+      "10 km",
+      "5 km"
     ],
-    "distance_verbose": "10 km",
-    "organizer": null,
+    "distance_verbose": "10 km, 5 km",
+    "organizer": "Søndre Høland Idretts- og Ungdomslag (SHIUL)",
     "contact": null,
-    "website": null,
+    "website": "https://www.shiul.no/krepselopet",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "250-300 kr (gratis barneløp)",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.shiul.no/krepselopet",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Krepseløpet is a cross-country trail race at Bråtevangen in Hemnes, organized by Søndre Høland Idretts- og Ungdomslag (SHIUL). Participants can choose between 5 km and 10 km, with both timed and untimed classes available. A free children's race with no registration required is also held for younger runners.",
+    "course_highlights": [
+      "5 km and 10 km off-road distances",
+      "Both timed and untimed participation options",
+      "Free children's race with no prior registration"
+    ],
+    "additional": "Entry fees for 5 km and 10 km are 250 NOK untimed and 300 NOK timed. Participants born in 2016 or later must enter the untimed class.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/85412#dashboard"
     ],
@@ -37631,8 +37787,8 @@
   {
     "domain_name": "arctic_backyard_ultra_kirkenes",
     "name": "Arctic Backyard ultra Kirkenes",
-    "type": "terrain",
-    "type_local": "Terreng",
+    "type": "backyard",
+    "type_local": "Backyard Ultra",
     "race_dates": [
       [
         "20270626",
@@ -37642,38 +37798,48 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Kirkenes, Sør-Varanger, Finnmark, Norway",
+    "start_time": "12:00",
+    "location": "Varmestua, Kirkenes",
     "latitude": 69.7269192,
     "longitude": 30.0450432,
     "county": "Finnmark",
     "nearest_city": "Tromsø",
     "nearby_cities": [],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Blandet distanse",
-    "organizer": null,
+    "distances": "[\"80.4\", \"6.7\", \"2\"]",
+    "distance_m": [
+      80400,
+      6700,
+      2000
+    ],
+    "distance_keywords": [
+      "50 miles"
+    ],
+    "distance_verbose": "50 miles, 6.7 km, 2 km",
+    "organizer": "Backyard Norge",
     "contact": null,
-    "website": null,
+    "website": "https://www.backyardultra.no/kirkenes/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "600-650 kr + gebyrer",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.backyardultra.no/kirkenes/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Arctic Backyard Kirkenes is a 12-hour backyard ultra organized by Backyard Norge, starting and finishing at the Kirkenes og Omegn Skiklubb warming hut (Varmestua). Runners complete a 6.7 km loop every hour on the hour for up to 12 rounds totaling 80.4 km. The rolling course circles a lake through birch forest and marshland on roughly 2 km of footpath, gravel, and a short singletrack section with 86 m of elevation gain per lap.",
+    "course_highlights": [
+      "6.7 km hourly loop capped at 12 rounds (80.4 km max)",
+      "Rolling loop with 86 m elevation gain on footpath, gravel, and trail",
+      "Wooden medal after seven rounds (ultra distance) and mug after twelve"
+    ],
+    "additional": "Bib pickup at the venue the day before (17:00-19:00) or on race day (09:00-11:00). Race briefing at 11:30 ahead of the 12:00 start. Capped at 220 runners. Bread, toppings, snacks, coffee, and water are served; bringing your own cup is mandatory and a camp chair is recommended. Awards ceremony shortly after midnight.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/arctic-backyard-ultra-kirkenes-2027-06-26"
     ],
@@ -38422,8 +38588,8 @@
   {
     "domain_name": "rodtangen_rundt_2027",
     "name": "Rødtangen Rundt 2027",
-    "type": "terrain",
-    "type_local": "Terreng",
+    "type": "road",
+    "type_local": "Landevei",
     "race_dates": [
       [
         "20270703",
@@ -38433,10 +38599,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Rødtangen, Hurum, Norway",
-    "latitude": 59.5591426,
-    "longitude": 10.4959536,
+    "start_time": "14:00",
+    "location": "Klubbhuset på Sletta, Holmsbu",
+    "latitude": 59.5601195,
+    "longitude": 10.4294592,
     "county": "Akershus",
     "nearest_city": "Drammen",
     "nearby_cities": [
@@ -38444,33 +38610,44 @@
       "Oslo",
       "Fredrikstad"
     ],
-    "distances": "[\"15\"]",
+    "distances": "[\"15\", \"10\", \"4\", \"0.8\", \"0.4\"]",
     "distance_m": [
-      15000
+      15000,
+      10000,
+      4000,
+      800,
+      400
     ],
-    "distance_keywords": [],
-    "distance_verbose": "15 km",
-    "organizer": null,
+    "distance_keywords": [
+      "10 km",
+      "5 km"
+    ],
+    "distance_verbose": "15 km, 10 km, 4 km, 0.8 km, 0.4 km",
+    "organizer": "Holmsbu IF",
     "contact": null,
-    "website": null,
+    "website": "https://holmsbu-if.idrettenonline.no/blog/post/278089/roedtangen-rundt-2026",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://holmsbu-if.idrettenonline.no/blog/post/278089/roedtangen-rundt-2026",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Rødtangen Rundt is an annual running event organized by Holmsbu IF from its clubhouse at Sletta in Holmsbu. The event features three main distances of 4 km, 10 km, and 15 km with a combined 14:00 start. A free children's race offering 400 m or 800 m is also held with no registration required.",
+    "course_highlights": [
+      "Three main race distances: 4 km, 10 km, and 15 km",
+      "Free 400 m and 800 m children's runs with no registration required",
+      "Start and gathering at the Holmsbu IF clubhouse at Sletta"
+    ],
+    "additional": "Venue: Holmsbu IF clubhouse at Sletta, Jahrenebakkene 10, Holmsbu. Final check-in is at 13:45. The children's race starts at 13:00 and all main distances start at 14:00. Runners under 11 may run the 4 km untimed.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/85456#dashboard"
     ],
@@ -40222,8 +40399,8 @@
   {
     "domain_name": "backyard_ultra_svalbard_24",
     "name": "Backyard ultra Svalbard - 24",
-    "type": "terrain",
-    "type_local": "Terreng",
+    "type": "backyard",
+    "type_local": "Backyard Ultra",
     "race_dates": [
       [
         "20270725",
@@ -40234,37 +40411,43 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Longyearbyen, Svalbard, Norway",
+    "location": "Longyearbyen, Svalbard",
     "latitude": 78.2253231,
     "longitude": 15.6256365,
     "county": null,
     "nearest_city": "Tromsø",
     "nearby_cities": [],
-    "distances": "[]",
-    "distance_m": [],
+    "distances": "[\"6.7\"]",
+    "distance_m": [
+      6700
+    ],
     "distance_keywords": [],
-    "distance_verbose": "Blandet distanse",
-    "organizer": null,
+    "distance_verbose": "6.7 km",
+    "organizer": "Backyard Norge og Backyard Svalbard",
     "contact": null,
-    "website": null,
+    "website": "https://www.backyardultra.no/svalbard/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "400-1000 kr + gebyrer",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.backyardultra.no/svalbard/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Backyard ultra Svalbard is a 24-hour backyard ultra in Longyearbyen under the midnight sun, organized by Backyard Norge together with Backyard Svalbard. Runners complete a 6.7 km loop every hour on the hour in central Longyearbyen inside the polar-bear-safe zone, with entry options for up to 3, 12, or 24 rounds. All runners start together on the same course, with awards for both first across the line on round 24 and best cumulative time.",
+    "course_highlights": [
+      "6.7 km hourly loop in central Longyearbyen under the midnight sun",
+      "Entry options for max 3, max 12, or max 24 rounds",
+      "Medal after seven rounds and mug after twelve rounds"
+    ],
+    "additional": "Bib pickup at Longyearbyen Kulturhus on Sunday 25 July from 08:00 to 09:30. Capped at 350 participants. Drinking water, snacks, hot drinks, and hot dogs after twelve rounds are provided; a reusable cup is mandatory and warm layers plus a sleeping pad are recommended for breaks.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/backyard-ultra-svalbard-2027-07-25"
     ],
@@ -47160,8 +47343,8 @@
   {
     "domain_name": "langhus_backyard",
     "name": "Langhus backyard",
-    "type": "terrain",
-    "type_local": "Terreng",
+    "type": "backyard",
+    "type_local": "Backyard Ultra",
     "race_dates": [
       [
         "20270821",
@@ -47171,41 +47354,49 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Langhus, Nordre Follo, Akershus, Norway",
-    "latitude": 59.7579705,
-    "longitude": 10.8417561,
+    "start_time": "10:00",
+    "location": "Bøhlerveien 6, Langhus",
+    "latitude": 59.7481786,
+    "longitude": 10.8400124,
     "county": "Akershus",
     "nearest_city": "Oslo",
     "nearby_cities": [
       "Oslo",
       "Drammen"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Blandet distanse",
-    "organizer": null,
+    "distances": "[\"46.9\"]",
+    "distance_m": [
+      46900
+    ],
+    "distance_keywords": [
+      "50 km"
+    ],
+    "distance_verbose": "46.9 km",
+    "organizer": "Langhusløperne",
     "contact": null,
-    "website": null,
+    "website": "https://www.langhusloperne.no/arrangement/langhus-backyard-resized",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.langhusloperne.no/arrangement/langhus-backyard-resized",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Langhus Backyard Resized is organized by Langhusløperne in Langhus, Nordre Follo. The event follows the hourly backyard format with a cap of 7 rounds, totaling 46.9 km for runners who complete every lap. The loop runs primarily on forest trails and gravel tracks, and participants choose how many rounds they want to complete.",
+    "course_highlights": [
+      "Backyard format capped at 7 rounds (46.9 km ultra total)",
+      "Course primarily on forest singletrack and woodland roads",
+      "Social atmosphere where runners choose their own number of rounds"
+    ],
+    "additional": "Venue: Bøhlerveien 6, 1405 Langhus. Bib pickup starts at 09:00, racing begins at 10:00, and the event wraps up at 17:00. Snacks, fruit, and raffle prizes at 12:00, plus pizza and cold drinks at 14:00. Restrooms and changing rooms are available on site.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/langhus-backyard-2027-08-21"
     ],
@@ -48300,41 +48491,56 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Alta, Finnmark, Norway",
-    "latitude": 69.9688853,
-    "longitude": 23.2715873,
+    "location": "Ungdomshuset i Tverrelvdalen, Alta",
+    "latitude": 69.9453794,
+    "longitude": 23.4060025,
     "county": "Finnmark",
     "nearest_city": "Tromsø",
     "nearby_cities": [],
-    "distances": "[\"50\"]",
+    "distances": "[\"160.9\", \"100\", \"50\", \"29\", \"16\", \"6.5\", \"3\", \"1\", \"0.25\"]",
     "distance_m": [
-      50000
+      160900,
+      100000,
+      50000,
+      29000,
+      16000,
+      6500,
+      3000,
+      1000,
+      250
     ],
     "distance_keywords": [
-      "50 km"
+      "100 miles",
+      "50 miles",
+      "50 km",
+      "3000 meter"
     ],
-    "distance_verbose": "50 km",
-    "organizer": null,
+    "distance_verbose": "100 miles, 100 km, 50 km, 29 km, 16 km, 6.5 km, 3000 meter, 1 km, 0.25 km",
+    "organizer": "Arctic Alta",
     "contact": null,
-    "website": null,
+    "website": "https://www.arcticalta.no/ULTRA/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.arcticalta.no/ULTRA/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Arctic Alta Ultra is a trail and ultrarunning event starting and finishing at Ungdomshuset in Tverrelvdalen, Alta. The program spans short distances of 250 m, 1 km, 3 km, and 6.5 km up through 16 km, 29 km, 50 km, 100 km, and 100 miles. The 16 km and 29 km courses feature an aid station at 6 km, while the longer ultras include multiple aid stations and a bag drop point along the route.",
+    "course_highlights": [
+      "Ultra distances of 50 km, 100 km, and 100 miles plus 16 km and 29 km",
+      "Shorter courses of 250 m, 1 km, 3 km, and 6.5 km",
+      "Aid stations and a bag drop point on the longer distances"
+    ],
+    "additional": "Start, finish, café, changing rooms with showers, and awards at Ungdomshuset in Tverrelvdalen, Sønvismoen 44, 9537 Tverrelvdalen. Entrants in the 50 km, 100 km, and 100-mile races must submit a signed runner declaration before the start.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://statistik.d-u-v.org/eventdetail.php?event=138964",
       "https://statistik.d-u-v.org/eventdetail.php?event=138962",
@@ -50184,8 +50390,8 @@
   {
     "domain_name": "vegabolgen_2027",
     "name": "Vegabølgen 2027",
-    "type": "terrain",
-    "type_local": "Terreng",
+    "type": "road",
+    "type_local": "Landevei",
     "race_dates": [
       [
         "20270828",
@@ -50195,42 +50401,52 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Vega, Nordland, Norway",
+    "start_time": "11:45",
+    "location": "Plasthallen, Vega",
     "latitude": 65.7085295,
     "longitude": 11.5032951,
     "county": "Nordland",
     "nearest_city": "Steinkjer",
     "nearby_cities": [],
-    "distances": "[\"10\"]",
+    "distances": "[\"21.1\", \"10\", \"5\", \"3\"]",
     "distance_m": [
-      10000
+      21100,
+      10000,
+      5000,
+      3000
     ],
     "distance_keywords": [
-      "10 km"
+      "Halvmaraton",
+      "10 km",
+      "5 km",
+      "3000 meter"
     ],
-    "distance_verbose": "10 km",
-    "organizer": null,
+    "distance_verbose": "Halvmaraton, 10 km, 5 km, 3000 meter",
+    "organizer": "IL Vega",
     "contact": null,
-    "website": null,
+    "website": "https://www.ilvega.no/vegabolgen/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.ilvega.no/vegabolgen/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Vegabølgen is a running event on the island of Vega in Nordland, organized by IL Vega with gathering at Plasthallen and finishes in front of the grandstand at the artificial turf pitch. The event offers a half marathon, 10 km, 5 km, 3 km, and a children's race. Half marathon runners are shuttled from Plasthallen to Sundsvoll and run back via Vallsjø, Gladstad, Kirkøy, and Nes.",
+    "course_highlights": [
+      "Half marathon, 10 km, 5 km, and 3 km plus a children's race",
+      "Half marathon with shuttle to Sundsvoll and finish at the turf pitch",
+      "10 km from the school via Andvågan, Færset, and Åsen"
+    ],
+    "additional": "Gathering and bib pickup in Plasthallen from 10:00 to 12:00. Half marathon runners depart by shuttle to Sundsvoll at 11:05 for an 11:45 start. The children's race starts at 12:00, and the 3 km, 5 km, and 10 km races start at 13:00.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/85409#dashboard"
     ],
@@ -59638,7 +59854,14 @@
     "supplied_at": "20261125",
     "created_date": "20261125",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:27.381933+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_url_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261217"
