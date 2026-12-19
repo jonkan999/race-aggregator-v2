@@ -197,25 +197,30 @@ test('calendar alternates pair by stable key, including translated slugs', async
     assert.match(monthType.englishHref, /\/june\/road\/$/);
   }
 
-  const backyard = englishCategories.find((entry) => entry.slug === 'backyard-ultra');
-  assert.ok(backyard, 'English backyard ultra category');
+  const nativeBackyard = nativeCategories.find((entry) => entry.slug === 'backyard-ultra');
+  assert.ok(nativeBackyard, 'native backyard ultra category');
+  assert.equal(
+    englishCategories.some((entry) => entry.slug === 'backyard-ultra'),
+    false,
+    'English backyard ultra category hub is collapsed onto the race-type page',
+  );
   const collapsedLeaf = await getCalendarAlternateHref({
     countryCode: 'se',
     targetLocale: 'native',
-    query: { kind: 'category-type', category: backyard, raceTypeKey: 'backyard' },
-    currentHref: backyard.href,
+    query: { kind: 'category-type', category: nativeBackyard, raceTypeKey: 'backyard' },
+    currentHref: nativeBackyard.href,
   });
   assert.equal(collapsedLeaf, undefined, 'no distinct native leaf when the type slug equals the category slug');
   const backyardAsCategory = await getCalendarAlternateHref({
     countryCode: 'se',
-    targetLocale: 'native',
-    query: { kind: 'category', category: backyard },
-    currentHref: backyard.href,
+    targetLocale: 'en',
+    query: { kind: 'category', category: nativeBackyard },
+    currentHref: nativeBackyard.href,
   });
   assert.equal(
     backyardAsCategory,
     undefined,
-    'native backyard-ultra URL is the race-type page, already paired with /en/.../backyard/',
+    'no separate English category hub; backyard pairs through the race-type page',
   );
   const backyardType = await pair('se', { kind: 'race-type', key: 'backyard' });
   assert.match(backyardType.nativeHref, /\/alla-lan\/backyard-ultra\/$/);

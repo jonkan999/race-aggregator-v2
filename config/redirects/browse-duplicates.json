@@ -1,6 +1,6 @@
 {
   "id": "browse-duplicates",
-  "note": "Retired duplicate browse pages: a race type nested under a category with the same slug (type/category = backyard-ultra/backyard-ultra) listed exactly the category page. See isRedundantTypeCategoryCombination in src/lib/browseSeoIndexing.js. Hand-maintained. Also: English backyard race-type page /all-regions/backyard/ and the backyard/backyard-ultra combination list exactly the backyard-ultra category page (NO, once NO published new backyard ultras); they 308 to the English backyard race-type page, which is the hreflang alternate of the native backyard-ultra page.",
+  "note": "Retired duplicate browse pages: a race type nested under a category with the same slug (type/category = backyard-ultra/backyard-ultra) lists exactly the category page. See isRedundantTypeCategoryCombination in src/lib/browseSeoIndexing.js. Hand-maintained. English markets no longer index a separate backyard-ultra category hub (see isCollapsedEnglishBackyardRaceTypeCategory); the retired /backyard-ultra/ and /backyard/backyard-ultra/ URLs 308 to /backyard/, which hreflangs to the native backyard-ultra page.",
   "redirects": [
     {
       "source": "/loppkalender/alla-lan/backyard-ultra/backyard-ultra",

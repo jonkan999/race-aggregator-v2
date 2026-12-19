@@ -152,3 +152,24 @@ export function categoryFilterOptionsFromYaml(
     verboseLocalDistanceMapping,
   ).kept;
 }
+
+/** Backyard Ultra is a race-type category in YAML; English already exposes it as `/all-regions/backyard/`. */
+export function isCollapsedEnglishBackyardRaceTypeCategory(
+  locale: string | undefined,
+  option: CategoryFilterOption,
+): boolean {
+  return (
+    locale === 'en' &&
+    option.kind === 'type' &&
+    option.raceType.trim().toLowerCase() === 'backyard'
+  );
+}
+
+export function englishBackyardRaceTypeCategoryOption(
+  raw: unknown,
+  verboseLocalDistanceMapping?: Record<string, unknown>,
+): CategoryFilterOption | undefined {
+  return parseCategoryFilterOptions(raw, verboseLocalDistanceMapping).find(
+    (option) => option.kind === 'type' && option.raceType.trim().toLowerCase() === 'backyard',
+  );
+}
