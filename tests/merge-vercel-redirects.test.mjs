@@ -14,6 +14,10 @@ import {
   redirectToRoute,
   sanitizeRedirects,
 } from '../scripts/merge-vercel-redirects.mjs';
+import {
+  IMMUTABLE_CACHE_CONTROL,
+  VERCEL_CACHE_HEADER_ROUTES,
+} from '../scripts/lib/vercel-cache-routes.mjs';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const UNICODE_FOLDER = 'bėgimo_puslapiai';
@@ -97,7 +101,13 @@ test('merge prepends managed 308s and keeps the WAF deny route', () => {
 
   assert.equal(merged.redirects.length, 1);
   assert.equal(merged.routes[0].status, 308);
-  assert.deepEqual(merged.routes.at(-1), wafRoute);
+  const waf = merged.routes.find((route) => route.mitigate?.action === 'deny');
+  assert.deepEqual(waf, wafRoute);
+  const wafIdx = merged.routes.indexOf(waf);
+  assert.deepEqual(
+    merged.routes.slice(wafIdx + 1, wafIdx + 1 + VERCEL_CACHE_HEADER_ROUTES.length),
+    VERCEL_CACHE_HEADER_ROUTES,
+  );
 });
 
 test('generate-market-routes.mjs does not own vercel.json or the LT redirect file', () => {
@@ -141,7 +151,7 @@ test('merge is idempotent and does not drop existing WAF routes', () => {
   assert.equal(second.changed, false);
   assert.equal(parsed.redirects.length, 2);
   assert.equal(parsed.routes.filter((route) => route.status === 308).length, 2);
-  assert.equal(parsed.routes.at(-1).mitigate.action, 'deny');
+  assert.equal(parsed.routes.find((route) => route.mitigate?.action === 'deny')?.mitigate?.action, 'deny');
 });
 
 test('fallbackRoutes go after the filesystem handle and collapse :path* sources', async () => {
@@ -156,6 +166,25 @@ test('fallbackRoutes go after the filesystem handle and collapse :path* sources'
   assert.equal(merged.routes.filter((r) => r.handle === 'filesystem').length, 1);
   assert.deepEqual(merged.routes.slice(fs + 1), [{ src: '^/a/(.+)/[^/]+/?$', headers: { Location: '/a/$1/' }, status: 308 }]);
   assert.deepEqual(mergeVercelConfig(merged, cfg), merged);
+});
+
+test('committed vercel.json includes immutable cache for content-hashed race-list datasets', () => {
+  const vercelJson = JSON.parse(fs.readFileSync(path.join(repoRoot, 'vercel.json'), 'utf8'));
+  const routes = Array.isArray(vercelJson.routes) ? vercelJson.routes : [];
+  const fsIndex = routes.findIndex((route) => route && route.handle === 'filesystem');
+  assert.ok(fsIndex > 0, 'expected filesystem handle in vercel.json routes');
+  const beforeFs = routes.slice(0, fsIndex);
+  const raceList = beforeFs.find(
+    (route) =>
+      route.src === '^/race-list-data/[\\da-f]{20}\\.json$' &&
+      route.headers?.['Cache-Control'] === IMMUTABLE_CACHE_CONTROL,
+  );
+  assert.ok(raceList, 'race-list-data cache route missing before filesystem handle');
+  assert.deepEqual(
+    beforeFs.filter((route) => route.continue === true && route.headers?.['Cache-Control']),
+    VERCEL_CACHE_HEADER_ROUTES,
+    'managed cache routes before filesystem should match the generator',
+  );
 });
 
 test('merge keeps the race-list function region pin', async () => {

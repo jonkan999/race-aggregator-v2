@@ -4497,6 +4497,13 @@
       "continue": true
     },
     {
+      "src": "^/race-list-data/[\\da-f]{20}\\.json$",
+      "headers": {
+        "Cache-Control": "public, max-age=31536000, immutable"
+      },
+      "continue": true
+    },
+    {
       "src": "^/markers-[a-z]{2}\\.json$",
       "headers": {
         "Cache-Control": "public, max-age=3600, stale-while-revalidate=86400"

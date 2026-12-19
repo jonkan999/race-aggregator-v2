@@ -13,6 +13,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
+import { withManagedCacheRoutes } from './lib/vercel-cache-routes.mjs';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const vercelPath = path.join(repoRoot, 'vercel.json');
@@ -269,7 +270,9 @@ export function mergeVercelConfig(vercelJson, configs) {
   const existingRoutes = Array.isArray(vercelJson.routes) ? vercelJson.routes : [];
   const fsIndex = existingRoutes.findIndex((route) => route && route.handle === 'filesystem');
   const beforeFilesystem = fsIndex === -1 ? existingRoutes : existingRoutes.slice(0, fsIndex);
-  const preservedRoutes = beforeFilesystem.filter((route) => !isManagedRedirectRoute(route));
+  const preservedRoutes = withManagedCacheRoutes(
+    beforeFilesystem.filter((route) => !isManagedRedirectRoute(route)),
+  );
   const fallbackRoutes = fallbackRoutesFromConfigs(configs);
 
   return {
