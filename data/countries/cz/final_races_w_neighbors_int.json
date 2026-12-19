@@ -157,27 +157,33 @@
       "10 km"
     ],
     "distance_verbose": "9.8 km",
-    "organizer": null,
+    "organizer": "AK Perná",
     "contact": null,
-    "website": null,
+    "website": "https://www.obec-perna.cz/perny-zivot/aktuality/beh-pod-palavou-393cs.html",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.obec-perna.cz/perny-zivot/aktuality/beh-pod-palavou-393cs.html",
+    "presumed_organizer_email": "ou@obec-perna.cz",
+    "website_emails_found": [
+      "ou@obec-perna.cz"
+    ],
+    "description": "Běh pod Pálavou is a traditional running race held in the village of Perná in the South Moravian Region. In 2026, the event will take place for the 44th time, attracting runners from the wider area. The race offers the opportunity to run in picturesque surroundings at an elevation of 228 metres, in a region rich in history and natural beauty. The event is part of local cultural life and is organised by the village of Perná with support from local associations and the community.",
+    "course_highlights": [
+      "Elevation: 228 m above sea level",
+      "Picturesque surroundings near Pálava",
+      "Historic region with archaeological finds"
+    ],
+    "additional": "The entry fee includes a post-race meal, a raffle, and prizes for the top finishers in each category.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.87,
     "sources": [
       "https://ceskybeh.cz/zavody/beh-pod-palavou-2026/"
     ],
@@ -191,7 +197,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261219"
   },
   {
     "domain_name": "seligenstadter_winterlaufserie_lauf_2",
@@ -732,56 +738,95 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Ośrodek Dziewicza Góra, Nadleśnictwo Łopuchówko, Czerwonak",
-    "latitude": 52.4752849,
-    "longitude": 16.9985902,
+    "start_time": "09:00",
+    "location": "Czerwonak, Greater Poland Voivodeship, Poland",
+    "latitude": 52.46458579999999,
+    "longitude": 16.9814981,
     "county": "Wielkopolskie",
     "nearest_city": "Poznań",
     "nearby_cities": [
       "Poznań",
       "Gniezno"
     ],
-    "distances": "[\"10.3\", \"5.15\", \"1.5\", \"1\", \"0.5\", \"0.2\"]",
+    "distances": "[\"10\", \"5\"]",
     "distance_m": [
-      10300,
-      5150,
-      1500,
-      1000,
-      500,
-      200
+      10000,
+      5000
     ],
     "distance_keywords": [
       "10 km",
-      "5 km",
-      "1500 metrów"
+      "5 km"
     ],
-    "distance_verbose": "10.3 km, 5.15 km, 1500 metrów, 1 km, 0.5 km, 0.2 km",
-    "organizer": "Stowarzyszenie Biegaj z Mapą",
+    "distance_verbose": "10 km, 5 km",
+    "organizer": "Dziewicza Góra Biega",
     "contact": null,
     "website": "https://dziewiczagorabiega.pl/",
-    "fb_link": null,
+    "fb_link": "https://www.facebook.com/dziewiczagorabiega/",
     "ig_link": null,
-    "price_range": "25-99 zł",
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "https://dziewiczagorabiega.pl/",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Grand Prix Dziewiczej Góry is a series of six trail races in Puszcza Zielonka Landscape Park near Czerwonak, organised by Stowarzyszenie Biegaj z Mapą. The course is a 5.15 km forest loop that climbs the summit of Dziewicza Góra, the highest hill in the park, twice. The 5 km run and the Nordic Walking march cover one loop and the 10 km run two loops. There are also children's and youth races of 200 m, 500 m, 1000 m and 1500 m.",
-    "course_highlights": [
-      "5.15 km forest loop with two climbs to the top of Dziewicza Góra",
-      "The loop passes the event centre after about 3.7 km",
-      "Very demanding course on forest roads with many climbs"
+    "price_range": null,
+    "price_tiers": [
+      {
+        "distance": "Bieg dorosłych 5 km i 10 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "74 zł",
+            "deadline": "20261214",
+            "description": "74 zł – w przypadku rejestracji do ostatniego poniedziałku poprzedzającego zawody."
+          },
+          {
+            "label": "tier_2",
+            "price": "84 zł",
+            "deadline": "20261218",
+            "description": "84zł – w przypadku rejestracji w ostatni wtorek, środę i czwartek przed zawodami."
+          }
+        ],
+        "late_fee": {
+          "price": "99 zł",
+          "deadline": "20261219"
+        }
+      },
+      {
+        "distance": "Biegi dziecięce i młodzieżowe",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "25 zł",
+            "deadline": "20261214",
+            "description": "25zł – w przypadku rejestracji do ostatniego poniedziałku poprzedzającego zawody."
+          },
+          {
+            "label": "tier_2",
+            "price": "35 zł",
+            "deadline": "20261218",
+            "description": "35zł – w przypadku rejestracji po tym terminie."
+          }
+        ],
+        "late_fee": null
+      }
     ],
-    "additional": "The race office is in the Łopuchówko Forest District education centre and is open from 8:15 to 10:30. The online fee is 74 PLN until the last Monday before the race and 84 PLN from Tuesday to Thursday, and 99 PLN on race day if bibs are left. Children's races cost 25 or 35 PLN. Online registration closes at 20:00 on the Thursday before the race. The field is limited to 500 runners.",
+    "registration_close_date": "20261217",
+    "registration_url": "https://dziewiczagorabiega.pl/formularz-zgloszen/",
+    "race_info_url": "https://dziewiczagorabiega.pl/regulamin-2026-2027/",
+    "presumed_organizer_email": "kontakt@dziewiczagorabiega.pl",
+    "website_emails_found": [
+      "promocja@dziewiczagorabiega.pl",
+      "kontakt@dziewiczagorabiega.pl",
+      "krauzik69@wp.pl"
+    ],
+    "description": "The Grand Prix of Dziewicza Góra Mountain Running is a series of races held in the picturesque Zielonka Forest Landscape Park, near Czerwonak. The course follows forest trails and climbs twice to the summit of Dziewicza Góra, the park’s highest point. The event is open to different age groups, with distances ranging from children’s races to 5 km and 10 km races, as well as Nordic walking. After the race, participants receive medals and can enjoy hot tea and a bonfire, creating a welcoming, sociable atmosphere.",
+    "course_highlights": [
+      "Forest loop course, 5.15 km long",
+      "Two climbs to the summit of Dziewicza Góra",
+      "The course passes through the event centre, where spectators can cheer on the runners"
+    ],
+    "additional": "Race office open from 8:30 to 10:30, with two registration desks for the 5 km (and Nordic walking) and 10 km events. Runners are timed electronically using a chip attached to an ankle strap, which must be returned after the race. After the race: a medal, sweet refreshments, hot tea and a bonfire. Costume race competition with prizes. The race bib is a voucher for local restaurants. Electronic timing uses a chip attached to a strap, which must be returned after the race. The event includes a costume race competition.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=89672&bieganie"
     ],
@@ -792,7 +837,14 @@
     "supplied_at": null,
     "created_date": "20261012",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:41.363207+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": "pl",
     "nearby_foreign_cities": [
       "Praha",
@@ -840,7 +892,7 @@
       "Havlíčkův Brod",
       "Chrudim"
     ],
-    "content_changed_at": "20261012"
+    "content_changed_at": "20261218"
   },
   {
     "domain_name": "zimna_polowka",
@@ -857,7 +909,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": "10:30",
-    "location": "Niegowonice, Gmina Łazy",
+    "location": "Niegowonice, Łazy, Silesian Voivodeship, Poland",
     "latitude": 50.3887697,
     "longitude": 19.4233935,
     "county": "Śląskie",
@@ -879,29 +931,32 @@
     "distance_verbose": "Półmaraton, 11 km",
     "organizer": "Grupa ExtremeJura",
     "contact": null,
-    "website": "https://extremejura.com/",
-    "fb_link": null,
+    "website": "https://pomiarczasuatelier.pl/zapisy/zimna-polowka-chlodna-cwiartka-2026/",
+    "fb_link": "https://www.facebook.com/extremejura/?locale=pl_PL",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": "20261215",
-    "registration_url": null,
-    "race_info_url": "https://extremejura.com/",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Zimna Połówka is a winter Jura half marathon in Niegowonice, in the Łazy municipality, organized by Grupa ExtremeJura. The 21 km course follows Jura climbs and forest trails. The shorter 11 km Chłodna Ćwiartka is a technical course for runners and nordic walking participants.",
-    "course_highlights": [
-      "21 km half marathon with Jura climbs",
-      "Forest trails and the winter atmosphere of the Jura",
-      "11 km Chłodna Ćwiartka for runners and nordic walking participants"
+    "registration_url": "https://pomiarczasuatelier.pl/zapisy/zimna-polowka-chlodna-cwiartka-2026/",
+    "race_info_url": "https://pomiarczasuatelier.pl/zapisy/zimna-polowka-chlodna-cwiartka-2026/",
+    "presumed_organizer_email": "kontakt@pomiarczasuatelier.pl",
+    "website_emails_found": [
+      "kontakt@extremejura.com",
+      "kontakt@pomiarczasuatelier.pl"
     ],
-    "additional": "The official opening is scheduled for 10:15. Zimna Połówka starts at 10:30, the Chłodna Ćwiartka race at 10:40, and the nordic walking event at 10:45. The finish closes at 13:05, and the results are announced at 13:10.",
+    "description": "Zimna Połówka is a race held in Niegowonice, Łazy Municipality, on December 19, 2026. The event starts at 10:30 and is a great opportunity for sporting competition amid winter scenery. It is organized by Grupa ExtremeJura, with timing provided by Pomiar Czasu Atelier Sportu using modern timing technology. All runners are invited to take part in this unique running event.",
+    "course_highlights": [
+      "A challenging 21 km route through the Jurassic terrain",
+      "Jurassic climbs and forest trails",
+      "A shorter 11 km option for runners and Nordic walking participants"
+    ],
+    "additional": "Timing is provided using an RFID system and mats at the start and finish lines. The organizer provides telephone support from 8:00 to 16:00 and an emergency number on race day. The start is scheduled for 10:30. Timing is provided by Atelier Sportu.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.94,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=88991&bieganie"
     ],
@@ -912,7 +967,14 @@
     "supplied_at": null,
     "created_date": "20261012",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:41.727471+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": "pl",
     "nearby_foreign_cities": [
       "Praha",
@@ -959,7 +1021,7 @@
       "Havlíčkův Brod",
       "Chrudim"
     ],
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261218"
   },
   {
     "domain_name": "xix_nocny_bieg_wigilijny_od_zmierzchu_do",
@@ -1226,25 +1288,25 @@
     "distance_verbose": "Mieszana odległość",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://lastbib.pl/kalendarz-biegow",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://lastbib.pl/biegi/mp-91555/2026?powrot=%7B%22href%22%3A%22%2Fkalendarz-biegow%22%2C%22row%22%3A%22mp-91555%22%7D",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
+    "description": "832-112 Smak Marathon is a road race held in Warsaw. The organizers invite runners to take part and encourage them to follow official updates.",
     "course_highlights": [],
-    "additional": null,
+    "additional": "There is no confirmed information about participant limits, availability of places, course certification, or prices. The race-pack exchange is planned for a later stage, in accordance with the organizers’ rules.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.18,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91555&bieganie"
     ],
@@ -1305,40 +1367,50 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Strzyżewo, Poland",
-    "latitude": 52.2817426,
-    "longitude": 15.8973238,
+    "start_time": "08:00",
+    "location": "Boisko piłkarskie ATE Wicher Strzyżewo, Strzyżewo, gmina Zbąszyń, Poland",
+    "latitude": 52.2845045,
+    "longitude": 15.89905,
     "county": "Wielkopolskie",
     "nearest_city": "Zielona Góra",
     "nearby_cities": [
       "Zielona Góra"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
-    "organizer": null,
+    "distances": "[\"5\"]",
+    "distance_m": [
+      5000
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "5 km",
+    "organizer": "Powiatowe Centrum Sportu w Nowym Tomyślu, Zbąszyńskie Centrum Sportu, Turystyki i Rekreacji oraz ATE Wicher Strzyżewo",
     "contact": null,
-    "website": null,
+    "website": "https://liveds.datasport.pl/zawody_files/zawody12992.html",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "registration_url": "https://liveds.datasport.pl/queue/?redirect_url=https%3A%2F%2Fonline.datasport.pl%2Fv2%2Fportal%2Fformularz%2F%3Fzawody%3D12992",
+    "race_info_url": "https://liveds.datasport.pl/zawody_files/zawody12992.html#info",
+    "presumed_organizer_email": "katarzynapieprzyk@pcsnt.pl",
+    "website_emails_found": [
+      "katarzynapieprzyk@pcsnt.pl"
+    ],
+    "description": "Zimowa Strzyżewska Piątka is a 5 km race held in Strzyżewo, Zbąszyń municipality, at the ATE Wicher Strzyżewo football pitch. The event is part of the Nowy Tomyśl County Grand Prix 5 km races and takes place in December, offering participants a winter atmosphere and sporting competition. The start and race office are located at the football pitch, and the organizers provide efficient service and a friendly atmosphere. It’s a great opportunity for runners to end the year on a sporting note.",
+    "course_highlights": [
+      "5 km course",
+      "Winter scenery in Strzyżewo",
+      "Start and finish at the ATE Wicher Strzyżewo football pitch"
+    ],
+    "additional": "The race office is open from 8:00 to 8:45 at the ATE Wicher Strzyżewo football pitch. Organizer contact: katarzynapieprzyk@pcsnt.pl.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91601&bieganie"
     ],
@@ -1413,41 +1485,47 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Szczecin, Poland",
-    "latitude": 53.4285438,
-    "longitude": 14.5528116,
+    "start_time": "08:00",
+    "location": "Arkonka, Szczecin, Poland",
+    "latitude": 53.4625418,
+    "longitude": 14.5034092,
     "county": "Zachodniopomorskie",
     "nearest_city": "Szczecin",
     "nearby_cities": [
       "Szczecin",
       "Stargard"
     ],
-    "distances": "[]",
-    "distance_m": [],
+    "distances": "[\"6.7\"]",
+    "distance_m": [
+      6700
+    ],
     "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
-    "organizer": null,
+    "distance_verbose": "6.7 km",
+    "organizer": "Boys Run Club Szczecin",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://www.siepomaga.pl/brc-dla-frania",
+    "fb_link": "https://www.facebook.com/events/1171271781969441/permalink/1179952701101349/?locale=fo_FO",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
+    "registration_url": "https://www.siepomaga.pl/moje-siepomaga/rejestracja?rt=https%253A%252F%252Fmoje.siepomaga.pl%252Fregistration%252Fperson-select%253Fproduct%253Dcause&nr=cause",
+    "race_info_url": "https://www.siepomaga.pl/brc-dla-frania",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "BRC for Franio is a 12-hour charity run taking place on December 19, 2026, at Arkonka in Szczecin. The event follows the “Backyard” format, with runners starting a loop of approximately 6.7 km every hour. The aim is to combine sport and positive energy with practical support for Franio, who needs help with his treatment. Everyone is welcome, and all funds raised go directly toward the boy’s treatment.",
+    "course_highlights": [
+      "“Backyard” format, with a start every hour",
+      "Loop of approximately 6.7 km",
+      "Location: Arkonka in Szczecin"
+    ],
+    "additional": "The run takes place from 08:00 to 20:00, and participants can start a loop at the beginning of each hour. The event is charitable, and all funds are donated toward Franio’s treatment. The run is scheduled for 08:00–20:00. The fundraiser supports Franio’s treatment.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.94,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91710&bieganie"
     ],
@@ -1494,7 +1572,6 @@
       "Příbram",
       "Písek",
       "Trutnov",
-      "Kroměříž",
       "Orlová",
       "Šumperk",
       "Havlíčkův Brod",
@@ -2265,8 +2342,8 @@
   {
     "domain_name": "vanocni_beh_brodcemi",
     "name": "Vánoční běh Brodcemi",
-    "type": "other",
-    "type_local": "Ostatní",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20261220",
@@ -2276,7 +2353,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
+    "start_time": "10:30",
     "location": "Kadaň, Ústecký kraj, Czech Republic",
     "latitude": 50.3759918,
     "longitude": 13.2713221,
@@ -2289,27 +2366,46 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "11.3 km",
-    "organizer": null,
+    "organizer": "Běžecký klub F-C Kadaň",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://ceskybeh.cz/zavody/vanocni-beh-brodcemi-2026/",
+    "fb_link": "https://www.facebook.com/groups/1607595006372000",
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
+    "price_range": "50 Kč",
+    "price_tiers": [
+      {
+        "distance": "11,3 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "50 Kč",
+            "deadline": null,
+            "description": "Startovné: 50 Kč"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://ceskybeh.cz/zavody/",
+    "presumed_organizer_email": "bezec.cf@centrum.cz",
+    "website_emails_found": [
+      "bezec.cf@centrum.cz"
+    ],
+    "description": "The Vánoční běh Brodcemi is a cross-country race in the beautiful surroundings of Kadaň in the Ústí nad Labem Region. The 11.3 km course follows a cycle path through Zásada, Suchý Důl and Brodce, continues towards Úhošť and then returns to the finish. The first half of the loop climbs, while the second half descends, offering runners an interesting challenge. The race is organised by Běžecký klub F-C Kadaň and starts at 10:30. The entry fee is a symbolic 50 Kč, making the race accessible to the general public.",
+    "course_highlights": [
+      "The course follows a cycle path and paved roads.",
+      "The loop climbs gently in the first half and descends in the second half.",
+      "The race has a cross-country/trail character and is 11.3 km long."
+    ],
+    "additional": "The race has a single start at 10:30. It is organised by Běžecký klub F-C Kadaň. Contact: Čeněk Filingr, tel. 777 040 284. The course follows a cycle path and paved roads and includes elevation changes, making it suitable for fans of cross-country and trail running. The race is part of the Zimní běžecký pohár Kadaň. The main category starts at 10:30.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.96,
     "sources": [
       "https://ceskybeh.cz/zavody/vanocni-beh-brodcemi-2026/"
     ],
@@ -2323,7 +2419,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261219"
   },
   {
     "domain_name": "winterlaufserie",
@@ -3570,10 +3666,14 @@
       "Wrocław",
       "Świdnica"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
+    "distances": "[\"42.195\"]",
+    "distance_m": [
+      42195
+    ],
+    "distance_keywords": [
+      "Maraton"
+    ],
+    "distance_verbose": "Maraton",
     "organizer": null,
     "contact": null,
     "website": null,
@@ -3880,13 +3980,13 @@
       "HalloweenRun-Logo@2x.png",
       "HalloweenRun-Logo@2x-300x32.png"
     ],
-    "description": "Christmas Run Bratislava is the most Christmassy run in Bratislava, held right on the Eurovea promenade by the Danube. This 5 km run combines a sporting experience with a charitable purpose, with proceeds from the event donated to the civic association Pre detský život. In addition to the main race, children’s races are available for various age groups, free of charge and without registration. The event offers professional timekeeping, refreshments at the finish, and an original participant medal.",
+    "description": "Christmas Run Bratislava is the most Christmassy run in Bratislava, held right on the Eurovea promenade by the Danube. This 5 km run combines a sporting experience with a charitable cause, with proceeds from the event going to the civic association Pre detský život. In addition to the main race, there are also children's races for various age groups, which are free and do not require registration. The event offers professional timekeeping, refreshments at the finish, and an original participant medal.",
     "course_highlights": [
       "The course is partly asphalt",
       "Start and finish on the Eurovea promenade by the Danube",
-      "Free children’s races for various age groups"
+      "Free children's races for various age groups"
     ],
-    "additional": "Race-day check-in and bib number collection take place from 8:30 to 10:30 in the start area. A baggage storage facility and changing rooms, as well as medical and rescue services, are available during the event. Timekeeping is provided by Big-agency Slovakia s.r.o. using chip technology. After the race, there is a raffle, with proceeds going to charity. Participant transfers to another person are possible until 18.12.2026 for a fee of 5 €. The 5 km entry fee includes chip timing, refreshments at the finish, a medal, baggage storage, changing rooms, and medical services.",
+    "additional": "Race-day check-in and bib collection take place from 8:30 to 10:30 in the start area. A baggage drop and changing rooms, as well as medical and emergency services, are available during the event. Timekeeping is provided by Big-agency Slovakia s.r.o. using chip technology. After the run, there is a raffle, with proceeds going to charity. The 5 km entry fee includes chip timing, refreshments at the finish, a medal, baggage drop, changing rooms, and medical services.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -3951,7 +4051,7 @@
       "Havlíčkův Brod",
       "Chrudim"
     ],
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261219"
   },
   {
     "domain_name": "43_orangerieschloss_karlsaue_ultra_marathon",
@@ -4051,8 +4151,8 @@
   {
     "domain_name": "vianocny_charitativny_beh_4_rocnik",
     "name": "Vianočný charitatívny beh 4. ročník",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20261222",
@@ -4063,9 +4163,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Nové Zámky, Slovakia",
-    "latitude": 47.9881643,
-    "longitude": 18.1571098,
+    "location": "Hlavné námestie, Nové Zámky, Slovakia",
+    "latitude": 47.9859131,
+    "longitude": 18.1634313,
     "county": "Region of Nitra",
     "nearest_city": "Komárno",
     "nearby_cities": [
@@ -4079,27 +4179,31 @@
       "5 km"
     ],
     "distance_verbose": "5 km",
-    "organizer": null,
+    "organizer": "Spartan Training Group Nové Zámky",
     "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
+    "website": "https://www.facebook.com/events/hlavn%C3%A9-n%C3%A1mestie-940-02-nov%C3%A9-z%C3%A1mky-slovensko/viano%C4%8Dn%C3%BD-charitat%C3%ADvny-beh-4-ro%C4%8Dn%C3%ADk/1611040583617722/",
+    "fb_link": "https://www.facebook.com/events/hlavn%C3%A9-n%C3%A1mestie-940-02-nov%C3%A9-z%C3%A1mky-slovensko/viano%C4%8Dn%C3%BD-charitat%C3%ADvny-beh-4-ro%C4%8Dn%C3%ADk/1611040583617722/",
+    "ig_link": "https://www.instagram.com/p/Dg8MGvBNrJ1/",
+    "price_range": "Dobrovoľný príspevok",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.facebook.com/events/1611040583617722/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "The Christmas Charity Run in Nové Zámky is the fourth edition of a traditional running event that brings sport and charity together. Runners will meet at Hlavné námestie to enjoy the pleasant atmosphere of the pre-Christmas season and support a good cause. The event is organised by Spartan Training Group Nové Zámky, a group of enthusiasts dedicated to exercise and sport.",
+    "course_highlights": [
+      "Start and finish at Hlavné námestie in Nové Zámky",
+      "Pleasant pre-Christmas atmosphere",
+      "Charitable nature of the run"
+    ],
+    "additional": "Lights, a headlamp or other light-up accessories are recommended. Registration is free and is for organisational purposes.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.94,
     "sources": [
       "https://www.terminovka.sk/podujatie/vianocny-charitativny-beh"
     ],
@@ -4158,7 +4262,7 @@
       "Havlíčkův Brod",
       "Chrudim"
     ],
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261219"
   },
   {
     "domain_name": "19_ahnetal_marathon",
@@ -4287,8 +4391,8 @@
   {
     "domain_name": "vianocny_beh_krasno_nad_kysucou",
     "name": "viaNOCný beh Krásno nad Kysucou",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20261223",
@@ -4298,10 +4402,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Krásno nad Kysucou, Čadca District, Slovakia",
-    "latitude": 49.3959803,
-    "longitude": 18.8326081,
+    "start_time": "17:00",
+    "location": "Námestie pred Kultúrnym domom, Krásno nad Kysucou, Slovakia",
+    "latitude": 49.3949949,
+    "longitude": 18.830339,
     "county": "Region of Žilina",
     "nearest_city": "Žilina",
     "nearby_cities": [
@@ -4313,27 +4417,62 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "7 km",
-    "organizer": null,
+    "organizer": "Atletický klub Krásno",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://www.mestokrasno.sk/novinky-zo-sportu/2026/pozvanka-na-vianocny-beh-v-krasne-nad-kysucou.html",
+    "fb_link": "https://www.facebook.com/mestokrasnonadkysucou/posts/vianocn%C3%BD-beh-sedem-kilometrov-v-%C4%8Dare-viano%C4%8Dn%C3%BDch-svetiel-de%C5%88-pred-%C5%A1tedr%C3%BDm-d%C5%88om-vy/1463215112595821/",
     "ig_link": null,
-    "price_range": null,
+    "price_range": "zdarma",
     "price_tiers": [],
-    "registration_close_date": null,
+    "registration_close_date": "20261223",
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.mestokrasno.sk/novinky-zo-sportu/2026/pozvanka-na-vianocny-beh-v-krasne-nad-kysucou.html",
+    "presumed_organizer_email": "vladimir.kormanec@mestokrasno.sk",
+    "website_emails_found": [
+      "vladimir.kormanec@mestokrasno.sk",
+      "vladimir.kormanec@mestokrasno.skPripravte",
+      "logo@2x.png",
+      "info@mestokrasno.sk",
+      "jozef.grapa@mestokrasno.sk",
+      "jaroslav.pagac@mestokrasno.sk",
+      "chlastakovamilada@gmail.com",
+      "jana.tvrda@mestokrasno.sk",
+      "mariana.piontekova@mestokrasno.sk",
+      "alena.capkova@mestokrasno.sk",
+      "lenka.drahnakova@mestokrasno.sk",
+      "iveta.florekova@mestokrasno.sk",
+      "terezia.kolenova@mestokrasno.sk",
+      "iveta.gerova@mestokrasno.sk",
+      "stanislava.wiseman@mestokrasno.sk",
+      "alena.gavlasova@mestokrasno.sk",
+      "jaroslav.pitonak@mestokrasno.sk",
+      "pavlina.kuricova@mestokrasno.sk",
+      "monika.jasekova@mestokrasno.sk",
+      "michal.biros@mestokrasno.sk",
+      "michal.tvrdy@mestokrasno.sk",
+      "jaroslava.kuricova@mestokrasno.sk",
+      "petra.konusiakova@mestokrasno.sk",
+      "janka.krupova@mestokrasno.sk",
+      "tomas.regec@mestokrasno.sk",
+      "elena.drahnakova@mestokrasno.sk",
+      "mestskapolicia@mestokrasno.sk",
+      "stefan.martak@mestokrasno.sk",
+      "kniznica@mestokrasno.sk",
+      "zoskrasno@mestokrasno.sk"
+    ],
+    "description": "Atletický klub Krásno warmly invites you to the viaNOCný BEH in Krásno nad Kysucou, taking place on December 23, 2026, at 17:00 on the square in front of the Cultural Centre. Runners will cover 7 kilometres in an evening run with headlamps, enjoying the atmosphere of the city lit up for Christmas. The event is suitable for both experienced and recreational runners, who can choose their own pace. After the finish, participants can enjoy a welcoming atmosphere, meet the local sporting community, and have free hot Christmas punch (for adults).",
+    "course_highlights": [
+      "7-kilometre evening run with headlamps",
+      "Views of the city lit up for Christmas",
+      "Start on the square in front of the Cultural Centre in Krásno nad Kysucou"
+    ],
+    "additional": "You can register by SMS or WhatsApp at 0940 997 765, or by email at vladimir.kormanec@mestokrasno.sk. Entry is free. A headlamp is mandatory. Free hot Christmas punch is available for adults at the finish. The route map is available online at https://mapy.com/s/ceruhahoro. Adults will receive free hot Christmas punch at the finish.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.97,
     "sources": [
       "https://www.terminovka.sk/podujatie/vianocny-beh-krasno-nad-kysucou"
     ],
@@ -4392,7 +4531,7 @@
       "Havlíčkův Brod",
       "Chrudim"
     ],
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261219"
   },
   {
     "domain_name": "vanocni_beh_v_dablickem_haji",
@@ -5001,8 +5140,8 @@
   {
     "domain_name": "vianocny_beh_stropkov",
     "name": "Vianočný beh - Stropkov",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20261225",
@@ -5037,19 +5176,19 @@
       "3000 meter"
     ],
     "distance_verbose": "100 km, Polmaratón, 16 km, 11 km, 10 km, 5 km, 3000 meter",
-    "organizer": null,
+    "organizer": "Klub bežcov Stropkov",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://stropkovska20.sk/podujatie/vianocny-beh/",
+    "fb_link": "https://www.facebook.com/KlubBezcovStropkov/",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://stropkovska20.sk/podujatie/vianocny-beh/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
+    "description": "The Christmas Run in Stropkov is a festive running event held on Christmas Day. It invites runners and fans of physical activity to spend the day actively in the company of the local running community.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -5057,7 +5196,7 @@
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.57,
     "sources": [
       "https://www.bezeckypretek.sk/vianocny-beh-stropkov-2026/"
     ],
@@ -5099,13 +5238,13 @@
       "Havlíčkův Brod",
       "Chrudim"
     ],
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261219"
   },
   {
     "domain_name": "vianocna_bludicka",
     "name": "Vianočná bludička",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20261225",
@@ -5115,7 +5254,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
+    "start_time": "07:00",
     "location": "Čadca, Okres Čadca, Žilinský kraj, Slovakia",
     "latitude": 49.4206885,
     "longitude": 18.8311424,
@@ -5124,43 +5263,44 @@
     "nearby_cities": [
       "Žilina"
     ],
-    "distances": "[\"99\", \"49\", \"42\", \"10\", \"5\"]",
+    "distances": "[\"99\", \"49\"]",
     "distance_m": [
       99000,
-      49000,
-      42000,
-      10000,
-      5000
+      49000
     ],
     "distance_keywords": [
       "50 miles",
-      "50 km",
-      "Maratón",
-      "10 km",
-      "5 km"
+      "50 km"
     ],
-    "distance_verbose": "99 km, 49 km, Maratón, 10 km, 5 km",
+    "distance_verbose": "99 km, 49 km",
     "organizer": null,
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://stovkapovazim.sk/content.php?id=30&menu=Bludicka",
+    "fb_link": "https://m.facebook.com/events/1397133032419886/",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://stovkapovazim.sk/content.php?id=30&menu=Bludicka",
+    "presumed_organizer_email": "stovkapovazim@gmail.com",
+    "website_emails_found": [
+      "stovkapovazim@gmail.com",
+      "patrik.mikus1@gmail.com"
+    ],
+    "description": "The Christmas Maze is a gathering of ultrarunning fanatics who want to push themselves after Christmas. It is not an officially organised race, but an event with checkpoints and no fixed route, where participants progress from point to point. The route is challenging and approximately 95 to 110 km long, depending on how skilfully the runners navigate, and travel is permitted only on foot, by running or swimming. Progress through the checkpoints is monitored using GPS trackers. Participants must bring their own supplies, as refreshment points are limited.",
+    "course_highlights": [
+      "A route with checkpoints and no fixed course",
+      "Approximately 95 to 110 km, depending on how skilfully runners navigate",
+      "Travel permitted on foot, by running, swimming, etc.; GPS tracking is used"
+    ],
+    "additional": "Participant check-in is on Friday evening in Čadca and on Saturday morning in Jablunkov. The start is on Saturday between 7:00 and 9:00 in Jablunkov. The finish facilities are in Jablunkov, with showers available. Luggage transport between the start and finish is provided; bags must be securely closed and have a maximum volume of 15 l. The Polobludička route is approximately 49 km with 2000 m+ of elevation gain. Mandatory equipment includes offline maps for Slovakia, Poland and Czechia. Progress through the checkpoints is tracked using GPS trackers. Participants must bring their own refreshments and need a smart device with offline Mapy.com maps for Slovakia, Poland and Czechia, as well as clothing suitable for winter conditions.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://www.bezeckypretek.sk/vianocna-bludicka-cadca-2026/"
     ],
@@ -5219,7 +5359,7 @@
       "Havlíčkův Brod",
       "Chrudim"
     ],
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261219"
   },
   {
     "domain_name": "stepansky_beh_prachatice",
@@ -5933,12 +6073,12 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Tálín, South Bohemian Region, Czech Republic",
-    "latitude": 49.2475611,
-    "longitude": 14.227163,
+    "start_time": "12:00",
+    "location": "Kukle, Tálín, South Bohemian Region, Czech Republic",
+    "latitude": 49.2565628,
+    "longitude": 14.2375945,
     "county": "Jihočeský kraj",
-    "nearest_city": "České Budějovice",
+    "nearest_city": "Tábor",
     "nearby_cities": [],
     "distances": "[\"4.7\"]",
     "distance_m": [
@@ -5948,27 +6088,35 @@
       "5 km"
     ],
     "distance_verbose": "4.7 km",
-    "organizer": null,
+    "organizer": "Obec Tálín",
     "contact": null,
-    "website": null,
+    "website": "https://www.talin.cz/volny-cas-1/kalendar-akci/beh-okolo-talinaku-583_90cs.html",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.talin.cz/volny-cas-1/kalendar-akci/beh-okolo-talinaku-583_90cs.html",
+    "presumed_organizer_email": "obec@talin.cz",
+    "website_emails_found": [
+      "obec@talin.cz",
+      "starostka@talin.cz",
+      "mistostarosta@talin.cz"
+    ],
+    "description": "The Run Around Tálín Pond is a traditional Christmas run and walk around Tálín Pond, taking place for the 23rd year. The event is suitable for runners and walkers and offers an enjoyable sporting activity in the beautiful natural surroundings of the village of Tálín. The start is in the local area of Kukle, and the run begins at noon on December 26. This race is a popular part of the Christmas holidays and attracts athletes and families from the surrounding area.",
+    "course_highlights": [
+      "The route goes around Tálín Pond",
+      "A natural and peaceful setting in the village of Tálín",
+      "A traditional Christmas run with a long history"
+    ],
+    "additional": "The start and finish are in the local area of Kukle. The event is part of the traditional Christmas season and is suitable for the general public, including families. A PDF with event details is available. This is the 23rd edition of the race.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://ceskybeh.cz/zavody/beh-okolo-talinaku-2026/"
     ],
@@ -5982,13 +6130,13 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261219"
   },
   {
     "domain_name": "vanocni_beh_na_sneznik",
     "name": "Vánoční běh na Sněžník",
-    "type": "other",
-    "type_local": "Ostatní",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20261226",
@@ -5998,10 +6146,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Sněžník, Děčín, Ústí nad Labem Region, Czech Republic",
-    "latitude": 50.7857103,
-    "longitude": 14.0950264,
+    "start_time": "10:00",
+    "location": "Stadion SK Děčín, Děčín, Czech Republic",
+    "latitude": 50.78148110000001,
+    "longitude": 14.2165718,
     "county": "Ústecký kraj",
     "nearest_city": "Ústí nad Labem",
     "nearby_cities": [
@@ -6013,27 +6161,43 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "24.5 km",
-    "organizer": null,
+    "organizer": "AK Loko Děčín",
     "contact": null,
-    "website": null,
+    "website": "https://www.aklokodecin.cz/l/vanocni-beh-na-sneznik-2026/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "price_range": "150–200 Kč",
+    "price_tiers": [
+      {
+        "distance": "24,5 km",
+        "tiers": [],
+        "late_fee": {
+          "price": "200 Kč",
+          "deadline": "20261226"
+        }
+      }
+    ],
+    "registration_close_date": "20261226",
+    "registration_url": "https://www.nazavody.cz",
+    "race_info_url": "https://www.aklokodecin.cz/l/vanocni-beh-na-sneznik-2026/",
+    "presumed_organizer_email": "Jan.Handlir@seznam.cz",
+    "website_emails_found": [
+      "Jan.Handlir@seznam.cz",
+      "zdenek.pad@centrum.cz"
+    ],
+    "description": "The Christmas Run to Sněžník is a traditional winter race organized by the AK Loko Děčín athletics club, taking place on December 26, 2026. The race features a challenging 24.5 km course with 600 meters of elevation gain, running mostly along forest paths with mixed surfaces, where snow or ice may be found at higher elevations. The start and finish are at the SK Děčín stadium, and the race is part of the Děčín Running Cup. Runners can expect a sporting atmosphere, an aid station on the course, and tea, fruit, and cookies after the race to aid recovery.",
+    "course_highlights": [
+      "24.5 km course with 600 m of elevation gain and 880 meters climbed",
+      "Mostly forest paths with mixed surfaces; snow and ice are possible at higher elevations",
+      "The course is marked with hiking trail markers, and a detailed course briefing is given before the start"
+    ],
+    "additional": "There is one aid station on the course. All participants receive a commemorative certificate at the finish, and the top finishers receive prizes. Changing rooms are available at the stadium from 8:30. Before the start, the organizers will provide a course briefing and maps; the route follows hiking trail markers.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.95,
     "sources": [
       "https://ceskybeh.cz/zavody/vanocni-beh-na-sneznik-2026/"
     ],
@@ -6047,7 +6211,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261219"
   },
   {
     "domain_name": "stepansky_beh_v_mestskem_parku_kadan",
@@ -6939,8 +7103,8 @@
   {
     "domain_name": "vianocny_beh_mesta_lucenec",
     "name": "Vianočný beh mesta Lučenec",
-    "type": "other",
-    "type_local": "Ostatné",
+    "type": "road",
+    "type_local": "Cestný beh",
     "race_dates": [
       [
         "20261226",
@@ -6951,48 +7115,57 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Lučenec, Okres Lučenec, Banskobystrický kraj, Slovakia",
-    "latitude": 48.3399228,
-    "longitude": 19.6449534,
+    "location": "OC Galéria Lučenec, Lučenec, Slovakia",
+    "latitude": 48.3286673,
+    "longitude": 19.6690601,
     "county": "Region of Banská Bystrica",
     "nearest_city": "Banská Bystrica",
     "nearby_cities": [],
-    "distances": "[\"126\", \"47\", \"20\", \"10\", \"5\"]",
+    "distances": "[\"126\", \"47\", \"20\", \"10\", \"5\", \"3\"]",
     "distance_m": [
       126000,
       47000,
       20000,
       10000,
-      5000
+      5000,
+      3000
     ],
     "distance_keywords": [
       "50 km",
       "Polmaratón",
       "10 km",
-      "5 km"
+      "5 km",
+      "3000 meter"
     ],
-    "distance_verbose": "126 km, 47 km, 20 km, 10 km, 5 km",
-    "organizer": null,
+    "distance_verbose": "126 km, 47 km, 20 km, 10 km, 5 km, 3000 meter",
+    "organizer": "Mesto Lučenec",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://www.lucenec.sk/akcia/vianocny-beh-mesta-lucenec-.html",
+    "fb_link": "https://www.facebook.com/p/Viano%C4%8Dn%C3%BD-beh-mesta-Lu%C4%8Denec-100064529508764/",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://www.lucenec.sk/akcia/vianocny-beh-mesta-lucenec-.html",
+    "presumed_organizer_email": "msu@lucenec.sk",
+    "website_emails_found": [
+      "msu@lucenec.sk",
+      "webyportal@webygroup.sk"
+    ],
+    "description": "The Christmas Run of the City of Lučenec is a sporting event held on December 26 in Lučenec. Runners can take part in a traditional Christmas run in the city centre, creating a pleasant atmosphere and promoting an active lifestyle. The event is organised by the City of Lučenec and is suitable for the general public.",
+    "course_highlights": [
+      "Several adult race distances are available, including 5 km, 10 km and 20 km.",
+      "The programme includes children’s races, including a 3 km mini-run and a short run for the youngest participants.",
+      "In the previous edition, the start and event facilities were located in the grounds of OC Galéria."
+    ],
+    "additional": "The event’s Facebook page lists registration at https://registrujsa.sk/lc2026.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.84,
     "sources": [
       "https://www.bezeckypretek.sk/vianocny-beh-mesta-lucenec-2026/",
       "https://www.terminovka.sk/podujatie/vianocny-beh-mesta-lucenec"
@@ -7049,7 +7222,7 @@
       "Havlíčkův Brod",
       "Chrudim"
     ],
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261219"
   },
   {
     "domain_name": "pred_silvestrovsky_beh_lysa_nad_labem",
@@ -25239,10 +25412,14 @@
       "Częstochowa",
       "Gliwice"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
+    "distances": "[\"42.195\"]",
+    "distance_m": [
+      42195
+    ],
+    "distance_keywords": [
+      "Maraton"
+    ],
+    "distance_verbose": "Maraton",
     "organizer": null,
     "contact": null,
     "website": null,
@@ -30509,10 +30686,14 @@
     "nearby_cities": [
       "Warszawa"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
+    "distances": "[\"5\"]",
+    "distance_m": [
+      5000
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "5 km",
     "organizer": null,
     "contact": null,
     "website": null,
@@ -38487,10 +38668,13 @@
     "nearby_cities": [
       "Przemyśl"
     ],
-    "distances": "[]",
-    "distance_m": [],
+    "distances": "[\"36\", \"15\"]",
+    "distance_m": [
+      36000,
+      15000
+    ],
     "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
+    "distance_verbose": "36 km, 15 km",
     "organizer": null,
     "contact": null,
     "website": null,
@@ -90055,10 +90239,14 @@
       "Gdańsk",
       "Gdynia"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
+    "distances": "[\"21.098\"]",
+    "distance_m": [
+      21098
+    ],
+    "distance_keywords": [
+      "Półmaraton"
+    ],
+    "distance_verbose": "Półmaraton",
     "organizer": null,
     "contact": null,
     "website": null,
@@ -212961,7 +213149,7 @@
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.05,
     "sources": [
       "https://ceskybeh.cz/zavody/velka-cena-przechwozd-2026/",
       "https://www.svetbehu.cz/terminovka/zajecicky-bur/"
@@ -365917,7 +366105,14 @@
     "supplied_at": null,
     "created_date": "20261114",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:46:14.069521+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": "pl",
     "nearby_foreign_cities": [
       "Karviná"
@@ -375913,7 +376108,14 @@
     "supplied_at": null,
     "created_date": "20261012",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:46.272883+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": "pl",
     "nearby_foreign_cities": [
       "Praha",
@@ -387106,7 +387308,14 @@
     "supplied_at": null,
     "created_date": "20261012",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:45:57.817936+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": "pl",
     "nearby_foreign_cities": [
       "Praha",
@@ -391808,7 +392017,14 @@
     "supplied_at": null,
     "created_date": "20261012",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:46:04.607962+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": "pl",
     "nearby_foreign_cities": [
       "Praha",
@@ -569709,10 +569925,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Dolany village square, inn hall, Dolany, Plzeň Region, Czech Republic",
-    "latitude": 49.4438342,
-    "longitude": 13.250251,
+    "start_time": "10:30",
+    "location": "Hostinec na Dolanské návsi, Dolany, Klatovy District, Czech Republic",
+    "latitude": 49.443268,
+    "longitude": 13.2481224,
     "county": "Plzeňský kraj",
     "nearest_city": "Plzeň",
     "nearby_cities": [],
@@ -569724,27 +569940,46 @@
       "5 km"
     ],
     "distance_verbose": "5 km",
-    "organizer": null,
+    "organizer": "TJ Sokol Dolany",
     "contact": null,
-    "website": null,
+    "website": "https://ceskybeh.cz/zavody/podzimni-rakom-2026/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [],
+    "price_tiers": [
+      {
+        "distance": "5 km",
+        "tiers": [
+          {
+            "label": "tier_1",
+            "price": "150 Kč",
+            "deadline": null,
+            "description": "Startovné: 150,- Kč / junioři zdarma"
+          }
+        ],
+        "late_fee": null
+      }
+    ],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "race_info_url": "https://ceskybeh.cz/zavody/podzimni-rakom-2026/",
+    "presumed_organizer_email": "KarelVoracek2@seznam.cz",
+    "website_emails_found": [
+      "KarelVoracek2@seznam.cz"
+    ],
+    "description": "Podzimní Řakom is a traditional running race held in Dolany near Klatovy. It offers a 5 km course combining roads and dirt tracks, with a gentle climb and descent. The race is open to the general public and offers cash prizes to the top finishers in each category, including bonuses for breaking course records. It is organized by TJ Sokol Dolany and is part of the Czech Running Club, which supports runners and running events in the Czech Republic. The first category traditionally starts at 10:30 a.m. in the village square by the pub in Dolany.",
+    "course_highlights": [
+      "The course runs along roads and dirt tracks",
+      "The first section climbs, followed by a flat section and a descent on the road",
+      "The course is 5 km long"
+    ],
+    "additional": "Cash prizes for the top three in each category, hill-climb bonuses of 500 Kč for men and women, and 1,000 Kč for breaking the course record. There is an opportunity to become a member of the Czech Running Club. Category winners may receive cash prizes; the race also includes hill-climb bonuses and rewards for breaking the course record.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://ceskybeh.cz/zavody/podzimni-rakom-2027/",
       "https://www.svetbehu.cz/terminovka/podzimni-rakom/",
@@ -569760,7 +569995,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261219"
   },
   {
     "domain_name": "alten_busecker_winterlaufserie_1_event",
@@ -593784,10 +594019,14 @@
       "Wrocław",
       "Świdnica"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
+    "distances": "[\"42.195\"]",
+    "distance_m": [
+      42195
+    ],
+    "distance_keywords": [
+      "Maraton"
+    ],
+    "distance_verbose": "Maraton",
     "organizer": null,
     "contact": null,
     "website": null,
@@ -593893,10 +594132,14 @@
       "Gdańsk",
       "Gdynia"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
+    "distances": "[\"10\"]",
+    "distance_m": [
+      10000
+    ],
+    "distance_keywords": [
+      "10 km"
+    ],
+    "distance_verbose": "10 km",
     "organizer": null,
     "contact": null,
     "website": null,
@@ -600048,10 +600291,14 @@
     "nearby_cities": [
       "Zielona Góra"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
+    "distances": "[\"21.098\"]",
+    "distance_m": [
+      21098
+    ],
+    "distance_keywords": [
+      "Półmaraton"
+    ],
+    "distance_verbose": "Półmaraton",
     "organizer": null,
     "contact": null,
     "website": null,
@@ -615468,7 +615715,14 @@
     "supplied_at": "20261201",
     "created_date": "20261217",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-18T12:46:14.917676+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": "pl",
     "nearby_foreign_cities": [
       "Praha",
