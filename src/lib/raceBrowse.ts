@@ -7,6 +7,8 @@ import type { CategoryFilterOption } from './categoryFilterOptions';
 import {
   categoryFilterOptionsFromYaml,
   categorySynonymRetirements,
+  englishBackyardRaceTypeCategoryOption,
+  isCollapsedEnglishBackyardRaceTypeCategory,
 } from './categoryFilterOptions';
 import {
   getBrowseSeoIndexingPolicy,
@@ -282,6 +284,15 @@ function categorySlugAliases(countryCode: string, content: IndexYaml): Map<strin
 
 /** Map a retired synonym slug (native "marathon") onto the page that is actually built ("maraton"). */
 export function resolveCategorySlug(countryCode: string, content: IndexYaml, categorySlug: string): string {
+  const verbose = content.verbose_local_distance_mapping as Record<string, unknown> | undefined;
+  const englishBackyard = englishBackyardRaceTypeCategoryOption(content.category_mapping, verbose);
+  if (
+    String(content.country_language_code ?? '').toLowerCase() === 'en' &&
+    englishBackyard &&
+    categorySlug === slugify(englishBackyard.label, countryCode)
+  ) {
+    return slugify('backyard', countryCode);
+  }
   return categorySlugAliases(countryCode, content).get(categorySlug) ?? categorySlug;
 }
 
@@ -378,7 +389,7 @@ export async function getBrowseCategoryEntries(args: {
     const options = categoryFilterOptionsFromYaml(
       content.category_mapping,
       content.verbose_local_distance_mapping as Record<string, unknown> | undefined,
-    );
+    ).filter((option) => !isCollapsedEnglishBackyardRaceTypeCategory(locale, option));
     const typeOptions = (content.type_options as Record<string, string> | undefined) ?? {};
 
     const entries = options
@@ -1040,6 +1051,31 @@ export function getCategoryFilters(category: BrowseCategoryEntry): RaceListSnaps
  * category hub and each race-type combination the survivor actually generates.
  * Empty when this locale's YAML has one label per distance.
  */
+async function listEnglishBackyardCategoryRedirects(args: {
+  countryCode: string;
+  locale: Locale;
+  content: IndexYaml;
+}): Promise<Array<{ source: string; destination: string }>> {
+  const { countryCode, locale, content } = args;
+  if (locale !== 'en') return [];
+  const verbose = content.verbose_local_distance_mapping as Record<string, unknown> | undefined;
+  const backyardCategory = englishBackyardRaceTypeCategoryOption(content.category_mapping, verbose);
+  if (!backyardCategory) return [];
+
+  const overview = await getBrowseOverviewData({ countryCode, locale, content });
+  const survivor = overview.types.find((entry) => entry.key === 'backyard');
+  if (!survivor?.href) return [];
+
+  const retiredSlug = slugify(backyardCategory.label, countryCode);
+  const survivorHref = survivor.href.endsWith('/') ? survivor.href : `${survivor.href}/`;
+  const survivorBase = survivorHref.replace(/\/$/, '');
+  const sources = [
+    categoryPagePath(countryCode, locale, content, retiredSlug),
+    `${survivorBase}/${retiredSlug}/`,
+  ];
+  return sources.map((source) => ({ source, destination: survivorHref }));
+}
+
 export async function listCategorySynonymRedirects(args: {
   countryCode: string;
   locale: Locale;
@@ -1048,7 +1084,6 @@ export async function listCategorySynonymRedirects(args: {
   const { countryCode, locale, content } = args;
   const verbose = content.verbose_local_distance_mapping as Record<string, unknown> | undefined;
   const retired = categorySynonymRetirements(content.category_mapping, verbose);
-  if (retired.length === 0) return [];
 
   const categories = await getBrowseCategoryEntries(args);
   const redirects: Array<{ source: string; destination: string }> = [];
@@ -1073,6 +1108,7 @@ export async function listCategorySynonymRedirects(args: {
       });
     }
   }
+  redirects.push(...(await listEnglishBackyardCategoryRedirects(args)));
   return redirects;
 }
 

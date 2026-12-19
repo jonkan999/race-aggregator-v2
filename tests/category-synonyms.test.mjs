@@ -7,10 +7,17 @@ import {
   categoryFilterOptionsFromYaml,
   categorySynonymRetirements,
   collapseSynonymCategoryOptions,
+  isCollapsedEnglishBackyardRaceTypeCategory,
   parseCategoryFilterOptions,
 } from '../src/lib/categoryFilterOptions.ts';
 import { loadIndexYaml } from '../src/lib/content.ts';
-import { getCategoryPageHref, getCategoryTypePageHref, listCategorySynonymRedirects } from '../src/lib/raceBrowse.ts';
+import {
+  getBrowseCategoryEntries,
+  getBrowseOverviewData,
+  getCategoryPageHref,
+  getCategoryTypePageHref,
+  listCategorySynonymRedirects,
+} from '../src/lib/raceBrowse.ts';
 import { missingCategorySynonymRedirects } from '../scripts/check-duplicate-race-lists.mjs';
 
 test('synonym collapse keeps the market-language label for one distance key and range', () => {
@@ -93,6 +100,38 @@ test('Sweden and the other distance markets do not retire a second marathon labe
   });
 });
 
+test('English backyard race-type categories collapse to the all-regions backyard page', async () => {
+  const countriesDir = path.join(process.cwd(), 'data', 'countries');
+  const codes = fs
+    .readdirSync(countriesDir, { withFileTypes: true })
+    .filter((entry) => entry.isDirectory() && entry.name !== 'int')
+    .map((entry) => entry.name);
+  for (const code of codes) {
+    const english = loadIndexYaml(code, 'en');
+    const options = categoryFilterOptionsFromYaml(
+      english.category_mapping,
+      english.verbose_local_distance_mapping,
+    );
+    const backyardOption = options.find((option) => isCollapsedEnglishBackyardRaceTypeCategory('en', option));
+    if (!backyardOption) continue;
+    const overview = await getBrowseOverviewData({ countryCode: code, locale: 'en', content: english });
+    const backyardType = overview.types.find((entry) => entry.key === 'backyard');
+    if (!backyardType) continue;
+
+    const categories = await getBrowseCategoryEntries({ countryCode: code, locale: 'en', content: english });
+    assert.equal(
+      categories.some((entry) => entry.option.kind === 'type' && entry.option.raceType === 'backyard'),
+      false,
+      `${code} should not index a separate English backyard-ultra category hub`,
+    );
+    const redirects = await listCategorySynonymRedirects({ countryCode: code, locale: 'en', content: english });
+    assert.ok(
+      redirects.some((redirect) => redirect.destination.includes('/backyard/') && redirect.source.includes('backyard-ultra')),
+      `${code} should 308 retired English backyard-ultra URLs to /backyard/`,
+    );
+  }
+});
+
 test('Norway synonym redirects cover every generated native page the collapse removes', async () => {
   const content = loadIndexYaml('no', 'native');
   const redirects = await listCategorySynonymRedirects({ countryCode: 'no', locale: 'native', content });
@@ -116,6 +155,12 @@ test('Norway synonym redirects cover every generated native page the collapse re
     locale: 'en',
     content: loadIndexYaml('no', 'en'),
   });
-  assert.deepEqual(english, []);
+  assert.deepEqual(
+    english.map((redirect) => redirect.source).sort(),
+    [
+      '/en/race-calendar/all-regions/backyard-ultra/',
+      '/en/race-calendar/all-regions/backyard/backyard-ultra/',
+    ],
+  );
   assert.deepEqual(await missingCategorySynonymRedirects('no'), []);
 });
