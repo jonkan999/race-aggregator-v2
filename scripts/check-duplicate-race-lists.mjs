@@ -21,7 +21,7 @@ import {
   redirectDestinationMap,
 } from './lib/duplicate-race-lists.mjs';
 import { filterConfigsForMarket, loadRedirectConfigs } from './merge-vercel-redirects.mjs';
-import { hasEnglishMerge, loadIndexYaml, slugify } from '../src/lib/content.ts';
+import { hasEnglishMerge, loadIndexYaml } from '../src/lib/content.ts';
 import { RACE_LIST_PAGE_SIZE } from '../src/lib/raceListConfig.ts';
 import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from '../src/lib/raceListSsg.ts';
 import {
