@@ -1,22 +1,108 @@
 {
   "markets": {
-    "dk": ["se", "de", "no"],
-    "se": ["dk", "fi", "no", "ee", "de", "pl"],
-    "fi": ["se", "ee", "no"],
-    "ee": ["fi", "se", "lv", "lt"],
-    "lt": ["lv", "ee", "pl", "se"],
-    "lv": ["ee", "lt", "fi", "se"],
-    "no": ["se", "dk", "fi"],
-    "nl": ["de", "be"],
-    "be": ["nl", "de"],
-    "de": ["dk", "nl", "pl", "cz"],
-    "pl": ["de", "cz", "sk", "lt"],
-    "cz": ["de", "pl", "sk"],
-    "sk": ["cz", "pl", "hu"],
-    "hu": ["sk", "ro", "rs"],
-    "ro": ["hu", "bg", "rs"],
-    "bg": ["ro", "gr", "rs"],
-    "rs": ["hu", "ro", "bg"],
-    "gr": ["bg"]
+    "dk": [
+      "se",
+      "de",
+      "no"
+    ],
+    "se": [
+      "dk",
+      "fi",
+      "no",
+      "ee",
+      "de",
+      "pl"
+    ],
+    "fi": [
+      "se",
+      "ee",
+      "no"
+    ],
+    "ee": [
+      "fi",
+      "se",
+      "lv",
+      "lt"
+    ],
+    "lt": [
+      "lv",
+      "ee",
+      "pl",
+      "se"
+    ],
+    "lv": [
+      "ee",
+      "lt",
+      "fi",
+      "se"
+    ],
+    "no": [
+      "se",
+      "dk",
+      "fi"
+    ],
+    "nl": [
+      "de",
+      "be"
+    ],
+    "be": [
+      "nl",
+      "de"
+    ],
+    "de": [
+      "dk",
+      "nl",
+      "pl",
+      "cz",
+      "at"
+    ],
+    "pl": [
+      "de",
+      "cz",
+      "sk",
+      "lt"
+    ],
+    "cz": [
+      "de",
+      "pl",
+      "sk",
+      "at"
+    ],
+    "sk": [
+      "cz",
+      "pl",
+      "hu",
+      "at"
+    ],
+    "hu": [
+      "sk",
+      "ro",
+      "rs",
+      "at"
+    ],
+    "ro": [
+      "hu",
+      "bg",
+      "rs"
+    ],
+    "bg": [
+      "ro",
+      "gr",
+      "rs"
+    ],
+    "rs": [
+      "hu",
+      "ro",
+      "bg"
+    ],
+    "gr": [
+      "bg"
+    ],
+    "at": [
+      "de",
+      "cz",
+      "sk",
+      "hu"
+    ]
   }
 }
