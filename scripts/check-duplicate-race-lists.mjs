@@ -28,6 +28,7 @@ import {
   getBrowseCategoryEntries,
   getBrowseCityRows,
   getBrowseOverviewData,
+  raceTypeSlug,
   getBrowseNeighboringRows,
   getCategorySnapshot,
   getLocalNeighboringRaceEntries,
@@ -146,7 +147,7 @@ export async function collectIndexableCalendarPages(countryCode) {
     const typeOptions = content.type_options ?? {};
     const typeSlugToKey = new Map();
     for (const key of Object.keys(typeOptions)) {
-      const typeSlug = locale === 'en' ? slugify(key, countryCode) : slugify(String(typeOptions[key] ?? key), countryCode);
+      const typeSlug = raceTypeSlug(countryCode, locale, content, key);
       typeSlugToKey.set(typeSlug, key.trim().toLowerCase());
     }
 

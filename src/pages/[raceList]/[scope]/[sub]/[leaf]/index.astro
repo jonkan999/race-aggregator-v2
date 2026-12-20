@@ -20,6 +20,7 @@ import {
   getCategorySiblingNavigationEntries,
   getCategorySnapshot,
   getCategoryTypePageHref,
+  findRaceTypeKeyBySlug,
   getRaceListBaseHref,
 } from '../../../../../lib/raceBrowse';
 import { categoryFilterOptionsFromYaml } from '../../../../../lib/categoryFilterOptions';
@@ -83,12 +84,12 @@ if (!category) {
 }
 
 const typeOptions = (content.type_options as Record<string, string> | undefined) ?? {};
-const raceTypeEntry = Object.entries(typeOptions).find(([, label]) => slugify(label, country) === sub);
-if (!raceTypeEntry) {
+const raceTypeKey = findRaceTypeKeyBySlug(country, 'native', content, sub);
+if (!raceTypeKey) {
   return Astro.redirect(category.href, 302);
 }
 
-const [raceTypeKey, raceTypeLabel] = raceTypeEntry;
+const raceTypeLabel = typeOptions[raceTypeKey] ?? raceTypeKey;
 const categorySnapshot = await getCategorySnapshot({ countryCode: country, category });
 const rows = categorySnapshot.rows.filter(
   (row) => (row.race_type?.trim().toLowerCase() ?? '') === raceTypeKey,

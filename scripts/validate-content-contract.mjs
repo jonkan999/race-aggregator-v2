@@ -13,6 +13,7 @@ const ignoredPaths = [
   'month_mapping',
   'month_mapping_short',
   'type_options',
+  'type_slug_source',
   'verbose_local_distance_mapping',
   'distance_mapping',
   'language_settings',

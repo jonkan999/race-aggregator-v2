@@ -156,12 +156,36 @@ function raceListBasePath(countryCode: string, locale: Locale, content: IndexYam
   return `${localeBasePrefix(countryCode, locale)}${listSlug}/`;
 }
 
-function raceTypeSlug(countryCode: string, locale: Locale, content: IndexYaml, raceTypeKey: string): string {
+export function nativeRaceTypeSlugSource(content: IndexYaml, raceTypeKey: string): string {
+  const typeSlugSource = (content.type_slug_source as Record<string, string> | undefined) ?? {};
+  const override = typeSlugSource[raceTypeKey]?.trim();
+  if (override) return override;
+  const typeOptions = (content.type_options as Record<string, string> | undefined) ?? {};
+  return typeOptions[raceTypeKey] ?? raceTypeKey;
+}
+
+export function raceTypeSlug(countryCode: string, locale: Locale, content: IndexYaml, raceTypeKey: string): string {
   if (locale === 'en') {
     return slugify(raceTypeKey, countryCode);
   }
+  return slugify(nativeRaceTypeSlugSource(content, raceTypeKey), countryCode);
+}
+
+export function findRaceTypeKeyBySlug(
+  countryCode: string,
+  locale: Locale,
+  content: IndexYaml,
+  slug: string,
+): string | undefined {
   const typeOptions = (content.type_options as Record<string, string> | undefined) ?? {};
-  return slugify(typeOptions[raceTypeKey] ?? raceTypeKey, countryCode);
+  const normalizedSlug = slug.trim();
+  if (!normalizedSlug) return undefined;
+  for (const key of Object.keys(typeOptions)) {
+    if (raceTypeSlug(countryCode, locale, content, key) === normalizedSlug) {
+      return key.trim().toLowerCase();
+    }
+  }
+  return undefined;
 }
 
 function allCountiesSlug(countryCode: string, content: IndexYaml): string {
