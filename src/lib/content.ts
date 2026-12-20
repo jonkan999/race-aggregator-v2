@@ -112,6 +112,8 @@ export type IndexYaml = {
   };
   month_mapping?: Record<string, string>;
   type_options?: Record<string, string>;
+  /** Optional per-type slug labels; native browse URLs slugify these instead of type_options when set. */
+  type_slug_source?: Record<string, string>;
   browse_by_category?: {
     button?: string;
     helper_text?: string;

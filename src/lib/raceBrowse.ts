@@ -160,6 +160,11 @@ function raceTypeSlug(countryCode: string, locale: Locale, content: IndexYaml, r
   if (locale === 'en') {
     return slugify(raceTypeKey, countryCode);
   }
+  const slugSources = (content.type_slug_source as Record<string, string> | undefined) ?? {};
+  const slugLabel = slugSources[raceTypeKey];
+  if (slugLabel) {
+    return slugify(slugLabel, countryCode);
+  }
   const typeOptions = (content.type_options as Record<string, string> | undefined) ?? {};
   return slugify(typeOptions[raceTypeKey] ?? raceTypeKey, countryCode);
 }
