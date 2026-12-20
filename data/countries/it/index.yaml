@@ -1,0 +1,1032 @@
+type_options:
+  road: Corsa su strada
+  terrain: Cross / Sterrato
+  trail: Trail
+  track: Pista
+  backyard: Backyard Ultra
+  frontyard: Frontyard Ultra
+  relay: Staffetta
+  time: Gara a tempo
+  other: Altro
+category_mapping:
+  5 km:
+    range:
+    - 4
+    - 6
+  10 km:
+    range:
+    - 9
+    - 11
+  Mezza maratona:
+    range:
+    - 20
+    - 22
+  Maratona:
+    range:
+    - 40
+    - 44
+  Backyard Ultra: backyard
+  50 km:
+    range:
+    - 45
+    - 55
+  100 km:
+    range:
+    - 90
+    - 110
+  Ultramaratona:
+    range:
+    - 42
+    - 500
+distance_mapping:
+  backyard: Backyard Ultra
+  time: Gara a tempo
+  relay: Staffetta
+verbose_local_distance_mapping:
+  half marathon: Mezza maratona
+  marathon: Maratona
+  fallback: Distanze miste
+distance_units:
+- range:
+  - 20.9
+  - 21.3
+  label: Mezza maratona
+- range:
+  - 41.9
+  - 42.4
+  label: Maratona
+race_page_estimated_date_label: Data stimata
+race_page_estimated_disclaimer: Non abbiamo ancora una data ufficiale per questa gara.
+country_code: it
+country_language_code: it
+navigation:
+  main: Tutto
+  race-list: Calendario gare
+  add-race: Aggiungi gara
+  forum: Forum
+  measure-route: Misura il percorso
+  training-plans: Piani di allenamento
+  pace-calculator: Calcolatore passo
+  racetime-estimator: Stima il tempo
+  about-us: Chi siamo
+  contact: Contatti
+  neighboring: Paesi vicini
+race_list_name: Calendario gare
+alternate_locale_link_text: English
+auxiliary_pages:
+  race-page-preview: Anteprima gara
+  terms-of-service: Termini di servizio
+  privacy-policy: Informativa sulla privacy
+  about-us: Chi siamo
+  contact: Contatti
+  faq: FAQ
+page_name: CalendarioPodistico
+base_url: https://www.calendariopodistico.com/
+supabase_auth_email:
+  primary_color: '#00925e'
+  shared:
+    greeting: Ciao!
+    closing_salutation: Cordiali saluti,
+    link_fallback_intro: 'Se il pulsante non funziona, copia questo link nel browser:'
+  confirm_signup:
+    body: Grazie per la registrazione su {site_name}. Conferma il tuo indirizzo email per attivare l'account e gestire le gare inviate.
+    button_label: Conferma indirizzo email
+    ignore_note: Se non hai creato tu l'account, puoi ignorare questa email.
+  reset_password:
+    body: Abbiamo ricevuto una richiesta di reimpostazione della password per {site_name}. Clicca il pulsante qui sotto per scegliere una nuova password.
+    button_label: Reimposta password
+    ignore_note: Se non hai richiesto tu questa operazione, puoi ignorare l'email. La tua password non cambierà finché non ne scegli una nuova.
+  change_email:
+    body: Hai richiesto di modificare l'indirizzo email del tuo account su {site_name}. Conferma la modifica cliccando il pulsante qui sotto.
+    button_label: Conferma nuovo indirizzo email
+    ignore_note: Se non hai richiesto tu la modifica, puoi ignorare questa email.
+title: Tutto sul running in Italia
+country_native: Italia
+country: Italy
+meta_description: 'Calendario podistico Italia: gare su strada, trail, corsa in montagna, skyrunning, ultramaratone e altri eventi running.'
+country_language: Italian
+local_name_for_race: gara
+main_bullet_1: Trova la tua prossima gara
+main_bullet_2: ' - Oppure aggiungila qui'
+main_bullet_3: Scopri gli annunci della community
+main_bullet_4: Leggi le ultime novità o partecipa alle discussioni nel forum
+description: CalendarioPodistico.com aiuta i runner in Italia a scoprire gare podistiche, confrontare percorsi e distanze e pianificare le prossime partenze.
+cta_search: Trova gare
+cta_add: Aggiungi gara
+selected_races_title: Gare in evidenza
+selected_races_top_title: Gara della settimana
+cta_all_races: Mostra tutte le gare
+show_local: Mostra
+race_local: Gara
+running_local: Running
+alt_prefix: 'Immagine per '
+race_list_title: Calendario podistico in Italia per maratone, mezze maratone, trail, corsa in montagna e gare su strada
+race_list_meta_description_1: Trova gare podistiche e di running in tutta Italia.
+race_list_meta_description_2: Calendario podistico Italia. Gare su strada, trail, corsa in montagna e ultramaratone in tutte le regioni.
+race_list_data_error: Impossibile caricare le gare. Riprova più tardi.
+race_list_remote_required: Per visualizzare altre pagine o filtri è necessario il database. Riprova più tardi.
+race_list_empty: Nessuna gara corrisponde ai filtri selezionati.
+race_list_loading: Caricamento…
+race_card_cta_text: Più informazioni e iscrizione
+section_race_card_category_prefix: Tutte le
+section_race_card_category_suffix: gare
+section_race_card_header_separator: in
+section_race_card_header_region_default: Italia
+section_race_card_header_date_range_from: 'dal '
+section_race_card_header_date_range_to: 'al '
+section_race_card_header_date_range_single: 'il '
+filter_date_from: Da
+filter_date_to: A
+filter_county: Tutte le regioni
+filter_race_type: Tutte le tipologie
+filter_categories: Tutte le categorie
+filter_months: Tutto l'anno
+filter_distance: Tutte le distanze
+month_mapping:
+  '01': gennaio
+  '02': febbraio
+  '03': marzo
+  '04': aprile
+  '05': maggio
+  '06': giugno
+  '07': luglio
+  '08': agosto
+  '09': settembre
+  '10': ottobre
+  '11': novembre
+  '12': dicembre
+month_mapping_short:
+  '01': gen
+  '02': feb
+  '03': mar
+  '04': apr
+  '05': mag
+  '06': giu
+  '07': lug
+  '08': ago
+  '09': set
+  '10': ott
+  '11': nov
+  '12': dic
+county_label_text: Tutte le regioni
+county_mapping:
+  Abruzzo: Abruzzo
+  Basilicata: Basilicata
+  Calabria: Calabria
+  Campania: Campania
+  Emilia-Romagna: Emilia-Romagna
+  Friuli-Venezia Giulia: Friuli-Venezia Giulia
+  Lazio: Lazio
+  Liguria: Liguria
+  Lombardia: Lombardia
+  Marche: Marche
+  Molise: Molise
+  Piemonte: Piemonte
+  Puglia: Puglia
+  Sardegna: Sardegna
+  Sicilia: Sicilia
+  Toscana: Toscana
+  Trentino-Alto Adige: Trentino-Alto Adige
+  Umbria: Umbria
+  Valle d'Aosta: Valle d'Aosta
+  Veneto: Veneto
+category_label_text: Categoria gara
+Ultra Marathon:
+  range:
+  - 42
+  - 500
+to_race_page_cta: Vai alla pagina gara
+map_toggle_desktop: Mostra mappa
+map_toggle_desktop_active: Nascondi mappa
+map_toggle_mobile: Mappa
+map_toggle_mobile_list: Elenco
+map_markers_load_error: Impossibile caricare i segnaposto sulla mappa.
+map_not_configured: La mappa non è configurata.
+race_page_map_zoom: '{default_map_zoom}'
+pagination:
+  results_text: di
+  events_text: Gare
+  previous_text: Precedente
+  next_text: Successiva
+  page_text: Pagina
+  of_text: di
+add_race_title: Aggiungi una nuova gara
+add_race_meta_description: Aggiungi la tua gara podistica su CalendarioPodistico
+map_message: Posiziona la gara cliccando sulla mappa
+mapbox_center:
+  latitude: 42.8333
+  longitude: 12.8333
+mapbox_zoom: '6'
+date_text: Data
+multi_day_toggle: Evento su più giorni
+end_date_text: Data di fine
+type_text: Fondo / Tipologia gara
+type_select_placeholder: Seleziona fondo / tipologia gara
+name_label: 'Nome gara:'
+name_placeholder: es. Maratona di Roma
+distance_label: 'Distanze:'
+distance_placeholder: Inserisci la distanza in km
+add_distance_button: Aggiungi
+half_marathon_button: Mezza maratona
+marathon_button: Maratona
+backyard_ultra_button: Backyard Ultra
+frontyard_ultra_button: Frontyard Ultra
+fifty_miles_button: 50 miglia
+hundred_miles_button: 100 miglia
+place_label: 'Località:'
+place_placeholder: es. Parco Sempione, Milano
+organizer_label: 'Organizzatore:'
+organizer_contact_placeholder: ASD Podistica
+organizer_contact_label: 'Email di contatto:'
+organizer_mail_placeholder: info@organizzatore.it
+website_label: 'Sito web organizzatore:'
+website_placeholder: https://organizzatore.it/
+start_time_label: 'Orario di partenza:'
+start_time_placeholder: 09:00
+price_range_label: 'Quota di iscrizione:'
+price_range_placeholder: es. 20-50 €
+add_race_description_label: Descrivi la gara
+add_race_description_placeholder: La Maratona di città si corre su un percorso pianeggiante e veloce...
+add_race_additional_label: Informazioni aggiuntive
+add_race_additional_placeholder: es. zona partenza e arrivo, griglie, ristori, pacco gara...
+add_race_images_label: Carica immagini (consigliate almeno 4)
+choose_pictures_button: Scegli immagini
+drag_drop_text: Trascina le immagini qui o clicca per selezionarle
+add_race_remove_image_label: Rimuovi immagine
+coordinates_display_prefix: Coordinate gara
+add_race_upload_limit_message: Puoi caricare al massimo altre {count} immagini.
+add_race_map_not_configured: Impossibile caricare la mappa in questo momento.
+clear_images_button: Rimuovi immagini
+clear_form_button: Svuota modulo
+preview_button: Anteprima
+submit_button: Invia
+preview_title: Anteprima
+preview_exit_button: Chiudi anteprima
+optional_label: Facoltativo
+comments_suffix: Commenti
+cta_forum: Mostra tutti i post
+race_page_preview_title: Ecco come apparirà la tua gara
+edit_race_button: Modifica
+race_page_description_label: Descrizione della gara
+race_page_course_highlights_label: Punti salienti del percorso
+race_page_additional_label: Informazioni aggiuntive
+race_page_detailed_info_label: Informazioni dettagliate
+race_page_social_links_label: Segui la gara
+race_page_place_label: 'Località:'
+race_page_distances_label: 'Distanze:'
+race_page_surface_label: 'Tipologia:'
+race_page_date_label: 'Data:'
+race_page_registration_link: Link iscrizione
+race_page_registration_cta: Iscriviti ora
+race_page_info_cta: Più informazioni
+race_page_registration_close_label: Chiusura iscrizioni
+race_page_pricing_title: Iscrizioni e quote
+race_page_price_deadline_label: Valida fino al
+race_page_price_late_fee_label: Iscrizione tardiva
+race_page_back_to_list: Torna al calendario gare
+race_page_favorites_title: Non perdere gli aggiornamenti sulla gara
+race_page_favorites_body: Crea un account e salva questa gara tra i preferiti per ricevere aggiornamenti, novità e date importanti.
+race_page_favorites_cta: Salva nei preferiti
+race_page_similar_title: Gare simili
+race_page_similar_body: Altre gare con distanza, tipologia o zona simili.
+race_page_discover_title: Scopri altre gare
+race_page_discover_county_link: Tutte le gare in {county}
+race_page_discover_type_link: Altre gare {type}
+race_page_discover_category_link: Altre gare {category}
+race_page_discover_type_county_link: Gare {type} in {county}
+race_page_discover_overview_link: Sfoglia tutte le categorie
+disclaimer_text_1: 'Tutte le informazioni su questa pagina si basano su fonti pubbliche. Facciamo del nostro meglio per tenerle aggiornate ma
+
+  non possiamo garantire che ogni dettaglio sia sempre esatto. Se noti imprecisioni,
+
+  '
+disclaimer_link: contattaci
+disclaimer_text_2: e le correggeremo il prima possibile.
+disclaimer_text_3: Vuoi aggiungere altre informazioni alla tua gara?
+disclaimer_text_4: e cercheremo di aiutarti!
+race_page_visit_organizer_website: Sito ufficiale e iscrizioni
+race_page_folder_name: pagine-gara
+race_page_alt_prefix: 'Immagine per '
+seo_county_folder_name: Tutte le regioni
+seo_cities_folder_name: Città
+popular_subcategories_title: Sottocategorie popolari
+important_keywords_racelist:
+- calendario podistico
+- calendario gare podismo
+- gare podismo italia
+- calendario running italia
+- gare running italia
+- maratona italia
+- trail running italia
+seo_templates:
+  title_parts:
+    category: Gare {category}
+    race_type: '{race_type}'
+    location: in {location}
+    default: Tutte le gare
+  paragraph_templates:
+    category_race_location: Trova gare {category} ({race_type}) in {location}.
+    category_race: Esplora gare {category} ({race_type}) in tutta Italia.
+    category_location: Scopri gare {category} in {location}.
+    race_location: Vedi tutte le gare {race_type} in {location}.
+    category_only: Trova gare {category} in tutta Italia.
+    race_only: Esplora gare {race_type} in tutte le regioni.
+    location_only: Vedi tutte le tipologie di gara in {location}.
+    default_suffix: Qui trovi date, distanze e tutte le informazioni utili per pianificare la tua prossima gara.
+  browse_page_templates:
+    county:
+      title: Gare podistiche {label} | {site_name}
+      meta_description: Scopri le gare podistiche in {label}. Confronta date, distanze, tipologie di gara e dettagli pratici prima di scegliere la tua prossima partenza.
+      h1: Gare podistiche in {label}
+      paragraph: Questa pagina raccoglie le gare podistiche e di running in {label} per confrontare facilmente date, distanze, fondo e dettagli pratici in un unico posto.
+    city:
+      title: Gare podistiche {label} | {site_name}
+      meta_description: Trova gare podistiche collegate a {label}. Confronta date, distanze, opzioni nei dintorni e dettagli pratici per scegliere la tua prossima gara.
+      h1: Gare vicino a {label}
+      paragraph: Questa pagina cittadina ti aiuta a esplorare le gare di running legate a {label} e dintorni, rendendo più veloce confrontare percorsi e date.
+    month:
+      title: Gare podistiche {label} | {site_name}
+      meta_description: Esplora le gare podistiche di {label} in {market}. Confronta date, distanze, tipologie di gara e dettagli pratici per pianificare la stagione.
+      h1: Gare podistiche a {label}
+      paragraph: Questa pagina offre una panoramica mensile del calendario podistico per confrontare rapidamente le gare in programma a {label}.
+    race_type:
+      title: '{label} in {market} | {site_name}'
+      meta_description: Scopri gare di {label_lower} in {market}. Confronta date, distanze, località e dettagli pratici per trovare la gara giusta per te.
+      h1: '{label} in {market}'
+      paragraph: Questa pagina raccoglie le gare di {label_lower} in {market} per confrontare facilmente date, regioni e distanze senza partire dal calendario completo.
+    category:
+      title: '{label} in {market} | {site_name}'
+      meta_description: Scopri gare sulla distanza {label} in {market}. Confronta date, tipologie, località e dettagli pratici prima di iscriverti.
+      h1: '{label} in {market}'
+      paragraph: Questa pagina dedicata alla categoria {label} raccoglie le gare corrispondenti in {market} per confrontare subito le opzioni più adatte ai tuoi obiettivi.
+    race_type_category:
+      title: '{label} {secondary_label} in {market} | {site_name}'
+      meta_description: Esplora gare {label} di tipo {secondary_label_lower} in {market}. Confronta date, località e dettagli pratici prima di scegliere il prossimo obiettivo.
+      h1: '{label} in {market} ({secondary_label})'
+      paragraph: Questa pagina filtra il calendario sulle gare {label} nella tipologia {secondary_label_lower}, utile quando sia la distanza sia il fondo guidano la scelta.
+    race_type_county:
+      title: '{secondary_label} in {label} | {site_name}'
+      meta_description: Scopri gare di {secondary_label_lower} in {label}. Confronta date, distanze e dettagli pratici nella tua regione.
+      h1: '{secondary_label} in {label}'
+      paragraph: Questa pagina raccoglie le gare di {secondary_label_lower} in {label} per confrontare rapidamente le opzioni nella stessa regione.
+    race_type_month:
+      title: '{secondary_label} a {label} | {site_name}'
+      meta_description: Esplora gare di {secondary_label_lower} a {label_lower}. Confronta date, distanze e dettagli pratici mentre pianifichi la stagione.
+      h1: '{secondary_label} a {label}'
+      paragraph: Questa pagina riunisce le gare di {secondary_label_lower} in programma a {label_lower} per chi pianifica il calendario mese per mese.
+    race_type_city:
+      title: '{secondary_label} vicino a {label} | {site_name}'
+      meta_description: Trova gare di {secondary_label_lower} collegate a {label}. Confronta date, distanze e opzioni nei dintorni.
+      h1: '{secondary_label} vicino a {label}'
+      paragraph: Questa pagina raccoglie le gare di {secondary_label_lower} collegate a {label} e dintorni per confrontare subito le proposte locali.
+seo_generation:
+  browse_model: gpt-6-luna
+  browse_system_prompt: 'Scrivi testi SEO evergreen in italiano naturale per le pagine indice di un calendario podistico italiano. Scrivi prima per i runner e poi per i motori di ricerca. Restituisci solo JSON valido. Mantieni il testo sempre attuale: non menzionare mai anni correnti, conteggi attuali o formule promozionali. Evita keyword stuffing, enfasi eccessiva e affermazioni non verificabili. Rendi ogni pagina chiaramente distinta in base al contesto del percorso. Preferisci titoli concisi, H1 chiari, meta description tra 120 e 160 caratteri e un paragrafo di 2-3 frasi brevi.'
+  browse_guidance:
+    county: L'utente cerca gare podistiche in una regione italiana.
+    city: L'utente cerca gare podistiche collegate a una città o nei dintorni.
+    month: L'utente cerca gare podistiche in un mese specifico.
+    race_type: L'utente cerca una tipologia specifica di gara.
+    category: L'utente cerca una distanza o categoria specifica di gara.
+    race_type_category: L'utente cerca una distanza specifica all'interno di una tipologia di gara.
+    race_type_county: L'utente cerca una tipologia specifica di gara in una regione.
+    race_type_month: L'utente cerca una tipologia specifica di gara in un mese.
+    race_type_city: L'utente cerca una tipologia specifica di gara vicino a una città.
+browse_seo_indexing:
+  county_pages:
+    min_race_count: 5
+  city_pages:
+    min_race_count: 5
+    require_qualified_city: true
+  month_pages:
+    min_race_count: 8
+  race_type_pages:
+    min_race_count: 8
+    allowed_race_type_keys:
+    - road
+    - trail
+    - terrain
+    - backyard
+  category_pages:
+    min_race_count: 8
+    allowed_category_keys:
+    - 5_km
+    - 10_km
+    - half_marathon
+    - marathon
+    - backyard
+    - 50_km
+    - 100_km
+    - 50_miles
+    - 100_miles
+  race_type_category_pages:
+    enabled: true
+    min_race_count: 5
+    allowed_race_type_keys:
+    - road
+    - trail
+    - backyard
+    allowed_category_keys:
+    - 5_km
+    - 10_km
+    - half_marathon
+    - marathon
+    - backyard
+    - 50_km
+    - 100_km
+    - 50_miles
+    - 100_miles
+  race_type_county_pages:
+    enabled: true
+    min_race_count: 5
+    allowed_race_type_keys:
+    - road
+    - trail
+    - backyard
+  race_type_month_pages:
+    enabled: true
+    min_race_count: 6
+    allowed_race_type_keys:
+    - road
+    - trail
+    - backyard
+  race_type_city_pages:
+    enabled: false
+    min_race_count: 5
+    allowed_race_type_keys:
+    - road
+    - trail
+    - backyard
+browse_by_category:
+  button: Esplora per categoria
+  helper_text: Trova gare tramite filtri predefiniti e combinazioni
+  overview: Panoramica
+  counties: Regioni
+  cities: Città
+  months: Mesi
+  types: Tipologie di gara
+  categories: Categorie
+  neighboring: Paesi vicini
+browse_overview:
+  title: Esplora tutte le gare
+  meta_description: Trova gare podistiche per regione, tipologia o categoria
+browse_types:
+  title: Esplora per tipologia di gara
+  meta_description: Trova gare in base al fondo e alla tipologia di percorso.
+browse_counties:
+  title: Esplora per regione
+  meta_description: Trova gare podistiche nella tua regione.
+browse_cities:
+  title: Esplora per città
+  meta_description: Trova gare podistiche nella tua città e nei dintorni.
+browse_categories:
+  title: Esplora per categoria
+  meta_description: Trova gare per distanza e categoria.
+browse_months:
+  title: Esplora per mese
+  meta_description: Trova gare podistiche mese per mese.
+auth_modal:
+  title_sign_in: Accedi
+  title_create_account: Crea account
+  title_reset_password: Reimposta password
+  auth_unavailable: L'autenticazione non è ancora configurata.
+  name_placeholder: Il tuo nome
+  email_placeholder: La tua email
+  password_placeholder: Password
+  submit_sign_in: Accedi
+  submit_create_account: Crea account
+  submit_reset_password: Invia link di ripristino
+  create_account: Crea account
+  forgot_password: Password dimenticata?
+  back_to_login: Torna all'accesso
+  error_wrong_password: Password errata
+  error_email_not_found: Email non trovata
+  prompt_reset_password: Vuoi reimpostare la password?
+  prompt_create_account: Vuoi creare un account con questa email?
+  already_logged_in: Hai già effettuato l'accesso come
+  as_email: con email
+  continue_as_user: Continua con questo utente
+  logout_and_switch: Esci e cambia utente
+  account_created: Account creato!
+  account_created_details: Ora hai effettuato l'accesso come
+  verification_email_sent: Un link di verifica è stato inviato alla tua email
+  please_verify: Verifica il tuo indirizzo email
+  error_invalid_credential: Email o password non validi
+  create_account_prompt: Crea invece un account
+  error_too_many_requests: Troppi tentativi. Riprova più tardi.
+  continue_with_google: Continua con Google
+  continue_with_google_create: Crea account con Google
+  google_in_progress: Accesso con Google in corso...
+  oauth_divider: oppure
+auth_pages:
+  confirm_success: Il tuo indirizzo email è stato confermato e il tuo account è ora attivo.
+  confirm_ready: Ora puoi continuare a usare il sito.
+  confirm_error: Impossibile confermare il tuo indirizzo email.
+  reset_intro: Inserisci una nuova password per il tuo account.
+  reset_confirm_label: Conferma password
+  reset_mismatch_error: Le password non coincidono.
+  reset_invalid_link_error: Link di ripristino non valido o mancante.
+  reset_success: La tua password è stata aggiornata. Ora puoi accedere.
+newsletter_popup:
+  email_placeholder: Il tuo indirizzo email
+  submit_button: Inviami gli aggiornamenti
+  dismiss_button: Non ora
+  invalid_email: Inserisci un indirizzo email valido.
+  submit_error: Impossibile salvare l'iscrizione in questo momento. Riprova più tardi.
+  submitting_text: Salvataggio...
+  success_message: Grazie! Gli aggiornamenti sulle gare sono in arrivo nella tua casella email.
+  privacy_note: Nuove gare, cambi di data e segnalazioni selezionate. Puoi disiscriverti quando vuoi.
+  close_aria_label: Chiudi finestra iscrizione
+  benefits:
+    new_races: Nuove gare in anteprima
+    date_changes: Cambi di data subito
+    selected_offers: Offerte selezionate
+    similar_races: Gare simili vicino a te
+    local_picks: Altre gare nei dintorni
+    opening_reminders: Promemoria prima che finiscano i pettorali
+    race_updates: Aggiornamenti su questa gara
+    nearby_races: Gare nei paesi vicini
+  generic:
+    eyebrow: Non perdere la prossima gara
+    title: Ricevi nuove gare e cambi di data prima di tutti
+    body: Iscriviti alla newsletter per ricevere nuove gare, date aggiornate e consigli selezionati in {country} direttamente via email.
+  race_detail:
+    eyebrow: Segui questa gara
+    title: Vuoi aggiornamenti su {race_name}?
+    body: Iscriviti per ricevere aggiornamenti su {race_name}, gare simili in {county} e variazioni importanti via email.
+  browse_category:
+    eyebrow: Più gare su misura per te
+    title: Non perdere nuove gare {category}
+    body: Ti inviamo nuove gare {category}, alternative nei dintorni e date importanti così non devi cercare a mano.
+  browse_category_type:
+    eyebrow: Più gare su misura per te
+    title: Ricevi più gare {race_type} nella categoria {category}
+    body: Iscriviti per ricevere gare {race_type} nella categoria {category}, alternative vicine e cambi di data via email.
+  browse_county:
+    eyebrow: Prima le gare locali
+    title: Ricevi più gare in {county}
+    body: Resta aggiornato su nuove gare, date confermate e segnalazioni per {county} senza controllare il calendario ogni giorno.
+  browse_city:
+    eyebrow: Prima le gare locali
+    title: Vuoi più gare vicino a {city}?
+    body: Iscriviti per ricevere nuove gare, alternative nei dintorni e date importanti per {city} direttamente via email.
+  browse_type:
+    eyebrow: Il tuo stile di gara
+    title: Ricevi più gare {race_type} via email
+    body: Ti inviamo nuove gare {race_type}, alternative simili e date chiave per muoverti prima che finiscano i posti.
+  browse_month:
+    eyebrow: Pianifica la stagione
+    title: Scopri per primo le migliori gare di {month}
+    body: Quando le gare di {month} aprono le iscrizioni o cambiano data, lo sai subito nella tua casella email.
+  browse_neighboring:
+    eyebrow: Amplia il tuo calendario
+    title: Ricevi anche le gare dei paesi vicini
+    body: Iscriviti per nuove gare, selezioni oltre confine e cambi di data da {region} direttamente via email.
+  browse_neighboring_country:
+    eyebrow: Amplia il tuo calendario
+    title: Ricevi più gare in {region}
+    body: Ti inviamo nuove gare, cambi di data e alternative vicine quando appare qualcosa di interessante in {region}.
+submission_flow:
+  logged_in_as: Connesso come organizzatore
+  submitting_new_race: invio nuova gara
+  new_account_created: Per gestire la gara devi confermare il tuo indirizzo email. Abbiamo inviato un link di conferma all'indirizzo indicato.
+  password_reset_sent: Link per reimpostare la password inviato. Controlla la tua email.
+  unexpected_error: Si è verificato un errore. Riprova più tardi.
+  processing_submission: Invio in corso...
+  race_exists: Questa gara esiste già nel database.
+  race_submitted: Gara inviata con successo!
+  submission_failed: Impossibile inviare la gara. Riprova più tardi.
+  missing_fields: Manca qualcosa. Assicurati di aver compilato tutti i campi obbligatori e selezionato una posizione sulla mappa.
+race_page:
+  forum_section:
+    title: Domande e risposte
+    placeholder: Fai una domanda all'organizzatore...
+    submit_button: Invia domanda
+    login_prompt: Accedi per fare una domanda
+    empty_state: Ancora nessuna domanda. Fai tu la prima domanda!
+    error_message_no_login: Accedi o crea un account per fare una domanda
+map:
+  show_map: Mostra mappa
+  show_list: Mostra elenco
+  map: mappa
+  list: elenco
+forum:
+  title: Forum - Parla di corsa e running con altri runner in Italia
+  meta_description: Parla di corsa e podismo con altri runner nel nostro forum. Allenamento, gare, infortuni, alimentazione, scarpe, attrezzatura e molto altro.
+  categories:
+  - name: Allenamento
+    slug: allenamento
+    description: Discussioni su allenamento e tecnica di corsa
+  - name: Gare ed eventi
+    slug: gare
+    description: Parla delle prossime gare podistiche
+  - name: Infortuni e recupero
+    slug: infortuni
+    description: Consigli su infortuni, prevenzione e recupero
+  - name: Percorsi e mappe
+    slug: percorsi
+    description: Condividi percorsi e tracce
+  - name: Viaggi e trasferte
+    slug: viaggi
+    description: Organizzazione viaggi per le gare
+  - name: Alimentazione e integrazione
+    slug: alimentazione
+    description: Parla di nutrizione sportiva e integrazione
+  - name: Scarpe e attrezzatura
+    slug: attrezzatura
+    description: Discussioni su scarpe, abbigliamento e GPS
+  - name: Compro e vendo
+    slug: mercatino
+    description: Mercatino dell'usato per runner
+  - name: Varie
+    slug: varie
+    description: Tutto il resto
+  empty_category_state: Ancora nessuna discussione. Avvia tu la prima conversazione!
+  empty_state_thread: Ancora nessun messaggio. Scrivi tu il primo!
+  empty_state: Ancora nessun messaggio. Scrivi tu il primo!
+  reply_placeholder: Scrivi la tua risposta...
+  submit_button: Invia
+  login_prompt: Accedi per partecipare alla discussione
+  new_thread_title_placeholder: Titolo della nuova discussione
+  new_thread_content_placeholder: Scrivi il tuo primo messaggio...
+  create_thread_button: Crea nuova discussione
+  back_to_forum: ← Torna al forum
+  back_to_category: '← Torna a '
+  empty_thread_state: Ancora nessun messaggio. Scrivi tu il primo!
+  posts_label: messaggi
+  reply_label: risposta
+  thread_created_title: Grazie per aver aperto una nuova discussione!
+  thread_created_message: La tua discussione verrà verificata e pubblicata a breve.
+  thread_created_back_link: Torna alla categoria
+  show_more_threads: Mostra più discussioni
+  show_less_threads: Mostra meno discussioni
+  create_new_thread: Nuova discussione
+  reply_title: Rispondi alla discussione
+  showing_threads_count: Visualizzate {x} di {y} discussioni
+about_us:
+  title: Chi siamo - CalendarioPodistico
+  meta_description: CalendarioPodistico - La tua guida al running e alle gare podistiche in Italia
+  content:
+    intro: Benvenuto su CalendarioPodistico, il calendario dedicato ai runner in Italia!
+    mission: La nostra missione è rendere semplice trovare e condividere informazioni su gare podistiche, allenamento e tutto ciò che ruota attorno alla corsa.
+    story: CalendarioPodistico nasce da runner per runner, con l'obiettivo di offrire una piattaforma moderna, veloce e chiara per scoprire le gare in Italia.
+    features:
+    - title: Calendario gare completo
+      description: Raccogliamo le gare podistiche in Italia in un unico posto, dalle corse locali alle grandi maratone e ultratrail.
+    - title: Guidato dalla community
+      description: Chiunque può segnalare una gara, proporre aggiornamenti e partecipare alle discussioni.
+    - title: Strumenti gratuiti
+      description: Offriamo strumenti utili come il calcolatore del passo, la stima dei tempi, i piani di allenamento e la misura del percorso, completamente gratis.
+    closing: Continuiamo a migliorare la piattaforma grazie al feedback dei runner. Hai suggerimenti? Contattaci!
+contact:
+  title: Contatti
+  meta_description: Contatta CalendarioPodistico - Siamo qui per aiutarti
+  content:
+    intro: 'Ci fa piacere sentirti! Ecco come puoi contattarci:'
+    email:
+      title: Email
+      address: contact@calendariopodistico.com
+      description: Di norma rispondiamo entro 24 ore nei giorni lavorativi.
+    social:
+      title: Social Media
+      description: 'Seguici sui social per novità e aggiornamenti:'
+    feedback:
+      title: Feedback
+      description: Apprezziamo ogni suggerimento che ci aiuta a migliorare CalendarioPodistico.
+privacy_page:
+  title: Informativa sulla privacy
+  meta_description: Informativa sulla privacy e dettagli su come CalendarioPodistico gestisce dati personali e cookie.
+  last_updated_label: Ultimo aggiornamento
+  last_updated_date: 20 dicembre 2026
+  contact_intro: 'Per domande o richieste relative alla privacy, contattaci a:'
+  contact_email: contact@calendariopodistico.com
+  sections:
+  - title: 1. Dati raccolti
+    intro: 'Raccogliamo le informazioni che ci fornisci direttamente quando:'
+    bullets:
+    - Crei un account
+    - Invii le informazioni di una gara
+    - Pubblichi un messaggio nel forum
+    - Ci contatti
+  - title: 2. Cookie e tracciamento
+    intro: 'Utilizziamo i cookie per:'
+    bullets:
+    - Ricordare le tue preferenze
+    - Mantenere attiva la sessione di accesso
+    - Analizzare il traffico e l'utilizzo del sito
+    - Mostrare contenuti pertinenti e migliorare l'esperienza
+  - title: 3. Come utilizziamo i dati
+    intro: 'I tuoi dati ci aiutano a:'
+    bullets:
+    - Fornire e migliorare i nostri servizi
+    - Inviare notifiche e aggiornamenti importanti
+    - Rispondere alle richieste di supporto
+    - Prevenire frodi e abusi
+  - title: 4. I tuoi diritti
+    intro: 'Ai sensi del GDPR hai il diritto di:'
+    bullets:
+    - Accedere ai tuoi dati personali
+    - Correggere dati inesatti o incompleti
+    - Richiedere la cancellazione dei tuoi dati
+    - Opporti a determinati trattamenti
+    - Richiedere la portabilità dei dati
+  - title: 5. Contatti
+    intro: Se hai domande su come trattiamo i dati personali o i cookie, puoi sempre scriverci.
+racetime_estimator_title: Stima il tuo tempo finale
+racetime_estimator_description: Partendo da un risultato precedente, puoi stimare il tuo tempo finale su altre distanze.
+known_distance_label: Seleziona la distanza di un tuo risultato recente
+known_time_label: Inserisci il tuo tempo
+calculate_button_text: Calcola tempi
+predicted_times_title: Tempi stimati
+distance_header: Distanza
+predicted_time_header: Tempo stimato
+hilly_course_label: Percorso collinare
+finish_time_header: Tempo finale stimato
+pace_per_km_header: Min/km
+pace_per_mile_header: Min/miglio
+flat_time_header: Tempo (pianura)
+flat_pace_per_km_header: Min/km (pianura)
+flat_pace_per_mile_header: Min/miglio (pianura)
+hill_adjustment_header: Correzione dislivello
+pace_calculator_title: Calcolatore passo
+pace_calculator_description: Uno strumento semplice per convertire passo e velocità di corsa tra diverse unità di misura
+pace_table_header_kph: Chilometri all'ora
+pace_table_header_mph: Miglia all'ora
+pace_table_header_min_km: Minuti al chilometro
+pace_table_header_min_mile: Minuti al miglio
+pace_table_header_5k: 5 km
+pace_table_header_10k: 10 km
+pace_table_header_half: Mezza maratona
+pace_table_header_full: Maratona
+pace_conversion_note: 1 chilometro all'ora (km/h) = 0,62 miglia all'ora (mph)
+measure_route_title: Misura il percorso
+measure_route_description: Clicca sulla mappa per segnare i punti del tuo percorso. La distanza totale viene calcolata automaticamente.
+remove_last_point: Rimuovi ultimo punto
+clear_route: Cancella percorso
+total_distance: Distanza totale
+training_plans:
+  title: Piani di allenamento
+  description: Crea un piano di allenamento personalizzato in base al tuo obiettivo
+  disclaimer_text_tp_1: I nostri piani di allenamento sono generati con supporto AI e adattati agli obiettivi e alle preferenze indicate. I programmi non garantiscono risultati identici per tutti.
+  disclaimer_link_tp: Contattaci
+  disclaimer_text_tp_2: se hai suggerimenti o feedback per migliorarli.
+  form:
+    race_date_label: Data della gara
+    plan_type_label: Tipo di piano
+    target_distance_label: Distanza obiettivo
+    target_time_label: Tempo obiettivo
+    training_days_label: Giorni di allenamento a settimana
+    session_time_label: Tempo disponibile per seduta
+    is_hilly_label: Percorso collinare
+    hours_placeholder: Ore
+    minutes_placeholder: Minuti
+    seconds_placeholder: Secondi
+    submit_button: Genera piano di allenamento
+    target_distance:
+      placeholder: Seleziona distanza
+      options:
+        '5000': 5 km
+        '10000': 10 km
+        '21097': Mezza maratona
+        '42195': Maratona
+    training_days:
+      placeholder: Seleziona numero di giorni
+      options:
+        '3': 3 giorni
+        '4': 4 giorni
+        '5': 5 giorni
+        '6': 6 giorni
+    session_time:
+      placeholder: Seleziona durata per seduta
+      options:
+        30-45: 30-45 minuti
+        45-60: 45-60 minuti
+        60-90: 60-90 minuti
+        90+: 90+ minuti
+  results:
+    title: Il tuo piano di allenamento
+    variations:
+      title: 'Scegli la variante più adatta a te:'
+    plan_details:
+      duration_label: 'Durata del programma:'
+      weekly_distance_label: 'Chilometraggio settimanale:'
+    regenerate_button: Mostra altre varianti
+    export_button: Esporta in PDF
+  workout_types:
+    easy: Corsa lenta
+    tempo: Corsa a ritmo medio
+    intervals: Ripetute
+    long: Lungo
+    rest: Riposo
+  messages:
+    weeks: settimane
+    week_label: Settimana
+    hilly_terrain_note: adattato a percorso collinare
+  plan_variation:
+    focus_label: Focus
+    weekly_structure_label: Struttura settimanale
+    distribution_label: Distribuzione
+    sessions_per_week: sedute a settimana
+    select_button: Seleziona questo piano
+  errors:
+    loading_plans: Errore nel caricamento dei piani di allenamento
+    required_fields: Compila tutti i campi obbligatori
+    no_matching_plan: Nessun piano di allenamento corrispondente trovato
+    no_matching_variations: Nessuna variante corrispondente trovata
+    invalid_training_days: Il numero di giorni di allenamento non corrisponde ai requisiti del piano
+  week: Settimana
+  weeks: settimane
+  hilly_terrain_note: adattato a percorso collinare
+  plan_structure:
+    phases:
+      base:
+        duration_percent: 40
+        focus: Costruzione della resistenza aerobica
+        weekly_template:
+          monday:
+            type: easy
+            description: Corsa lenta di base
+          wednesday:
+            type: tempo
+            description: Corsa a ritmo medio
+          saturday:
+            type: long
+            description: Lungo lento
+          sunday:
+            type: recovery
+            description: Recupero attivo
+      build:
+        duration_percent: 40
+        focus: Aumento di intensità e volume
+        weekly_template:
+          monday:
+            type: easy
+            description: Corsa lenta
+          wednesday:
+            type: intervals
+            description: Ripetute
+          friday:
+            type: tempo
+            description: Corsa a ritmo medio
+          sunday:
+            type: long
+            description: Lungo progressivo
+      peak:
+        duration_percent: 15
+        focus: Picco di forma specifico gara
+        weekly_template:
+          tuesday:
+            type: intervals
+            description: Seduta di qualità
+          thursday:
+            type: tempo
+            description: Ritmo gara
+          saturday:
+            type: long
+            description: Lungo
+          sunday:
+            type: recovery
+            description: Recupero
+      taper:
+        duration_percent: 5
+        focus: Scarico pre-gara
+        weekly_template:
+          tuesday:
+            type: easy
+            description: Corsa lenta
+          thursday:
+            type: tempo
+            description: Richiamo breve a ritmo medio
+          saturday:
+            type: easy
+            description: Corsa molto facile
+    session_types:
+      easy:
+        intensity_adjustment: 60
+        duration_range:
+          min: 30
+          max: 60
+        warmup: 10-15 min corsa facile
+        cooldown: 5-10 min corsa leggera
+      tempo:
+        intensity_adjustment: -20
+        duration_range:
+          min: 40
+          max: 70
+        warmup: 15-20 min riscaldamento progressivo
+        cooldown: 10-15 min defaticamento
+      intervals:
+        intensity_adjustment: -30
+        duration_range:
+          min: 45
+          max: 75
+        warmup: 20 min con esercizi tecnici e allunghi
+        cooldown: 10-15 min corsa lenta
+      long:
+        intensity_adjustment: 30
+        duration_range:
+          min: 60
+          max: 180
+        warmup: 10-15 min corsa molto facile
+        cooldown: 5-10 min camminata o corsa leggera
+      recovery:
+        intensity_adjustment: 90
+        duration_range:
+          min: 30
+          max: 45
+        warmup: 5-10 min camminata
+        cooldown: 5-10 min camminata
+    terrain_adjustment: 15
+  workout_components:
+    warmup_label: Riscaldamento
+    main_workout_label: Descrizione seduta
+    cooldown_label: Defaticamento
+    intensity_label: Passo
+    duration_label: Durata
+  regenerate:
+    button_text: Genera nuova variante
+    confirmation: Sei sicuro di voler generare una nuova variante?
+  weekdays:
+    monday: Lunedì
+    tuesday: Martedì
+    wednesday: Mercoledì
+    thursday: Giovedì
+    friday: Venerdì
+    saturday: Sabato
+    sunday: Domenica
+footer:
+  races_heading: Gare
+  tools_heading: Strumenti
+  about_heading: Su CalendarioPodistico
+  privacy: Privacy
+  copyright_year: 2023-2026
+  site_name: CalendarioPodistico
+  rights_text: Tutti i diritti riservati.
+  social_links: {}
+accessibility:
+  main_navigation_label: Navigazione principale
+  breadcrumb_label: Percorso di navigazione
+  back_to_top_label: Torna su
+  social_facebook_label: Facebook
+  social_instagram_label: Instagram
+  social_youtube_label: YouTube
+  social_tiktok_label: TikTok
+trending_races_title: Gare in tendenza
+trending_races_description: Ecco le gare che hanno ricevuto più attenzione dai runner in Italia nelle ultime settimane.
+trending_races_views_last_30_days: visualizzazioni negli ultimi 30 giorni
+trending_races_most_viewed: Più popolari ora
+races_views: visualizzazioni
+recent_races_title: Gare aggiunte di recente
+today: oggi
+yesterday: ieri
+days_ago: giorni fa
+newest_race_badge: Ultima aggiunta
+races_count: gare
+popular_counties_title: Trova gare nella tua regione
+popular_cities_title: Trova gare nella tua città
+all_counties: Mostra tutte le regioni
+all_cities: Mostra tutte le città
+category_header_1: Trail Running
+category_type_1: trail
+category_1_races_sub_title_1: Trail Marathon
+category_1_races_sub_ref_1: maratona
+category_1_races_sub_title_2: Trail Ultra 50 km
+category_1_races_sub_ref_2: 50-km
+category_1_races_sub_title_3: Trail Ultra 100 km
+category_1_races_sub_ref_3: 100-km
+category_header_2: Gare su strada
+category_type_2: road
+category_2_races_sub_title_1: Maratona
+category_2_races_sub_ref_1: maratona
+category_2_races_sub_title_2: Mezza maratona
+category_2_races_sub_ref_2: mezza-maratona
+category_2_races_sub_title_3: 10 km
+category_2_races_sub_ref_3: 10-km
+view_all_races: Vedi tutte le gare in
+tools_title: Strumenti per la tua prossima gara
+home_tools:
+  measure_route:
+    description: Misura un percorso sulla mappa e verifica subito la distanza prima di uscire a correre.
+  training_plans:
+    description: Crea piani di allenamento personalizzati per obiettivi, livelli e distanze diversi.
+  racetime_estimator:
+    description: Stima un tempo finale realistico partendo da un risultato precedente e confronta le distanze.
+  pace_calculator:
+    description: Converti passo, velocità e tempi finali sulle principali distanze di gara.
+missing_race: Manca una gara? Aggiungila qui!
+add_race_mp_title: Aggiungi la tua gara
+neighboring_countries_title: Gare in Italia e nei paesi vicini
+neighboring_countries_title_specific_country: Gare in {country_name}
+neighboring_countries_description: Qui sono elencate le gare nei paesi vicini all'Italia.
+neighboring_countries_description_specific_country: Qui sono elencate le gare che si svolgono in {country_name}.
+neighboring_countries_neighbors_native: Paesi vicini
+neighboring_countries_all_neighbors_native: Tutti i paesi vicini
+section_race_card_header_nieghbors_default: Italia e paesi vicini
+browse_neighboring:
+  title: Esplora gare nei paesi vicini
+  meta_description: Trova gare podistiche nei paesi vicini all'Italia. Esplora per paese per scoprire eventi oltre confine.
+neighboring_races_title: Gare nei paesi vicini
+neighboring_countries_show_all: Mostra tutto
+race_page_layout_title: Pagina gara per
+homepage_hero_lead: Tutto sul running
+homepage_hero_accent: in Italia
