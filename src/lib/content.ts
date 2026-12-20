@@ -326,17 +326,39 @@ export function raceListSlug(content: IndexYaml, countryCode: string): string {
     || 'race-calendar';
 }
 
+function activeMarketCodeFromEnv(): string | null {
+  const code = process.env.MARKET_CODE?.trim().toLowerCase();
+  return code || null;
+}
+
 export function findCountryByRaceListSlug(raceList: string, locale: Locale): string | null {
+  const normalizedSlug = raceList.trim().toLowerCase();
+  if (!normalizedSlug) return null;
+
+  // One Vercel project per MARKET_CODE: native `/laufkalender/` (and the same slug
+  // label in another market) must resolve to the deploying market, not the last
+  // country code in listCountryCodes() that shares the slug.
+  const activeMarket = activeMarketCodeFromEnv();
+  if (activeMarket) {
+    const activeContent = loadIndexYaml(activeMarket, locale);
+    if (raceListSlug(activeContent, activeMarket) === normalizedSlug) {
+      return activeMarket;
+    }
+  }
+
   let cache = raceListSlugCountryCache.get(locale);
   if (!cache) {
     cache = new Map<string, string>();
     for (const country of listCountryCodes()) {
       const content = loadIndexYaml(country, locale);
-      cache.set(raceListSlug(content, country), country);
+      const slug = raceListSlug(content, country);
+      if (!cache.has(slug)) {
+        cache.set(slug, country);
+      }
     }
     raceListSlugCountryCache.set(locale, cache);
   }
-  return cache.get(raceList) ?? null;
+  return cache.get(normalizedSlug) ?? null;
 }
 
 /**
