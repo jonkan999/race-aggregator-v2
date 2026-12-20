@@ -13,6 +13,8 @@ import {
   mergeVercelRedirects,
   redirectToRoute,
   sanitizeRedirects,
+  isSelfRedirect,
+  isSelfRedirectRoute,
 } from '../scripts/merge-vercel-redirects.mjs';
 import {
   IMMUTABLE_CACHE_CONTROL,
@@ -231,6 +233,69 @@ test('real config stays under the Vercel 2048 route limit for every market', asy
     const merged = mergeVercelConfig(vercelJson, filterConfigsForMarket(all, code));
     const total = merged.routes.length + merged.redirects.length;
     assert.ok(total < 2048, `${code}: ${total} routes`);
+  }
+});
+
+test('redirectToRoute rejects self path-star redirects that would 308 to the same path', () => {
+  const redirect = {
+    source: '/strony_biegow/example_slug/:path*',
+    destination: '/strony_biegow/example_slug/:path*',
+    permanent: true,
+  };
+  assert.equal(isSelfRedirect(redirect), true);
+  assert.equal(redirectToRoute(redirect), null);
+  const route = {
+    src: '^/strony_biegow/example_slug(?:/(.*))?$',
+    headers: { Location: '/strony_biegow/example_slug/$1' },
+    status: 308,
+  };
+  assert.equal(isSelfRedirectRoute(route), true);
+  const plain = { source: '/about', destination: '/about/', permanent: true };
+  assert.equal(isSelfRedirect(plain), true);
+  assert.equal(redirectToRoute(plain), null);
+});
+
+test('merge strips self-redirect routes even if stale entries existed in vercel.json', () => {
+  const merged = mergeVercelConfig(
+    { framework: 'astro', routes: [] },
+    [
+      {
+        id: 'stale-self',
+        redirects: [
+          {
+            source: '/strony_biegow/example_slug/:path*',
+            destination: '/strony_biegow/example_slug/:path*',
+            permanent: true,
+          },
+          { source: '/keep-old', destination: '/keep-new', permanent: true },
+        ],
+      },
+    ],
+  );
+  assert.equal(merged.redirects.length, 1);
+  assert.equal(merged.redirects[0].source, '/keep-old');
+  assert.ok(merged.routes.every((route) => !isSelfRedirectRoute(route)));
+});
+
+test('committed vercel.json has zero redirect self-loops in redirects or pre-filesystem 308 routes', () => {
+  const vercelJson = JSON.parse(fs.readFileSync(path.join(repoRoot, 'vercel.json'), 'utf8'));
+  const redirects = Array.isArray(vercelJson.redirects) ? vercelJson.redirects : [];
+  for (const redirect of redirects) {
+    assert.equal(
+      isSelfRedirect(redirect),
+      false,
+      `self-loop redirect in vercel.json: ${redirect.source}`,
+    );
+  }
+  const routes = Array.isArray(vercelJson.routes) ? vercelJson.routes : [];
+  const fsIndex = routes.findIndex((route) => route && route.handle === 'filesystem');
+  const beforeFs = fsIndex === -1 ? routes : routes.slice(0, fsIndex);
+  for (const route of beforeFs) {
+    assert.equal(
+      isSelfRedirectRoute(route),
+      false,
+      `self-loop route in vercel.json: ${route.src}`,
+    );
   }
 });
 

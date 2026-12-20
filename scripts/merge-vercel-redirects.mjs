@@ -69,10 +69,39 @@ const PATH_STAR = '/:path*';
 const MAX_REDIRECT_HOPS = 10;
 
 /** `/a/b/:path*`, `/a/b/` and `/a/b` all share the base `/a/b`. */
-function redirectBase(value) {
+export function redirectBase(value) {
   let base = String(value ?? '');
   if (base.endsWith(PATH_STAR)) base = base.slice(0, -PATH_STAR.length);
   return base.replace(/\/+$/, '');
+}
+
+export function isSelfRedirect(redirect) {
+  return redirectBase(redirect?.source) === redirectBase(redirect?.destination);
+}
+
+const ROUTE_PATH_STAR_TAIL = '(?:/(.*))?$';
+
+/** True when a managed 308 route would send a URL to the same path (infinite loop). */
+export function isSelfRedirectRoute(route) {
+  if (!isManagedRedirectRoute(route)) return false;
+  const loc = String(route.headers.Location);
+  if (loc.endsWith('/$1')) {
+    const destBase = loc.slice(0, -3);
+    const { src } = route;
+    if (src.startsWith('^') && src.endsWith(ROUTE_PATH_STAR_TAIL)) {
+      const srcBase = src.slice(1, src.length - ROUTE_PATH_STAR_TAIL.length);
+      if (srcBase === destBase) return true;
+    }
+  }
+  if (!route.src.includes('(.*)')) {
+    const exactMatch = route.src.match(/^\^(.+)\$$/);
+    if (exactMatch && exactMatch[1] === loc.replace(/\/+$/, '')) return true;
+  }
+  return false;
+}
+
+function withoutSelfRedirectRoutes(routes) {
+  return routes.filter((route) => !isSelfRedirectRoute(route));
 }
 
 /**
@@ -84,9 +113,7 @@ function redirectBase(value) {
  * Pure and order-preserving; unrelated redirects are returned untouched.
  */
 export function sanitizeRedirects(redirects) {
-  const live = redirects.filter(
-    (redirect) => redirectBase(redirect.source) !== redirectBase(redirect.destination),
-  );
+  const live = redirects.filter((redirect) => !isSelfRedirect(redirect));
   const byBase = new Map();
   for (const redirect of live) {
     const base = redirectBase(redirect.source);
@@ -203,6 +230,8 @@ function escapeRegex(value) {
 }
 
 export function redirectToRoute(redirect) {
+  if (isSelfRedirect(redirect)) return null;
+
   const source = String(redirect.source ?? '');
   const destination = String(redirect.destination ?? '');
   const status = redirect.permanent === false ? 307 : 308;
@@ -265,8 +294,12 @@ export function fallbackRoutesFromConfigs(configs) {
 }
 
 export function mergeVercelConfig(vercelJson, configs) {
-  const redirects = compactRedirects(vercelRedirectsFromConfigs(configs));
-  const redirectRoutes = redirects.map(redirectToRoute);
+  const redirects = compactRedirects(vercelRedirectsFromConfigs(configs)).filter(
+    (redirect) => !isSelfRedirect(redirect),
+  );
+  const redirectRoutes = withoutSelfRedirectRoutes(
+    redirects.map((redirect) => redirectToRoute(redirect)).filter(Boolean),
+  );
   const existingRoutes = Array.isArray(vercelJson.routes) ? vercelJson.routes : [];
   const fsIndex = existingRoutes.findIndex((route) => route && route.handle === 'filesystem');
   const beforeFilesystem = fsIndex === -1 ? existingRoutes : existingRoutes.slice(0, fsIndex);
