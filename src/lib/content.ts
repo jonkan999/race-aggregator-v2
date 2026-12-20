@@ -112,6 +112,8 @@ export type IndexYaml = {
   };
   month_mapping?: Record<string, string>;
   type_options?: Record<string, string>;
+  /** Optional native slug source per race type key; display text stays in `type_options`. */
+  type_slug_source?: Record<string, string>;
   browse_by_category?: {
     button?: string;
     helper_text?: string;

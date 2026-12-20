@@ -21,13 +21,14 @@ import {
   redirectDestinationMap,
 } from './lib/duplicate-race-lists.mjs';
 import { filterConfigsForMarket, loadRedirectConfigs } from './merge-vercel-redirects.mjs';
-import { hasEnglishMerge, loadIndexYaml, slugify } from '../src/lib/content.ts';
+import { hasEnglishMerge, loadIndexYaml } from '../src/lib/content.ts';
 import { RACE_LIST_PAGE_SIZE } from '../src/lib/raceListConfig.ts';
 import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from '../src/lib/raceListSsg.ts';
 import {
   getBrowseCategoryEntries,
   getBrowseCityRows,
   getBrowseOverviewData,
+  raceTypeSlug,
   getBrowseNeighboringRows,
   getCategorySnapshot,
   getLocalNeighboringRaceEntries,
@@ -146,7 +147,7 @@ export async function collectIndexableCalendarPages(countryCode) {
     const typeOptions = content.type_options ?? {};
     const typeSlugToKey = new Map();
     for (const key of Object.keys(typeOptions)) {
-      const typeSlug = locale === 'en' ? slugify(key, countryCode) : slugify(String(typeOptions[key] ?? key), countryCode);
+      const typeSlug = raceTypeSlug(countryCode, locale, content, key);
       typeSlugToKey.set(typeSlug, key.trim().toLowerCase());
     }
 
