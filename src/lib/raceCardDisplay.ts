@@ -103,6 +103,14 @@ const KNOWN_FLAG_CODES = new Set([
   'pl',
   'nl',
   'be',
+  'at',
+  'cz',
+  'sk',
+  'hu',
+  'ro',
+  'bg',
+  'rs',
+  'gr',
 ]);
 
 export function supportedFlagCode(code: string | null | undefined): string | null {

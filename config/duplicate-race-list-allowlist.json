@@ -585,6 +585,42 @@
         "/en/race-calendar/valle-daosta/trail/"
       ],
       "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "it",
+      "locale": "native",
+      "paths": [
+        "/calendario-gare/calabria/",
+        "/calendario-gare/citta/catanzaro/"
+      ],
+      "reason": "Region calendar and city calendar that currently hold the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "it",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/calabria/",
+        "/en/race-calendar/cities/catanzaro/"
+      ],
+      "reason": "Region calendar and city calendar that currently hold the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "it",
+      "locale": "native",
+      "paths": [
+        "/calendario-gare/sardegna/",
+        "/calendario-gare/citta/cagliari/"
+      ],
+      "reason": "Region calendar and city calendar that currently hold the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "it",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/sardegna/",
+        "/en/race-calendar/cities/cagliari/"
+      ],
+      "reason": "Region calendar and city calendar that currently hold the same races. Different intents; region-versus-city overlap is issue #21."
     }
   ]
 }
