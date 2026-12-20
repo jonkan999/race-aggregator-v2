@@ -15266,6 +15266,34 @@
       "status": 308
     },
     {
+      "src": "^/laufkalender/stadte/wien(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/wien/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/salzburg(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/salzburg/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/wien(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/wien/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/salzburg(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/salzburg/"
+      },
+      "status": 308
+    },
+    {
       "src": "^/kalendar/gradove/sofiya(?:/(.*))?$",
       "headers": {
         "Location": "/kalendar/sofiya/"
@@ -15332,6 +15360,13 @@
       "src": "^/kalendar/gradove/pazardzhik(?:/(.*))?$",
       "headers": {
         "Location": "/kalendar/pazardzhik/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/pernik(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/pernik/"
       },
       "status": 308
     },
@@ -15409,6 +15444,13 @@
       "src": "^/en/race-calendar/cities/pazardzhik(?:/(.*))?$",
       "headers": {
         "Location": "/en/race-calendar/pazardzhik/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/pernik(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/pernik/"
       },
       "status": 308
     },
@@ -27320,6 +27362,26 @@
       "permanent": true
     },
     {
+      "source": "/laufkalender/stadte/wien/:path*",
+      "destination": "/laufkalender/wien/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/salzburg/:path*",
+      "destination": "/laufkalender/salzburg/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/wien/:path*",
+      "destination": "/en/race-calendar/wien/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/salzburg/:path*",
+      "destination": "/en/race-calendar/salzburg/",
+      "permanent": true
+    },
+    {
       "source": "/kalendar/gradove/sofiya/:path*",
       "destination": "/kalendar/sofiya/",
       "permanent": true
@@ -27367,6 +27429,11 @@
     {
       "source": "/kalendar/gradove/pazardzhik/:path*",
       "destination": "/kalendar/pazardzhik/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/pernik/:path*",
+      "destination": "/kalendar/pernik/",
       "permanent": true
     },
     {
@@ -27422,6 +27489,11 @@
     {
       "source": "/en/race-calendar/cities/pazardzhik/:path*",
       "destination": "/en/race-calendar/pazardzhik/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/pernik/:path*",
+      "destination": "/en/race-calendar/pernik/",
       "permanent": true
     },
     {
