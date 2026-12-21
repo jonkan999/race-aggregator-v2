@@ -1,6 +1,8 @@
 type_options:
   road: Bieg uliczny
   terrain: Bieg terenowy
+  trail: Biegi górskie i trailowe
+type_slug_source:
   trail: Bieg trailowy
   track: Bieg stadionowy
   backyard: Backyard Ultra
@@ -149,7 +151,7 @@ running_local: Bieganie
 alt_prefix: Obraz do
 race_list_title: Najbardziej kompletny spis maratonów, półmaratonów, biegów na milę i innych zawodów biegowych w Polsce
 race_list_meta_description_1: Tutaj znajdziesz wszystkie zawody biegowe i biegi w Polsce
-race_list_meta_description_2: ✔️Największy kalendarz biegowy ✔️Trail, Backyard lub Maraton ✔️Biegi z całej Polski
+race_list_meta_description_2: ✔️Największy kalendarz biegowy ✔️Biegi górskie, trail, Backyard lub Maraton ✔️Biegi z całej Polski
 race_list_data_error: Nie udało się wczytać biegów. Spróbuj ponownie później.
 race_list_remote_required: Aby zobaczyć więcej stron i używać pełnego filtrowania, potrzebna jest baza danych Supabase. Dodaj PUBLIC_SUPABASE_URL i PUBLIC_SUPABASE_PUBLISHABLE_KEY do pliku .env.
 race_list_empty: Żaden bieg nie pasuje do wybranych filtrów.
@@ -331,8 +333,10 @@ seo_cities_folder_name: Miasta
 popular_subcategories_title: Popularne podkategorie
 important_keywords_racelist:
 - kalendarz biegów
+- kalendarz biegów górskich
 - kalendarz biegowy
 - bieganie
+- biegi górskie
 - maraton
 - półmaraton
 - zawody biegowe
@@ -370,10 +374,10 @@ seo_templates:
       h1: Biegi {label_in}
       paragraph: Ta strona jest dla biegaczy, którzy chcą oglądać kalendarz miesiąc po miesiącu i szybciej porównywać to, co dzieje się {label_in}. Pomaga zawęzić wybór, zanim przejdziesz do porównywania dystansów, nawierzchni i lokalizacji.
     race_type:
-      title: '{label} biegi {market_in} | {site_name}'
-      meta_description: Przeglądaj {label_lower} biegi {market_in}. Porównuj terminy, dystanse, lokalizacje i praktyczne informacje przed wyborem startu odpowiedniego dla Ciebie.
-      h1: '{label} biegi {market_in}'
-      paragraph: Ta strona skupia się na biegach typu {label_lower} i daje czytelniejszy przegląd wtedy, gdy format zawodów jest równie ważny jak dystans. Użyj jej, aby porównywać opcje między województwami, terminami i praktycznymi szczegółami bez zaczynania od całego kalendarza.
+      title: '{label} {market_in} | {site_name}'
+      meta_description: Przeglądaj {label_lower} {market_in}. Porównuj terminy, dystanse, lokalizacje i praktyczne informacje przed wyborem startu odpowiedniego dla Ciebie.
+      h1: '{label} {market_in}'
+      paragraph: Ta strona skupia się na biegach {label_lower} i daje czytelniejszy przegląd wtedy, gdy format zawodów jest równie ważny jak dystans. Użyj jej, aby porównywać opcje między województwami, terminami i praktycznymi szczegółami bez zaczynania od całego kalendarza.
     category:
       title: '{label} biegi {market_in} | {site_name}'
       meta_description: Przeglądaj biegi {label} {market_in}. Porównuj terminy, typy biegów, lokalizacje i praktyczne informacje przed wyborem kolejnego startu.
@@ -1006,7 +1010,7 @@ popular_counties_title: Znajdź biegi w swoim województwie
 popular_cities_title: Znajdź biegi w swoim mieście
 all_counties: Pokaż wszystkie województwa
 all_cities: Pokaż wszystkie miasta
-category_header_1: Biegi trailowe / górskie
+category_header_1: Biegi górskie i trailowe
 category_type_1: trail
 category_1_races_sub_title_1: Maraton Górski
 category_1_races_sub_ref_1: maraton
