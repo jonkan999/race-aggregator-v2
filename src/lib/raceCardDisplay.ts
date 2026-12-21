@@ -111,6 +111,8 @@ const KNOWN_FLAG_CODES = new Set([
   'bg',
   'rs',
   'gr',
+  'si',
+  'ch',
 ]);
 
 export function supportedFlagCode(code: string | null | undefined): string | null {
