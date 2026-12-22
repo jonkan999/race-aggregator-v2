@@ -56,8 +56,7 @@ distance_units:
   - 42.4
   label: Marathon
 race_page_estimated_date_label: Date estimée
-race_page_estimated_disclaimer: Nous n'avons pas encore reçu de date officielle pour
-  cette course.
+race_page_estimated_disclaimer: Nous n'avons pas encore reçu de date officielle pour cette course.
 country_code: fr
 country_language_code: fr
 navigation:
@@ -88,38 +87,30 @@ supabase_auth_email:
   shared:
     greeting: Bonjour,
     closing_salutation: Sportivement,
-    link_fallback_intro: 'Si le bouton ne fonctionne pas, copiez ce lien dans votre
-      navigateur :'
+    link_fallback_intro: 'Si le bouton ne fonctionne pas, copiez ce lien dans votre navigateur :'
   confirm_signup:
-    body: Merci pour votre inscription sur {site_name}. Confirmez votre adresse e-mail
-      pour activer votre compte et gérer vos courses.
+    body: Merci pour votre inscription sur {site_name}. Confirmez votre adresse e-mail pour activer votre compte et gérer vos courses.
     button_label: Confirmer mon adresse e-mail
-    ignore_note: Si vous n'êtes pas à l'origine de cette inscription, vous pouvez
-      ignorer cet e-mail.
+    ignore_note: Si vous n'êtes pas à l'origine de cette inscription, vous pouvez ignorer cet e-mail.
   reset_password:
-    body: Vous avez demandé la réinitialisation de votre mot de passe sur {site_name}.
-      Cliquez ci-dessous pour en choisir un nouveau.
+    body: Vous avez demandé la réinitialisation de votre mot de passe sur {site_name}. Cliquez ci-dessous pour en choisir un nouveau.
     button_label: Réinitialiser le mot de passe
     ignore_note: Si vous n'avez pas fait cette demande, vous pouvez ignorer cet e-mail.
   change_email:
-    body: Vous avez demandé la modification de votre adresse e-mail sur {site_name}.
-      Confirmez ce changement en cliquant ci-dessous.
+    body: Vous avez demandé la modification de votre adresse e-mail sur {site_name}. Confirmez ce changement en cliquant ci-dessous.
     button_label: Confirmer la nouvelle adresse
-    ignore_note: Si vous n'êtes pas à l'origine de cette demande, vous pouvez ignorer
-      cet e-mail.
+    ignore_note: Si vous n'êtes pas à l'origine de cette demande, vous pouvez ignorer cet e-mail.
 title: Tout sur la course à pied en France
 country_native: France
 country: France
-meta_description: 'Calendrier des courses à pied en France : marathons, semi-marathons,
-  10 km, trails, ultras et courses sur route dans toutes les régions.'
+meta_description: 'Calendrier des courses à pied en France : marathons, semi-marathons, 10 km, trails, ultras et courses sur route dans toutes les régions.'
 country_language: Français
 local_name_for_race: course
 main_bullet_1: Trouvez votre prochaine course
 main_bullet_2: ' - Ou ajoutez-la ici'
 main_bullet_3: Parcourez nos outils running
 main_bullet_4: Rejoignez la discussion sur le forum
-description: CalendrierCourseAPied.com aide les coureurs partout en France à découvrir
-  les courses, comparer les parcours et préparer leurs prochains départs.
+description: CalendrierCourseAPied.com aide les coureurs partout en France à découvrir les courses, comparer les parcours et préparer leurs prochains départs.
 cta_search: Trouver une course
 cta_add: Ajouter une course
 selected_races_title: Courses à la une
@@ -129,15 +120,11 @@ show_local: Afficher
 race_local: Course
 running_local: Course à pied
 alt_prefix: 'Image pour '
-race_list_title: 'Calendrier des courses en France : marathons, semi-marathons, 10
-  km, trails et courses sur route'
-race_list_meta_description_1: Trouvez les courses à pied et leurs dates partout en
-  France
-race_list_meta_description_2: 'Calendrier running France : courses sur route, trails,
-  ultra-trails, semi-marathons et marathons dans chaque région.'
+race_list_title: 'Calendrier des courses en France : marathons, semi-marathons, 10 km, trails et courses sur route'
+race_list_meta_description_1: Trouvez les courses à pied et leurs dates partout en France
+race_list_meta_description_2: 'Calendrier running France : courses sur route, trails, ultra-trails, semi-marathons et marathons dans chaque région.'
 race_list_data_error: Impossible de charger les courses. Veuillez réessayer plus tard.
-race_list_remote_required: For more pages or filters the database (Supabase) is required.
-  Add PUBLIC_SUPABASE_URL and PUBLIC_SUPABASE_PUBLISHABLE_KEY to your .env file.
+race_list_remote_required: For more pages or filters the database (Supabase) is required. Add PUBLIC_SUPABASE_URL and PUBLIC_SUPABASE_PUBLISHABLE_KEY to your .env file.
 race_list_empty: Aucune course ne correspond à vos filtres.
 race_list_loading: Chargement…
 race_card_cta_text: Infos & inscription
@@ -210,15 +197,15 @@ map_markers_load_error: Could not load map markers.
 map_not_configured: Map is not configured (missing map key).
 race_page_map_zoom: '{default_map_zoom}'
 pagination:
-  results_text: of
-  events_text: Races
-  previous_text: Previous
-  next_text: Next
+  results_text: sur
+  events_text: courses
+  previous_text: Précédent
+  next_text: Suivant
   page_text: Page
-  of_text: of
-add_race_title: Add a new race
+  of_text: sur
+add_race_title: Ajouter une nouvelle course
 add_race_meta_description: Ajoutez votre course sur CalendrierCourseAPied
-map_message: Place your race by clicking on the map
+map_message: Placez votre course en cliquant sur la carte
 mapbox_center:
   latitude: 46.6034
   longitude: 1.8883
@@ -291,32 +278,29 @@ race_page_price_deadline_label: Valid until
 race_page_price_late_fee_label: Late registration
 race_page_back_to_list: Back to race calendar
 race_page_favorites_title: Do not miss race updates
-race_page_favorites_body: Create an account and save this race to your favorites so
-  you can receive updates, news and selected offers when favorites launch.
+race_page_favorites_body: Create an account and save this race to your favorites so you can receive updates, news and selected offers when favorites launch.
 race_page_favorites_cta: Save race to favorites
 race_page_similar_title: Similar races
 race_page_similar_body: More races with similar distance, type or nearby location.
-race_page_discover_title: Explore more races
-race_page_discover_county_link: All races in {county}
-race_page_discover_type_link: More {type} races
-race_page_discover_category_link: More {category} races
-race_page_discover_type_county_link: '{type} races in {county}'
-race_page_discover_overview_link: Browse all race categories
-disclaimer_text_1: 'All information on this page is based on open source data. We
-  do our best to keep it updated but
+race_page_discover_title: Découvrir d'autres courses
+race_page_discover_county_link: Toutes les courses en {county}
+race_page_discover_type_link: Plus de courses {type}
+race_page_discover_category_link: Plus de courses {category}
+race_page_discover_type_county_link: 'Courses {type} en {county}'
+race_page_discover_overview_link: Parcourir toutes les catégories
+disclaimer_text_1: 'Les informations de cette page reposent sur des données publiques. Nous faisons de notre mieux pour les tenir à jour, mais nous ne pouvons pas garantir qu''elles soient toujours exactes. Si vous constatez une erreur,
 
-  cannot guarantee that everything is correct. If you see any inaccuracies,
 
   '
-disclaimer_link: contact us
-disclaimer_text_2: and we will correct it as soon as possible.
-disclaimer_text_3: Something more you wish to add to your race?
-disclaimer_text_4: and we will try to help!
+disclaimer_link: contactez-nous
+disclaimer_text_2: ' et nous la corrigerons au plus vite.'
+disclaimer_text_3: Vous souhaitez compléter les informations sur votre course ?
+disclaimer_text_4: ' et nous ferons de notre mieux pour vous aider !'
 race_page_visit_organizer_website: To organizer website & registration
 race_page_folder_name: fiches-courses
 race_page_alt_prefix: 'Image for '
 seo_county_folder_name: Toutes les régions
-seo_cities_folder_name: Cities
+seo_cities_folder_name: Villes
 popular_subcategories_title: Popular subcategories
 important_keywords_racelist:
 - calendrier course a pied france
@@ -339,94 +323,56 @@ seo_templates:
     category_only: Find {category} races across France.
     race_only: Explore {race_type}races in all regions.
     location_only: See all types of races in {location}.
-    default_suffix: Here you will find dates, distances and all the information you
-      need to plan your next race.
+    default_suffix: Here you will find dates, distances and all the information you need to plan your next race.
   browse_page_templates:
     county:
       title: '{label} races | {site_name}'
-      meta_description: Browse running races in {label}. Compare dates, distances,
-        race formats and practical details before choosing your next race.
+      meta_description: Browse running races in {label}. Compare dates, distances, race formats and practical details before choosing your next race.
       h1: Races in {label}
-      paragraph: This landing page gathers running races in {label} so it is easier
-        to compare dates, distances, race formats and practical details in one place.
-        Use it when you want a clearer overview before choosing your next race.
+      paragraph: This landing page gathers running races in {label} so it is easier to compare dates, distances, race formats and practical details in one place. Use it when you want a clearer overview before choosing your next race.
     city:
       title: '{label} races | {site_name}'
-      meta_description: Find running races linked to {label}. Compare dates, distances,
-        nearby options and practical details before choosing your next race.
+      meta_description: Find running races linked to {label}. Compare dates, distances, nearby options and practical details before choosing your next race.
       h1: Races near {label}
-      paragraph: This city page helps you browse running races connected to {label},
-        including nearby alternatives that are relevant when planning a race day or
-        trip. It is built to make local race discovery faster and easier to compare.
+      paragraph: This city page helps you browse running races connected to {label}, including nearby alternatives that are relevant when planning a race day or trip. It is built to make local race discovery faster and easier to compare.
     month:
       title: '{label} races | {site_name}'
-      meta_description: Browse running races in {label} in {market}. Compare dates,
-        distances, race types and practical details before planning your season.
+      meta_description: Browse running races in {label} in {market}. Compare dates, distances, race types and practical details before planning your season.
       h1: Races in {label}
-      paragraph: This page is for runners who want a month-based view of the calendar
-        and need a quicker way to compare what happens in {label}. It helps you narrow
-        the field before drilling into distances, surfaces and race locations.
+      paragraph: This page is for runners who want a month-based view of the calendar and need a quicker way to compare what happens in {label}. It helps you narrow the field before drilling into distances, surfaces and race locations.
     race_type:
       title: '{label} races in {market} | {site_name}'
-      meta_description: Browse {label_lower} races in {market}. Compare dates, distances,
-        locations and practical details before choosing a race that fits you.
+      meta_description: Browse {label_lower} races in {market}. Compare dates, distances, locations and practical details before choosing a race that fits you.
       h1: '{label} races in {market}'
-      paragraph: This page focuses on {label_lower} races and gives you a cleaner
-        overview when the race format matters as much as the distance. Use it to compare
-        options across regions, dates and practical details without starting from
-        the full calendar.
+      paragraph: This page focuses on {label_lower} races and gives you a cleaner overview when the race format matters as much as the distance. Use it to compare options across regions, dates and practical details without starting from the full calendar.
     category:
       title: '{label} races in {market} | {site_name}'
-      meta_description: Browse {label} races in {market}. Compare dates, race types,
-        locations and practical details before deciding on your next event.
+      meta_description: Browse {label} races in {market}. Compare dates, race types, locations and practical details before deciding on your next event.
       h1: '{label} races in {market}'
-      paragraph: This distance and category page brings together races that match
-        {label} so it is easier to compare relevant options in one place. It is designed
-        for runners who want a faster path from broad browsing to a shortlist of realistic
-        races.
+      paragraph: This distance and category page brings together races that match {label} so it is easier to compare relevant options in one place. It is designed for runners who want a faster path from broad browsing to a shortlist of realistic races.
     race_type_category:
       title: '{label} {secondary_label} races in {market} | {site_name}'
-      meta_description: Browse {label} races in {market} within the {secondary_label_lower}
-        race type. Compare dates, locations and practical details before choosing
-        your next event.
+      meta_description: Browse {label} races in {market} within the {secondary_label_lower} race type. Compare dates, locations and practical details before choosing your next event.
       h1: '{label} races in {market} ({secondary_label})'
-      paragraph: This page narrows the calendar to {label} races within the {secondary_label_lower}
-        race type, which is helpful when both distance and race format shape the right
-        choice. Use it to compare like-for-like options before committing to a race.
+      paragraph: This page narrows the calendar to {label} races within the {secondary_label_lower} race type, which is helpful when both distance and race format shape the right choice. Use it to compare like-for-like options before committing to a race.
     race_type_county:
       title: '{secondary_label} races in {label} | {site_name}'
-      meta_description: Browse {secondary_label_lower} races in {label}. Compare dates,
-        distances and practical details before choosing your next race.
+      meta_description: Browse {secondary_label_lower} races in {label}. Compare dates, distances and practical details before choosing your next race.
       h1: '{secondary_label} races in {label}'
-      paragraph: This page focuses on {secondary_label_lower} races in {label} so
-        it is easier to compare more relevant options within the same region. It is
-        useful when both geography and race format shape the shortlist.
+      paragraph: This page focuses on {secondary_label_lower} races in {label} so it is easier to compare more relevant options within the same region. It is useful when both geography and race format shape the shortlist.
     race_type_month:
       title: '{secondary_label} races in {label} | {site_name}'
-      meta_description: Browse {secondary_label_lower} races in {label_lower}. Compare
-        dates, distances and practical details while planning your season.
+      meta_description: Browse {secondary_label_lower} races in {label_lower}. Compare dates, distances and practical details while planning your season.
       h1: '{secondary_label} races in {label}'
-      paragraph: This page gathers {secondary_label_lower} races in {label_lower}
-        for runners who plan around the calendar first. It helps you compare similar
-        race formats before narrowing further by place or distance.
+      paragraph: This page gathers {secondary_label_lower} races in {label_lower} for runners who plan around the calendar first. It helps you compare similar race formats before narrowing further by place or distance.
     race_type_city:
       title: '{secondary_label} races near {label} | {site_name}'
-      meta_description: Browse {secondary_label_lower} races linked to {label}. Compare
-        dates, distances and nearby options before choosing your next race.
+      meta_description: Browse {secondary_label_lower} races linked to {label}. Compare dates, distances and nearby options before choosing your next race.
       h1: '{secondary_label} races near {label}'
-      paragraph: This page gathers {secondary_label_lower} races connected to {label}
-        to make local race discovery faster to compare. It is useful when you want
-        a specific race format near one city without starting from the full calendar.
+      paragraph: This page gathers {secondary_label_lower} races connected to {label} to make local race discovery faster to compare. It is useful when you want a specific race format near one city without starting from the full calendar.
 seo_generation:
   browse_model: gpt-6-luna
-  browse_system_prompt: 'You write evergreen SEO copy for indexable running race browse
-    pages. Write for humans first, search intent second. Output valid JSON only. Keep
-    the copy timeless: never mention a current year, current counts, limited-time
-    wording, or freshness claims. Avoid keyword stuffing, hype, clickbait, superlatives,
-    and unverifiable claims. Make each page clearly distinct based on the provided
-    route context. Use natural English suitable for a running calendar in France.
-    Prefer concise titles, concise H1s, meta descriptions around 120-160 characters
-    when practical, and a paragraph of 2-3 short sentences.'
+  browse_system_prompt: 'You write evergreen SEO copy for indexable running race browse pages. Write for humans first, search intent second. Output valid JSON only. Keep the copy timeless: never mention a current year, current counts, limited-time wording, or freshness claims. Avoid keyword stuffing, hype, clickbait, superlatives, and unverifiable claims. Make each page clearly distinct based on the provided route context. Use natural English suitable for a running calendar in France. Prefer concise titles, concise H1s, meta descriptions around 120-160 characters when practical, and a paragraph of 2-3 short sentences.'
   browse_guidance:
     county: User wants races in one region.
     city: User wants races connected to a city or nearby city.
@@ -503,158 +449,145 @@ browse_seo_indexing:
     - trail
     - backyard
 browse_by_category:
-  button: Browse by category
-  helper_text: Find races through predefined filters and combinations
-  overview: Overview
+  button: Parcourir par catégorie
+  helper_text: Trouvez des courses via des filtres prédéfinis et des combinaisons
+  overview: Vue d'ensemble
   counties: Régions
-  cities: Cities
-  months: Month
-  types: Race types
-  categories: Categories
-  neighboring: Neighboring Countries
+  cities: Villes
+  months: Mois
+  types: Types de course
+  categories: Catégories
+  neighboring: Pays voisins
 browse_overview:
-  title: Browse all races
-  meta_description: Find races by region, type or category
+  title: Parcourir toutes les courses
+  meta_description: Trouvez des courses par région, type ou catégorie
 browse_types:
-  title: Browse by race type
-  meta_description: Find races by type of race.
+  title: Parcourir par type de course
+  meta_description: Trouvez des courses selon le type de parcours.
 browse_counties:
   title: Parcourir par région
   meta_description: Trouvez des courses à pied dans votre région.
 browse_cities:
-  title: Browse by city
-  meta_description: Find races in your city.
+  title: Parcourir par ville
+  meta_description: Trouvez des courses dans votre ville.
 browse_categories:
-  title: Browse by category
-  meta_description: Find races by distance and category.
+  title: Parcourir par catégorie
+  meta_description: Trouvez des courses par distance et catégorie.
 browse_months:
-  title: Browse by month
-  meta_description: Find races by month.
+  title: Parcourir par mois
+  meta_description: Trouvez des courses par mois.
 auth_modal:
-  title_sign_in: Sign in
-  title_create_account: Create account
-  title_reset_password: Reset password
-  auth_unavailable: Authentication is not configured yet.
-  name_placeholder: Your name
-  email_placeholder: Your email
-  password_placeholder: Password
-  submit_sign_in: Sign in
-  submit_create_account: Create account
-  submit_reset_password: Send reset link
-  create_account: Create account
-  forgot_password: Forgot password?
-  back_to_login: Back to login
-  error_wrong_password: Wrong password
-  error_email_not_found: Email not found
-  prompt_reset_password: Do you want to reset your password?
-  prompt_create_account: Do you want to create an account with this email?
-  already_logged_in: You are already logged in as
-  as_email: with email
-  continue_as_user: Continue as this user
-  logout_and_switch: Log out and switch user
-  account_created: Account created!
-  account_created_details: You are now logged in as
-  verification_email_sent: A verification link has been sent to your email
-  please_verify: Please verify your email address
-  error_invalid_credential: Invalid email or password
-  create_account_prompt: Create account instead
-  error_too_many_requests: Too many attempts. Please try again later.
-  continue_with_google: Continue with Google
-  continue_with_google_create: Create account with Google
-  google_in_progress: Continuing with Google...
-  oauth_divider: or
+  title_sign_in: Connexion
+  title_create_account: Créer un compte
+  title_reset_password: Réinitialiser le mot de passe
+  auth_unavailable: L'authentification n'est pas encore configurée.
+  name_placeholder: Votre nom
+  email_placeholder: Votre e-mail
+  password_placeholder: Mot de passe
+  submit_sign_in: Se connecter
+  submit_create_account: Créer le compte
+  submit_reset_password: Envoyer le lien de réinitialisation
+  create_account: Créer un compte
+  forgot_password: Mot de passe oublié ?
+  back_to_login: Retour à la connexion
+  error_wrong_password: Mot de passe incorrect
+  error_email_not_found: E-mail introuvable
+  prompt_reset_password: Souhaitez-vous réinitialiser votre mot de passe ?
+  prompt_create_account: Souhaitez-vous créer un compte avec cette adresse e-mail ?
+  already_logged_in: Vous êtes déjà connecté en tant que
+  as_email: avec l'e-mail
+  continue_as_user: Continuer avec cet utilisateur
+  logout_and_switch: Se déconnecter et changer d'utilisateur
+  account_created: Compte créé !
+  account_created_details: Vous êtes maintenant connecté en tant que
+  verification_email_sent: Un lien de vérification a été envoyé à votre adresse e-mail
+  please_verify: Veuillez vérifier votre adresse e-mail
+  error_invalid_credential: E-mail ou mot de passe invalide
+  create_account_prompt: Créer un compte à la place
+  error_too_many_requests: Trop de tentatives. Veuillez réessayer plus tard.
+  continue_with_google: Continuer avec Google
+  continue_with_google_create: Créer un compte avec Google
+  google_in_progress: Connexion avec Google en cours...
+  oauth_divider: ou
 auth_pages:
-  confirm_success: Your email has been confirmed and your account is now active.
-  confirm_ready: You can now continue using the site.
-  confirm_error: Could not confirm your email address.
-  reset_intro: Enter a new password for your account.
-  reset_confirm_label: Confirm password
-  reset_mismatch_error: Passwords do not match.
-  reset_invalid_link_error: Invalid or missing recovery link.
-  reset_success: Your password has been updated. You can now sign in.
+  confirm_success: Votre adresse e-mail est confirmée et votre compte est maintenant actif.
+  confirm_ready: Vous pouvez continuer à utiliser le site.
+  confirm_error: Impossible de confirmer votre adresse e-mail.
+  reset_intro: Saisissez un nouveau mot de passe pour votre compte.
+  reset_confirm_label: Confirmer le mot de passe
+  reset_mismatch_error: Les mots de passe ne correspondent pas.
+  reset_invalid_link_error: Lien de récupération invalide ou manquant.
+  reset_success: Votre mot de passe a été mis à jour. Vous pouvez vous connecter.
 newsletter_popup:
-  email_placeholder: Your email address
-  submit_button: Send me the updates
-  dismiss_button: Not now
-  invalid_email: Please enter a valid email address.
-  submit_error: We could not save your subscription right now. Please try again.
-  submitting_text: Saving...
-  success_message: Thanks! Race updates are on the way to your inbox.
-  privacy_note: New races, date changes and selected offers. Unsubscribe whenever
-    you want.
-  close_aria_label: Close subscription popup
+  email_placeholder: Votre adresse e-mail
+  submit_button: Recevoir les mises à jour
+  dismiss_button: Pas maintenant
+  invalid_email: Veuillez saisir une adresse e-mail valide.
+  submit_error: Impossible d'enregistrer votre inscription pour le moment. Veuillez réessayer.
+  submitting_text: Enregistrement...
+  success_message: Merci ! Les actualités courses arrivent dans votre boîte mail.
+  privacy_note: Nouvelles courses, changements de date et offres sélectionnées. Désinscription possible à tout moment.
+  close_aria_label: Fermer la fenêtre d'inscription
   benefits:
-    new_races: New races first
-    date_changes: Date changes instantly
-    selected_offers: Selected offers
-    similar_races: Similar races near you
-    local_picks: More races nearby
-    opening_reminders: Reminders before spots disappear
-    race_updates: Updates about this race
-    nearby_races: Cross-border races near you
+    new_races: Nouvelles courses en premier
+    date_changes: Changements de date immédiats
+    selected_offers: Offres sélectionnées
+    similar_races: Courses similaires près de chez vous
+    local_picks: Plus de courses à proximité
+    opening_reminders: Rappels avant la fin des inscriptions
+    race_updates: Actualités sur cette course
+    nearby_races: Courses transfrontalières près de chez vous
   generic:
-    eyebrow: Do not miss the next race
-    title: Get new races and date changes before everyone else
-    body: Subscribe to our newsletter and get new races, updated dates and hand-picked
-      tips in {country} straight to your inbox.
+    eyebrow: Ne manquez pas la prochaine course
+    title: Recevez les nouvelles courses et changements de date avant les autres
+    body: Abonnez-vous à notre newsletter pour recevoir les nouvelles courses, les dates mises à jour et des conseils sélectionnés en {country} directement par e-mail.
   race_detail:
-    eyebrow: Follow this race
-    title: Want updates about {race_name}?
-    body: Subscribe to get updates about {race_name}, similar races in {county} and
-      important changes sent straight to your inbox.
+    eyebrow: Suivre cette course
+    title: Des mises à jour sur {race_name} ?
+    body: Inscrivez-vous pour recevoir des nouvelles sur {race_name}, des courses similaires en {county} et les changements importants par e-mail.
   browse_category:
-    eyebrow: More of the right races
-    title: Do not miss new {category} races
-    body: We send new {category} races, relevant nearby alternatives and important
-      dates so you do not have to keep searching manually.
+    eyebrow: Plus de courses adaptées
+    title: Ne manquez pas les nouvelles courses {category}
+    body: Nous vous envoyons les nouvelles courses {category}, des alternatives proches et les dates importantes pour éviter les recherches manuelles.
   browse_category_type:
-    eyebrow: More of the right races
-    title: Get more {race_type} races within {category}
-    body: Subscribe for more {race_type} races within {category}, nearby alternatives
-      and date changes delivered straight to your inbox.
+    eyebrow: Plus de courses adaptées
+    title: Plus de courses {race_type} dans {category}
+    body: Inscrivez-vous pour recevoir plus de courses {race_type} dans {category}, des alternatives proches et les changements de date par e-mail.
   browse_county:
-    eyebrow: Local races first
-    title: Get more races in {county}
-    body: Keep up with new races, updated dates and smart picks for {county} without
-      checking the calendar all the time.
+    eyebrow: Les courses locales d'abord
+    title: Plus de courses en {county}
+    body: Suivez les nouvelles courses, les dates mises à jour et nos sélections pour {county} sans consulter le calendrier en permanence.
   browse_city:
-    eyebrow: Local races first
-    title: Want more races in {city}?
-    body: Subscribe and get new races, nearby alternatives and important dates for
-      {city} sent straight to your inbox.
+    eyebrow: Les courses locales d'abord
+    title: Plus de courses à {city} ?
+    body: Inscrivez-vous pour recevoir les nouvelles courses, des alternatives proches et les dates importantes pour {city} par e-mail.
   browse_type:
-    eyebrow: The right race style
-    title: Get more {race_type} races in your inbox
-    body: We send new {race_type} races, similar alternatives and key dates so you
-      can act before spots disappear.
+    eyebrow: Le bon type de course
+    title: Plus de courses {race_type} par e-mail
+    body: Nous vous envoyons les nouvelles courses {race_type}, des alternatives similaires et les dates clés pour agir avant la fermeture des inscriptions.
   browse_month:
-    eyebrow: Plan the season
-    title: Get the best races in {month} first
-    body: When races in {month} open, move or become especially interesting, you hear
-      about it right away in your inbox.
+    eyebrow: Planifiez la saison
+    title: Les meilleures courses de {month} en premier
+    body: Quand les courses de {month} ouvrent, changent ou deviennent incontournables, vous le savez tout de suite par e-mail.
   browse_neighboring:
-    eyebrow: Broaden your calendar
-    title: Get races from neighboring countries too
-    body: Subscribe for new races, smart cross-border picks and date changes from
-      {region} delivered straight to your inbox.
+    eyebrow: Élargissez votre calendrier
+    title: Des courses dans les pays voisins aussi
+    body: Inscrivez-vous pour les nouvelles courses, nos sélections transfrontalières et les changements de date depuis {region} par e-mail.
   browse_neighboring_country:
-    eyebrow: Broaden your calendar
-    title: Get more races in {region}
-    body: We send new races, date changes and relevant nearby alternatives when something
-      interesting appears in {region}.
+    eyebrow: Élargissez votre calendrier
+    title: Plus de courses en {region}
+    body: Nous vous envoyons les nouvelles courses, les changements de date et des alternatives pertinentes dès que quelque chose d'intéressant apparaît en {region}.
 submission_flow:
   logged_in_as: Logged in as organizer
   submitting_new_race: submitting new race
-  new_account_created: To manage the race, you must confirm your email address. A
-    confirmation link has been sent to the provided email address.
+  new_account_created: To manage the race, you must confirm your email address. A confirmation link has been sent to the provided email address.
   password_reset_sent: Password reset sent. Check your inbox.
   unexpected_error: An error occurred. Please try again.
   processing_submission: Processing submission...
   race_exists: The race already exists in the database.
   race_submitted: Race has been submitted!
   submission_failed: Could not submit the race. Please try again.
-  missing_fields: Something is missing. Make sure all required fields are filled and
-    a location has been selected on the map.
+  missing_fields: Something is missing. Make sure all required fields are filled and a location has been selected on the map.
 race_page:
   forum_section:
     title: Questions & Answers
@@ -670,9 +603,7 @@ map:
   list: list
 forum:
   title: Forum - Échangez avec d'autres coureurs en France
-  meta_description: Talk about running and running life with other runners in our
-    forum. Everything about training, competitions, injuries, nutrition, clothes,
-    gear and much more.
+  meta_description: Talk about running and running life with other runners in our forum. Everything about training, competitions, injuries, nutrition, clothes, gear and much more.
   categories:
   - name: Training
     slug: training
@@ -701,8 +632,7 @@ forum:
   - name: Miscellaneous
     slug: misc
     description: Everything else
-  empty_category_state: No threads yet. Get the discussion going by creating the first
-    thread!
+  empty_category_state: No threads yet. Get the discussion going by creating the first thread!
   empty_state_thread: No posts yet. Be the first to write!
   empty_state: No posts yet. Be the first to write!
   reply_placeholder: Write your reply...
@@ -728,25 +658,17 @@ about_us:
   title: À propos de CalendrierCourseAPied
   meta_description: CalendrierCourseAPied - Votre guide des courses à pied en France
   content:
-    intro: Bienvenue sur CalendrierCourseAPied, le calendrier des courses à pied en France
-      !
-    mission: Our mission is to make it easy for runners to find and share information
-      about races, training and everything related to running.
-    story: CalendrierCourseAPied rassemble les courses sur route, marathons, semi-marathons,
-      10 km et trails partout en France afin d'aider chaque coureur à trouver son
-      prochain objectif.
+    intro: Bienvenue sur CalendrierCourseAPied, le calendrier des courses à pied en France !
+    mission: Our mission is to make it easy for runners to find and share information about races, training and everything related to running.
+    story: CalendrierCourseAPied rassemble les courses sur route, marathons, semi-marathons, 10 km et trails partout en France afin d'aider chaque coureur à trouver son prochain objectif.
     features:
     - title: Complete Race List
-      description: We gather running races across France in one place - from small
-        local races to large international events.
+      description: We gather running races across France in one place - from small local races to large international events.
     - title: Community-Driven
-      description: Our platform is driven by runners like you. Anyone can contribute
-        with information about races and participate in discussions.
+      description: Our platform is driven by runners like you. Anyone can contribute with information about races and participate in discussions.
     - title: Free Tools
-      description: We offer useful tools like pace calculators, training programs
-        and route planning - completely free.
-    closing: We continue to develop the platform based on feedback from our users.
-      Do you have suggestions for improvements? Please contact us!
+      description: We offer useful tools like pace calculators, training programs and route planning - completely free.
+    closing: We continue to develop the platform based on feedback from our users. Do you have suggestions for improvements? Please contact us!
 contact:
   title: Contact Us
   meta_description: Contactez CalendrierCourseAPied - Nous sommes à votre écoute
@@ -764,8 +686,7 @@ contact:
       description: We appreciate all feedback that helps us improve CalendrierCourseAPied.
 privacy_page:
   title: Privacy Policy
-  meta_description: Politique de confidentialité et gestion des données personnelles
-    sur CalendrierCourseAPied.
+  meta_description: Politique de confidentialité et gestion des données personnelles sur CalendrierCourseAPied.
   last_updated_label: Last updated
   last_updated_date: March 27, 2026
   contact_intro: 'For privacy-related questions and requests, please contact us at:'
@@ -801,11 +722,9 @@ privacy_page:
     - Object to certain processing activities
     - Request data portability
   - title: 5. Contact Us
-    intro: If you have questions about how we process personal data or use cookies,
-      you are always welcome to reach out.
+    intro: If you have questions about how we process personal data or use cookies, you are always welcome to reach out.
 racetime_estimator_title: Estimate your finish time
-racetime_estimator_description: Based on a previous race, you can estimate your finish
-  time for other distances.
+racetime_estimator_description: Based on a previous race, you can estimate your finish time for other distances.
 known_distance_label: Select distance where you have a previous result
 known_time_label: Enter your time
 calculate_button_text: Calculate times
@@ -821,8 +740,7 @@ flat_pace_per_km_header: Min/km (flat)
 flat_pace_per_mile_header: Min/mile (flat)
 hill_adjustment_header: Hilly adjustment
 pace_calculator_title: Pace Converter
-pace_calculator_description: A simple tool for converting your running speed between
-  different units
+pace_calculator_description: A simple tool for converting your running speed between different units
 pace_table_header_kph: Kilometers per hour
 pace_table_header_mph: Miles per hour
 pace_table_header_min_km: Minutes per kilometer
@@ -833,17 +751,14 @@ pace_table_header_half: Half Marathon
 pace_table_header_full: Marathon
 pace_conversion_note: 1 kilometer per hour (kph) = 0.62 mile per hour (mph)
 measure_route_title: Measure your route
-measure_route_description: Click on the map to mark points along your route. Total
-  distance is calculated automatically.
+measure_route_description: Click on the map to mark points along your route. Total distance is calculated automatically.
 remove_last_point: Remove last point
 clear_route: Clear route
 total_distance: Total distance
 training_plans:
   title: Training Plans
   description: Create a customized training plan based on your goal
-  disclaimer_text_tp_1: Our training plans are generated using AI, and then adapted
-    to your stated goals and preferences. The programs are not guaranteed to be perfect
-    or work for everyone.
+  disclaimer_text_tp_1: Our training plans are generated using AI, and then adapted to your stated goals and preferences. The programs are not guaranteed to be perfect or work for everyone.
   disclaimer_link_tp: Contact us
   disclaimer_text_tp_2: if you have feedback or suggestions for improvements.
   form:
@@ -1048,8 +963,7 @@ accessibility:
   social_youtube_label: YouTube
   social_tiktok_label: TikTok
 trending_races_title: Courses populaires
-trending_races_description: Les courses les plus consultées par les coureurs en France
-  ces 30 derniers jours.
+trending_races_description: Les courses les plus consultées par les coureurs en France ces 30 derniers jours.
 trending_races_views_last_30_days: vues ces 30 derniers jours
 trending_races_most_viewed: Les plus consultées
 races_views: vues
@@ -1083,32 +997,25 @@ view_all_races: Voir toutes les courses
 tools_title: Outils pour votre prochaine course
 home_tools:
   measure_route:
-    description: Measure a route idea and get a quick distance estimate before you
-      head out.
+    description: Measure a route idea and get a quick distance estimate before you head out.
   training_plans:
-    description: Find training plans for different goals, levels, and race distances
-      to shape your next block.
+    description: Find training plans for different goals, levels, and race distances to shape your next block.
   racetime_estimator:
-    description: Estimate a realistic finish time from earlier results and compare
-      different goal scenarios.
+    description: Estimate a realistic finish time from earlier results and compare different goal scenarios.
   pace_calculator:
-    description: Convert pace, speed, and finish time across common race distances
-      while planning training.
+    description: Convert pace, speed, and finish time across common race distances while planning training.
 missing_race: Une course manque ? Ajoutez-la ici !
 add_race_mp_title: Ajoutez votre course
 neighboring_countries_title: Courses en France et dans les pays voisins
 neighboring_countries_title_specific_country: Courses en {country_name}
-neighboring_countries_description: Découvrez les courses organisées dans les pays
-  frontaliers.
-neighboring_countries_description_specific_country: Retrouvez les courses organisées
-  en {country_name}.
+neighboring_countries_description: Découvrez les courses organisées dans les pays frontaliers.
+neighboring_countries_description_specific_country: Retrouvez les courses organisées en {country_name}.
 neighboring_countries_neighbors_native: Pays voisins
 neighboring_countries_all_neighbors_native: Tous les pays voisins
 section_race_card_header_nieghbors_default: France et pays voisins
 browse_neighboring:
   title: Courses dans les pays voisins
-  meta_description: Découvrez les courses à pied et trails en Belgique, Allemagne,
-    Suisse et Italie.
+  meta_description: Découvrez les courses à pied et trails en Belgique, Allemagne, Suisse et Italie.
 neighboring_races_title: Courses dans les pays voisins
 neighboring_countries_show_all: Tout afficher
 race_page_layout_title: Fiche course pour
