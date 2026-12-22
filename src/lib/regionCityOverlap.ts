@@ -51,12 +51,13 @@ export function regionCityOverlapRedirectRows(args: {
   const sourceBase = stripTrailingSlash(args.cityHref);
   const market = args.market?.trim().toLowerCase();
   const tag = market ? { market } : {};
+  const destinationWithPath = `${stripTrailingSlash(destination)}/:path*`;
   return [
     { source: sourceBase, destination, permanent: true, ...tag },
     { source: `${sourceBase}/`, destination, permanent: true, ...tag },
     {
       source: `${sourceBase}/:path*`,
-      destination,
+      destination: destinationWithPath,
       permanent: true,
       ...tag,
     },

@@ -748,44 +748,107 @@
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/all-regions/maraton/$",
+      "src": "^/en/race-calendar/all-regions/maraton(?:/(.*))?$",
       "headers": {
         "Location": "/en/race-calendar/all-regions/marathon/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/all-regions/road/maraton/$",
+      "src": "^/en/race-calendar/all-regions/road/maraton(?:/(.*))?$",
       "headers": {
         "Location": "/en/race-calendar/all-regions/road/marathon/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/all-regions/trail/maraton/$",
+      "src": "^/en/race-calendar/all-regions/trail/maraton(?:/(.*))?$",
       "headers": {
         "Location": "/en/race-calendar/all-regions/trail/marathon/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/all-regions/pulmaraton/$",
+      "src": "^/en/race-calendar/all-regions/pulmaraton(?:/(.*))?$",
       "headers": {
         "Location": "/en/race-calendar/all-regions/half-marathon/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/all-regions/road/pulmaraton/$",
+      "src": "^/en/race-calendar/all-regions/road/pulmaraton(?:/(.*))?$",
       "headers": {
         "Location": "/en/race-calendar/all-regions/road/half-marathon/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/all-regions/trail/pulmaraton/$",
+      "src": "^/en/race-calendar/all-regions/trail/pulmaraton(?:/(.*))?$",
       "headers": {
         "Location": "/en/race-calendar/all-regions/trail/half-marathon/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/all-federal-states/50-miles(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/all-federal-states/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/all-federal-states/trail/50-miles(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/all-federal-states/trail/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/all-cantons/50-miles(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/all-cantons/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/all-cantons/trail/50-miles(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/all-cantons/trail/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/all-federal-states/road/50-miles(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/all-federal-states/road/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/all-regions/50-miles(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/all-regions/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/all-regions/trail/50-miles(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/all-regions/trail/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/all-counties/50-miles(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/all-counties/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/all-counties/trail/50-miles(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/all-counties/trail/"
       },
       "status": 308
     },
@@ -1168,16 +1231,44 @@
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/riga(?:/(.*))?$",
+      "src": "^/en/race-calendar/riga$",
       "headers": {
         "Location": "/en/race-calendar/riga-city/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/liepaja(?:/(.*))?$",
+      "src": "^/en/race-calendar/riga/$",
+      "headers": {
+        "Location": "/en/race-calendar/riga-city/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/riga(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/riga-city/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/liepaja$",
       "headers": {
         "Location": "/en/race-calendar/liepaja-city/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/liepaja/$",
+      "headers": {
+        "Location": "/en/race-calendar/liepaja-city/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/liepaja(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/liepaja-city/$1"
       },
       "status": 308
     },
@@ -15616,688 +15707,2060 @@
       "status": 308
     },
     {
-      "src": "^/laufkalender/stadte/wien(?:/(.*))?$",
+      "src": "^/laufkalender/stadte/wien$",
       "headers": {
         "Location": "/laufkalender/wien/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/stadte/salzburg(?:/(.*))?$",
+      "src": "^/laufkalender/stadte/wien/$",
+      "headers": {
+        "Location": "/laufkalender/wien/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/wien(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/wien/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/salzburg$",
       "headers": {
         "Location": "/laufkalender/salzburg/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/wien(?:/(.*))?$",
+      "src": "^/laufkalender/stadte/salzburg/$",
+      "headers": {
+        "Location": "/laufkalender/salzburg/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/salzburg(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/salzburg/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/wien$",
       "headers": {
         "Location": "/en/race-calendar/wien/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/salzburg(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/wien/$",
+      "headers": {
+        "Location": "/en/race-calendar/wien/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/wien(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/wien/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/salzburg$",
       "headers": {
         "Location": "/en/race-calendar/salzburg/"
       },
       "status": 308
     },
     {
-      "src": "^/loopkalender/steden/luik(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/salzburg/$",
+      "headers": {
+        "Location": "/en/race-calendar/salzburg/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/salzburg(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/salzburg/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loopkalender/steden/luik$",
       "headers": {
         "Location": "/loopkalender/luik/"
       },
       "status": 308
     },
     {
-      "src": "^/loopkalender/steden/namen(?:/(.*))?$",
+      "src": "^/loopkalender/steden/luik/$",
+      "headers": {
+        "Location": "/loopkalender/luik/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loopkalender/steden/luik(?:/(.*))?$",
+      "headers": {
+        "Location": "/loopkalender/luik/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loopkalender/steden/namen$",
       "headers": {
         "Location": "/loopkalender/namen/"
       },
       "status": 308
     },
     {
-      "src": "^/loopkalender/steden/brussel(?:/(.*))?$",
+      "src": "^/loopkalender/steden/namen/$",
+      "headers": {
+        "Location": "/loopkalender/namen/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loopkalender/steden/namen(?:/(.*))?$",
+      "headers": {
+        "Location": "/loopkalender/namen/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loopkalender/steden/brussel$",
       "headers": {
         "Location": "/loopkalender/brussel/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/luik(?:/(.*))?$",
+      "src": "^/loopkalender/steden/brussel/$",
+      "headers": {
+        "Location": "/loopkalender/brussel/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loopkalender/steden/brussel(?:/(.*))?$",
+      "headers": {
+        "Location": "/loopkalender/brussel/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/luik$",
       "headers": {
         "Location": "/en/race-calendar/liege/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/namen(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/luik/$",
+      "headers": {
+        "Location": "/en/race-calendar/liege/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/luik(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/liege/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/namen$",
       "headers": {
         "Location": "/en/race-calendar/namur/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/brussel(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/namen/$",
+      "headers": {
+        "Location": "/en/race-calendar/namur/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/namen(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/namur/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/brussel$",
       "headers": {
         "Location": "/en/race-calendar/brussels/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/sofiya(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/brussel/$",
+      "headers": {
+        "Location": "/en/race-calendar/brussels/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/brussel(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/brussels/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/sofiya$",
       "headers": {
         "Location": "/kalendar/sofiya/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/plovdiv(?:/(.*))?$",
+      "src": "^/kalendar/gradove/sofiya/$",
+      "headers": {
+        "Location": "/kalendar/sofiya/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/sofiya(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/sofiya/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/plovdiv$",
       "headers": {
         "Location": "/kalendar/plovdiv/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/stara-zagora(?:/(.*))?$",
+      "src": "^/kalendar/gradove/plovdiv/$",
+      "headers": {
+        "Location": "/kalendar/plovdiv/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/plovdiv(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/plovdiv/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/stara-zagora$",
       "headers": {
         "Location": "/kalendar/stara-zagora/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/burgas(?:/(.*))?$",
+      "src": "^/kalendar/gradove/stara-zagora/$",
+      "headers": {
+        "Location": "/kalendar/stara-zagora/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/stara-zagora(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/stara-zagora/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/burgas$",
       "headers": {
         "Location": "/kalendar/burgas/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/lovech(?:/(.*))?$",
+      "src": "^/kalendar/gradove/burgas/$",
+      "headers": {
+        "Location": "/kalendar/burgas/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/burgas(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/burgas/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/lovech$",
       "headers": {
         "Location": "/kalendar/lovech/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/varna(?:/(.*))?$",
+      "src": "^/kalendar/gradove/lovech/$",
+      "headers": {
+        "Location": "/kalendar/lovech/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/lovech(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/lovech/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/varna$",
       "headers": {
         "Location": "/kalendar/varna/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/smolyan(?:/(.*))?$",
+      "src": "^/kalendar/gradove/varna/$",
+      "headers": {
+        "Location": "/kalendar/varna/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/varna(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/varna/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/smolyan$",
       "headers": {
         "Location": "/kalendar/smolyan/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/veliko-tarnovo(?:/(.*))?$",
+      "src": "^/kalendar/gradove/smolyan/$",
+      "headers": {
+        "Location": "/kalendar/smolyan/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/smolyan(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/smolyan/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/veliko-tarnovo$",
       "headers": {
         "Location": "/kalendar/veliko-tarnovo/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/blagoevgrad(?:/(.*))?$",
+      "src": "^/kalendar/gradove/veliko-tarnovo/$",
+      "headers": {
+        "Location": "/kalendar/veliko-tarnovo/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/veliko-tarnovo(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/veliko-tarnovo/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/blagoevgrad$",
       "headers": {
         "Location": "/kalendar/blagoevgrad/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/pazardzhik(?:/(.*))?$",
+      "src": "^/kalendar/gradove/blagoevgrad/$",
+      "headers": {
+        "Location": "/kalendar/blagoevgrad/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/blagoevgrad(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/blagoevgrad/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/pazardzhik$",
       "headers": {
         "Location": "/kalendar/pazardzhik/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/pernik(?:/(.*))?$",
+      "src": "^/kalendar/gradove/pazardzhik/$",
+      "headers": {
+        "Location": "/kalendar/pazardzhik/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/pazardzhik(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/pazardzhik/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/pernik$",
       "headers": {
         "Location": "/kalendar/pernik/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/sliven(?:/(.*))?$",
+      "src": "^/kalendar/gradove/pernik/$",
+      "headers": {
+        "Location": "/kalendar/pernik/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/pernik(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/pernik/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/sliven$",
       "headers": {
         "Location": "/kalendar/sliven/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar/gradove/shumen(?:/(.*))?$",
+      "src": "^/kalendar/gradove/sliven/$",
+      "headers": {
+        "Location": "/kalendar/sliven/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/sliven(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/sliven/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/shumen$",
       "headers": {
         "Location": "/kalendar/shumen/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/plovdiv(?:/(.*))?$",
+      "src": "^/kalendar/gradove/shumen/$",
+      "headers": {
+        "Location": "/kalendar/shumen/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar/gradove/shumen(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar/shumen/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/plovdiv$",
       "headers": {
         "Location": "/en/race-calendar/plovdiv/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/stara-zagora(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/plovdiv/$",
+      "headers": {
+        "Location": "/en/race-calendar/plovdiv/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/plovdiv(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/plovdiv/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/stara-zagora$",
       "headers": {
         "Location": "/en/race-calendar/stara-zagora/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/burgas(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/stara-zagora/$",
+      "headers": {
+        "Location": "/en/race-calendar/stara-zagora/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/stara-zagora(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/stara-zagora/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/burgas$",
       "headers": {
         "Location": "/en/race-calendar/burgas/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/lovech(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/burgas/$",
+      "headers": {
+        "Location": "/en/race-calendar/burgas/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/burgas(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/burgas/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/lovech$",
       "headers": {
         "Location": "/en/race-calendar/lovech/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/varna(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/lovech/$",
+      "headers": {
+        "Location": "/en/race-calendar/lovech/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/lovech(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/lovech/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/varna$",
       "headers": {
         "Location": "/en/race-calendar/varna/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/smolyan(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/varna/$",
+      "headers": {
+        "Location": "/en/race-calendar/varna/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/varna(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/varna/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/smolyan$",
       "headers": {
         "Location": "/en/race-calendar/smolyan/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/veliko-tarnovo(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/smolyan/$",
+      "headers": {
+        "Location": "/en/race-calendar/smolyan/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/smolyan(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/smolyan/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/veliko-tarnovo$",
       "headers": {
         "Location": "/en/race-calendar/veliko-tarnovo/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/blagoevgrad(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/veliko-tarnovo/$",
+      "headers": {
+        "Location": "/en/race-calendar/veliko-tarnovo/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/veliko-tarnovo(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/veliko-tarnovo/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/blagoevgrad$",
       "headers": {
         "Location": "/en/race-calendar/blagoevgrad/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/pazardzhik(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/blagoevgrad/$",
+      "headers": {
+        "Location": "/en/race-calendar/blagoevgrad/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/blagoevgrad(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/blagoevgrad/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/pazardzhik$",
       "headers": {
         "Location": "/en/race-calendar/pazardzhik/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/pernik(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/pazardzhik/$",
+      "headers": {
+        "Location": "/en/race-calendar/pazardzhik/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/pazardzhik(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/pazardzhik/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/pernik$",
       "headers": {
         "Location": "/en/race-calendar/pernik/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/shumen(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/pernik/$",
+      "headers": {
+        "Location": "/en/race-calendar/pernik/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/pernik(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/pernik/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/shumen$",
       "headers": {
         "Location": "/en/race-calendar/shumen/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/sliven(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/shumen/$",
+      "headers": {
+        "Location": "/en/race-calendar/shumen/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/shumen(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/shumen/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/sliven$",
       "headers": {
         "Location": "/en/race-calendar/sliven/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/sofiya(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/sliven/$",
+      "headers": {
+        "Location": "/en/race-calendar/sliven/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/sliven(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/sliven/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/sofiya$",
       "headers": {
         "Location": "/en/race-calendar/sofia-city/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/stadte/bern(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/sofiya/$",
+      "headers": {
+        "Location": "/en/race-calendar/sofia-city/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/sofiya(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/sofia-city/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/bern$",
       "headers": {
         "Location": "/laufkalender/bern/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/stadte/zurich(?:/(.*))?$",
+      "src": "^/laufkalender/stadte/bern/$",
+      "headers": {
+        "Location": "/laufkalender/bern/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/bern(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/bern/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/zurich$",
       "headers": {
         "Location": "/laufkalender/zurich/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/stadte/freiburg(?:/(.*))?$",
+      "src": "^/laufkalender/stadte/zurich/$",
+      "headers": {
+        "Location": "/laufkalender/zurich/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/zurich(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/zurich/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/freiburg$",
       "headers": {
         "Location": "/laufkalender/freiburg/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/stadte/luzern(?:/(.*))?$",
+      "src": "^/laufkalender/stadte/freiburg/$",
+      "headers": {
+        "Location": "/laufkalender/freiburg/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/freiburg(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/freiburg/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/luzern$",
       "headers": {
         "Location": "/laufkalender/luzern/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/stadte/neuenburg(?:/(.*))?$",
+      "src": "^/laufkalender/stadte/luzern/$",
+      "headers": {
+        "Location": "/laufkalender/luzern/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/luzern(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/luzern/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/neuenburg$",
       "headers": {
         "Location": "/laufkalender/neuenburg/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/stadte/schwyz(?:/(.*))?$",
+      "src": "^/laufkalender/stadte/neuenburg/$",
+      "headers": {
+        "Location": "/laufkalender/neuenburg/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/neuenburg(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/neuenburg/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/schwyz$",
       "headers": {
         "Location": "/laufkalender/schwyz/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/stadte/st-gallen(?:/(.*))?$",
+      "src": "^/laufkalender/stadte/schwyz/$",
+      "headers": {
+        "Location": "/laufkalender/schwyz/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/schwyz(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/schwyz/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/st-gallen$",
       "headers": {
         "Location": "/laufkalender/st-gallen/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/stadte/genf(?:/(.*))?$",
+      "src": "^/laufkalender/stadte/st-gallen/$",
+      "headers": {
+        "Location": "/laufkalender/st-gallen/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/st-gallen(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/st-gallen/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/genf$",
       "headers": {
         "Location": "/laufkalender/genf/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/stadte/solothurn(?:/(.*))?$",
+      "src": "^/laufkalender/stadte/genf/$",
+      "headers": {
+        "Location": "/laufkalender/genf/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/genf(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/genf/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/solothurn$",
       "headers": {
         "Location": "/laufkalender/solothurn/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/bern(?:/(.*))?$",
+      "src": "^/laufkalender/stadte/solothurn/$",
+      "headers": {
+        "Location": "/laufkalender/solothurn/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/stadte/solothurn(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/solothurn/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/bern$",
       "headers": {
         "Location": "/en/race-calendar/bern/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/zurich(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/bern/$",
+      "headers": {
+        "Location": "/en/race-calendar/bern/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/bern(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/bern/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/zurich$",
       "headers": {
         "Location": "/en/race-calendar/zurich/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/schwyz(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/zurich/$",
+      "headers": {
+        "Location": "/en/race-calendar/zurich/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/zurich(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/zurich/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/schwyz$",
       "headers": {
         "Location": "/en/race-calendar/schwyz/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/st-gallen(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/schwyz/$",
+      "headers": {
+        "Location": "/en/race-calendar/schwyz/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/schwyz(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/schwyz/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/st-gallen$",
       "headers": {
         "Location": "/en/race-calendar/st-gallen/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/solothurn(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/st-gallen/$",
+      "headers": {
+        "Location": "/en/race-calendar/st-gallen/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/st-gallen(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/st-gallen/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/solothurn$",
       "headers": {
         "Location": "/en/race-calendar/solothurn/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/freiburg(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/solothurn/$",
+      "headers": {
+        "Location": "/en/race-calendar/solothurn/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/solothurn(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/solothurn/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/freiburg$",
       "headers": {
         "Location": "/en/race-calendar/fribourg/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/luzern(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/freiburg/$",
+      "headers": {
+        "Location": "/en/race-calendar/fribourg/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/freiburg(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/fribourg/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/luzern$",
       "headers": {
         "Location": "/en/race-calendar/lucerne/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/neuenburg(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/luzern/$",
+      "headers": {
+        "Location": "/en/race-calendar/lucerne/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/luzern(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/lucerne/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/neuenburg$",
       "headers": {
         "Location": "/en/race-calendar/neuchatel/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/genf(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/neuenburg/$",
+      "headers": {
+        "Location": "/en/race-calendar/neuchatel/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/neuenburg(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/neuchatel/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/genf$",
       "headers": {
         "Location": "/en/race-calendar/geneva/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/staedte/hamburg(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/genf/$",
+      "headers": {
+        "Location": "/en/race-calendar/geneva/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/genf(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/geneva/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/staedte/hamburg$",
       "headers": {
         "Location": "/laufkalender/hamburg/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/staedte/berlin(?:/(.*))?$",
+      "src": "^/laufkalender/staedte/hamburg/$",
+      "headers": {
+        "Location": "/laufkalender/hamburg/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/staedte/hamburg(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/hamburg/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/staedte/berlin$",
       "headers": {
         "Location": "/laufkalender/berlin/"
       },
       "status": 308
     },
     {
-      "src": "^/laufkalender/staedte/bremen(?:/(.*))?$",
+      "src": "^/laufkalender/staedte/berlin/$",
+      "headers": {
+        "Location": "/laufkalender/berlin/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/staedte/berlin(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/berlin/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/staedte/bremen$",
       "headers": {
         "Location": "/laufkalender/bremen/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/hamburg(?:/(.*))?$",
+      "src": "^/laufkalender/staedte/bremen/$",
+      "headers": {
+        "Location": "/laufkalender/bremen/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/laufkalender/staedte/bremen(?:/(.*))?$",
+      "headers": {
+        "Location": "/laufkalender/bremen/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/hamburg$",
       "headers": {
         "Location": "/en/race-calendar/hamburg/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/berlin(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/hamburg/$",
+      "headers": {
+        "Location": "/en/race-calendar/hamburg/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/hamburg(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/hamburg/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/berlin$",
       "headers": {
         "Location": "/en/race-calendar/berlin/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/bremen(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/berlin/$",
+      "headers": {
+        "Location": "/en/race-calendar/berlin/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/berlin(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/berlin/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/bremen$",
       "headers": {
         "Location": "/en/race-calendar/bremen/"
       },
       "status": 308
     },
     {
-      "src": "^/futonaptar/varosok/budapest(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/bremen/$",
+      "headers": {
+        "Location": "/en/race-calendar/bremen/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/bremen(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/bremen/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/futonaptar/varosok/budapest$",
       "headers": {
         "Location": "/futonaptar/budapest/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/budapest(?:/(.*))?$",
+      "src": "^/futonaptar/varosok/budapest/$",
+      "headers": {
+        "Location": "/futonaptar/budapest/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/futonaptar/varosok/budapest(?:/(.*))?$",
+      "headers": {
+        "Location": "/futonaptar/budapest/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/budapest$",
       "headers": {
         "Location": "/en/race-calendar/budapest/"
       },
       "status": 308
     },
     {
-      "src": "^/hardloopkalender/steden/utrecht(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/budapest/$",
+      "headers": {
+        "Location": "/en/race-calendar/budapest/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/budapest(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/budapest/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/hardloopkalender/steden/utrecht$",
       "headers": {
         "Location": "/hardloopkalender/utrecht/"
       },
       "status": 308
     },
     {
-      "src": "^/hardloopkalender/steden/groningen(?:/(.*))?$",
+      "src": "^/hardloopkalender/steden/utrecht/$",
+      "headers": {
+        "Location": "/hardloopkalender/utrecht/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/hardloopkalender/steden/utrecht(?:/(.*))?$",
+      "headers": {
+        "Location": "/hardloopkalender/utrecht/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/hardloopkalender/steden/groningen$",
       "headers": {
         "Location": "/hardloopkalender/groningen/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/utrecht(?:/(.*))?$",
+      "src": "^/hardloopkalender/steden/groningen/$",
+      "headers": {
+        "Location": "/hardloopkalender/groningen/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/hardloopkalender/steden/groningen(?:/(.*))?$",
+      "headers": {
+        "Location": "/hardloopkalender/groningen/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/utrecht$",
       "headers": {
         "Location": "/en/race-calendar/utrecht/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/groningen(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/utrecht/$",
+      "headers": {
+        "Location": "/en/race-calendar/utrecht/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/utrecht(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/utrecht/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/groningen$",
       "headers": {
         "Location": "/en/race-calendar/groningen/"
       },
       "status": 308
     },
     {
-      "src": "^/terminliste/byer/oslo(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/groningen/$",
+      "headers": {
+        "Location": "/en/race-calendar/groningen/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/groningen(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/groningen/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/terminliste/byer/oslo$",
       "headers": {
         "Location": "/terminliste/oslo/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/oslo(?:/(.*))?$",
+      "src": "^/terminliste/byer/oslo/$",
+      "headers": {
+        "Location": "/terminliste/oslo/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/terminliste/byer/oslo(?:/(.*))?$",
+      "headers": {
+        "Location": "/terminliste/oslo/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/oslo$",
       "headers": {
         "Location": "/en/race-calendar/oslo/"
       },
       "status": 308
     },
     {
-      "src": "^/calendar-alergari/orase/brasov(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/oslo/$",
+      "headers": {
+        "Location": "/en/race-calendar/oslo/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/oslo(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/oslo/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/brasov$",
       "headers": {
         "Location": "/calendar-alergari/brasov/"
       },
       "status": 308
     },
     {
-      "src": "^/calendar-alergari/orase/bucuresti(?:/(.*))?$",
+      "src": "^/calendar-alergari/orase/brasov/$",
+      "headers": {
+        "Location": "/calendar-alergari/brasov/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/brasov(?:/(.*))?$",
+      "headers": {
+        "Location": "/calendar-alergari/brasov/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/bucuresti$",
       "headers": {
         "Location": "/calendar-alergari/bucuresti/"
       },
       "status": 308
     },
     {
-      "src": "^/calendar-alergari/orase/sibiu(?:/(.*))?$",
+      "src": "^/calendar-alergari/orase/bucuresti/$",
+      "headers": {
+        "Location": "/calendar-alergari/bucuresti/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/bucuresti(?:/(.*))?$",
+      "headers": {
+        "Location": "/calendar-alergari/bucuresti/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/sibiu$",
       "headers": {
         "Location": "/calendar-alergari/sibiu/"
       },
       "status": 308
     },
     {
-      "src": "^/calendar-alergari/orase/arad(?:/(.*))?$",
+      "src": "^/calendar-alergari/orase/sibiu/$",
+      "headers": {
+        "Location": "/calendar-alergari/sibiu/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/sibiu(?:/(.*))?$",
+      "headers": {
+        "Location": "/calendar-alergari/sibiu/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/arad$",
       "headers": {
         "Location": "/calendar-alergari/arad/"
       },
       "status": 308
     },
     {
-      "src": "^/calendar-alergari/orase/hunedoara(?:/(.*))?$",
+      "src": "^/calendar-alergari/orase/arad/$",
+      "headers": {
+        "Location": "/calendar-alergari/arad/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/arad(?:/(.*))?$",
+      "headers": {
+        "Location": "/calendar-alergari/arad/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/hunedoara$",
       "headers": {
         "Location": "/calendar-alergari/hunedoara/"
       },
       "status": 308
     },
     {
-      "src": "^/calendar-alergari/orase/iasi(?:/(.*))?$",
+      "src": "^/calendar-alergari/orase/hunedoara/$",
+      "headers": {
+        "Location": "/calendar-alergari/hunedoara/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/hunedoara(?:/(.*))?$",
+      "headers": {
+        "Location": "/calendar-alergari/hunedoara/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/iasi$",
       "headers": {
         "Location": "/calendar-alergari/iasi/"
       },
       "status": 308
     },
     {
-      "src": "^/calendar-alergari/orase/constanta(?:/(.*))?$",
+      "src": "^/calendar-alergari/orase/iasi/$",
+      "headers": {
+        "Location": "/calendar-alergari/iasi/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/iasi(?:/(.*))?$",
+      "headers": {
+        "Location": "/calendar-alergari/iasi/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/constanta$",
       "headers": {
         "Location": "/calendar-alergari/constanta/"
       },
       "status": 308
     },
     {
-      "src": "^/calendar-alergari/orase/galati(?:/(.*))?$",
+      "src": "^/calendar-alergari/orase/constanta/$",
+      "headers": {
+        "Location": "/calendar-alergari/constanta/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/constanta(?:/(.*))?$",
+      "headers": {
+        "Location": "/calendar-alergari/constanta/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/galati$",
       "headers": {
         "Location": "/calendar-alergari/galati/"
       },
       "status": 308
     },
     {
-      "src": "^/calendar-alergari/orase/bacau(?:/(.*))?$",
+      "src": "^/calendar-alergari/orase/galati/$",
+      "headers": {
+        "Location": "/calendar-alergari/galati/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/galati(?:/(.*))?$",
+      "headers": {
+        "Location": "/calendar-alergari/galati/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/bacau$",
       "headers": {
         "Location": "/calendar-alergari/bacau/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/brasov(?:/(.*))?$",
+      "src": "^/calendar-alergari/orase/bacau/$",
+      "headers": {
+        "Location": "/calendar-alergari/bacau/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/calendar-alergari/orase/bacau(?:/(.*))?$",
+      "headers": {
+        "Location": "/calendar-alergari/bacau/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/brasov$",
       "headers": {
         "Location": "/en/race-calendar/brasov-county/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/bucuresti(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/brasov/$",
+      "headers": {
+        "Location": "/en/race-calendar/brasov-county/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/brasov(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/brasov-county/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/bucuresti$",
       "headers": {
         "Location": "/en/race-calendar/bucharest/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/sibiu(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/bucuresti/$",
+      "headers": {
+        "Location": "/en/race-calendar/bucharest/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/bucuresti(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/bucharest/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/sibiu$",
       "headers": {
         "Location": "/en/race-calendar/sibiu-county/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/galati(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/sibiu/$",
+      "headers": {
+        "Location": "/en/race-calendar/sibiu-county/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/sibiu(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/sibiu-county/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/galati$",
       "headers": {
         "Location": "/en/race-calendar/galati-county/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/arad(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/galati/$",
+      "headers": {
+        "Location": "/en/race-calendar/galati-county/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/galati(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/galati-county/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/arad$",
       "headers": {
         "Location": "/en/race-calendar/arad-county/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/iasi(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/arad/$",
+      "headers": {
+        "Location": "/en/race-calendar/arad-county/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/arad(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/arad-county/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/iasi$",
       "headers": {
         "Location": "/en/race-calendar/iasi-county/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/constanta(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/iasi/$",
+      "headers": {
+        "Location": "/en/race-calendar/iasi-county/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/iasi(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/iasi-county/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/constanta$",
       "headers": {
         "Location": "/en/race-calendar/constanta-county/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/bacau(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/constanta/$",
+      "headers": {
+        "Location": "/en/race-calendar/constanta-county/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/constanta(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/constanta-county/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/bacau$",
       "headers": {
         "Location": "/en/race-calendar/bacau-county/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/hunedoara(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/bacau/$",
+      "headers": {
+        "Location": "/en/race-calendar/bacau-county/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/bacau(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/bacau-county/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/hunedoara$",
       "headers": {
         "Location": "/en/race-calendar/hunedoara-county/"
       },
       "status": 308
     },
     {
-      "src": "^/kalendar-trka/gradovi/beograd(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/hunedoara/$",
+      "headers": {
+        "Location": "/en/race-calendar/hunedoara-county/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/hunedoara(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/hunedoara-county/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar-trka/gradovi/beograd$",
       "headers": {
         "Location": "/kalendar-trka/beograd/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/beograd(?:/(.*))?$",
+      "src": "^/kalendar-trka/gradovi/beograd/$",
+      "headers": {
+        "Location": "/kalendar-trka/beograd/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/kalendar-trka/gradovi/beograd(?:/(.*))?$",
+      "headers": {
+        "Location": "/kalendar-trka/beograd/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/beograd$",
       "headers": {
         "Location": "/en/race-calendar/belgrade/"
       },
       "status": 308
     },
     {
-      "src": "^/loppkalender/stader/stockholm(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/beograd/$",
+      "headers": {
+        "Location": "/en/race-calendar/belgrade/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/beograd(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/belgrade/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loppkalender/stader/stockholm$",
       "headers": {
         "Location": "/loppkalender/stockholm/"
       },
       "status": 308
     },
     {
-      "src": "^/loppkalender/stader/kalmar(?:/(.*))?$",
+      "src": "^/loppkalender/stader/stockholm/$",
+      "headers": {
+        "Location": "/loppkalender/stockholm/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loppkalender/stader/stockholm(?:/(.*))?$",
+      "headers": {
+        "Location": "/loppkalender/stockholm/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loppkalender/stader/kalmar$",
       "headers": {
         "Location": "/loppkalender/kalmar/"
       },
       "status": 308
     },
     {
-      "src": "^/loppkalender/stader/orebro(?:/(.*))?$",
+      "src": "^/loppkalender/stader/kalmar/$",
+      "headers": {
+        "Location": "/loppkalender/kalmar/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loppkalender/stader/kalmar(?:/(.*))?$",
+      "headers": {
+        "Location": "/loppkalender/kalmar/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loppkalender/stader/orebro$",
       "headers": {
         "Location": "/loppkalender/orebro/"
       },
       "status": 308
     },
     {
-      "src": "^/loppkalender/stader/jonkoping(?:/(.*))?$",
+      "src": "^/loppkalender/stader/orebro/$",
+      "headers": {
+        "Location": "/loppkalender/orebro/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loppkalender/stader/orebro(?:/(.*))?$",
+      "headers": {
+        "Location": "/loppkalender/orebro/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loppkalender/stader/jonkoping$",
       "headers": {
         "Location": "/loppkalender/jonkoping/"
       },
       "status": 308
     },
     {
-      "src": "^/loppkalender/stader/uppsala(?:/(.*))?$",
+      "src": "^/loppkalender/stader/jonkoping/$",
+      "headers": {
+        "Location": "/loppkalender/jonkoping/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loppkalender/stader/jonkoping(?:/(.*))?$",
+      "headers": {
+        "Location": "/loppkalender/jonkoping/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loppkalender/stader/uppsala$",
       "headers": {
         "Location": "/loppkalender/uppsala/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/stockholm(?:/(.*))?$",
+      "src": "^/loppkalender/stader/uppsala/$",
+      "headers": {
+        "Location": "/loppkalender/uppsala/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/loppkalender/stader/uppsala(?:/(.*))?$",
+      "headers": {
+        "Location": "/loppkalender/uppsala/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/stockholm$",
       "headers": {
         "Location": "/en/race-calendar/stockholm/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/kalmar(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/stockholm/$",
+      "headers": {
+        "Location": "/en/race-calendar/stockholm/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/stockholm(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/stockholm/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/kalmar$",
       "headers": {
         "Location": "/en/race-calendar/kalmar/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/orebro(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/kalmar/$",
+      "headers": {
+        "Location": "/en/race-calendar/kalmar/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/kalmar(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/kalmar/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/orebro$",
       "headers": {
         "Location": "/en/race-calendar/orebro/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/jonkoping(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/orebro/$",
+      "headers": {
+        "Location": "/en/race-calendar/orebro/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/orebro(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/orebro/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/jonkoping$",
       "headers": {
         "Location": "/en/race-calendar/jonkoping/"
       },
       "status": 308
     },
     {
-      "src": "^/en/race-calendar/cities/uppsala(?:/(.*))?$",
+      "src": "^/en/race-calendar/cities/jonkoping/$",
+      "headers": {
+        "Location": "/en/race-calendar/jonkoping/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/jonkoping(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/jonkoping/$1"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/uppsala$",
       "headers": {
         "Location": "/en/race-calendar/uppsala/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/uppsala/$",
+      "headers": {
+        "Location": "/en/race-calendar/uppsala/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/race-calendar/cities/uppsala(?:/(.*))?$",
+      "headers": {
+        "Location": "/en/race-calendar/uppsala/$1"
       },
       "status": 308
     },
@@ -17643,33 +19106,78 @@
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/all-regions/maraton/",
+      "source": "/en/race-calendar/all-regions/maraton/:path*",
       "destination": "/en/race-calendar/all-regions/marathon/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/all-regions/road/maraton/",
+      "source": "/en/race-calendar/all-regions/road/maraton/:path*",
       "destination": "/en/race-calendar/all-regions/road/marathon/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/all-regions/trail/maraton/",
+      "source": "/en/race-calendar/all-regions/trail/maraton/:path*",
       "destination": "/en/race-calendar/all-regions/trail/marathon/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/all-regions/pulmaraton/",
+      "source": "/en/race-calendar/all-regions/pulmaraton/:path*",
       "destination": "/en/race-calendar/all-regions/half-marathon/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/all-regions/road/pulmaraton/",
+      "source": "/en/race-calendar/all-regions/road/pulmaraton/:path*",
       "destination": "/en/race-calendar/all-regions/road/half-marathon/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/all-regions/trail/pulmaraton/",
+      "source": "/en/race-calendar/all-regions/trail/pulmaraton/:path*",
       "destination": "/en/race-calendar/all-regions/trail/half-marathon/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/all-federal-states/50-miles/:path*",
+      "destination": "/en/race-calendar/all-federal-states/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/all-federal-states/trail/50-miles/:path*",
+      "destination": "/en/race-calendar/all-federal-states/trail/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/all-cantons/50-miles/:path*",
+      "destination": "/en/race-calendar/all-cantons/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/all-cantons/trail/50-miles/:path*",
+      "destination": "/en/race-calendar/all-cantons/trail/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/all-federal-states/road/50-miles/:path*",
+      "destination": "/en/race-calendar/all-federal-states/road/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/all-regions/50-miles/:path*",
+      "destination": "/en/race-calendar/all-regions/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/all-regions/trail/50-miles/:path*",
+      "destination": "/en/race-calendar/all-regions/trail/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/all-counties/50-miles/:path*",
+      "destination": "/en/race-calendar/all-counties/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/all-counties/trail/50-miles/:path*",
+      "destination": "/en/race-calendar/all-counties/trail/",
       "permanent": true
     },
     {
@@ -17943,13 +19451,33 @@
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/riga/:path*",
+      "source": "/en/race-calendar/riga",
       "destination": "/en/race-calendar/riga-city/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/liepaja/:path*",
+      "source": "/en/race-calendar/riga/",
+      "destination": "/en/race-calendar/riga-city/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/riga/:path*",
+      "destination": "/en/race-calendar/riga-city/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/liepaja",
       "destination": "/en/race-calendar/liepaja-city/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/liepaja/",
+      "destination": "/en/race-calendar/liepaja-city/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/liepaja/:path*",
+      "destination": "/en/race-calendar/liepaja-city/:path*",
       "permanent": true
     },
     {
@@ -28263,493 +29791,1473 @@
       "permanent": true
     },
     {
-      "source": "/laufkalender/stadte/wien/:path*",
+      "source": "/laufkalender/stadte/wien",
       "destination": "/laufkalender/wien/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/stadte/salzburg/:path*",
+      "source": "/laufkalender/stadte/wien/",
+      "destination": "/laufkalender/wien/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/wien/:path*",
+      "destination": "/laufkalender/wien/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/salzburg",
       "destination": "/laufkalender/salzburg/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/wien/:path*",
+      "source": "/laufkalender/stadte/salzburg/",
+      "destination": "/laufkalender/salzburg/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/salzburg/:path*",
+      "destination": "/laufkalender/salzburg/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/wien",
       "destination": "/en/race-calendar/wien/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/salzburg/:path*",
+      "source": "/en/race-calendar/cities/wien/",
+      "destination": "/en/race-calendar/wien/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/wien/:path*",
+      "destination": "/en/race-calendar/wien/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/salzburg",
       "destination": "/en/race-calendar/salzburg/",
       "permanent": true
     },
     {
-      "source": "/loopkalender/steden/luik/:path*",
+      "source": "/en/race-calendar/cities/salzburg/",
+      "destination": "/en/race-calendar/salzburg/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/salzburg/:path*",
+      "destination": "/en/race-calendar/salzburg/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/loopkalender/steden/luik",
       "destination": "/loopkalender/luik/",
       "permanent": true
     },
     {
-      "source": "/loopkalender/steden/namen/:path*",
+      "source": "/loopkalender/steden/luik/",
+      "destination": "/loopkalender/luik/",
+      "permanent": true
+    },
+    {
+      "source": "/loopkalender/steden/luik/:path*",
+      "destination": "/loopkalender/luik/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/loopkalender/steden/namen",
       "destination": "/loopkalender/namen/",
       "permanent": true
     },
     {
-      "source": "/loopkalender/steden/brussel/:path*",
+      "source": "/loopkalender/steden/namen/",
+      "destination": "/loopkalender/namen/",
+      "permanent": true
+    },
+    {
+      "source": "/loopkalender/steden/namen/:path*",
+      "destination": "/loopkalender/namen/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/loopkalender/steden/brussel",
       "destination": "/loopkalender/brussel/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/luik/:path*",
+      "source": "/loopkalender/steden/brussel/",
+      "destination": "/loopkalender/brussel/",
+      "permanent": true
+    },
+    {
+      "source": "/loopkalender/steden/brussel/:path*",
+      "destination": "/loopkalender/brussel/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/luik",
       "destination": "/en/race-calendar/liege/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/namen/:path*",
+      "source": "/en/race-calendar/cities/luik/",
+      "destination": "/en/race-calendar/liege/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/luik/:path*",
+      "destination": "/en/race-calendar/liege/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/namen",
       "destination": "/en/race-calendar/namur/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/brussel/:path*",
+      "source": "/en/race-calendar/cities/namen/",
+      "destination": "/en/race-calendar/namur/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/namen/:path*",
+      "destination": "/en/race-calendar/namur/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/brussel",
       "destination": "/en/race-calendar/brussels/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/sofiya/:path*",
+      "source": "/en/race-calendar/cities/brussel/",
+      "destination": "/en/race-calendar/brussels/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/brussel/:path*",
+      "destination": "/en/race-calendar/brussels/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/sofiya",
       "destination": "/kalendar/sofiya/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/plovdiv/:path*",
+      "source": "/kalendar/gradove/sofiya/",
+      "destination": "/kalendar/sofiya/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/sofiya/:path*",
+      "destination": "/kalendar/sofiya/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/plovdiv",
       "destination": "/kalendar/plovdiv/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/stara-zagora/:path*",
+      "source": "/kalendar/gradove/plovdiv/",
+      "destination": "/kalendar/plovdiv/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/plovdiv/:path*",
+      "destination": "/kalendar/plovdiv/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/stara-zagora",
       "destination": "/kalendar/stara-zagora/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/burgas/:path*",
+      "source": "/kalendar/gradove/stara-zagora/",
+      "destination": "/kalendar/stara-zagora/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/stara-zagora/:path*",
+      "destination": "/kalendar/stara-zagora/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/burgas",
       "destination": "/kalendar/burgas/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/lovech/:path*",
+      "source": "/kalendar/gradove/burgas/",
+      "destination": "/kalendar/burgas/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/burgas/:path*",
+      "destination": "/kalendar/burgas/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/lovech",
       "destination": "/kalendar/lovech/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/varna/:path*",
+      "source": "/kalendar/gradove/lovech/",
+      "destination": "/kalendar/lovech/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/lovech/:path*",
+      "destination": "/kalendar/lovech/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/varna",
       "destination": "/kalendar/varna/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/smolyan/:path*",
+      "source": "/kalendar/gradove/varna/",
+      "destination": "/kalendar/varna/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/varna/:path*",
+      "destination": "/kalendar/varna/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/smolyan",
       "destination": "/kalendar/smolyan/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/veliko-tarnovo/:path*",
+      "source": "/kalendar/gradove/smolyan/",
+      "destination": "/kalendar/smolyan/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/smolyan/:path*",
+      "destination": "/kalendar/smolyan/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/veliko-tarnovo",
       "destination": "/kalendar/veliko-tarnovo/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/blagoevgrad/:path*",
+      "source": "/kalendar/gradove/veliko-tarnovo/",
+      "destination": "/kalendar/veliko-tarnovo/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/veliko-tarnovo/:path*",
+      "destination": "/kalendar/veliko-tarnovo/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/blagoevgrad",
       "destination": "/kalendar/blagoevgrad/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/pazardzhik/:path*",
+      "source": "/kalendar/gradove/blagoevgrad/",
+      "destination": "/kalendar/blagoevgrad/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/blagoevgrad/:path*",
+      "destination": "/kalendar/blagoevgrad/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/pazardzhik",
       "destination": "/kalendar/pazardzhik/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/pernik/:path*",
+      "source": "/kalendar/gradove/pazardzhik/",
+      "destination": "/kalendar/pazardzhik/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/pazardzhik/:path*",
+      "destination": "/kalendar/pazardzhik/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/pernik",
       "destination": "/kalendar/pernik/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/sliven/:path*",
+      "source": "/kalendar/gradove/pernik/",
+      "destination": "/kalendar/pernik/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/pernik/:path*",
+      "destination": "/kalendar/pernik/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/sliven",
       "destination": "/kalendar/sliven/",
       "permanent": true
     },
     {
-      "source": "/kalendar/gradove/shumen/:path*",
+      "source": "/kalendar/gradove/sliven/",
+      "destination": "/kalendar/sliven/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/sliven/:path*",
+      "destination": "/kalendar/sliven/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/shumen",
       "destination": "/kalendar/shumen/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/plovdiv/:path*",
+      "source": "/kalendar/gradove/shumen/",
+      "destination": "/kalendar/shumen/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar/gradove/shumen/:path*",
+      "destination": "/kalendar/shumen/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/plovdiv",
       "destination": "/en/race-calendar/plovdiv/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/stara-zagora/:path*",
+      "source": "/en/race-calendar/cities/plovdiv/",
+      "destination": "/en/race-calendar/plovdiv/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/plovdiv/:path*",
+      "destination": "/en/race-calendar/plovdiv/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/stara-zagora",
       "destination": "/en/race-calendar/stara-zagora/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/burgas/:path*",
+      "source": "/en/race-calendar/cities/stara-zagora/",
+      "destination": "/en/race-calendar/stara-zagora/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/stara-zagora/:path*",
+      "destination": "/en/race-calendar/stara-zagora/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/burgas",
       "destination": "/en/race-calendar/burgas/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/lovech/:path*",
+      "source": "/en/race-calendar/cities/burgas/",
+      "destination": "/en/race-calendar/burgas/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/burgas/:path*",
+      "destination": "/en/race-calendar/burgas/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/lovech",
       "destination": "/en/race-calendar/lovech/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/varna/:path*",
+      "source": "/en/race-calendar/cities/lovech/",
+      "destination": "/en/race-calendar/lovech/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/lovech/:path*",
+      "destination": "/en/race-calendar/lovech/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/varna",
       "destination": "/en/race-calendar/varna/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/smolyan/:path*",
+      "source": "/en/race-calendar/cities/varna/",
+      "destination": "/en/race-calendar/varna/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/varna/:path*",
+      "destination": "/en/race-calendar/varna/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/smolyan",
       "destination": "/en/race-calendar/smolyan/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/veliko-tarnovo/:path*",
+      "source": "/en/race-calendar/cities/smolyan/",
+      "destination": "/en/race-calendar/smolyan/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/smolyan/:path*",
+      "destination": "/en/race-calendar/smolyan/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/veliko-tarnovo",
       "destination": "/en/race-calendar/veliko-tarnovo/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/blagoevgrad/:path*",
+      "source": "/en/race-calendar/cities/veliko-tarnovo/",
+      "destination": "/en/race-calendar/veliko-tarnovo/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/veliko-tarnovo/:path*",
+      "destination": "/en/race-calendar/veliko-tarnovo/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/blagoevgrad",
       "destination": "/en/race-calendar/blagoevgrad/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/pazardzhik/:path*",
+      "source": "/en/race-calendar/cities/blagoevgrad/",
+      "destination": "/en/race-calendar/blagoevgrad/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/blagoevgrad/:path*",
+      "destination": "/en/race-calendar/blagoevgrad/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/pazardzhik",
       "destination": "/en/race-calendar/pazardzhik/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/pernik/:path*",
+      "source": "/en/race-calendar/cities/pazardzhik/",
+      "destination": "/en/race-calendar/pazardzhik/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/pazardzhik/:path*",
+      "destination": "/en/race-calendar/pazardzhik/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/pernik",
       "destination": "/en/race-calendar/pernik/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/shumen/:path*",
+      "source": "/en/race-calendar/cities/pernik/",
+      "destination": "/en/race-calendar/pernik/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/pernik/:path*",
+      "destination": "/en/race-calendar/pernik/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/shumen",
       "destination": "/en/race-calendar/shumen/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/sliven/:path*",
+      "source": "/en/race-calendar/cities/shumen/",
+      "destination": "/en/race-calendar/shumen/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/shumen/:path*",
+      "destination": "/en/race-calendar/shumen/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/sliven",
       "destination": "/en/race-calendar/sliven/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/sofiya/:path*",
+      "source": "/en/race-calendar/cities/sliven/",
+      "destination": "/en/race-calendar/sliven/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/sliven/:path*",
+      "destination": "/en/race-calendar/sliven/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/sofiya",
       "destination": "/en/race-calendar/sofia-city/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/stadte/bern/:path*",
+      "source": "/en/race-calendar/cities/sofiya/",
+      "destination": "/en/race-calendar/sofia-city/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/sofiya/:path*",
+      "destination": "/en/race-calendar/sofia-city/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/bern",
       "destination": "/laufkalender/bern/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/stadte/zurich/:path*",
+      "source": "/laufkalender/stadte/bern/",
+      "destination": "/laufkalender/bern/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/bern/:path*",
+      "destination": "/laufkalender/bern/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/zurich",
       "destination": "/laufkalender/zurich/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/stadte/freiburg/:path*",
+      "source": "/laufkalender/stadte/zurich/",
+      "destination": "/laufkalender/zurich/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/zurich/:path*",
+      "destination": "/laufkalender/zurich/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/freiburg",
       "destination": "/laufkalender/freiburg/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/stadte/luzern/:path*",
+      "source": "/laufkalender/stadte/freiburg/",
+      "destination": "/laufkalender/freiburg/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/freiburg/:path*",
+      "destination": "/laufkalender/freiburg/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/luzern",
       "destination": "/laufkalender/luzern/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/stadte/neuenburg/:path*",
+      "source": "/laufkalender/stadte/luzern/",
+      "destination": "/laufkalender/luzern/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/luzern/:path*",
+      "destination": "/laufkalender/luzern/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/neuenburg",
       "destination": "/laufkalender/neuenburg/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/stadte/schwyz/:path*",
+      "source": "/laufkalender/stadte/neuenburg/",
+      "destination": "/laufkalender/neuenburg/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/neuenburg/:path*",
+      "destination": "/laufkalender/neuenburg/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/schwyz",
       "destination": "/laufkalender/schwyz/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/stadte/st-gallen/:path*",
+      "source": "/laufkalender/stadte/schwyz/",
+      "destination": "/laufkalender/schwyz/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/schwyz/:path*",
+      "destination": "/laufkalender/schwyz/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/st-gallen",
       "destination": "/laufkalender/st-gallen/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/stadte/genf/:path*",
+      "source": "/laufkalender/stadte/st-gallen/",
+      "destination": "/laufkalender/st-gallen/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/st-gallen/:path*",
+      "destination": "/laufkalender/st-gallen/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/genf",
       "destination": "/laufkalender/genf/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/stadte/solothurn/:path*",
+      "source": "/laufkalender/stadte/genf/",
+      "destination": "/laufkalender/genf/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/genf/:path*",
+      "destination": "/laufkalender/genf/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/solothurn",
       "destination": "/laufkalender/solothurn/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/bern/:path*",
+      "source": "/laufkalender/stadte/solothurn/",
+      "destination": "/laufkalender/solothurn/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/stadte/solothurn/:path*",
+      "destination": "/laufkalender/solothurn/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/bern",
       "destination": "/en/race-calendar/bern/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/zurich/:path*",
+      "source": "/en/race-calendar/cities/bern/",
+      "destination": "/en/race-calendar/bern/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/bern/:path*",
+      "destination": "/en/race-calendar/bern/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/zurich",
       "destination": "/en/race-calendar/zurich/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/schwyz/:path*",
+      "source": "/en/race-calendar/cities/zurich/",
+      "destination": "/en/race-calendar/zurich/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/zurich/:path*",
+      "destination": "/en/race-calendar/zurich/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/schwyz",
       "destination": "/en/race-calendar/schwyz/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/st-gallen/:path*",
+      "source": "/en/race-calendar/cities/schwyz/",
+      "destination": "/en/race-calendar/schwyz/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/schwyz/:path*",
+      "destination": "/en/race-calendar/schwyz/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/st-gallen",
       "destination": "/en/race-calendar/st-gallen/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/solothurn/:path*",
+      "source": "/en/race-calendar/cities/st-gallen/",
+      "destination": "/en/race-calendar/st-gallen/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/st-gallen/:path*",
+      "destination": "/en/race-calendar/st-gallen/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/solothurn",
       "destination": "/en/race-calendar/solothurn/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/freiburg/:path*",
+      "source": "/en/race-calendar/cities/solothurn/",
+      "destination": "/en/race-calendar/solothurn/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/solothurn/:path*",
+      "destination": "/en/race-calendar/solothurn/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/freiburg",
       "destination": "/en/race-calendar/fribourg/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/luzern/:path*",
+      "source": "/en/race-calendar/cities/freiburg/",
+      "destination": "/en/race-calendar/fribourg/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/freiburg/:path*",
+      "destination": "/en/race-calendar/fribourg/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/luzern",
       "destination": "/en/race-calendar/lucerne/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/neuenburg/:path*",
+      "source": "/en/race-calendar/cities/luzern/",
+      "destination": "/en/race-calendar/lucerne/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/luzern/:path*",
+      "destination": "/en/race-calendar/lucerne/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/neuenburg",
       "destination": "/en/race-calendar/neuchatel/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/genf/:path*",
+      "source": "/en/race-calendar/cities/neuenburg/",
+      "destination": "/en/race-calendar/neuchatel/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/neuenburg/:path*",
+      "destination": "/en/race-calendar/neuchatel/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/genf",
       "destination": "/en/race-calendar/geneva/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/staedte/hamburg/:path*",
+      "source": "/en/race-calendar/cities/genf/",
+      "destination": "/en/race-calendar/geneva/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/genf/:path*",
+      "destination": "/en/race-calendar/geneva/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/staedte/hamburg",
       "destination": "/laufkalender/hamburg/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/staedte/berlin/:path*",
+      "source": "/laufkalender/staedte/hamburg/",
+      "destination": "/laufkalender/hamburg/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/staedte/hamburg/:path*",
+      "destination": "/laufkalender/hamburg/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/staedte/berlin",
       "destination": "/laufkalender/berlin/",
       "permanent": true
     },
     {
-      "source": "/laufkalender/staedte/bremen/:path*",
+      "source": "/laufkalender/staedte/berlin/",
+      "destination": "/laufkalender/berlin/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/staedte/berlin/:path*",
+      "destination": "/laufkalender/berlin/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/staedte/bremen",
       "destination": "/laufkalender/bremen/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/hamburg/:path*",
+      "source": "/laufkalender/staedte/bremen/",
+      "destination": "/laufkalender/bremen/",
+      "permanent": true
+    },
+    {
+      "source": "/laufkalender/staedte/bremen/:path*",
+      "destination": "/laufkalender/bremen/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/hamburg",
       "destination": "/en/race-calendar/hamburg/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/berlin/:path*",
+      "source": "/en/race-calendar/cities/hamburg/",
+      "destination": "/en/race-calendar/hamburg/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/hamburg/:path*",
+      "destination": "/en/race-calendar/hamburg/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/berlin",
       "destination": "/en/race-calendar/berlin/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/bremen/:path*",
+      "source": "/en/race-calendar/cities/berlin/",
+      "destination": "/en/race-calendar/berlin/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/berlin/:path*",
+      "destination": "/en/race-calendar/berlin/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/bremen",
       "destination": "/en/race-calendar/bremen/",
       "permanent": true
     },
     {
-      "source": "/futonaptar/varosok/budapest/:path*",
+      "source": "/en/race-calendar/cities/bremen/",
+      "destination": "/en/race-calendar/bremen/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/bremen/:path*",
+      "destination": "/en/race-calendar/bremen/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/futonaptar/varosok/budapest",
       "destination": "/futonaptar/budapest/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/budapest/:path*",
+      "source": "/futonaptar/varosok/budapest/",
+      "destination": "/futonaptar/budapest/",
+      "permanent": true
+    },
+    {
+      "source": "/futonaptar/varosok/budapest/:path*",
+      "destination": "/futonaptar/budapest/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/budapest",
       "destination": "/en/race-calendar/budapest/",
       "permanent": true
     },
     {
-      "source": "/hardloopkalender/steden/utrecht/:path*",
+      "source": "/en/race-calendar/cities/budapest/",
+      "destination": "/en/race-calendar/budapest/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/budapest/:path*",
+      "destination": "/en/race-calendar/budapest/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/hardloopkalender/steden/utrecht",
       "destination": "/hardloopkalender/utrecht/",
       "permanent": true
     },
     {
-      "source": "/hardloopkalender/steden/groningen/:path*",
+      "source": "/hardloopkalender/steden/utrecht/",
+      "destination": "/hardloopkalender/utrecht/",
+      "permanent": true
+    },
+    {
+      "source": "/hardloopkalender/steden/utrecht/:path*",
+      "destination": "/hardloopkalender/utrecht/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/hardloopkalender/steden/groningen",
       "destination": "/hardloopkalender/groningen/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/utrecht/:path*",
+      "source": "/hardloopkalender/steden/groningen/",
+      "destination": "/hardloopkalender/groningen/",
+      "permanent": true
+    },
+    {
+      "source": "/hardloopkalender/steden/groningen/:path*",
+      "destination": "/hardloopkalender/groningen/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/utrecht",
       "destination": "/en/race-calendar/utrecht/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/groningen/:path*",
+      "source": "/en/race-calendar/cities/utrecht/",
+      "destination": "/en/race-calendar/utrecht/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/utrecht/:path*",
+      "destination": "/en/race-calendar/utrecht/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/groningen",
       "destination": "/en/race-calendar/groningen/",
       "permanent": true
     },
     {
-      "source": "/terminliste/byer/oslo/:path*",
+      "source": "/en/race-calendar/cities/groningen/",
+      "destination": "/en/race-calendar/groningen/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/groningen/:path*",
+      "destination": "/en/race-calendar/groningen/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/terminliste/byer/oslo",
       "destination": "/terminliste/oslo/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/oslo/:path*",
+      "source": "/terminliste/byer/oslo/",
+      "destination": "/terminliste/oslo/",
+      "permanent": true
+    },
+    {
+      "source": "/terminliste/byer/oslo/:path*",
+      "destination": "/terminliste/oslo/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/oslo",
       "destination": "/en/race-calendar/oslo/",
       "permanent": true
     },
     {
-      "source": "/calendar-alergari/orase/brasov/:path*",
+      "source": "/en/race-calendar/cities/oslo/",
+      "destination": "/en/race-calendar/oslo/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/oslo/:path*",
+      "destination": "/en/race-calendar/oslo/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/brasov",
       "destination": "/calendar-alergari/brasov/",
       "permanent": true
     },
     {
-      "source": "/calendar-alergari/orase/bucuresti/:path*",
+      "source": "/calendar-alergari/orase/brasov/",
+      "destination": "/calendar-alergari/brasov/",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/brasov/:path*",
+      "destination": "/calendar-alergari/brasov/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/bucuresti",
       "destination": "/calendar-alergari/bucuresti/",
       "permanent": true
     },
     {
-      "source": "/calendar-alergari/orase/sibiu/:path*",
+      "source": "/calendar-alergari/orase/bucuresti/",
+      "destination": "/calendar-alergari/bucuresti/",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/bucuresti/:path*",
+      "destination": "/calendar-alergari/bucuresti/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/sibiu",
       "destination": "/calendar-alergari/sibiu/",
       "permanent": true
     },
     {
-      "source": "/calendar-alergari/orase/arad/:path*",
+      "source": "/calendar-alergari/orase/sibiu/",
+      "destination": "/calendar-alergari/sibiu/",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/sibiu/:path*",
+      "destination": "/calendar-alergari/sibiu/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/arad",
       "destination": "/calendar-alergari/arad/",
       "permanent": true
     },
     {
-      "source": "/calendar-alergari/orase/hunedoara/:path*",
+      "source": "/calendar-alergari/orase/arad/",
+      "destination": "/calendar-alergari/arad/",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/arad/:path*",
+      "destination": "/calendar-alergari/arad/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/hunedoara",
       "destination": "/calendar-alergari/hunedoara/",
       "permanent": true
     },
     {
-      "source": "/calendar-alergari/orase/iasi/:path*",
+      "source": "/calendar-alergari/orase/hunedoara/",
+      "destination": "/calendar-alergari/hunedoara/",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/hunedoara/:path*",
+      "destination": "/calendar-alergari/hunedoara/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/iasi",
       "destination": "/calendar-alergari/iasi/",
       "permanent": true
     },
     {
-      "source": "/calendar-alergari/orase/constanta/:path*",
+      "source": "/calendar-alergari/orase/iasi/",
+      "destination": "/calendar-alergari/iasi/",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/iasi/:path*",
+      "destination": "/calendar-alergari/iasi/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/constanta",
       "destination": "/calendar-alergari/constanta/",
       "permanent": true
     },
     {
-      "source": "/calendar-alergari/orase/galati/:path*",
+      "source": "/calendar-alergari/orase/constanta/",
+      "destination": "/calendar-alergari/constanta/",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/constanta/:path*",
+      "destination": "/calendar-alergari/constanta/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/galati",
       "destination": "/calendar-alergari/galati/",
       "permanent": true
     },
     {
-      "source": "/calendar-alergari/orase/bacau/:path*",
+      "source": "/calendar-alergari/orase/galati/",
+      "destination": "/calendar-alergari/galati/",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/galati/:path*",
+      "destination": "/calendar-alergari/galati/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/bacau",
       "destination": "/calendar-alergari/bacau/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/brasov/:path*",
+      "source": "/calendar-alergari/orase/bacau/",
+      "destination": "/calendar-alergari/bacau/",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/bacau/:path*",
+      "destination": "/calendar-alergari/bacau/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/brasov",
       "destination": "/en/race-calendar/brasov-county/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/bucuresti/:path*",
+      "source": "/en/race-calendar/cities/brasov/",
+      "destination": "/en/race-calendar/brasov-county/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/brasov/:path*",
+      "destination": "/en/race-calendar/brasov-county/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/bucuresti",
       "destination": "/en/race-calendar/bucharest/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/sibiu/:path*",
+      "source": "/en/race-calendar/cities/bucuresti/",
+      "destination": "/en/race-calendar/bucharest/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/bucuresti/:path*",
+      "destination": "/en/race-calendar/bucharest/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/sibiu",
       "destination": "/en/race-calendar/sibiu-county/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/galati/:path*",
+      "source": "/en/race-calendar/cities/sibiu/",
+      "destination": "/en/race-calendar/sibiu-county/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/sibiu/:path*",
+      "destination": "/en/race-calendar/sibiu-county/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/galati",
       "destination": "/en/race-calendar/galati-county/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/arad/:path*",
+      "source": "/en/race-calendar/cities/galati/",
+      "destination": "/en/race-calendar/galati-county/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/galati/:path*",
+      "destination": "/en/race-calendar/galati-county/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/arad",
       "destination": "/en/race-calendar/arad-county/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/iasi/:path*",
+      "source": "/en/race-calendar/cities/arad/",
+      "destination": "/en/race-calendar/arad-county/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/arad/:path*",
+      "destination": "/en/race-calendar/arad-county/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/iasi",
       "destination": "/en/race-calendar/iasi-county/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/constanta/:path*",
+      "source": "/en/race-calendar/cities/iasi/",
+      "destination": "/en/race-calendar/iasi-county/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/iasi/:path*",
+      "destination": "/en/race-calendar/iasi-county/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/constanta",
       "destination": "/en/race-calendar/constanta-county/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/bacau/:path*",
+      "source": "/en/race-calendar/cities/constanta/",
+      "destination": "/en/race-calendar/constanta-county/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/constanta/:path*",
+      "destination": "/en/race-calendar/constanta-county/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/bacau",
       "destination": "/en/race-calendar/bacau-county/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/hunedoara/:path*",
+      "source": "/en/race-calendar/cities/bacau/",
+      "destination": "/en/race-calendar/bacau-county/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/bacau/:path*",
+      "destination": "/en/race-calendar/bacau-county/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/hunedoara",
       "destination": "/en/race-calendar/hunedoara-county/",
       "permanent": true
     },
     {
-      "source": "/kalendar-trka/gradovi/beograd/:path*",
+      "source": "/en/race-calendar/cities/hunedoara/",
+      "destination": "/en/race-calendar/hunedoara-county/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/hunedoara/:path*",
+      "destination": "/en/race-calendar/hunedoara-county/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar-trka/gradovi/beograd",
       "destination": "/kalendar-trka/beograd/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/beograd/:path*",
+      "source": "/kalendar-trka/gradovi/beograd/",
+      "destination": "/kalendar-trka/beograd/",
+      "permanent": true
+    },
+    {
+      "source": "/kalendar-trka/gradovi/beograd/:path*",
+      "destination": "/kalendar-trka/beograd/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/beograd",
       "destination": "/en/race-calendar/belgrade/",
       "permanent": true
     },
     {
-      "source": "/loppkalender/stader/stockholm/:path*",
+      "source": "/en/race-calendar/cities/beograd/",
+      "destination": "/en/race-calendar/belgrade/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/beograd/:path*",
+      "destination": "/en/race-calendar/belgrade/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/loppkalender/stader/stockholm",
       "destination": "/loppkalender/stockholm/",
       "permanent": true
     },
     {
-      "source": "/loppkalender/stader/kalmar/:path*",
+      "source": "/loppkalender/stader/stockholm/",
+      "destination": "/loppkalender/stockholm/",
+      "permanent": true
+    },
+    {
+      "source": "/loppkalender/stader/stockholm/:path*",
+      "destination": "/loppkalender/stockholm/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/loppkalender/stader/kalmar",
       "destination": "/loppkalender/kalmar/",
       "permanent": true
     },
     {
-      "source": "/loppkalender/stader/orebro/:path*",
+      "source": "/loppkalender/stader/kalmar/",
+      "destination": "/loppkalender/kalmar/",
+      "permanent": true
+    },
+    {
+      "source": "/loppkalender/stader/kalmar/:path*",
+      "destination": "/loppkalender/kalmar/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/loppkalender/stader/orebro",
       "destination": "/loppkalender/orebro/",
       "permanent": true
     },
     {
-      "source": "/loppkalender/stader/jonkoping/:path*",
+      "source": "/loppkalender/stader/orebro/",
+      "destination": "/loppkalender/orebro/",
+      "permanent": true
+    },
+    {
+      "source": "/loppkalender/stader/orebro/:path*",
+      "destination": "/loppkalender/orebro/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/loppkalender/stader/jonkoping",
       "destination": "/loppkalender/jonkoping/",
       "permanent": true
     },
     {
-      "source": "/loppkalender/stader/uppsala/:path*",
+      "source": "/loppkalender/stader/jonkoping/",
+      "destination": "/loppkalender/jonkoping/",
+      "permanent": true
+    },
+    {
+      "source": "/loppkalender/stader/jonkoping/:path*",
+      "destination": "/loppkalender/jonkoping/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/loppkalender/stader/uppsala",
       "destination": "/loppkalender/uppsala/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/stockholm/:path*",
+      "source": "/loppkalender/stader/uppsala/",
+      "destination": "/loppkalender/uppsala/",
+      "permanent": true
+    },
+    {
+      "source": "/loppkalender/stader/uppsala/:path*",
+      "destination": "/loppkalender/uppsala/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/stockholm",
       "destination": "/en/race-calendar/stockholm/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/kalmar/:path*",
+      "source": "/en/race-calendar/cities/stockholm/",
+      "destination": "/en/race-calendar/stockholm/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/stockholm/:path*",
+      "destination": "/en/race-calendar/stockholm/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/kalmar",
       "destination": "/en/race-calendar/kalmar/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/orebro/:path*",
+      "source": "/en/race-calendar/cities/kalmar/",
+      "destination": "/en/race-calendar/kalmar/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/kalmar/:path*",
+      "destination": "/en/race-calendar/kalmar/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/orebro",
       "destination": "/en/race-calendar/orebro/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/jonkoping/:path*",
+      "source": "/en/race-calendar/cities/orebro/",
+      "destination": "/en/race-calendar/orebro/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/orebro/:path*",
+      "destination": "/en/race-calendar/orebro/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/jonkoping",
       "destination": "/en/race-calendar/jonkoping/",
       "permanent": true
     },
     {
-      "source": "/en/race-calendar/cities/uppsala/:path*",
+      "source": "/en/race-calendar/cities/jonkoping/",
+      "destination": "/en/race-calendar/jonkoping/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/jonkoping/:path*",
+      "destination": "/en/race-calendar/jonkoping/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/uppsala",
       "destination": "/en/race-calendar/uppsala/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/uppsala/",
+      "destination": "/en/race-calendar/uppsala/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/uppsala/:path*",
+      "destination": "/en/race-calendar/uppsala/:path*",
       "permanent": true
     },
     {

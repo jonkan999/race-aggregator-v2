@@ -1179,6 +1179,78 @@ async function listEnglishBackyardCategoryRedirects(args: {
   return sources.map((source) => ({ source, destination: survivorHref }));
 }
 
+function stripRedirectPath(pathValue: string): string {
+  const normalized = String(pathValue ?? '').trim();
+  if (normalized.length > 1 && normalized.endsWith('/')) return normalized.slice(0, -1);
+  return normalized;
+}
+
+function withRedirectTrailingSlash(pathValue: string): string {
+  const base = stripRedirectPath(pathValue);
+  return base.endsWith('/') ? base : `${base}/`;
+}
+
+/** Exact, slash, and :path* sources pointing at a fixed URL or preserving the suffix. */
+export function redirectPathVariants(
+  sourceHref: string,
+  destinationHref: string,
+  options: { preserveSubpath?: boolean } = {},
+): Array<{ source: string; destination: string }> {
+  const sourceBase = stripRedirectPath(sourceHref);
+  const destination = withRedirectTrailingSlash(destinationHref);
+  const destinationWithPath = `${stripRedirectPath(destination)}/:path*`;
+  const preserve = options.preserveSubpath ?? false;
+  return [
+    { source: sourceBase, destination },
+    { source: `${sourceBase}/`, destination },
+    {
+      source: `${sourceBase}/:path*`,
+      destination: preserve ? destinationWithPath : destination,
+    },
+  ];
+}
+
+/**
+ * English category hubs removed because native has no twin (for example 50 miles on AT/CH/DE/PL/RO).
+ * 308 to the all-regions calendar or the matching race-type hub so legacy URLs do not 404.
+ */
+export async function listEnglishUnpairedCategoryRedirects(args: {
+  countryCode: string;
+  locale: Locale;
+  content: IndexYaml;
+}): Promise<Array<{ source: string; destination: string }>> {
+  const { countryCode, locale, content } = args;
+  if (locale !== 'en' || !hasEnglishMerge(countryCode)) return [];
+
+  const raw = await getBrowseCategoryEntriesRaw(args);
+  const paired = await getBrowseCategoryEntries(args);
+  const pairedIds = new Set(paired.map((entry) => categoryIdentity(entry.option)));
+  const typeOptions = (content.type_options as Record<string, string> | undefined) ?? {};
+  const allRegionsHref = `${raceListBasePath(countryCode, locale, content)}${allCountiesSlug(countryCode, content)}/`;
+
+  const redirects: Array<{ source: string; destination: string }> = [];
+  for (const entry of raw) {
+    if (pairedIds.has(categoryIdentity(entry.option))) continue;
+    for (const variant of redirectPathVariants(entry.href, allRegionsHref)) {
+      redirects.push(variant);
+    }
+    for (const typeLink of entry.allTypes) {
+      const raceTypeKey = Object.entries(typeOptions).find(([, label]) => label === typeLink.label)?.[0];
+      if (!raceTypeKey) continue;
+      const destination = getBrowseTypePageHref({
+        countryCode,
+        locale,
+        content,
+        raceTypeKey,
+      });
+      for (const variant of redirectPathVariants(typeLink.href, destination)) {
+        redirects.push(variant);
+      }
+    }
+  }
+  return redirects;
+}
+
 /** When English distance slugs used localized YAML labels, 308 to stable English keys (half-marathon). */
 export async function listEnglishDistanceSlugLegacyRedirects(args: {
   countryCode: string;

@@ -24,6 +24,9 @@ test('same slug county/city pairs produce city → county 308 rows', () => {
   assert.equal(rows.length, 3);
   assert.ok(rows.some((row) => row.source === '/laufkalender/staedte/berlin/:path*'));
   assert.equal(rows[0].destination, '/laufkalender/berlin/');
+  const pathRow = rows.find((row) => row.source.endsWith('/:path*'));
+  assert.ok(pathRow);
+  assert.equal(pathRow.destination, '/laufkalender/berlin/:path*');
 });
 
 test('Germany native overview merges Berlin, Hamburg and Bremen city calendars', async () => {
