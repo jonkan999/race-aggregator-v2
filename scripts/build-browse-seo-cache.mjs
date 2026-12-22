@@ -11,6 +11,7 @@ import {
   isBrowseStandaloneAllowed,
 } from '../src/lib/browseSeoIndexing.js';
 import { rowMatchesDistanceRange } from '../src/lib/raceDistances.js';
+import { normalizeQualifiedCitiesFromParsed } from '../src/lib/qualifiedCitiesParse.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const repoRoot = path.join(__dirname, '..');
@@ -268,17 +269,10 @@ function loadQualifiedCities(countryCode) {
   if (!fs.existsSync(file)) return [];
 
   const parsed = readYaml(file);
-  const cities = Array.isArray(parsed.cities) ? parsed.cities : [];
-  return cities
-    .map((entry) => {
-      const label = asTrimmedString(entry.name);
-      if (!label) return null;
-      const aliases = Array.from(
-        new Set([label, asTrimmedString(entry.original_name)].filter(Boolean)),
-      );
-      return { label, aliases };
-    })
-    .filter(Boolean);
+  return normalizeQualifiedCitiesFromParsed(parsed).map(({ label, aliases }) => ({
+    label,
+    aliases,
+  }));
 }
 
 function categoryOptionsFromYaml(raw) {

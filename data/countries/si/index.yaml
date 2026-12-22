@@ -76,7 +76,7 @@ alternate_locale_link_text: English
 auxiliary_pages:
   race-page-preview: Predogled teka
   terms-of-service: Pogoji uporabe
-  privacy-policy: Pravilnik o zasebnosti
+  privacy-policy: Politika zasebnosti
   about-us: O nas
   contact: Kontakt
   faq: Pogosta vprašanja
@@ -86,14 +86,16 @@ supabase_auth_email: info@tekaskikoledar.com
 title: Tekaški koledar Slovenija 2027 – Vsi teki, maratoni in traili | TekaškiKoledar
 country_native: Slovenija
 country: Slovenija
-meta_description: Najpopolnejši tekaški koledar za Slovenijo. Odkrijte cestne teke, maratone, polmaratone, traile in gorske teke po vseh 12 slovenskih regijah.
+meta_description: Najpopolnejši tekaški koledar za Slovenijo. Odkrijte cestne teke,
+  maratone, polmaratone, traile in gorske teke po vseh 12 slovenskih regijah.
 country_language: Slovenščina
 local_name_for_race: tek
 main_bullet_1: Vsi cestni, gorski in trail teki v Sloveniji na enem mestu
 main_bullet_2: Filtrirajte po regiji, razdalji, mesecu in tipu teka
 main_bullet_3: Interaktivni zemljevid tekov po Sloveniji in sosednjih državah
 main_bullet_4: Brezplačni načrti treninga, kalkulator tempa in ocena ciljnega časa
-description: Tekaški koledar za Slovenijo na enem mestu združuje cestne teke, polmaratone, maratone, gorske teke in trail tekmovanja po vsej državi.
+description: Tekaški koledar za Slovenijo na enem mestu združuje cestne teke, polmaratone,
+  maratone, gorske teke in trail tekmovanja po vsej državi.
 cta_search: Razišči tekaški koledar
 cta_add: Dodaj tek
 selected_races_title: Izbrani prihajajoči teki
@@ -105,7 +107,8 @@ running_local: tek
 alt_prefix: 'Slika za '
 race_list_title: Tekaški koledar Slovenija
 race_list_meta_description_1: 'Preglejte tekaški koledar za Slovenijo:'
-race_list_meta_description_2: cestni teki, polmaratoni, maratoni in traili z datumi, razdaljami in prijavami.
+race_list_meta_description_2: cestni teki, polmaratoni, maratoni in traili z datumi,
+  razdaljami in prijavami.
 race_list_data_error: Podatkov o tekih trenutno ni bilo mogoče naložiti.
 race_list_remote_required: Za prikaz seznama tekov je potrebna povezava.
 race_list_empty: Za izbrane filtre ni najdenih tekov.
@@ -180,101 +183,107 @@ map_not_configured: Zemljevid ni nastavljen.
 race_page_map_zoom: '{default_map_zoom}'
 pagination:
   results_text: od
-  events_text: tek
+  events_text: Teki
   previous_text: Prejšnja
   next_text: Naslednja
   page_text: Stran
   of_text: od
 add_race_title: Dodaj tek v tekaški koledar
-add_race_meta_description: Ste organizator teka v Sloveniji? Brezplačno dodajte svoj tek na TekaškiKoledar.
-map_message: Postavi svoju tek klikom na zemljevid
+add_race_meta_description: Ste organizator teka v Sloveniji? Brezplačno dodajte svoj
+  tek na TekaškiKoledar.
+map_message: Postavite tek s klikom na zemljevid
 mapbox_center:
   latitude: 46.1512
   longitude: 14.9955
 mapbox_zoom: 7
-date_text: Datum teki
-multi_day_toggle: Višednevni događaj
-end_date_text: Datum završetka
-type_text: Podloga / vrsta teki
-type_select_placeholder: Izberi podlogu / vrstu teki
-name_label: 'Naziv teki:'
-name_placeholder: npr. Beogradski maraton
-distance_label: 'Distance teki:'
-distance_placeholder: Vnesite distancu u km
+date_text: Datum
+multi_day_toggle: Večdnevni dogodek
+end_date_text: Končni datum
+type_text: Podlaga / tip teka
+type_select_placeholder: Izberite podlago / tip teka
+name_label: 'Ime teka:'
+name_placeholder: npr. Ljubljanski maraton
+distance_label: 'Razdalje:'
+distance_placeholder: Vnesite razdaljo v km
 add_distance_button: Dodaj
-half_marathon_button: Polumaraton
+half_marathon_button: Polmaraton
 marathon_button: Maraton
 backyard_ultra_button: Backyard Ultra
 frontyard_ultra_button: Frontyard Ultra
 fifty_miles_button: 50 miles
 hundred_miles_button: 100 miles
-place_label: 'Mesto teki:'
-place_placeholder: npr. Ada Ciganlija, Beograd
+place_label: 'Ime lokacije:'
+place_placeholder: npr. Tivoli, Ljubljana
 organizer_label: 'Organizator:'
-organizer_contact_placeholder: Trkački klub
-organizer_contact_label: 'Kontakt email:'
-organizer_mail_placeholder: contact@tekaskikoledar.com
-website_label: 'Sajt organizatora:'
-website_placeholder: https://organizator.rs/
-start_time_label: 'Vreme starta:'
+organizer_contact_placeholder: Tekovni klub
+organizer_contact_label: 'Kontaktni e-pošta:'
+organizer_mail_placeholder: info@organizator.si
+website_label: 'Spletna stran organizatorja:'
+website_placeholder: https://organizator.si/
+start_time_label: 'Ura starta:'
 start_time_placeholder: 09:00
-price_range_label: 'Raspon cene:'
-price_range_placeholder: npr. 1500-4500 RSD
-add_race_description_label: Opis teki
-add_race_description_placeholder: Na primer, Beogradski maraton vodi kroz centar grada i nudi brzu i uglavnom ravnu stazu...
+price_range_label: 'Cenovni razpon:'
+price_range_placeholder: npr. 20–50 €
+add_race_description_label: Opis teka
+add_race_description_placeholder: Mestni maraton poteka po ravnem in hitrem progam...
 add_race_additional_label: Dodatne informacije
-add_race_additional_placeholder: npr. start i cilj, startne zone ili okrepne stanice
-add_race_images_label: Naložite slike (preporučeno najmanje 4)
+add_race_additional_placeholder: npr. start, cilj, startne skupine, hrana na prog...
+add_race_images_label: Naloži slike (priporočeno vsaj 4)
 choose_pictures_button: Izberi slike
-drag_drop_text: Prevucite slike ovde ili kliknite za izbor
-add_race_remove_image_label: Ukloni sliku
-coordinates_display_prefix: Koordinate teki
-add_race_upload_limit_message: Možete da otpremite još samo {count} slika.
-add_race_map_not_configured: Zemljevid trenutno ne može da se učita.
+drag_drop_text: Povlecite slike sem ali kliknite za izbor
+add_race_remove_image_label: Odstrani sliko
+coordinates_display_prefix: Koordinate teka
+add_race_upload_limit_message: 'Naložite lahko še največ toliko slik: {count}.'
+add_race_map_not_configured: Zemljevida trenutno ni mogoče naložiti.
 clear_images_button: Počisti slike
-clear_form_button: Počisti formular
-preview_button: Pregled
+clear_form_button: Počisti obrazec
+preview_button: Predogled
 submit_button: Pošlji
-preview_title: Pregled
-preview_exit_button: Zatvori pregled
-optional_label: Opcionalno
-comments_suffix: Komentari
-cta_forum: Prikaži sve objave
-race_page_preview_title: Ovako će vaša tek izgledati
+preview_title: Predogled
+preview_exit_button: Zapri predogled
+optional_label: Neobvezno
+comments_suffix: Komentarji
+cta_forum: Prikaži vse objave
+race_page_preview_title: Tako bo izgledala vaša stran teka
 edit_race_button: Uredi
-race_page_description_label: Opis teki
-race_page_course_highlights_label: Izdvajamo sa staze
+race_page_description_label: Opis teka
+race_page_course_highlights_label: Poudarki proge
 race_page_additional_label: Dodatne informacije
-race_page_detailed_info_label: Detaljne informacije
-race_page_social_links_label: Prati tek
-race_page_place_label: 'Mesto:'
-race_page_distances_label: 'Distance teki:'
-race_page_surface_label: 'Podloga:'
-race_page_date_label: 'Datum teki:'
-race_page_registration_link: Link za prijavu
-race_page_registration_cta: Prijavi se sada
-race_page_info_cta: Više informacija
-race_page_registration_close_label: Prijave se zatvaraju
-race_page_pricing_title: Prijava i cene
-race_page_price_deadline_label: Važi do
-race_page_price_late_fee_label: Kasna prijava
+race_page_detailed_info_label: Podrobne informacije
+race_page_social_links_label: Sledite teku
+race_page_place_label: 'Lokacija:'
+race_page_distances_label: 'Razdalje:'
+race_page_surface_label: 'Podlaga:'
+race_page_date_label: 'Datum:'
+race_page_registration_link: Povezava za prijavo
+race_page_registration_cta: Prijavi se zdaj
+race_page_info_cta: Več informacij
+race_page_registration_close_label: Prijave se zaprejo
+race_page_pricing_title: Prijave in cene
+race_page_price_deadline_label: Velja do
+race_page_price_late_fee_label: Pozna prijava
 race_page_back_to_list: Nazaj na tekaški koledar
-race_page_favorites_title: Ne propustite novosti o trci
-race_page_favorites_body: Napravite račun i sačuvajte ovu tek u omiljene kako biste dobijali novosti, vesti i odabrane ponude kada omiljene teki budu aktivne.
-race_page_favorites_cta: Sačuvaj tek u omiljene
-race_page_similar_title: Slične teki
-race_page_similar_body: Još tek slične distance, vrste ili obližnje lokacije.
-race_page_discover_title: Istraži još tek
-race_page_discover_county_link: Sve teki u {county}
-race_page_discover_type_link: Još {type} tek
-race_page_discover_category_link: Još {category} tek
-race_page_discover_type_county_link: '{type} teki u {county}'
-race_page_discover_overview_link: Prebrskaj sve kategorije tek
-disclaimer_text_1: 'Sve informacije na ovoj stranici zasnovane su na javno dostupnim izvorima. Trudimo se da budu ažurne, ali ne možemo da garantujemo da je sve potpuno tačno. Če opazite grešku, '
-disclaimer_link: kontaktirajte nas
-disclaimer_text_2: i ispravićemo je što je pre moguće.
-disclaimer_text_3: Želite da dopunite još nešto o svojoj trci?
-disclaimer_text_4: i pokušaćemo da pomognemo!
+race_page_favorites_title: Ne zamudite posodobitev o teku
+race_page_favorites_body: Ustvarite račun in shranite tek med priljubljene, da
+  boste prejemali posodobitve, novice in izbrane ponudbe.
+race_page_favorites_cta: Shrani tek med priljubljene
+race_page_similar_title: Podobni teki
+race_page_similar_body: Več tek z podobno razdaljo, tipom ali v bližini.
+race_page_discover_title: Razišči več tekov
+race_page_discover_county_link: Vsi teki v {county}
+race_page_discover_type_link: Več tekov {type}
+race_page_discover_category_link: Več tekov {category}
+race_page_discover_type_county_link: 'Teki {type} v {county}'
+race_page_discover_overview_link: Prebrskaj vse kategorije tekov
+disclaimer_text_1: 'Vse informacije na tej strani temeljijo na odprtih podatkih.
+  Trudimo se jih posodabljati, vendar ne moremo zagotoviti, da so vedno točne.
+  Če opazite napako,
+
+  '
+disclaimer_link: nas kontaktirajte
+disclaimer_text_2: in jo bomo čim prej popravili.
+disclaimer_text_3: Želite k teku dodati še kaj?
+disclaimer_text_4: in poskusili vam bomo pomagati.
 race_page_visit_organizer_website: Na spletno stran organizatorja in prijavo
 race_page_folder_name: race-pages
 race_page_alt_prefix: 'Slika za '
@@ -283,85 +292,123 @@ seo_cities_folder_name: Mesta
 popular_subcategories_title: Priljubljene podkategorije
 important_keywords_racelist:
 - tekaški koledar slovenija
-- koledar tekov slovenija
+- tekaški koledar
 - teki slovenija
+- trail slovenija
 - maraton slovenija
-- trail running slovenija
 - polmaraton slovenija
 seo_templates:
   title_parts:
-    category: '{category} teki'
+    category: '{category} races'
     race_type: '{race_type}'
-    location: v {location}
-    default: Vsi teki
+    location: in {location}
+    default: All races
   paragraph_templates:
-    category_race_location: Najdite {category} {race_type}teke v {location}.
-    category_race: Raziščite {category} {race_type}teke po vsej Sloveniji.
-    category_location: Odkrijte {category} teke v {location}.
-    race_location: Oglejte si vse {race_type}teke v {location}.
-    category_only: Najdite {category} teke po vsej Sloveniji.
-    race_only: Raziščite {race_type}teke v vseh regijah.
-    location_only: Oglejte si vse vrste tekov v {location}.
-    default_suffix: Tu najdete datume, razdalje in vse informacije za načrtovanje naslednjega teka.
+    category_race_location: Find {category} {race_type}races in {location}.
+    category_race: Explore {category} {race_type}races across Slovenia.
+    category_location: Discover {category} races in {location}.
+    race_location: See all {race_type}races in {location}.
+    category_only: Find {category} races across Slovenia.
+    race_only: Explore {race_type}races in all regions.
+    location_only: See all types of races in {location}.
+    default_suffix: Here you will find dates, distances and all the information you
+      need to plan your next race.
   browse_page_templates:
     county:
-      title: 'Teki {label_in} | {site_name}'
-      meta_description: Prebrskaj teki {label_in}. Uporedi datume, distance, format teki i praktične detalje pre nego što izabereš sledeću tek.
-      h1: Teki {label_in}
-      paragraph: Ova stranica okuplja teki {label_in} kako bi bilo lakše da na jednom mestu uporediš datume, distance, format teki i praktične informacije.
+      title: '{label} races | {site_name}'
+      meta_description: Browse running races in {label}. Compare dates, distances,
+        race formats and practical details before choosing your next race.
+      h1: Races in {label}
+      paragraph: This landing page gathers running races in {label} so it is easier
+        to compare dates, distances, race formats and practical details in one place.
+        Use it when you want a clearer overview before choosing your next race.
     city:
-      title: 'Teki {label_in} | {site_name}'
-      meta_description: Najdi teki povezane sa {label}. Uporedi datume, distance, obližnje opcije i praktične detalje pre izbora sledeće teki.
-      h1: Teki {label_near}
-      paragraph: Ova gradska stranica pomaže da pregledaš teki povezane sa {label}, uključujući obližnje alternative koje imaju smisla kada planiraš trkački dan ili put.
+      title: '{label} races | {site_name}'
+      meta_description: Find running races linked to {label}. Compare dates, distances,
+        nearby options and practical details before choosing your next race.
+      h1: Races near {label}
+      paragraph: This city page helps you browse running races connected to {label},
+        including nearby alternatives that are relevant when planning a race day or
+        trip. It is built to make local race discovery faster and easier to compare.
     month:
-      title: 'Teki {label_in} | {site_name}'
-      meta_description: Prebrskaj teki {label_in} {market_in}. Uporedi datume, distance, vrste tek i praktične detalje dok planiraš sezonu.
-      h1: Teki {label_in}
-      paragraph: Ova stranica pomaže tekači da kalendar pregledaju mesec po mesec i brže vide šta se dešava {label_in} pre nego što suze izbor po distanci, podlozi ili mestu.
+      title: '{label} races | {site_name}'
+      meta_description: Browse running races in {label} in {market}. Compare dates,
+        distances, race types and practical details before planning your season.
+      h1: Races in {label}
+      paragraph: This page is for runners who want a month-based view of the calendar
+        and need a quicker way to compare what happens in {label}. It helps you narrow
+        the field before drilling into distances, surfaces and race locations.
     race_type:
-      title: '{label} teki {market_in} | {site_name}'
-      meta_description: Prebrskaj {label_lower} teki {market_in}. Uporedi datume, distance, lokacije i praktične detalje pre nego što izabereš tek koja ti odgovara.
-      h1: '{label} teki {market_in}'
-      paragraph: Ova stranica je fokusirana na {label_lower} teki i daje jasniji pregled kada je format teki podjednako važan kao i distanca.
+      title: '{label} races in {market} | {site_name}'
+      meta_description: Browse {label_lower} races in {market}. Compare dates, distances,
+        locations and practical details before choosing a race that fits you.
+      h1: '{label} races in {market}'
+      paragraph: This page focuses on {label_lower} races and gives you a cleaner
+        overview when the race format matters as much as the distance. Use it to compare
+        options across regions, dates and practical details without starting from
+        the full calendar.
     category:
-      title: '{label} teki {market_in} | {site_name}'
-      meta_description: Prebrskaj {label} teki {market_in}. Uporedi datume, vrste tek, lokacije i praktične detalje pre izbora sledećeg događaja.
-      h1: '{label} teki {market_in}'
-      paragraph: Ova stranica po distanci i kategoriji okuplja teki koje odgovaraj{label_in}, kako bi relevantne opcije bilo lakše uporediti na jednom mestu.
+      title: '{label} races in {market} | {site_name}'
+      meta_description: Browse {label} races in {market}. Compare dates, race types,
+        locations and practical details before deciding on your next event.
+      h1: '{label} races in {market}'
+      paragraph: This distance and category page brings together races that match
+        {label} so it is easier to compare relevant options in one place. It is designed
+        for runners who want a faster path from broad browsing to a shortlist of realistic
+        races.
     race_type_category:
-      title: '{label} {secondary_label} teki {market_in} | {site_name}'
-      meta_description: Prebrskaj {label} teki {market_in} unutar vrste teki {secondary_label_lower}. Uporedi datume, lokacije i praktične detalje pre nego što izabereš sledeći događaj.
-      h1: '{label} teki {market_in} ({secondary_label})'
-      paragraph: Ova stranica sužava kalendar na {label} teki unutar vrste {secondary_label_lower}, što pomaže kada izbor zavisi i od distance i od formata teki.
+      title: '{label} {secondary_label} races in {market} | {site_name}'
+      meta_description: Browse {label} races in {market} within the {secondary_label_lower}
+        race type. Compare dates, locations and practical details before choosing
+        your next event.
+      h1: '{label} races in {market} ({secondary_label})'
+      paragraph: This page narrows the calendar to {label} races within the {secondary_label_lower}
+        race type, which is helpful when both distance and race format shape the right
+        choice. Use it to compare like-for-like options before committing to a race.
     race_type_county:
-      title: '{secondary_label} teki {label_in} | {site_name}'
-      meta_description: Prebrskaj {secondary_label_lower} teki {label_in}. Uporedi datume, distance i praktične detalje pre izbora sledeće teki.
-      h1: '{secondary_label} teki {label_in}'
-      paragraph: Ova stranica je fokusirana na {secondary_label_lower} teki {label_in}, pa je lakše uporediti najrelevantnije opcije u okviru istog okruga.
+      title: '{secondary_label} races in {label} | {site_name}'
+      meta_description: Browse {secondary_label_lower} races in {label}. Compare dates,
+        distances and practical details before choosing your next race.
+      h1: '{secondary_label} races in {label}'
+      paragraph: This page focuses on {secondary_label_lower} races in {label} so
+        it is easier to compare more relevant options within the same region. It is
+        useful when both geography and race format shape the shortlist.
     race_type_month:
-      title: '{secondary_label} teki {label_in} | {site_name}'
-      meta_description: Prebrskaj {secondary_label_lower} teki {label_in}. Uporedi datume, distance i praktične detalje dok planiraš sezonu.
-      h1: '{secondary_label} teki {label_in}'
-      paragraph: Ova stranica okuplja {secondary_label_lower} teki {label_in} za trkače koji prvo planiraju po kalendaru.
+      title: '{secondary_label} races in {label} | {site_name}'
+      meta_description: Browse {secondary_label_lower} races in {label_lower}. Compare
+        dates, distances and practical details while planning your season.
+      h1: '{secondary_label} races in {label}'
+      paragraph: This page gathers {secondary_label_lower} races in {label_lower}
+        for runners who plan around the calendar first. It helps you compare similar
+        race formats before narrowing further by place or distance.
     race_type_city:
-      title: '{secondary_label} teki {label_near} | {site_name}'
-      meta_description: Prebrskaj {secondary_label_lower} teki povezane sa {label}. Uporedi datume, distance i obližnje opcije pre izbora sledeće teki.
-      h1: '{secondary_label} teki {label_near}'
-      paragraph: Ova stranica okuplja {secondary_label_lower} teki povezane sa {label} kako bi lokalno otkrivanje tek bilo brže i jasnije za primerjanje.
+      title: '{secondary_label} races near {label} | {site_name}'
+      meta_description: Browse {secondary_label_lower} races linked to {label}. Compare
+        dates, distances and nearby options before choosing your next race.
+      h1: '{secondary_label} races near {label}'
+      paragraph: This page gathers {secondary_label_lower} races connected to {label}
+        to make local race discovery faster to compare. It is useful when you want
+        a specific race format near one city without starting from the full calendar.
 seo_generation:
-  browse_model: gpt-5-mini
-  browse_system_prompt: 'Pišeš trajna SEO besedila za indeksirane brskalne strani tekaškega koledarja. Piši najprej za ljudi, nato za iskalni namen. Vrni samo veljaven JSON. Besedilo naj bo brezčasno: ne omenjaj trenutnega leta, trenutnih številk, časovno omejenih formulacij ali trditev o svežini. Izogibaj se polnjenju s ključnimi besedami, hypu, klikolovilam, superlativom in nepreverljivim trditvam. Vsako stran naj bo jasno različna glede na podani kontekst poti. Uporabi naravno slovenščino, primerno za tekaški koledar v Sloveniji. Raje kratki naslovi, kratki H1, meta opisi okoli 120–160 znakov in odstavek z 2–3 kratkimi stavki.'
+  browse_model: gpt-6-luna
+  browse_system_prompt: 'You write evergreen SEO copy for indexable running race browse
+    pages. Write for humans first, search intent second. Output valid JSON only. Keep
+    the copy timeless: never mention a current year, current counts, limited-time
+    wording, or freshness claims. Avoid keyword stuffing, hype, clickbait, superlatives,
+    and unverifiable claims. Make each page clearly distinct based on the provided
+    route context. Use natural Slovenian suitable for a running calendar in Slovenia.
+    Prefer concise titles, concise H1s, meta descriptions around 120-160 characters
+    when practical, and a paragraph of 2-3 short sentences.'
   browse_guidance:
     county: Uporabnik išče teke v eni regiji.
     city: Uporabnik išče teke, povezane z mestom ali bližnjim mestom.
     month: Uporabnik išče teke po mesecu.
-    race_type: Uporabnik išče določeno vrsto teka.
-    category: Uporabnik išče določeno razdaljo ali kategorijo teka.
-    race_type_category: Uporabnik išče določeno razdaljo ali kategorijo znotraj ene vrste teka.
-    race_type_county: Uporabnik išče določeno vrsto teka v eni regiji.
-    race_type_month: Uporabnik išče določeno vrsto teka v enem mesecu.
-    race_type_city: Uporabnik išče določeno vrsto teka, povezano z mestom.
+    race_type: Uporabnik išče določen tip teka.
+    category: Uporabnik išče določeno razdaljo ali kategorijo.
+    race_type_category: Uporabnik išče določeno razdaljo/kategorijo znotraj enega tipa teka.
+    race_type_county: Uporabnik išče določen tip teka v eni regiji.
+    race_type_month: Uporabnik išče določen tip teka v enem mesecu.
+    race_type_city: Uporabnik išče določen tip teka, povezan z mestom.
 browse_seo_indexing:
   county_pages:
     min_race_count: 5
@@ -428,575 +475,607 @@ browse_seo_indexing:
     - trail
     - backyard
 browse_by_category:
-  button: Brskaj po kategoriji
-  helper_text: Najdite teke s prednastavljenimi filtri in kombinacijami
+  button: Prebrskaj po kategoriji
+  helper_text: Najdi teke z vnaprej nastavljenimi filtri in kombinacijami
   overview: Pregled
   counties: Regije
   cities: Mesta
   months: Mesec
-  types: Vrste tekov
+  types: Tipi tekov
   categories: Kategorije
   neighboring: Sosednje države
 browse_overview:
-  title: Prebrskaj sve teki
-  meta_description: Najdi teki po regiji, vrsti ili kategoriji.
+  title: Prebrskaj vse teke
+  meta_description: Najdi teke po regiji, tipu ali kategoriji
 browse_types:
-  title: Prebrskaj po vrsti teki
-  meta_description: Najdi teki po vrsti teki.
+  title: Prebrskaj po tipu teka
+  meta_description: Najdi teke glede na tip teka.
 browse_counties:
   title: Prebrskaj po regiji
-  meta_description: Najdi teki u svom regiji.
+  meta_description: Najdi teke v svoji regiji.
 browse_cities:
   title: Prebrskaj po mestu
-  meta_description: Najdi teki po mestu.
+  meta_description: Najdi teke v svojem mestu.
 browse_categories:
   title: Prebrskaj po kategoriji
-  meta_description: Najdi teki po distanci i kategoriji.
+  meta_description: Najdi teke po razdalji in kategoriji.
 browse_months:
   title: Prebrskaj po mesecu
-  meta_description: Najdi teki po mesecu.
+  meta_description: Najdi teke po mesecu.
 auth_modal:
   title_sign_in: Prijava
   title_create_account: Ustvari račun
   title_reset_password: Ponastavi geslo
-  auth_unavailable: Prijava još nije podešena.
+  auth_unavailable: Prijava še ni nastavljena.
   name_placeholder: Vaše ime
-  email_placeholder: Vaš email
-  password_placeholder: Lozinka
-  submit_sign_in: Prijavi se
+  email_placeholder: Vaš e-poštni naslov
+  password_placeholder: Geslo
+  submit_sign_in: Prijava
   submit_create_account: Ustvari račun
-  submit_reset_password: Pošlji link za reset
+  submit_reset_password: Pošlji povezavo za ponastavitev
   create_account: Ustvari račun
   forgot_password: Ste pozabili geslo?
-  back_to_login: Nazaj na prijavu
-  error_wrong_password: Pogrešna geslo
-  error_email_not_found: Email nije pronađen
-  prompt_reset_password: Da li želite da resetujete geslo?
-  prompt_create_account: Da li želite da kreirate račun sa ovim emailom?
-  already_logged_in: Već ste prijavljeni kao
-  as_email: sa email adresom
-  continue_as_user: Nastavi kao ovaj korisnik
-  logout_and_switch: Odjavi se i promeni korisnika
-  account_created: Nalog je kreiran!
-  account_created_details: Sada ste prijavljeni kao
-  verification_email_sent: Link za potvrdu poslat je na vaš email
-  please_verify: Potvrdite svoju e-poštni naslov
-  error_invalid_credential: Neveljaven email ili geslo
-  create_account_prompt: Umesto toga ustvari račun
-  error_too_many_requests: Previše pokušaja. Poskusite ponovo kasnije.
-  continue_with_google: Nastavi preko Google naloga
-  continue_with_google_create: Ustvari račun preko Google naloga
-  google_in_progress: Nastavljamo preko Google naloga...
-  oauth_divider: ili
+  back_to_login: Nazaj na prijavo
+  error_wrong_password: Napačno geslo
+  error_email_not_found: E-pošta ni bila najdena
+  prompt_reset_password: Ali želite ponastaviti geslo?
+  prompt_create_account: Ali želite ustvariti račun s tem e-poštnim naslovom?
+  already_logged_in: Ste že prijavljeni kot
+  as_email: z e-pošto
+  continue_as_user: Nadaljuj kot ta uporabnik
+  logout_and_switch: Odjava in zamenjava uporabnika
+  account_created: Račun je ustvarjen!
+  account_created_details: Zdaj ste prijavljeni kot
+  verification_email_sent: Povezava za potrditev je bila poslana na vaš e-poštni naslov
+  please_verify: Potrdite svoj e-poštni naslov
+  error_invalid_credential: Neveljaven e-poštni naslov ali geslo
+  create_account_prompt: Namesto tega ustvari račun
+  error_too_many_requests: Preveč poskusov. Poskusite znova pozneje.
+  continue_with_google: Nadaljuj z Google
+  continue_with_google_create: Ustvari račun z Google
+  google_in_progress: Nadaljevanje z Google ...
+  oauth_divider: ali
 auth_pages:
-  confirm_success: Vaša email adresa je potvrđena i račun je sada aktivan.
-  confirm_ready: Sada možete da nastavite sa korišćenjem sajta.
-  confirm_error: Email adresa nije mogla da se potvrdi.
-  reset_intro: Vnesite novu geslo za svoj račun.
-  reset_confirm_label: Potvrdite geslo
-  reset_mismatch_error: Lozinke se ne poklapaju.
-  reset_invalid_link_error: Neveljaven ili nedostajući link za oporavak.
-  reset_success: Lozinka je ažurirana. Sada možete da se prijavite.
+  confirm_success: Vaš e-poštni naslov je potrjen in račun je zdaj aktiven.
+  confirm_ready: Zdaj lahko nadaljujete z uporabo strani.
+  confirm_error: E-poštnega naslova ni bilo mogoče potrditi.
+  reset_intro: Vnesite novo geslo za svoj račun.
+  reset_confirm_label: Potrdi geslo
+  reset_mismatch_error: Gesli se ne ujemata.
+  reset_invalid_link_error: Neveljavna ali manjkajoča povezava za ponastavitev.
+  reset_success: Geslo je posodobljeno. Zdaj se lahko prijavite.
 newsletter_popup:
-  email_placeholder: Vaša email adresa
-  submit_button: Pošlji mi novosti
-  dismiss_button: Ne sada
-  invalid_email: Vnesite ispravnu e-poštni naslov.
-  submit_error: Pretplata trenutno nije mogla da se sačuva. Poskusite ponovo.
-  submitting_text: Čuvanje...
-  success_message: Hvala! Novosti o teki uskoro stižu u vaše predal.
-  privacy_note: Nove teki, promene datuma i odabrane ponude. Odjava je moguća u svakom trenutku.
-  close_aria_label: Zatvori prozor za prijavu na novosti
+  email_placeholder: Vaš e-poštni naslov
+  submit_button: Pošlji mi posodobitve
+  dismiss_button: Ne zdaj
+  invalid_email: Vnesite veljaven e-poštni naslov.
+  submit_error: Naročnine trenutno ni bilo mogoče shraniti. Poskusite znova.
+  submitting_text: Shranjevanje ...
+  success_message: Hvala! Posodobitve o tekih so na poti v vaš nabiralnik.
+  privacy_note: Novi teki, spremembe datumov in izbrane ponudbe. Odjavite se lahko
+    kadar koli.
+  close_aria_label: Zapri okno za naročnino
   benefits:
-    new_races: Nove teki prve
-    date_changes: Promene datuma odmah
-    selected_offers: Odabrane ponude
-    similar_races: Slične teki u blizini
-    local_picks: Više obližnjih tek
-    opening_reminders: Podsetnici pre nego što mesta nestanu
-    race_updates: Novosti o ovoj trci
-    nearby_races: Prekogranične teki u blizini
+    new_races: Novi teki najprej
+    date_changes: Spremembe datumov takoj
+    selected_offers: Izbrane ponudbe
+    similar_races: Podobni teki v bližini
+    local_picks: Več tekov v okolici
+    opening_reminders: Opomniki, preden zmanjka mest
+    race_updates: Posodobitve o tem teku
+    nearby_races: Čezmejni teki v bližini
   generic:
-    eyebrow: Ne propusti sledeću tek
-    title: Prejmite nove teki i promene datuma pre drugih
-    body: Prijavi se na novice i prejmite nove teki, ažurirane datume i pažljivo odabrane preporuke u {country} direktno u predal.
+    eyebrow: Ne zamudite naslednjega teka
+    title: Prejemajte nove teke in spremembe datumov pred drugimi
+    body: Naročite se na novice in prejemajte nove teke, posodobljene datume in
+      izbrane nasvete v {country} neposredno v nabiralnik.
   race_detail:
-    eyebrow: Prati ovu tek
-    title: Želite novosti o trci {race_name}?
-    body: Prijavi se da dobijaš novosti o trci {race_name}, sličnim teki u {county} i važnim promenama direktno u svoje predal.
+    eyebrow: Sledite temu teku
+    title: Želite posodobitve o teku {race_name}?
+    body: Naročite se na posodobitve o teku {race_name}, podobnih tekih v {county}
+      in pomembnih spremembah neposredno v nabiralnik.
   browse_category:
     eyebrow: Več ustreznih tekov
-    title: Ne propusti nove {category} teki
-    body: Pošiljamo nove {category} teki, relevantne obližnje alternative i važne datume kako ne bi morao stalno ručno da pretražuješ.
+    title: Ne zamudite novih tekov {category}
+    body: Pošiljamo nove teke {category}, ustrezne alternative v bližini in pomembne
+      datume, da vam ni treba ročno iskati.
   browse_category_type:
     eyebrow: Več ustreznih tekov
-    title: Prejmite više {race_type} tek u okviru {category}
-    body: Prijavi se za još {race_type} tek u okviru {category}, obližnje alternative i promene datuma direktno u svoje predal.
+    title: Prejemajte več tekov {race_type} v kategoriji {category}
+    body: Naročite se na teke {race_type} v kategoriji {category}, alternative v
+      bližini in spremembe datumov v nabiralnik.
   browse_county:
-    eyebrow: Najprej lokalni teki
-    title: Prejmite više tek u {county}
-    body: Spremljajte nove teke, promene datuma i pametne preporuke za {county} bez stalnog proveravanja kalendara.
+    eyebrow: Lokalni teki na prvem mestu
+    title: Prejemajte več tekov v {county}
+    body: Bodite na tekočem z novimi teki, posodobljenimi datumi in izbranimi
+      predlogi za {county} brez stalnega pregledovanja koledarja.
   browse_city:
-    eyebrow: Najprej lokalni teki
-    title: Želite više tek u {city}?
-    body: Prijavi se i prejmite nove teki, obližnje alternative i važne datume za {city} direktno u svoje predal.
+    eyebrow: Lokalni teki na prvem mestu
+    title: Želite več tekov v mestu {city}?
+    body: Naročite se in prejemajte nove teke, alternative v bližini in pomembne
+      datume za {city} neposredno v nabiralnik.
   browse_type:
-    eyebrow: Prava vrsta teki
-    title: Prejmite više {race_type} tek u predal
-    body: Pošiljamo nove {race_type} teki, slične alternative i ključne datume kako biste reagovali na vreme.
+    eyebrow: Pravi slog teka
+    title: Prejemajte več tekov {race_type} v nabiralnik
+    body: Pošiljamo nove teke {race_type}, podobne alternative in ključne datume,
+      da lahko ukrepate, preden zmanjka mest.
   browse_month:
     eyebrow: Načrtujte sezono
-    title: Prejmite najbolje teki u {month} prve
-    body: Kada se teki u {month} otvore, pomere ili postanu posebno zanimljive, saznaćete to odmah u svom predalu.
+    title: Najprej izvedite za najboljše teke v {month}
+    body: Ko se teki v {month} odprejo, prestavijo ali postanejo posebej zanimivi,
+      to izveste takoj v nabiralniku.
   browse_neighboring:
     eyebrow: Razširite koledar
-    title: Prejmite i teki iz sosednjih držav
-    body: Prijavi se za nove teki, pažljivo odabrane prekogranične preporuke i promene datuma iz {region} direktno u svoje predal.
+    title: Prejemajte tudi teke iz sosednjih držav
+    body: Naročite se na nove teke, čezmejne predloge in spremembe datumov iz
+      {region} neposredno v nabiralnik.
   browse_neighboring_country:
     eyebrow: Razširite koledar
-    title: Prejmite više tek u {region}
-    body: Pošiljamo nove teki, promene datuma i relevantne obližnje alternative kada se nešto zanimljivo pojavi u {region}.
+    title: Prejemajte več tekov v {region}
+    body: Pošiljamo nove teke, spremembe datumov in ustrezne alternative v bližini,
+      ko se v {region} pojavi kaj zanimivega.
 submission_flow:
-  logged_in_as: Prijavljeni ste kao organizator
-  submitting_new_race: slanje nove teki
-  new_account_created: Da biste upravljali tekom, morate potvrditi svoju e-poštni naslov. Link za potvrdu poslat je na navedenu e-poštni naslov.
-  password_reset_sent: Reset gesla je poslat. Preverite predal.
-  unexpected_error: Došlo je do napake. Poskusite ponovo.
-  processing_submission: Obdelujemo prijavu...
-  race_exists: Tek već postoji u bazi.
-  race_submitted: Tek je poslana!
-  submission_failed: Tek nije mogla da se pošalje. Poskusite ponovo.
-  missing_fields: Nekaj manjka. Preverite da li su sva obavezna polja popunjena i da li je lokacija izbrana na zemljevidu.
+  logged_in_as: Prijavljen kot organizator
+  submitting_new_race: pošiljanje novega teka
+  new_account_created: Za upravljanje teka morate potrditi e-poštni naslov. Povezava
+    za potrditev je bila poslana na navedeni naslov.
+  password_reset_sent: Povezava za ponastavitev gesla je poslana. Preverite nabiralnik.
+  unexpected_error: Prišlo je do napake. Poskusite znova.
+  processing_submission: Pošiljanje ...
+  race_exists: Tek že obstaja v bazi.
+  race_submitted: Tek je bil poslan!
+  submission_failed: Teka ni bilo mogoče poslati. Poskusite znova.
+  missing_fields: Nekaj manjka. Izpolnite vsa obvezna polja in izberite lokacijo
+    na zemljevidu.
 race_page:
   forum_section:
     title: Vprašanja in odgovori
     placeholder: Postavite vprašanje organizatorju ...
     submit_button: Pošlji vprašanje
-    login_prompt: Prijavite se za vprašanje
-    empty_state: Zaenkrat ni vprašanj. Postavite prvo vprašanje!
-    error_message_no_login: Prijavite se ali ustvarite račun za vprašanje
+    login_prompt: Prijavite se, če želite postaviti vprašanje
+    empty_state: Še ni vprašanj. Bodite prvi, ki postavi vprašanje!
+    error_message_no_login: Prijavite se ali ustvarite račun, da postavite vprašanje
 map:
   show_map: Prikaži zemljevid
-  show_list: Prikaži listu
-  map: Zemljevid
-  list: Seznam
+  show_list: Prikaži seznam
+  map: zemljevid
+  list: seznam
 forum:
-  title: Forum - pričajte o teku u Sloveniji sa drugim tekači
-  meta_description: Pogovarjajte se o treningu, teki, poškodbami, prehrani, opremi, rutama i vsakodnevnem tekaškem življenju sa drugim tekači u Sloveniji.
+  title: Forum - Talk about running with other runners in Slovenia
+  meta_description: Talk about running and running life with other runners in our
+    forum. Everything about training, competitions, injuries, nutrition, clothes,
+    gear and much more.
   categories:
-  - name: Trening
+  - name: Training
     slug: training
-    description: Diskusije o treningu i tehnici
-  - name: Teki in dogodki
+    description: Discussions about training and technique
+  - name: Races & Events
     slug: races
-    description: Razgovori o prihajajočih teki
-  - name: Poškodbe i oporavak
+    description: Discuss upcoming races
+  - name: Injuries & Rehab
     slug: injuries
-    description: Pomoć oko poškodba i povratka treningu
-  - name: Poti in zemljevidi
+    description: Help with injuries and recovery
+  - name: Routes & Maps
     slug: routes
-    description: Razgovori o rutama i mapama
-  - name: Potovanja in tekanje
+    description: Discuss routes and maps
+  - name: Travel & Related
     slug: travel
-    description: Razgovori o putovanjima i teku na putu
-  - name: Prehrana
+    description: Discuss travel and travel-related running
+  - name: Diet & Nutrition
     slug: nutrition
-    description: Diskusije o prehrani i suplementaciji
-  - name: Oprema i tekaški copati
+    description: Discuss diet and nutrition
+  - name: Clothing, Shoes & Gear
     slug: gear
-    description: Razgovori o garderobi, tekaškimi copati i opremi
-  - name: Nakup in prodaja
+    description: Discuss clothing, shoes and gear
+  - name: Buy & Sell
     slug: buysell
-    description: Razgovori o kupovini i prodaji trkačke opreme
-  - name: Razno
+    description: Discuss buying and selling runner products
+  - name: Miscellaneous
     slug: misc
-    description: Sve što ne spada drugde
-  empty_category_state: Še ni tema. Pokrenite razgovor kreiranjem prve teme!
-  empty_state_thread: Še ni poruka. Bodite prvi koji će napisati!
-  empty_state: Še ni poruka. Bodite prvi koji će napisati!
-  reply_placeholder: Napišite odgovor...
-  submit_button: Pošlji
-  login_prompt: Prijavite se, da boste sodelovali u diskusiji
-  new_thread_title_placeholder: Naslov nove teme
-  new_thread_content_placeholder: Napišite prvu poruku...
-  create_thread_button: Ustvarite novu temu
-  back_to_forum: ← Nazaj na forum
-  back_to_category: '← Nazaj na '
-  empty_thread_state: Še ni poruka. Bodite prvi koji će napisati!
-  posts_label: poruka
-  reply_label: odgovor
-  thread_created_title: Hvala što ste otvorili novu temu!
-  thread_created_message: Vaša tema će uskoro biti pregledana i dodata na stranicu.
-  thread_created_back_link: Nazaj na kategoriju
-  show_more_threads: Prikaži još tema
-  show_less_threads: Prikaži manje tema
-  create_new_thread: Ustvarite novu temu
-  reply_title: Odgovori na temu
-  showing_threads_count: Prikazano {x} od {y} tema
+    description: Everything else
+  empty_category_state: No threads yet. Get the discussion going by creating the first
+    thread!
+  empty_state_thread: No posts yet. Be the first to write!
+  empty_state: No posts yet. Be the first to write!
+  reply_placeholder: Write your reply...
+  submit_button: Send
+  login_prompt: Log in to participate in the discussion
+  new_thread_title_placeholder: Title of your new thread
+  new_thread_content_placeholder: Write your first post...
+  create_thread_button: Create new thread
+  back_to_forum: ← Back to forum
+  back_to_category: '← Back to '
+  empty_thread_state: No posts yet. Be the first to write!
+  posts_label: posts
+  reply_label: reply
+  thread_created_title: Thank you for creating a new thread!
+  thread_created_message: Your thread will be reviewed and added to the page shortly.
+  thread_created_back_link: Back to category
+  show_more_threads: Show more threads
+  show_less_threads: Show fewer threads
+  create_new_thread: Create new thread
+  reply_title: Reply to thread
+  showing_threads_count: Showing {x} of {y} threads
 about_us:
-  title: O TekaškiKoledarju
-  meta_description: TekaškiKoledar – vaš vodnik po teku in tekmah v Sloveniji
+  title: About TekaškiKoledar
+  meta_description: TekaškiKoledar - Your guide to running in Slovenia
   content:
-    intro: Dobrodošli na TekaškiKoledar - preglednije mesto za trkače u Sloveniji.
-    mission: Naša misija je da tekači olakšamo iskanje, primerjanje i deljenje informacija o teki, treningu i tekaškem življenju u Sloveniji.
-    story: TekaškiKoledar nastaje zahvaljujući tekači koji su želeli jasniji i korisniji pregled drumskih i trail tek širom Slovenije.
+    intro: Welcome to TekaškiKoledar - The running calendar for Slovenia!
+    mission: Our mission is to make it easy for runners to find and share information
+      about races, training and everything related to running.
+    story: TekaškiKoledar was started in 2023 by runners for runners. We saw the need
+      for a modern and user-friendly platform where the running community could gather.
     features:
-    - title: Fokusiran tekaški koledar
-      description: Skupljamo teki iz cele Slovenije na jednom mestu, od lokalnih tekov do velikih trail dogodkov.
-    - title: Skupnost v ospredju
-      description: Platforma postaje bolja kroz doprinose, ispravke i povratne informacije trkača i organizatora.
-    - title: Korisni besplatni alati
-      description: Tu su i praktični alati kao što su kalkulator tempa, procena vremena na cilju, planovi treninga i merenje rute.
-    closing: Nadaljevali bomo da unapređujemo platformu na osnovu povratnih informacija. Če opazite da nešto nedostaje ili nije tačno, nam pišite.
+    - title: Complete Race List
+      description: We gather running races across Slovenia in one place - from small
+        local races to large international events.
+    - title: Community-Driven
+      description: Our platform is driven by runners like you. Anyone can contribute
+        with information about races and participate in discussions.
+    - title: Free Tools
+      description: We offer useful tools like pace calculators, training programs
+        and route planning - completely free.
+    closing: We continue to develop the platform based on feedback from our users.
+      Do you have suggestions for improvements? Please contact us!
 contact:
-  title: Kontakt
-  meta_description: Kontaktirajte TekaškiKoledar i pošaljite ispravke ili predloge.
+  title: Contact Us
+  meta_description: Contact TekaškiKoledar - We are here to help you
   content:
-    intro: 'Z veseljem vas slišimo da nam se javite. Evo najboljih načina da stupite u kontakt sa nama:'
+    intro: 'We would love to hear from you! Here are different ways to reach us:'
     email:
       title: Email
       address: contact@tekaskikoledar.com
-      description: Običajno odgovorimo u roku od jednog radnog dana.
+      description: We normally respond within 24 hours on weekdays.
     social:
-      title: Družbena omrežja
-      description: 'Pratite buduća ažuriranja i nove teki preko naših društvenih kanala.'
+      title: Social Media
+      description: 'Follow us on social media for the latest news and updates:'
     feedback:
-      title: Povratne informacije
-      description: Svaka povratna informacija koja pomaže da TekaškiKoledar bude bolji za trkače i organizatore nam znači.
+      title: Feedback
+      description: We appreciate all feedback that helps us improve TekaškiKoledar.
 privacy_page:
-  title: Pravilnik o zasebnosti
-  meta_description: Pravilnik o zasebnosti i informacije o tome kako TekaškiKoledar obrađuje osebne podatke i piškotke.
-  last_updated_label: Poslednje ažuriranje
-  last_updated_date: 16. april 2026.
-  contact_intro: 'Za pitanja i zahteve u vezi sa privatnošću, kontaktirajte nas na:'
+  title: Privacy Policy
+  meta_description: Privacy policy and information about how TekaškiKoledar handles
+    personal data and cookies.
+  last_updated_label: Last updated
+  last_updated_date: March 27, 2026
+  contact_intro: 'For privacy-related questions and requests, please contact us at:'
   contact_email: contact@tekaskikoledar.com
   sections:
-  - title: 1. Koje informacije prikupljamo
-    intro: 'Prikupljamo informacije koje nam direktno dostavite kada:'
+  - title: 1. Information We Collect
+    intro: 'We collect information that you provide directly to us when you:'
     bullets:
-    - Kreirate račun
-    - Pošaljete informacije o trci
-    - Objavite poruku na forumu
-    - Kontaktirate nas
-  - title: 2. Kolačići i praćenje
-    intro: 'Piškotke uporabljamo da bismo:'
+    - Create an account
+    - Submit race information
+    - Post in the forum
+    - Contact us
+  - title: 2. Cookies and Tracking
+    intro: 'We use cookies to:'
     bullets:
-    - Shranili vaše postavke
-    - Održali sesiju i stanje prijave
-    - Analizirali promet i uporabo spletnega mesta
-    - Poboljšali iskustvo korišćenja sajta
-  - title: 3. Kako koristimo vaše informacije
-    intro: 'Vaše informacije nam pomažu da:'
+    - Remember your preferences
+    - Maintain your session and login state
+    - Analyze traffic and site usage
+    - Show relevant advertising and improve the experience
+  - title: 3. How We Use Your Information
+    intro: 'Your information helps us to:'
     bullets:
-    - Zagotovimo i izboljšamo usluge
-    - Pošaljemo važna obvestila i novosti
-    - Odgovorimo na zahteve i pitanja za podršku
-    - Sprečimo zlorabe i prevare
-  - title: 4. Vaša prava
-    intro: 'Prema GDPR-u imate pravo da:'
+    - Provide and improve our services
+    - Send important notifications and updates
+    - Respond to requests and support questions
+    - Prevent fraud and abuse
+  - title: 4. Your Rights
+    intro: 'Under GDPR, you have the right to:'
     bullets:
-    - Pristupite svojim osebnimi podatki
-    - Ispravite netačne ili nepotpune podatke
-    - Zatražite brisanje podataka
-    - Prigovorite određenim obradama
-    - Zatražite prenosivost podataka
-  - title: 5. Kontakt
-    intro: Ako imate pitanja o tome kako obrađujemo osebne podatke ili koristimo piškotke, uvek nam se možete javiti.
-racetime_estimator_title: Ocenite vreme na cilju
-racetime_estimator_description: Na osnovu prethodne teki možete proceniti svoje vreme na drugim distancama.
-known_distance_label: Izberite distancu na kojoj već imate rezultat
-known_time_label: Vnesite svoje vreme
-calculate_button_text: Izračunajte vremena
-predicted_times_title: Procenjena vremena
-distance_header: Razdalja
-predicted_time_header: Procenjeno vreme
-hilly_course_label: Hribovita proga
-finish_time_header: Procenjeno vreme na cilju
+    - Access your personal data
+    - Correct inaccurate or incomplete data
+    - Request deletion of your data
+    - Object to certain processing activities
+    - Request data portability
+  - title: 5. Contact Us
+    intro: If you have questions about how we process personal data or use cookies,
+      you are always welcome to reach out.
+racetime_estimator_title: Estimate your finish time
+racetime_estimator_description: Based on a previous race, you can estimate your finish
+  time for other distances.
+known_distance_label: Select distance where you have a previous result
+known_time_label: Enter your time
+calculate_button_text: Calculate times
+predicted_times_title: Estimated times
+distance_header: Distance
+predicted_time_header: Estimated time
+hilly_course_label: Hilly course
+finish_time_header: Estimated finish time
 pace_per_km_header: Min/km
-pace_per_mile_header: Min/milji
-flat_time_header: Vreme (ravno)
-flat_pace_per_km_header: Min/km (ravno)
-flat_pace_per_mile_header: Min/milji (ravno)
-hill_adjustment_header: Korekcija za brdovit teren
-pace_calculator_title: Kalkulator tempa
-pace_calculator_description: Jednostavan alat za pretvaranje brzine tekanja između različitih jedinica
-pace_table_header_kph: Kilometri na sat
-pace_table_header_mph: Milje na sat
-pace_table_header_min_km: Minuti po kilometru
-pace_table_header_min_mile: Minuti po milji
+pace_per_mile_header: Min/mile
+flat_time_header: Time (flat)
+flat_pace_per_km_header: Min/km (flat)
+flat_pace_per_mile_header: Min/mile (flat)
+hill_adjustment_header: Hilly adjustment
+pace_calculator_title: Pace Converter
+pace_calculator_description: A simple tool for converting your running speed between
+  different units
+pace_table_header_kph: Kilometers per hour
+pace_table_header_mph: Miles per hour
+pace_table_header_min_km: Minutes per kilometer
+pace_table_header_min_mile: Minutes per mile
 pace_table_header_5k: 5k
 pace_table_header_10k: 10k
-pace_table_header_half: Polumaraton
-pace_table_header_full: Maratonska distanca
-pace_conversion_note: 1 kilometar na sat (km/h) = 0,62 milje na sat (mph)
-measure_route_title: Izmeri rutu
-measure_route_description: Kliknite na zemljevid da obeležite tačke duž rute. Ukupna distanca se računa automatski.
-remove_last_point: Ukloni poslednju tačku
-clear_route: Počisti rutu
-total_distance: Ukupna distanca
+pace_table_header_half: Half Marathon
+pace_table_header_full: Marathon
+pace_conversion_note: 1 kilometer per hour (kph) = 0.62 mile per hour (mph)
+measure_route_title: Measure your route
+measure_route_description: Click on the map to mark points along your route. Total
+  distance is calculated automatically.
+remove_last_point: Remove last point
+clear_route: Clear route
+total_distance: Total distance
 training_plans:
-  title: Planovi treninga
-  description: Kreirajte prilagođeni plan treninga prema svom cilju
-  disclaimer_text_tp_1: Naši planovi treninga generišu se uz pomoć AI-a, a zatim prilagođavaju vašim ciljevima i preferencijama. Ne možemo da garantujemo da će savršeno odgovarati svima.
-  disclaimer_link_tp: Kontaktirajte nas
-  disclaimer_text_tp_2: ako imate povratne informacije ili predloge za unapređenja.
+  title: Training Plans
+  description: Create a customized training plan based on your goal
+  disclaimer_text_tp_1: Our training plans are generated using AI, and then adapted
+    to your stated goals and preferences. The programs are not guaranteed to be perfect
+    or work for everyone.
+  disclaimer_link_tp: Contact us
+  disclaimer_text_tp_2: if you have feedback or suggestions for improvements.
   form:
-    race_date_label: Datum teki
-    plan_type_label: Tip plana
-    target_distance_label: Ciljana distanca
-    target_time_label: Ciljano vreme
-    training_days_label: Broj dana treninga nedeljno
-    session_time_label: Vreme po treningu
-    is_hilly_label: Brdovit teren
-    hours_placeholder: Sati
-    minutes_placeholder: Minuti
-    seconds_placeholder: Sekunde
-    submit_button: Generiši plan treninga
+    race_date_label: Race date
+    plan_type_label: Plan type
+    target_distance_label: Target distance
+    target_time_label: Target time
+    training_days_label: Training days per week
+    session_time_label: Time available per session
+    is_hilly_label: Hilly terrain
+    hours_placeholder: Hours
+    minutes_placeholder: Minutes
+    seconds_placeholder: Seconds
+    submit_button: Generate training plan
     target_distance:
-      placeholder: Izberite distancu
+      placeholder: Select distance
       options:
         '5000': 5 km
         '10000': 10 km
-        '21097': Polumaraton
-        '42195': Maratonska distanca
+        '21097': Half Marathon
+        '42195': Marathon
     training_days:
-      placeholder: Izberite broj dana
+      placeholder: Select number of days
       options:
-        '3': 3 dana
-        '4': 4 dana
-        '5': 5 dana
-        '6': 6 dana
+        '3': 3 days
+        '4': 4 days
+        '5': 5 days
+        '6': 6 days
     session_time:
-      placeholder: Izberite vreme po treningu
+      placeholder: Select time per session
       options:
-        30-45: 30-45 minuta
-        45-60: 45-60 minuta
-        60-90: 60-90 minuta
-        90+: 90+ minuta
+        30-45: 30-45 minutes
+        45-60: 45-60 minutes
+        60-90: 60-90 minutes
+        90+: 90+ minutes
   results:
-    title: Vaš plan treninga
+    title: Your training plan
     variations:
-      title: 'Izberite varijantu koja vam odgovara:'
+      title: 'Choose a variant that suits you:'
     plan_details:
-      duration_label: 'Trajanje programa:'
-      weekly_distance_label: 'Nedeljna distanca:'
-    regenerate_button: Prikaži druge varijante
-    export_button: Izvezi u PDF
+      duration_label: 'Program length:'
+      weekly_distance_label: 'Weekly distance:'
+    regenerate_button: Show other variants
+    export_button: Export to PDF
   workout_types:
-    easy: Lagano tekanje
-    tempo: Tempo trening
-    intervals: Intervali
-    long: Dugi trening
-    rest: Odmor
+    easy: Easy run
+    tempo: Tempo run
+    intervals: Intervals
+    long: Long run
+    rest: Rest
   messages:
-    weeks: nedelja
-    week_label: Nedelja
-    hilly_terrain_note: prilagođeno brdovitom terenu
+    weeks: weeks
+    week_label: Week
+    hilly_terrain_note: adapted for hilly terrain
   plan_variation:
-    focus_label: Glavni cilj
-    weekly_structure_label: Nedeljna struktura
-    distribution_label: Raspodela
-    sessions_per_week: treninga nedeljno
-    select_button: Izberi ovaj plan
+    focus_label: Focus
+    weekly_structure_label: Weekly structure
+    distribution_label: Distribution
+    sessions_per_week: sessions per week
+    select_button: Select this plan
   errors:
-    loading_plans: Greška pri učitavanju planova treninga
-    required_fields: Popunite sva obavezna polja
-    no_matching_plan: Nije pronađen odgovarajući plan treninga
-    no_matching_variations: Nisu pronađene odgovarajuće varijante
-    invalid_training_days: Broj dana treninga ne odgovara zahtevima plana
-  week: Nedelja
-  weeks: nedelja
-  hilly_terrain_note: prilagođeno brdovitom terenu
+    loading_plans: Error loading training plans
+    required_fields: Please fill in all required fields
+    no_matching_plan: No matching training plan found
+    no_matching_variations: No matching variations found
+    invalid_training_days: The number of training days does not match the plan requirements
+  week: Week
+  weeks: weeks
+  hilly_terrain_note: adapted for hilly terrain
   plan_structure:
     phases:
       base:
         duration_percent: 40
-        focus: Izgradnja osnovne izdržljivosti
+        focus: Building basic endurance
         weekly_template:
           monday:
             type: easy
-            description: Lagano tekanje
+            description: Easy distance run
           wednesday:
             type: tempo
-            description: Tempo trening
+            description: Tempo run
           saturday:
             type: long
-            description: Dugi trening
+            description: Long run
           sunday:
             type: recovery
-            description: Oporavak
+            description: Recovery
       build:
         duration_percent: 40
-        focus: Povećanje intenziteta i distance
+        focus: Increased intensity and distance
         weekly_template:
           monday:
             type: easy
-            description: Lagano tekanje
+            description: Easy distance run
           wednesday:
             type: intervals
-            description: Intervali
+            description: Intervals
           friday:
             type: tempo
-            description: Tempo trening
+            description: Tempo run
           sunday:
             type: long
-            description: Dugi trening
+            description: Long run
       peak:
         duration_percent: 15
-        focus: Tempiranje forme i specifičan trening
+        focus: Peaking and specific training
         weekly_template:
           tuesday:
             type: intervals
-            description: Kvalitetan trening
+            description: Quality session
           thursday:
             type: tempo
-            description: Tempo trening
+            description: Tempo run
           saturday:
             type: long
-            description: Dugi trening
+            description: Long run
           sunday:
             type: recovery
-            description: Oporavak
+            description: Recovery
       taper:
         duration_percent: 5
-        focus: Smanjenje opterećenja
+        focus: Tapering
         weekly_template:
           tuesday:
             type: easy
-            description: Lagano tekanje
+            description: Easy run
           thursday:
             type: tempo
-            description: Kraći tempo trening
+            description: Short tempo run
           saturday:
             type: easy
-            description: Vrlo lagano tekanje
+            description: Very easy run
     session_types:
       easy:
         intensity_adjustment: 60
         duration_range:
           min: 30
           max: 60
-        warmup: 10-15 min laganog zagrevanja
-        cooldown: 5-10 min laganog istrčavanja
+        warmup: 10-15 min easy jog
+        cooldown: 5-10 min easy jog
       tempo:
         intensity_adjustment: -20
         duration_range:
           min: 40
           max: 70
-        warmup: 15-20 min progresivnog zagrevanja
-        cooldown: 10-15 min istrčavanja
+        warmup: 15-20 min progressive warm-up
+        cooldown: 10-15 min cool-down
       intervals:
         intensity_adjustment: -30
         duration_range:
           min: 45
           max: 75
-        warmup: 20 min uključujući vežbe i ubrzanja
-        cooldown: 10-15 min laganog istrčavanja
+        warmup: 20 min incl. drills and strides
+        cooldown: 10-15 min easy jog
       long:
         intensity_adjustment: 30
         duration_range:
           min: 60
           max: 180
-        warmup: 10-15 min vrlo laganog tekanja
-        cooldown: 5-10 min hoda ili laganog tekanja
+        warmup: 10-15 min very easy jog
+        cooldown: 5-10 min walk/light jog
       recovery:
         intensity_adjustment: 90
         duration_range:
           min: 30
           max: 45
-        warmup: 5-10 min hoda
-        cooldown: 5-10 min hoda
+        warmup: 5-10 min walk
+        cooldown: 5-10 min walk
     terrain_adjustment: 15
   workout_components:
-    warmup_label: Zagrevanje
-    main_workout_label: Opis treninga
-    cooldown_label: Istrčavanje
-    intensity_label: Intenzitet
-    duration_label: Vreme
+    warmup_label: Warm-up
+    main_workout_label: Session description
+    cooldown_label: Cool-down
+    intensity_label: Pace
+    duration_label: Time
   regenerate:
-    button_text: Generiši novu varijantu
-    confirmation: Da li ste sigurni da želite da generišete novu varijantu?
+    button_text: Generate new variant
+    confirmation: Are you sure you want to generate a new variant?
   weekdays:
-    monday: Ponedeljak
-    tuesday: Utorak
-    wednesday: Sreda
-    thursday: Četvrtak
-    friday: Petak
-    saturday: Subota
-    sunday: Nedelja
+    monday: Monday
+    tuesday: Tuesday
+    wednesday: Wednesday
+    thursday: Thursday
+    friday: Friday
+    saturday: Saturday
+    sunday: Sunday
 footer:
   races_heading: Teki
-  tools_heading: Alati
-  about_heading: O TekaškiKoledarju
-  privacy: Pravilnik o zasebnosti
-  copyright_year: '2026'
-  site_name: TekaškiKoledar
-  rights_text: Sva prava zadržana.
+  tools_heading: Orodja
+  about_heading: O TekaškiKoledar
+  privacy: Politika zasebnosti
+  copyright_year: 2023-2025
+  site_name: TekaškiKoledar.com
+  rights_text: Vse pravice pridržane.
   social_links: {}
 accessibility:
   main_navigation_label: Glavna navigacija
-  breadcrumb_label: Putanja
+  breadcrumb_label: Drobtinice
   back_to_top_label: Nazaj na vrh
-  social_facebook_label: Facebook stranica
-  social_instagram_label: Instagram profil
-  social_youtube_label: YouTube kanal
-  social_tiktok_label: TikTok profil
-trending_races_title: Teki koje su u trendu
-trending_races_description: Ovo su teki koje su privukle najviše pažnje trkača.
-trending_races_views_last_30_days: pregleda u poslednjih 30 dana
-trending_races_most_viewed: Najpopularnije sada
-races_views: pregleda
-recent_races_title: Nedavno dodate teki
-today: danas
-yesterday: juče
-days_ago: dana ranije
-newest_race_badge: Najnoviji unos
-races_count: tek
-popular_counties_title: Najdi teki u svom regiji
-popular_cities_title: Najdi teki u svom mestu
-all_counties: Prikaži sve okruge
-all_cities: Prikaži sve gradove
-category_header_1: Trail tekanje
+  social_facebook_label: Facebook
+  social_instagram_label: Instagram
+  social_youtube_label: YouTube
+  social_tiktok_label: TikTok
+trending_races_title: Priljubljeni teki
+trending_races_description: Teki, ki so v zadnjem času pritegnili največ pozornosti
+  tekačev.
+trending_races_views_last_30_days: ogledov v zadnjih 30 dneh
+trending_races_most_viewed: Trenutno najbolj priljubljeno
+races_views: ogledov
+recent_races_title: Nedavno dodani teki
+today: danes
+yesterday: včeraj
+days_ago: dni nazaj
+newest_race_badge: Najnovejša dodana
+races_count: tekov
+popular_counties_title: Najdi teke v svoji regiji
+popular_cities_title: Najdi teke v svojem mestu
+all_counties: Prikaži vse regije
+all_cities: Prikaži vsa mesta
+category_header_1: Trail Running
 category_type_1: trail
-category_1_races_sub_title_1: Trail maraton
+category_1_races_sub_title_1: Trail Marathon
 category_1_races_sub_ref_1: marathon
-category_1_races_sub_title_2: Trail ultra
+category_1_races_sub_title_2: Trail Ultra
 category_1_races_sub_ref_2: 50-miles
-category_1_races_sub_title_3: Trail ultra 100 miles
+category_1_races_sub_title_3: Trail Ultra 100 miles
 category_1_races_sub_ref_3: 100-miles
-category_header_2: Drumske teki
+category_header_2: Road Races
 category_type_2: road
-category_2_races_sub_title_1: Maraton
+category_2_races_sub_title_1: Marathon
 category_2_races_sub_ref_1: marathon
-category_2_races_sub_title_2: Polumaraton
+category_2_races_sub_title_2: Half Marathon
 category_2_races_sub_ref_2: half-marathon
 category_2_races_sub_title_3: 10 km
 category_2_races_sub_ref_3: 10-km
-view_all_races: Prikaži sve teki u
-tools_title: Alati za tvoju sledeću tek
+view_all_races: Prikaži vse teke v
+tools_title: Orodja za vaš naslednji tek
 home_tools:
   measure_route:
-    description: Izmeri ideju za rutu i brzo proceni distancu pre nego što kreneš.
+    description: Izmerite zamisel trase in hitro ocenite razdaljo, preden greste ven.
   training_plans:
-    description: Najdi planove treninga za različite ciljeve, nivoe i trkačke distance za svoj sledeći blok.
+    description: Najdite načrte treninga za različne cilje, ravni in razdalje tekov.
   racetime_estimator:
-    description: Ocenite realno vreme na cilju na osnovu ranijih rezultata i uporedi različite ciljne scenarije.
+    description: Ocenite realen ciljni čas iz prejšnjih rezultatov in primerjajte
+      scenarije.
   pace_calculator:
-    description: Pretvorite tempo, brzinu i vreme završetka za uobičajene trkačke distance dok planiraš trening.
+    description: Pretvarjajte tempo, hitrost in čas na pogostih razdaljah tekov.
 missing_race: Manjka tek? Dodajte ga tukaj!
-add_race_mp_title: Dodaj svoju tek
-neighboring_countries_title: Teki u Sloveniji i sosednjih državah
-neighboring_countries_title_specific_country: Teki u {country_name}
-neighboring_countries_description: Tu so teki iz sosednjih držav.
-neighboring_countries_description_specific_country: Tu so teki koje se potekajo u {country_name}.
+add_race_mp_title: Dodajte svoj tek
+neighboring_countries_title: Teki v Sloveniji in sosednjih državah
+neighboring_countries_title_specific_country: Teki v {country_name}
+neighboring_countries_description: Tukaj so teki v sosednjih državah.
+neighboring_countries_description_specific_country: Tukaj naštevamo teke v državi {country_name}.
 neighboring_countries_neighbors_native: Sosednje države
 neighboring_countries_all_neighbors_native: Vse sosednje države
 section_race_card_header_nieghbors_default: Slovenija in sosednje države
 browse_neighboring:
-  title: Prebrskaj teki u sosednjih državah
-  meta_description: Najdi teki u sosednjih državah u blizini Slovenije.
-neighboring_races_title: Teki u sosednjih državah
-neighboring_countries_show_all: Prikaži sve
+  title: Prebrskaj teke po sosednjih državah
+  meta_description: Najdi teke v sosednjih državah blizu tebe. Prebrskaj po državi
+    in odkrij teke čez mejo.
+neighboring_races_title: Teki v sosednjih državah
+neighboring_countries_show_all: Prikaži vse
 race_page_layout_title: Stran teka za
 homepage_hero_lead: Vse o teku v
-homepage_hero_accent: Slovenia
+homepage_hero_accent: Sloveniji
