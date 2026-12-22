@@ -95,14 +95,7 @@ export function auditCalendarHreflang({
       page.path === '/neighbors/' ||
       page.path.startsWith('/en/neighbors/');
     if (!nativeLang) {
-      const nativeCounterpartListed = pages.some(
-        (other) =>
-          other.path.startsWith(nativeListPath) &&
-          other.path !== nativeListPath &&
-          other.hreflang?.en &&
-          pathnameOf(other.hreflang.en) === page.path,
-      );
-      if (nativeCounterpartListed) {
+      if (!isCalendarRoot && page.path.startsWith(englishListPath)) {
         mismatches.push(`${page.path} has no native hreflang language code`);
       }
       continue;

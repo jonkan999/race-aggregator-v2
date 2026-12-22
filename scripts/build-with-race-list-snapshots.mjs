@@ -95,6 +95,7 @@ async function main() {
       { RACE_LIST_BUILD_SNAPSHOT_DIR: snapshotDir },
       ['--experimental-strip-types', '--import', './tests/register-ts-resolver.mjs'],
     );
+    await runNodeScript('./scripts/check-redirect-chains.mjs', [], {}, ['--experimental-strip-types']);
   } finally {
     if (markersBackup == null) {
       fs.rmSync(markersPath, { force: true });

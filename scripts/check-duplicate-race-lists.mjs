@@ -25,7 +25,7 @@ import { hasEnglishMerge, loadIndexYaml } from '../src/lib/content.ts';
 import { RACE_LIST_PAGE_SIZE } from '../src/lib/raceListConfig.ts';
 import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from '../src/lib/raceListSsg.ts';
 import {
-  getBrowseCategoryEntries,
+  getIndexableBrowseCategoryEntries,
   getBrowseCityRows,
   getBrowseOverviewData,
   raceTypeSlug,
@@ -158,7 +158,7 @@ export async function collectIndexableCalendarPages(countryCode) {
       typeSlugToKey.set(typeSlug, key.trim().toLowerCase());
     }
 
-    const categories = await getBrowseCategoryEntries({ countryCode, locale, content });
+    const categories = await getIndexableBrowseCategoryEntries({ countryCode, locale, content });
     for (const category of categories) {
       const snapshot = await getCategorySnapshot({ countryCode, category });
       addPage(pages, seen, { locale, path: category.href, raceIds: raceKeys(snapshot.rows) });

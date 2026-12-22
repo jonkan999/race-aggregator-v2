@@ -1,0 +1,37 @@
+{
+  "id": "lv-en-legacy-county-slugs",
+  "market": "lv",
+  "note": "English county labels used to slug to the city name (Riga, Liepaja), which hid city calendars behind 308s. County hubs now use * City slugs; keep old county URLs on one hop.",
+  "redirects": [
+    {
+      "source": "/en/race-calendar/riga",
+      "destination": "/en/race-calendar/riga-city/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/riga/",
+      "destination": "/en/race-calendar/riga-city/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/riga/:path*",
+      "destination": "/en/race-calendar/riga-city/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/liepaja",
+      "destination": "/en/race-calendar/liepaja-city/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/liepaja/",
+      "destination": "/en/race-calendar/liepaja-city/",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/liepaja/:path*",
+      "destination": "/en/race-calendar/liepaja-city/",
+      "permanent": true
+    }
+  ]
+}

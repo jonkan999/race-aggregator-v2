@@ -129,6 +129,7 @@ export type BrowseScopedRaceTypeEntry = {
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const countriesRoot = resolveMarketDataRoot(path.join(repoRoot, 'data', 'countries'));
 const browseCategoryEntriesCache = new Map<string, Promise<BrowseCategoryEntry[]>>();
+const browseCategoryEntriesRawCache = new Map<string, Promise<BrowseCategoryEntry[]>>();
 const browseNeighboringEntriesCache = new Map<string, Promise<BrowseOverviewSectionEntry[]>>();
 const browseOverviewDataCache = new Map<string, Promise<BrowseOverviewData>>();
 const browseCityRowsCache = new Map<string, Promise<RaceListRow[]>>();
@@ -399,14 +400,14 @@ function categoryFiltersForOption(option: CategoryFilterOption): RaceListSnapsho
   };
 }
 
-export async function getBrowseCategoryEntries(args: {
+async function getBrowseCategoryEntriesRaw(args: {
   countryCode: string;
   locale: Locale;
   content: IndexYaml;
 }): Promise<BrowseCategoryEntry[]> {
   const { countryCode, locale, content } = args;
   const cacheKey = `${countryCode}:${locale}`;
-  const cached = browseCategoryEntriesCache.get(cacheKey);
+  const cached = browseCategoryEntriesRawCache.get(cacheKey);
   if (cached) return cached;
 
   const pending = (async () => {
@@ -492,7 +493,67 @@ export async function getBrowseCategoryEntries(args: {
     return entries.sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'sv'));
   })();
 
+  browseCategoryEntriesRawCache.set(cacheKey, pending);
+  return pending;
+}
+
+/** All category hubs for navigation, hreflang resolution, and static generation. */
+export async function getBrowseCategoryEntries(args: {
+  countryCode: string;
+  locale: Locale;
+  content: IndexYaml;
+}): Promise<BrowseCategoryEntry[]> {
+  const { countryCode, locale, content } = args;
+  const cacheKey = `${countryCode}:${locale}`;
+  const cached = browseCategoryEntriesCache.get(cacheKey);
+  if (cached) return cached;
+
+  const pending = (async () => {
+    const entries = await getBrowseCategoryEntriesRaw(args);
+    // Drop English-only distance/type hubs (for example 50 miles) when the native locale has no twin.
+    if (!hasEnglishMerge(countryCode) || locale !== 'en') return entries;
+    const nativeContent = loadIndexYaml(countryCode, 'native');
+    const nativeEntries = await getBrowseCategoryEntriesRaw({
+      countryCode,
+      locale: 'native',
+      content: nativeContent,
+    });
+    const pairedIds = new Set(nativeEntries.map((entry) => categoryIdentity(entry.option)));
+    return entries.filter((entry) => pairedIds.has(categoryIdentity(entry.option)));
+  })();
+
   browseCategoryEntriesCache.set(cacheKey, pending);
+  return pending;
+}
+
+const browseIndexableCategoryEntriesCache = new Map<string, Promise<BrowseCategoryEntry[]>>();
+
+/** Category hubs that belong in the sitemap: both locales must publish the same distance/type identity. */
+export async function getIndexableBrowseCategoryEntries(args: {
+  countryCode: string;
+  locale: Locale;
+  content: IndexYaml;
+}): Promise<BrowseCategoryEntry[]> {
+  const { countryCode, locale, content } = args;
+  const cacheKey = `${countryCode}:${locale}`;
+  const cached = browseIndexableCategoryEntriesCache.get(cacheKey);
+  if (cached) return cached;
+
+  const pending = (async () => {
+    const entries = await getBrowseCategoryEntriesRaw(args);
+    if (!hasEnglishMerge(countryCode)) return entries;
+    const otherLocale: Locale = locale === 'en' ? 'native' : 'en';
+    const otherContent = loadIndexYaml(countryCode, otherLocale);
+    const otherEntries = await getBrowseCategoryEntriesRaw({
+      countryCode,
+      locale: otherLocale,
+      content: otherContent,
+    });
+    const pairedIds = new Set(otherEntries.map((entry) => categoryIdentity(entry.option)));
+    return entries.filter((entry) => pairedIds.has(categoryIdentity(entry.option)));
+  })();
+
+  browseIndexableCategoryEntriesCache.set(cacheKey, pending);
   return pending;
 }
 
@@ -871,7 +932,14 @@ export async function getBrowseOverviewData(args: {
       visibleCities = visibleCities.filter((entry) => {
         const nativeCounty = mergedByKey.get(entry.key);
         if (!nativeCounty) return true;
-        const englishCounty = countyEntries.find((county) => county.key === nativeCounty.key);
+        const foldedNativeCountyKey = nativeCounty.key.trim().toLocaleLowerCase();
+        const englishCounty =
+          countyEntries.find((county) => county.key === nativeCounty.key) ??
+          countyEntries.find(
+            (county) =>
+              county.key.trim().toLocaleLowerCase() === foldedNativeCountyKey ||
+              county.label.trim().toLocaleLowerCase() === entry.key.trim().toLocaleLowerCase(),
+          );
         if (englishCounty) {
           crossLocaleCityRedirects.push(
             ...regionCityOverlapRedirectRows({

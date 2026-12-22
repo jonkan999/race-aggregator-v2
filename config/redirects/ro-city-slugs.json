@@ -1,21 +1,21 @@
 {
   "id": "ro-city-slugs",
   "market": "ro",
-  "note": "Bucharest was the English qualified-city name; the native page uses București. 308 the old native slug and keep English cities/bucharest pointed at the paired EN page.",
+  "note": "Bucharest was the English qualified-city slug; native capital calendar lives at the same-slug county URL /calendar-alergari/bucuresti/ (city folder retired). Point legacy Bucharest slugs at the final destination, not the retired city folder.",
   "redirects": [
     {
       "source": "/calendar-alergari/orase/bucharest",
-      "destination": "/calendar-alergari/orase/bucuresti/",
+      "destination": "/calendar-alergari/bucuresti/",
       "permanent": true
     },
     {
       "source": "/calendar-alergari/orase/bucharest/",
-      "destination": "/calendar-alergari/orase/bucuresti/",
+      "destination": "/calendar-alergari/bucuresti/",
       "permanent": true
     },
     {
       "source": "/calendar-alergari/orase/bucharest/:path*",
-      "destination": "/calendar-alergari/orase/bucuresti/:path*",
+      "destination": "/calendar-alergari/bucuresti/:path*",
       "permanent": true
     }
   ]
