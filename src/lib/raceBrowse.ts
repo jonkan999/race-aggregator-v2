@@ -82,6 +82,14 @@ function categoryIdentity(option: CategoryFilterOption): string {
     : `distance:${option.minKm}:${option.maxKm}`;
 }
 
+/** English distance categories use stable keys (half_marathon), not localized YAML labels (Půlmaraton). */
+function categorySlugForLocale(countryCode: string, locale: Locale, option: CategoryFilterOption): string {
+  if (locale === 'en' && option.kind === 'distance') {
+    return slugify(option.key.replace(/_/g, ' '), countryCode);
+  }
+  return slugify(option.label, countryCode);
+}
+
 export type BrowseOverviewSectionEntry = {
   key: string;
   label: string;
@@ -128,6 +136,7 @@ type QualifiedCity = {
   label: string;
   aliases: string[];
   nearbyRaceCount: number;
+  countyKey: string;
 };
 
 function distanceFilterPath(countryCode: string): string {
@@ -430,7 +439,7 @@ export async function getBrowseCategoryEntries(args: {
           typeCounts.set(key, (typeCounts.get(key) ?? 0) + 1);
         }
 
-        const slug = slugify(option.label, countryCode);
+        const slug = categorySlugForLocale(countryCode, locale, option);
         const href = getCategoryPageHref({
           countryCode,
           locale,
@@ -838,9 +847,39 @@ export async function getBrowseOverviewData(args: {
       }))
       .sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'sv'));
 
+    const foldCityCountyKey = (value: string) =>
+      value.trim().toLocaleLowerCase().normalize('NFKD').replace(/\p{M}/gu, '');
+
+    const cityToCountyKeys = new Map<string, string>();
+    for (const qualified of loadQualifiedCities(countryCode)) {
+      let countyKey = qualified.countyKey;
+      if (!countyKey) {
+        for (const alias of qualified.aliases) {
+          const match = countyEntries.find(
+            (entry) =>
+              foldCityCountyKey(alias) === foldCityCountyKey(entry.key) ||
+              foldCityCountyKey(alias) === foldCityCountyKey(entry.label),
+          );
+          if (match) {
+            countyKey = match.key;
+            break;
+          }
+        }
+      }
+      if (!countyKey) {
+        const direct = countyEntries.find(
+          (entry) => foldCityCountyKey(qualified.label) === foldCityCountyKey(entry.key),
+        );
+        if (direct) countyKey = direct.key;
+      }
+      if (!countyKey) continue;
+      cityToCountyKeys.set(foldCityCountyKey(qualified.label), foldCityCountyKey(countyKey));
+    }
+
     const regionCityOverlaps = findRegionCitySlugOverlaps({
       counties: countyEntries,
       cities: cityEntries,
+      cityToCountyKeys,
     });
     const mergedCitySlugs = mergedRegionCitySlugs(regionCityOverlaps);
     const visibleCities = cityEntries.filter((entry) => !mergedCitySlugs.has(entry.slug));
@@ -1080,8 +1119,8 @@ export async function listCategorySynonymRedirects(args: {
   const categories = await getBrowseCategoryEntries(args);
   const redirects: Array<{ source: string; destination: string }> = [];
   for (const { option, survivor } of retired) {
-    const fromSlug = slugify(option.label, countryCode);
-    const toSlug = slugify(survivor.label, countryCode);
+    const fromSlug = categorySlugForLocale(countryCode, locale, option);
+    const toSlug = categorySlugForLocale(countryCode, locale, survivor);
     if (!fromSlug || fromSlug === toSlug) continue;
     const survivorEntry = categories.find((entry) => entry.slug === toSlug);
     if (!survivorEntry) continue;
@@ -1278,7 +1317,7 @@ export function getTypeCategoryNavigationEntries(args: {
       ) {
         return null;
       }
-      const categorySlug = slugify(option.label, args.countryCode);
+      const categorySlug = categorySlugForLocale(args.countryCode, args.locale, option);
       return {
         label: option.label,
         count,

@@ -689,8 +689,8 @@
       "market": "fr",
       "locale": "native",
       "paths": [
-        "/calendrier-des-courses/cities/lyon/",
-        "/calendrier-des-courses/cities/villeurbanne/"
+        "/calendrier-des-courses/villes/lyon/",
+        "/calendrier-des-courses/villes/villeurbanne/"
       ],
       "reason": "Adjacent metro cities sharing nearby race radius; distinct city intents."
     },
@@ -707,8 +707,8 @@
       "market": "fr",
       "locale": "native",
       "paths": [
-        "/calendrier-des-courses/cities/paris/",
-        "/calendrier-des-courses/cities/boulogne-billancourt/"
+        "/calendrier-des-courses/villes/paris/",
+        "/calendrier-des-courses/villes/boulogne-billancourt/"
       ],
       "reason": "Adjacent metro cities sharing nearby race radius; distinct city intents."
     },
@@ -725,8 +725,8 @@
       "market": "fr",
       "locale": "native",
       "paths": [
-        "/calendrier-des-courses/cities/boulogne-billancourt/",
-        "/calendrier-des-courses/cities/saint-denis/"
+        "/calendrier-des-courses/villes/boulogne-billancourt/",
+        "/calendrier-des-courses/villes/saint-denis/"
       ],
       "reason": "Adjacent metro cities sharing nearby race radius; distinct city intents."
     },
@@ -864,6 +864,564 @@
         "/loopkalender/alle-provincies/trail/50-km/"
       ],
       "reason": "50 km distance filter currently dominated by trail races; distinct filter intent."
+    },
+    {
+      "market": "bg",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/sofia-city/",
+        "/en/race-calendar/cities/sofiya/"
+      ],
+      "reason": "Capital region and Sofia city calendars overlap on the same race radius; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/bled/",
+        "/en/race-calendar/cities/jesenice/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/mesta/bled/",
+        "/tekaski-koledar/mesta/jesenice/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/koper/",
+        "/en/race-calendar/cities/izola/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/mesta/koper/",
+        "/tekaski-koledar/mesta/izola/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/piran/",
+        "/en/race-calendar/cities/portoroz/"
+      ],
+      "reason": "Adjacent coastal towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/mesta/piran/",
+        "/tekaski-koledar/mesta/portoroz/"
+      ],
+      "reason": "Adjacent coastal towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/domzale/",
+        "/en/race-calendar/cities/trzin/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/mesta/domzale/",
+        "/tekaski-koledar/mesta/trzin/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/osrednjeslovenska/",
+        "/en/race-calendar/cities/domzale/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/osrednjeslovenska/",
+        "/tekaski-koledar/mesta/domzale/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/osrednjeslovenska/",
+        "/en/race-calendar/cities/kamnik/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/osrednjeslovenska/",
+        "/tekaski-koledar/mesta/kamnik/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/podravska/",
+        "/en/race-calendar/cities/ptuj/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/podravska/",
+        "/tekaski-koledar/mesta/ptuj/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/trbovlje/",
+        "/en/race-calendar/cities/hrastnik/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/mesta/trbovlje/",
+        "/tekaski-koledar/mesta/hrastnik/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/obalno-kraska/",
+        "/en/race-calendar/cities/izola/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/obalno-kraska/",
+        "/en/race-calendar/cities/koper/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/obalno-kraska/",
+        "/tekaski-koledar/mesta/izola/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/obalno-kraska/",
+        "/tekaski-koledar/mesta/koper/"
+      ],
+      "reason": "County calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "ch",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/ticino/",
+        "/en/race-calendar/cities/bellinzona/"
+      ],
+      "reason": "Canton and city calendars that currently list the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "ch",
+      "locale": "native",
+      "paths": [
+        "/laufkalender/tessin/",
+        "/laufkalender/stadte/bellinzona/"
+      ],
+      "reason": "Canton and city calendars that currently list the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "ch",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/bellinzona/",
+        "/en/race-calendar/cities/locarno/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "ch",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/geneva/",
+        "/en/race-calendar/cities/genf/"
+      ],
+      "reason": "Canton and city calendars that currently list the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "ch",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/ticino/",
+        "/en/race-calendar/cities/locarno/"
+      ],
+      "reason": "Canton and city calendars that currently list the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "ch",
+      "locale": "native",
+      "paths": [
+        "/laufkalender/stadte/bellinzona/",
+        "/laufkalender/stadte/locarno/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "ch",
+      "locale": "native",
+      "paths": [
+        "/laufkalender/tessin/",
+        "/laufkalender/stadte/locarno/"
+      ],
+      "reason": "Canton and city calendars that currently list the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/bergen/",
+        "/en/race-calendar/cities/kolmontaine/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/bergen/",
+        "/en/race-calendar/cities/kwarengem/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/brugge/",
+        "/en/race-calendar/cities/sint-kruis/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/houthalen/",
+        "/en/race-calendar/cities/helchteren/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/kwarengem/",
+        "/en/race-calendar/cities/kolmontaine/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/middelkerke/",
+        "/en/race-calendar/cities/diksmuide/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/ninove/",
+        "/en/race-calendar/cities/denderleeuw/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/oostkamp/",
+        "/en/race-calendar/cities/brugge/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/oostkamp/",
+        "/en/race-calendar/cities/sint-kruis/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/wevelgem/",
+        "/en/race-calendar/cities/menen/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/bergen/",
+        "/loopkalender/steden/kolmontaine/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/bergen/",
+        "/loopkalender/steden/kwarengem/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/brugge/",
+        "/loopkalender/steden/sint-kruis/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/houthalen/",
+        "/loopkalender/steden/helchteren/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/kwarengem/",
+        "/loopkalender/steden/kolmontaine/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/middelkerke/",
+        "/loopkalender/steden/diksmuide/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/ninove/",
+        "/loopkalender/steden/denderleeuw/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/oostkamp/",
+        "/loopkalender/steden/brugge/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/oostkamp/",
+        "/loopkalender/steden/sint-kruis/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/wevelgem/",
+        "/loopkalender/steden/menen/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/stavelot/",
+        "/en/race-calendar/cities/malmedy/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/stavelot/",
+        "/loopkalender/steden/malmedy/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/bergen/",
+        "/en/race-calendar/cities/frameries/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/frameries/",
+        "/en/race-calendar/cities/kolmontaine/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/kwarengem/",
+        "/en/race-calendar/cities/frameries/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/sint-gillis/",
+        "/en/race-calendar/cities/boussu/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/bergen/",
+        "/loopkalender/steden/frameries/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/frameries/",
+        "/loopkalender/steden/kolmontaine/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/kwarengem/",
+        "/loopkalender/steden/frameries/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/sint-gillis/",
+        "/loopkalender/steden/boussu/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/vilvoorde/",
+        "/en/race-calendar/cities/grimbergen/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/zwevegem/",
+        "/en/race-calendar/cities/doornik/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/vilvoorde/",
+        "/loopkalender/steden/grimbergen/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/zwevegem/",
+        "/loopkalender/steden/doornik/"
+      ],
+      "reason": "Adjacent towns sharing a similar nearby-race radius; distinct city intents."
     }
   ]
 }

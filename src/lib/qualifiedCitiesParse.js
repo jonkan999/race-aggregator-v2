@@ -45,10 +45,14 @@ export function normalizeQualifiedCitiesFromParsed(parsed) {
         ),
       );
 
+      const countyKey =
+        typeof entry.county === 'string' && entry.county.trim() ? entry.county.trim() : '';
+
       return {
         label,
         aliases,
         nearbyRaceCount: nearbyRaceCountFromEntry(/** @type {Record<string, unknown>} */ (entry)),
+        countyKey,
       };
     })
     .filter((entry) => entry !== null);
