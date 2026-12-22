@@ -1,11 +1,16 @@
 {
   "id": "be-corrupted-city-slugs",
   "market": "be",
-  "note": "308 migration from geocoding-corrupted qualified-city slugs (Kwarengem/Kolmontaine) to Kwaregnon/Colfontaine.",
+  "note": "308 migration from geocoding-corrupted qualified-city slugs to Quaregnon and Colfontaine.",
   "redirects": [
     {
       "source": "/loopkalender/steden/kwarengem/:path*",
-      "destination": "/loopkalender/steden/kwaregnon/:path*",
+      "destination": "/loopkalender/steden/quaregnon/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/loopkalender/steden/kwaregnon/:path*",
+      "destination": "/loopkalender/steden/quaregnon/:path*",
       "permanent": true
     },
     {
@@ -15,7 +20,12 @@
     },
     {
       "source": "/en/race-calendar/cities/kwarengem/:path*",
-      "destination": "/en/race-calendar/cities/kwaregnon/:path*",
+      "destination": "/en/race-calendar/cities/quaregnon/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/en/race-calendar/cities/kwaregnon/:path*",
+      "destination": "/en/race-calendar/cities/quaregnon/:path*",
       "permanent": true
     },
     {
