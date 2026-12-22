@@ -10,46 +10,17 @@ export type RegionCitySlugOverlap = {
   city: BrowseOverviewSectionEntry;
 };
 
-function foldRegionCityKey(value: string): string {
-  return value
-    .trim()
-    .toLocaleLowerCase()
-    .normalize('NFKD')
-    .replace(/\p{M}/gu, '');
-}
-
 /** Pairs where the county calendar slug equals the qualified city calendar slug. */
 export function findRegionCitySlugOverlaps(args: {
   counties: BrowseOverviewSectionEntry[];
   cities: BrowseOverviewSectionEntry[];
-  /** Qualified-city `county` field keyed by folded city label → folded county key. */
-  cityToCountyKeys?: Map<string, string>;
 }): RegionCitySlugOverlap[] {
   const cityBySlug = new Map(args.cities.map((city) => [city.slug, city]));
-  const countyByKey = new Map(args.counties.map((county) => [foldRegionCityKey(county.key), county]));
   const overlaps: RegionCitySlugOverlap[] = [];
-  const pairedCitySlugs = new Set<string>();
-
-  const addPair = (county: BrowseOverviewSectionEntry, city: BrowseOverviewSectionEntry) => {
-    if (pairedCitySlugs.has(city.slug)) return;
-    pairedCitySlugs.add(city.slug);
-    overlaps.push({ county, city });
-  };
-
   for (const county of args.counties) {
     const city = cityBySlug.get(county.slug);
-    if (city) addPair(county, city);
+    if (city) overlaps.push({ county, city });
   }
-
-  const cityToCountyKeys = args.cityToCountyKeys ?? new Map();
-  for (const city of args.cities) {
-    if (pairedCitySlugs.has(city.slug)) continue;
-    const countyKey = cityToCountyKeys.get(foldRegionCityKey(city.key));
-    if (!countyKey) continue;
-    const county = countyByKey.get(countyKey);
-    if (county) addPair(county, city);
-  }
-
   return overlaps;
 }
 

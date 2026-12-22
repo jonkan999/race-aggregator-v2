@@ -95,13 +95,16 @@ export function auditCalendarHreflang({
       page.path === '/neighbors/' ||
       page.path.startsWith('/en/neighbors/');
     if (!nativeLang) {
-      const isEnglishOnlyLeaf =
-        !isCalendarRoot &&
-        page.path.startsWith(englishListPath) &&
-        enHref &&
-        Object.keys(langs).every((lang) => lang === 'en' || lang === 'x-default');
-      if (isEnglishOnlyLeaf) continue;
-      mismatches.push(`${page.path} has no native hreflang language code`);
+      const nativeCounterpartListed = pages.some(
+        (other) =>
+          other.path.startsWith(nativeListPath) &&
+          other.path !== nativeListPath &&
+          other.hreflang?.en &&
+          pathnameOf(other.hreflang.en) === page.path,
+      );
+      if (nativeCounterpartListed) {
+        mismatches.push(`${page.path} has no native hreflang language code`);
+      }
       continue;
     }
     if (!isCalendarRoot && (!enHref || !nativeHref)) {

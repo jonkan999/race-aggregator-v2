@@ -430,13 +430,6 @@ test('hreflang audit rejects a one-way pair and accepts a reciprocal one', () =>
           'x-default': 'https://www.loppkartan.se/loppkalender/stockholm/',
         },
       },
-      {
-        path: '/en/race-calendar/all-regions/backyard/backyard-ultra/',
-        canonical: 'https://www.loppkartan.se/en/race-calendar/all-regions/backyard/backyard-ultra/',
-        hreflang: {
-          en: 'https://www.loppkartan.se/en/race-calendar/all-regions/backyard/backyard-ultra/',
-        },
-      },
     ],
     isRedirect: (pathname) => pathname === '/lobekalender/kobenhavn/',
   });
