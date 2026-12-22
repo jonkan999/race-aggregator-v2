@@ -41,13 +41,14 @@ import {
 import { isDomesticOrigin } from './neighboringSelection';
 import { pickTranslation, type RaceListRow } from './raceListRow';
 import { filterRowsToUpcomingWindow } from './upcomingRaceWindow';
-import { localeBasePrefix, raceListSlug, slugify } from './content';
+import { hasEnglishMerge, loadIndexYaml, localeBasePrefix, raceListSlug, slugify } from './content';
 import { rowMatchesDistanceRange } from './raceDistances.js';
 import { locationForLocale } from './locationLabel.js';
 import {
   findRegionCitySlugOverlaps,
   listRegionCityOverlapRedirects,
   mergedRegionCitySlugs,
+  regionCityOverlapRedirectRows,
   type RegionCitySlugOverlap,
 } from './regionCityOverlap';
 
@@ -82,6 +83,14 @@ function categoryIdentity(option: CategoryFilterOption): string {
     : `distance:${option.minKm}:${option.maxKm}`;
 }
 
+/** English distance categories use stable keys (half_marathon), not localized YAML labels (Půlmaraton). */
+function categorySlugForLocale(countryCode: string, locale: Locale, option: CategoryFilterOption): string {
+  if (locale === 'en' && option.kind === 'distance') {
+    return slugify(option.key.replace(/_/g, ' '), countryCode);
+  }
+  return slugify(option.label, countryCode);
+}
+
 export type BrowseOverviewSectionEntry = {
   key: string;
   label: string;
@@ -99,6 +108,8 @@ export type BrowseOverviewData = {
   neighboring: BrowseOverviewSectionEntry[];
   /** County/city calendar pairs with the same slug; the city URL 308s to the county URL. */
   regionCityOverlaps: RegionCitySlugOverlap[];
+  /** English city calendars retired when native merges that city into a same-slug county page. */
+  crossLocaleCityRedirects: Array<{ source: string; destination: string; permanent: true }>;
 };
 
 export type BrowseNavigationEntry = {
@@ -118,6 +129,7 @@ export type BrowseScopedRaceTypeEntry = {
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
 const countriesRoot = resolveMarketDataRoot(path.join(repoRoot, 'data', 'countries'));
 const browseCategoryEntriesCache = new Map<string, Promise<BrowseCategoryEntry[]>>();
+const browseCategoryEntriesRawCache = new Map<string, Promise<BrowseCategoryEntry[]>>();
 const browseNeighboringEntriesCache = new Map<string, Promise<BrowseOverviewSectionEntry[]>>();
 const browseOverviewDataCache = new Map<string, Promise<BrowseOverviewData>>();
 const browseCityRowsCache = new Map<string, Promise<RaceListRow[]>>();
@@ -128,6 +140,7 @@ type QualifiedCity = {
   label: string;
   aliases: string[];
   nearbyRaceCount: number;
+  countyKey: string;
 };
 
 function distanceFilterPath(countryCode: string): string {
@@ -387,14 +400,14 @@ function categoryFiltersForOption(option: CategoryFilterOption): RaceListSnapsho
   };
 }
 
-export async function getBrowseCategoryEntries(args: {
+async function getBrowseCategoryEntriesRaw(args: {
   countryCode: string;
   locale: Locale;
   content: IndexYaml;
 }): Promise<BrowseCategoryEntry[]> {
   const { countryCode, locale, content } = args;
   const cacheKey = `${countryCode}:${locale}`;
-  const cached = browseCategoryEntriesCache.get(cacheKey);
+  const cached = browseCategoryEntriesRawCache.get(cacheKey);
   if (cached) return cached;
 
   const pending = (async () => {
@@ -430,7 +443,7 @@ export async function getBrowseCategoryEntries(args: {
           typeCounts.set(key, (typeCounts.get(key) ?? 0) + 1);
         }
 
-        const slug = slugify(option.label, countryCode);
+        const slug = categorySlugForLocale(countryCode, locale, option);
         const href = getCategoryPageHref({
           countryCode,
           locale,
@@ -480,7 +493,67 @@ export async function getBrowseCategoryEntries(args: {
     return entries.sort((a, b) => b.count - a.count || a.label.localeCompare(b.label, 'sv'));
   })();
 
+  browseCategoryEntriesRawCache.set(cacheKey, pending);
+  return pending;
+}
+
+/** All category hubs for navigation, hreflang resolution, and static generation. */
+export async function getBrowseCategoryEntries(args: {
+  countryCode: string;
+  locale: Locale;
+  content: IndexYaml;
+}): Promise<BrowseCategoryEntry[]> {
+  const { countryCode, locale, content } = args;
+  const cacheKey = `${countryCode}:${locale}`;
+  const cached = browseCategoryEntriesCache.get(cacheKey);
+  if (cached) return cached;
+
+  const pending = (async () => {
+    const entries = await getBrowseCategoryEntriesRaw(args);
+    // Drop English-only distance/type hubs (for example 50 miles) when the native locale has no twin.
+    if (!hasEnglishMerge(countryCode) || locale !== 'en') return entries;
+    const nativeContent = loadIndexYaml(countryCode, 'native');
+    const nativeEntries = await getBrowseCategoryEntriesRaw({
+      countryCode,
+      locale: 'native',
+      content: nativeContent,
+    });
+    const pairedIds = new Set(nativeEntries.map((entry) => categoryIdentity(entry.option)));
+    return entries.filter((entry) => pairedIds.has(categoryIdentity(entry.option)));
+  })();
+
   browseCategoryEntriesCache.set(cacheKey, pending);
+  return pending;
+}
+
+const browseIndexableCategoryEntriesCache = new Map<string, Promise<BrowseCategoryEntry[]>>();
+
+/** Category hubs that belong in the sitemap: both locales must publish the same distance/type identity. */
+export async function getIndexableBrowseCategoryEntries(args: {
+  countryCode: string;
+  locale: Locale;
+  content: IndexYaml;
+}): Promise<BrowseCategoryEntry[]> {
+  const { countryCode, locale, content } = args;
+  const cacheKey = `${countryCode}:${locale}`;
+  const cached = browseIndexableCategoryEntriesCache.get(cacheKey);
+  if (cached) return cached;
+
+  const pending = (async () => {
+    const entries = await getBrowseCategoryEntriesRaw(args);
+    if (!hasEnglishMerge(countryCode)) return entries;
+    const otherLocale: Locale = locale === 'en' ? 'native' : 'en';
+    const otherContent = loadIndexYaml(countryCode, otherLocale);
+    const otherEntries = await getBrowseCategoryEntriesRaw({
+      countryCode,
+      locale: otherLocale,
+      content: otherContent,
+    });
+    const pairedIds = new Set(otherEntries.map((entry) => categoryIdentity(entry.option)));
+    return entries.filter((entry) => pairedIds.has(categoryIdentity(entry.option)));
+  })();
+
+  browseIndexableCategoryEntriesCache.set(cacheKey, pending);
   return pending;
 }
 
@@ -843,7 +916,41 @@ export async function getBrowseOverviewData(args: {
       cities: cityEntries,
     });
     const mergedCitySlugs = mergedRegionCitySlugs(regionCityOverlaps);
-    const visibleCities = cityEntries.filter((entry) => !mergedCitySlugs.has(entry.slug));
+    let visibleCities = cityEntries.filter((entry) => !mergedCitySlugs.has(entry.slug));
+    const crossLocaleCityRedirects: Array<{ source: string; destination: string; permanent: true }> = [];
+
+    if (locale === 'en' && hasEnglishMerge(countryCode)) {
+      const nativeContent = loadIndexYaml(countryCode, 'native');
+      const nativeOverview = await getBrowseOverviewData({
+        countryCode,
+        locale: 'native',
+        content: nativeContent,
+      });
+      const mergedByKey = new Map(
+        nativeOverview.regionCityOverlaps.map((pair) => [pair.city.key, pair.county] as const),
+      );
+      visibleCities = visibleCities.filter((entry) => {
+        const nativeCounty = mergedByKey.get(entry.key);
+        if (!nativeCounty) return true;
+        const foldedNativeCountyKey = nativeCounty.key.trim().toLocaleLowerCase();
+        const englishCounty =
+          countyEntries.find((county) => county.key === nativeCounty.key) ??
+          countyEntries.find(
+            (county) =>
+              county.key.trim().toLocaleLowerCase() === foldedNativeCountyKey ||
+              county.label.trim().toLocaleLowerCase() === entry.key.trim().toLocaleLowerCase(),
+          );
+        if (englishCounty) {
+          crossLocaleCityRedirects.push(
+            ...regionCityOverlapRedirectRows({
+              cityHref: entry.href,
+              countyHref: englishCounty.href,
+            }),
+          );
+        }
+        return false;
+      });
+    }
 
     return {
       categories: categoryEntries.map((entry) => ({
@@ -892,6 +999,7 @@ export async function getBrowseOverviewData(args: {
       cities: visibleCities,
       neighboring,
       regionCityOverlaps,
+      crossLocaleCityRedirects,
     };
   })();
 
@@ -905,7 +1013,10 @@ export async function listRegionCityOverlapRedirectsForLocale(args: {
   content: IndexYaml;
 }): Promise<Array<{ source: string; destination: string; permanent: true }>> {
   const overview = await getBrowseOverviewData(args);
-  return listRegionCityOverlapRedirects(overview.regionCityOverlaps);
+  return [
+    ...listRegionCityOverlapRedirects(overview.regionCityOverlaps),
+    ...overview.crossLocaleCityRedirects,
+  ];
 }
 
 export async function getBrowseCityRows(
@@ -1068,6 +1179,115 @@ async function listEnglishBackyardCategoryRedirects(args: {
   return sources.map((source) => ({ source, destination: survivorHref }));
 }
 
+function stripRedirectPath(pathValue: string): string {
+  const normalized = String(pathValue ?? '').trim();
+  if (normalized.length > 1 && normalized.endsWith('/')) return normalized.slice(0, -1);
+  return normalized;
+}
+
+function withRedirectTrailingSlash(pathValue: string): string {
+  const base = stripRedirectPath(pathValue);
+  return base.endsWith('/') ? base : `${base}/`;
+}
+
+/** Exact, slash, and :path* sources pointing at a fixed URL or preserving the suffix. */
+export function redirectPathVariants(
+  sourceHref: string,
+  destinationHref: string,
+  options: { preserveSubpath?: boolean } = {},
+): Array<{ source: string; destination: string }> {
+  const sourceBase = stripRedirectPath(sourceHref);
+  const destination = withRedirectTrailingSlash(destinationHref);
+  const destinationWithPath = `${stripRedirectPath(destination)}/:path*`;
+  const preserve = options.preserveSubpath ?? false;
+  return [
+    { source: sourceBase, destination },
+    { source: `${sourceBase}/`, destination },
+    {
+      source: `${sourceBase}/:path*`,
+      destination: preserve ? destinationWithPath : destination,
+    },
+  ];
+}
+
+/**
+ * English category hubs removed because native has no twin (for example 50 miles on AT/CH/DE/PL/RO).
+ * 308 to the all-regions calendar or the matching race-type hub so legacy URLs do not 404.
+ */
+export async function listEnglishUnpairedCategoryRedirects(args: {
+  countryCode: string;
+  locale: Locale;
+  content: IndexYaml;
+}): Promise<Array<{ source: string; destination: string }>> {
+  const { countryCode, locale, content } = args;
+  if (locale !== 'en' || !hasEnglishMerge(countryCode)) return [];
+
+  const raw = await getBrowseCategoryEntriesRaw(args);
+  const paired = await getBrowseCategoryEntries(args);
+  const pairedIds = new Set(paired.map((entry) => categoryIdentity(entry.option)));
+  const typeOptions = (content.type_options as Record<string, string> | undefined) ?? {};
+  const allRegionsHref = `${raceListBasePath(countryCode, locale, content)}${allCountiesSlug(countryCode, content)}/`;
+
+  const redirects: Array<{ source: string; destination: string }> = [];
+  for (const entry of raw) {
+    if (pairedIds.has(categoryIdentity(entry.option))) continue;
+    for (const variant of redirectPathVariants(entry.href, allRegionsHref)) {
+      redirects.push(variant);
+    }
+    for (const typeLink of entry.allTypes) {
+      const raceTypeKey = Object.entries(typeOptions).find(([, label]) => label === typeLink.label)?.[0];
+      if (!raceTypeKey) continue;
+      const destination = getBrowseTypePageHref({
+        countryCode,
+        locale,
+        content,
+        raceTypeKey,
+      });
+      for (const variant of redirectPathVariants(typeLink.href, destination)) {
+        redirects.push(variant);
+      }
+    }
+  }
+  return redirects;
+}
+
+/** When English distance slugs used localized YAML labels, 308 to stable English keys (half-marathon). */
+export async function listEnglishDistanceSlugLegacyRedirects(args: {
+  countryCode: string;
+  locale: Locale;
+  content: IndexYaml;
+}): Promise<Array<{ source: string; destination: string }>> {
+  const { countryCode, locale, content } = args;
+  if (locale !== 'en') return [];
+  const verbose = content.verbose_local_distance_mapping as Record<string, unknown> | undefined;
+  const options = categoryFilterOptionsFromYaml(content.category_mapping, verbose).filter(
+    (option) => option.kind === 'distance' && !isCollapsedEnglishBackyardRaceTypeCategory(locale, option),
+  );
+  const categories = await getBrowseCategoryEntries(args);
+  const redirects: Array<{ source: string; destination: string }> = [];
+  for (const option of options) {
+    const oldSlug = slugify(option.label, countryCode);
+    const newSlug = categorySlugForLocale(countryCode, locale, option);
+    if (!oldSlug || !newSlug || oldSlug === newSlug) continue;
+    const survivorEntry = categories.find((entry) => entry.slug === newSlug);
+    if (!survivorEntry) continue;
+    redirects.push({
+      source: categoryPagePath(countryCode, locale, content, oldSlug),
+      destination: survivorEntry.href,
+    });
+    for (const typeLink of survivorEntry.allTypes) {
+      const destination = typeLink.href.endsWith('/') ? typeLink.href : `${typeLink.href}/`;
+      const needle = `/${newSlug}/`;
+      if (!destination.includes(needle)) continue;
+      redirects.push({
+        source: destination.replace(needle, `/${oldSlug}/`),
+        destination,
+      });
+    }
+  }
+  return redirects;
+}
+
 export async function listCategorySynonymRedirects(args: {
   countryCode: string;
   locale: Locale;
@@ -1080,8 +1300,8 @@ export async function listCategorySynonymRedirects(args: {
   const categories = await getBrowseCategoryEntries(args);
   const redirects: Array<{ source: string; destination: string }> = [];
   for (const { option, survivor } of retired) {
-    const fromSlug = slugify(option.label, countryCode);
-    const toSlug = slugify(survivor.label, countryCode);
+    const fromSlug = categorySlugForLocale(countryCode, locale, option);
+    const toSlug = categorySlugForLocale(countryCode, locale, survivor);
     if (!fromSlug || fromSlug === toSlug) continue;
     const survivorEntry = categories.find((entry) => entry.slug === toSlug);
     if (!survivorEntry) continue;
@@ -1101,6 +1321,7 @@ export async function listCategorySynonymRedirects(args: {
     }
   }
   redirects.push(...(await listEnglishBackyardCategoryRedirects(args)));
+  redirects.push(...(await listEnglishDistanceSlugLegacyRedirects(args)));
   return redirects;
 }
 
@@ -1278,7 +1499,7 @@ export function getTypeCategoryNavigationEntries(args: {
       ) {
         return null;
       }
-      const categorySlug = slugify(option.label, args.countryCode);
+      const categorySlug = categorySlugForLocale(args.countryCode, args.locale, option);
       return {
         label: option.label,
         count,

@@ -23,6 +23,7 @@ import {
   getCategoryPageHref,
   getCategoryTypePageHref,
   getScopedRaceTypeEntries,
+  qualifiedCityAliases,
   type BrowseCategoryEntry,
 } from './raceBrowse';
 import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from './raceListSsg';
@@ -38,6 +39,75 @@ export type CalendarAlternateQuery =
   | { kind: 'category-type'; category: BrowseCategoryEntry; raceTypeKey: string }
   | { kind: 'neighboring-index' }
   | { kind: 'neighboring-country'; key: string };
+
+function foldScopeKey(value: string): string {
+  return value
+    .trim()
+    .toLocaleLowerCase()
+    .normalize('NFKD')
+    .replace(/\p{M}/gu, '');
+}
+
+function scopeKeysMatch(left: string, right: string, countryCode: string): boolean {
+  if (left === right) return true;
+  if (foldScopeKey(left) === foldScopeKey(right)) return true;
+  const leftAliases = new Set(qualifiedCityAliases(countryCode, left).map(foldScopeKey));
+  return qualifiedCityAliases(countryCode, right).some((alias) => leftAliases.has(foldScopeKey(alias)));
+}
+
+function findCityScopeHref(
+  overview: Awaited<ReturnType<typeof getBrowseOverviewData>>,
+  key: string,
+  countryCode: string,
+): string | undefined {
+  const city = overview.cities.find(
+    (item) => item.key === key || scopeKeysMatch(item.key, key, countryCode),
+  );
+  if (city) return city.href;
+  const overlap = overview.regionCityOverlaps.find(
+    (pair) => pair.city.key === key || scopeKeysMatch(pair.city.key, key, countryCode),
+  );
+  if (overlap) return overlap.county.href;
+  const folded = foldScopeKey(key);
+  const county = overview.counties.find(
+    (item) =>
+      item.key === key ||
+      foldScopeKey(item.key) === folded ||
+      foldScopeKey(item.label) === folded ||
+      scopeKeysMatch(item.key, key, countryCode) ||
+      scopeKeysMatch(item.label, key, countryCode),
+  );
+  return county?.href;
+}
+
+function findCountyScopeHref(
+  overview: Awaited<ReturnType<typeof getBrowseOverviewData>>,
+  key: string,
+  countryCode: string,
+): string | undefined {
+  const county = overview.counties.find(
+    (item) => item.key === key || scopeKeysMatch(item.key, key, countryCode),
+  );
+  if (county) return county.href;
+  const folded = foldScopeKey(key);
+  const city = overview.cities.find(
+    (item) =>
+      item.key === key ||
+      foldScopeKey(item.key) === folded ||
+      foldScopeKey(item.label) === folded ||
+      scopeKeysMatch(item.key, key, countryCode) ||
+      scopeKeysMatch(item.label, key, countryCode),
+  );
+  if (city) return city.href;
+  const overlap = overview.regionCityOverlaps.find(
+    (pair) =>
+      pair.county.key === key ||
+      foldScopeKey(pair.city.key) === folded ||
+      scopeKeysMatch(pair.county.key, key, countryCode) ||
+      scopeKeysMatch(pair.city.key, key, countryCode),
+  );
+  return overlap?.county.href;
+}
 
 function sameCalendarPath(left: string, right: string): boolean {
   const normalize = (value: string) => {
@@ -71,21 +141,16 @@ async function resolveCalendarHref(args: {
     return entries.find((item) => item.key === query.key)?.href;
   }
 
-  if (
-    query.kind === 'county' ||
-    query.kind === 'month' ||
-    query.kind === 'city' ||
-    query.kind === 'race-type'
-  ) {
+  if (query.kind === 'city' || query.kind === 'county') {
     const overview = await getBrowseOverviewData({ countryCode, locale: targetLocale, content });
-    const list =
-      query.kind === 'county'
-        ? overview.counties
-        : query.kind === 'month'
-          ? overview.months
-          : query.kind === 'city'
-            ? overview.cities
-            : overview.types;
+    return query.kind === 'city'
+      ? findCityScopeHref(overview, query.key, countryCode)
+      : findCountyScopeHref(overview, query.key, countryCode);
+  }
+
+  if (query.kind === 'month' || query.kind === 'race-type') {
+    const overview = await getBrowseOverviewData({ countryCode, locale: targetLocale, content });
+    const list = query.kind === 'month' ? overview.months : overview.types;
     return list.find((item) => item.key === query.key)?.href;
   }
 

@@ -689,8 +689,8 @@
       "market": "fr",
       "locale": "native",
       "paths": [
-        "/calendrier-des-courses/cities/lyon/",
-        "/calendrier-des-courses/cities/villeurbanne/"
+        "/calendrier-des-courses/villes/lyon/",
+        "/calendrier-des-courses/villes/villeurbanne/"
       ],
       "reason": "Adjacent metro cities sharing nearby race radius; distinct city intents."
     },
@@ -707,8 +707,8 @@
       "market": "fr",
       "locale": "native",
       "paths": [
-        "/calendrier-des-courses/cities/paris/",
-        "/calendrier-des-courses/cities/boulogne-billancourt/"
+        "/calendrier-des-courses/villes/paris/",
+        "/calendrier-des-courses/villes/boulogne-billancourt/"
       ],
       "reason": "Adjacent metro cities sharing nearby race radius; distinct city intents."
     },
@@ -725,8 +725,8 @@
       "market": "fr",
       "locale": "native",
       "paths": [
-        "/calendrier-des-courses/cities/boulogne-billancourt/",
-        "/calendrier-des-courses/cities/saint-denis/"
+        "/calendrier-des-courses/villes/boulogne-billancourt/",
+        "/calendrier-des-courses/villes/saint-denis/"
       ],
       "reason": "Adjacent metro cities sharing nearby race radius; distinct city intents."
     },
@@ -864,6 +864,420 @@
         "/loopkalender/alle-provincies/trail/50-km/"
       ],
       "reason": "50 km distance filter currently dominated by trail races; distinct filter intent."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/bled/",
+        "/en/race-calendar/cities/jesenice/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/mesta/bled/",
+        "/tekaski-koledar/mesta/jesenice/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/koper/",
+        "/en/race-calendar/cities/izola/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/mesta/koper/",
+        "/tekaski-koledar/mesta/izola/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/piran/",
+        "/en/race-calendar/cities/portoroz/"
+      ],
+      "reason": "Adjacent coastal towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/mesta/piran/",
+        "/tekaski-koledar/mesta/portoroz/"
+      ],
+      "reason": "Adjacent coastal towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/bergen/",
+        "/en/race-calendar/cities/colfontaine/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/bergen/",
+        "/loopkalender/steden/colfontaine/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/bergen/",
+        "/en/race-calendar/cities/quaregnon/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/bergen/",
+        "/loopkalender/steden/quaregnon/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/brugge/",
+        "/en/race-calendar/cities/sint-kruis/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/brugge/",
+        "/loopkalender/steden/sint-kruis/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/helchteren/",
+        "/en/race-calendar/cities/houthalen/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/helchteren/",
+        "/loopkalender/steden/houthalen/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/colfontaine/",
+        "/en/race-calendar/cities/quaregnon/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/colfontaine/",
+        "/loopkalender/steden/quaregnon/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/diksmuide/",
+        "/en/race-calendar/cities/middelkerke/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/diksmuide/",
+        "/loopkalender/steden/middelkerke/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/denderleeuw/",
+        "/en/race-calendar/cities/ninove/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/denderleeuw/",
+        "/loopkalender/steden/ninove/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/brugge/",
+        "/en/race-calendar/cities/oostkamp/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/brugge/",
+        "/loopkalender/steden/oostkamp/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/oostkamp/",
+        "/en/race-calendar/cities/sint-kruis/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/oostkamp/",
+        "/loopkalender/steden/sint-kruis/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/menen/",
+        "/en/race-calendar/cities/wevelgem/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/menen/",
+        "/loopkalender/steden/wevelgem/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/malmedy/",
+        "/en/race-calendar/cities/stavelot/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/malmedy/",
+        "/loopkalender/steden/stavelot/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/bergen/",
+        "/en/race-calendar/cities/frameries/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/bergen/",
+        "/loopkalender/steden/frameries/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/frameries/",
+        "/en/race-calendar/cities/colfontaine/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/frameries/",
+        "/loopkalender/steden/colfontaine/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/frameries/",
+        "/en/race-calendar/cities/quaregnon/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/frameries/",
+        "/loopkalender/steden/quaregnon/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/boussu/",
+        "/en/race-calendar/cities/sint-gillis/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/boussu/",
+        "/loopkalender/steden/sint-gillis/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/grimbergen/",
+        "/en/race-calendar/cities/vilvoorde/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/grimbergen/",
+        "/loopkalender/steden/vilvoorde/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/doornik/",
+        "/en/race-calendar/cities/zwevegem/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "be",
+      "locale": "native",
+      "paths": [
+        "/loopkalender/steden/doornik/",
+        "/loopkalender/steden/zwevegem/"
+      ],
+      "reason": "Distinct qualified cities whose nearby-race radius overlaps in dense Belgian clusters; both pages stay indexable."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/domzale/",
+        "/en/race-calendar/cities/trzin/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/mesta/domzale/",
+        "/tekaski-koledar/mesta/trzin/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/hrastnik/",
+        "/en/race-calendar/cities/trbovlje/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "si",
+      "locale": "native",
+      "paths": [
+        "/tekaski-koledar/mesta/hrastnik/",
+        "/tekaski-koledar/mesta/trbovlje/"
+      ],
+      "reason": "Adjacent towns sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "ch",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/bellinzona/",
+        "/en/race-calendar/cities/locarno/"
+      ],
+      "reason": "Ticino neighbours sharing the same nearby-race radius; distinct city intents."
+    },
+    {
+      "market": "ch",
+      "locale": "native",
+      "paths": [
+        "/laufkalender/stadte/bellinzona/",
+        "/laufkalender/stadte/locarno/"
+      ],
+      "reason": "Ticino neighbours sharing the same nearby-race radius; distinct city intents."
     }
   ]
 }

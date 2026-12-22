@@ -1,0 +1,42 @@
+{
+  "id": "si-legacy-paths",
+  "market": "si",
+  "note": "308 migration from pre-localization Slovenian URLs (English race-pages folder, browse-by-category, and Cities segment in older deploys).",
+  "redirects": [
+    {
+      "source": "/race-pages/:domain",
+      "destination": "/strani-tekov/:domain/",
+      "permanent": true
+    },
+    {
+      "source": "/race-pages/:domain/",
+      "destination": "/strani-tekov/:domain/",
+      "permanent": true
+    },
+    {
+      "source": "/race-pages/:domain/:path*",
+      "destination": "/strani-tekov/:domain/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/tekaski-koledar/browse-by-category",
+      "destination": "/tekaski-koledar/prebrskaj-po-kategoriji/",
+      "permanent": true
+    },
+    {
+      "source": "/tekaski-koledar/browse-by-category/",
+      "destination": "/tekaski-koledar/prebrskaj-po-kategoriji/",
+      "permanent": true
+    },
+    {
+      "source": "/tekaski-koledar/browse-by-category/:path*",
+      "destination": "/tekaski-koledar/prebrskaj-po-kategoriji/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/tekaski-koledar/cities/:path*",
+      "destination": "/tekaski-koledar/mesta/:path*",
+      "permanent": true
+    }
+  ]
+}

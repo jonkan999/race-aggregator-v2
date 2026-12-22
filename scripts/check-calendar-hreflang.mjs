@@ -89,7 +89,24 @@ export function auditCalendarHreflang({
       mismatches.push(`${page.path} points hreflang="en" at the English calendar root`);
     }
 
-    if (!enHref || !nativeHref || !nativeLang) continue;
+    const isCalendarRoot =
+      page.path === nativeListPath ||
+      page.path === englishListPath ||
+      page.path === '/neighbors/' ||
+      page.path.startsWith('/en/neighbors/');
+    if (!nativeLang) {
+      if (!isCalendarRoot && page.path.startsWith(englishListPath)) {
+        mismatches.push(`${page.path} has no native hreflang language code`);
+      }
+      continue;
+    }
+    if (!isCalendarRoot && (!enHref || !nativeHref)) {
+      mismatches.push(
+        `${page.path} is indexable but missing a reciprocal hreflang pair (en=${enHref ? 'yes' : 'no'}, native=${nativeHref ? 'yes' : 'no'})`,
+      );
+      continue;
+    }
+    if (!enHref || !nativeHref) continue;
 
     if (langs['x-default'] && pathnameOf(langs['x-default']) !== pathnameOf(nativeHref)) {
       mismatches.push(`${page.path} x-default is not the native URL`);
@@ -139,8 +156,25 @@ function htmlPathForRoute(distDir, routePath) {
   return null;
 }
 
-function sitemapPaths(sitemapXml) {
-  return [...String(sitemapXml).matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => pathnameOf(match[1]));
+function sitemapIndexChildFiles(sitemapXml) {
+  if (!String(sitemapXml).includes('<sitemapindex')) return ['sitemap.xml'];
+  return [...String(sitemapXml).matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) =>
+    pathnameOf(match[1]).split('/').filter(Boolean).pop(),
+  );
+}
+
+function calendarPathsFromSitemaps(distDir) {
+  const indexXml = fs.readFileSync(path.join(distDir, 'sitemap.xml'), 'utf8');
+  const paths = new Set();
+  for (const fileName of sitemapIndexChildFiles(indexXml)) {
+    const filePath = path.join(distDir, fileName);
+    if (!fs.existsSync(filePath)) continue;
+    const xml = fs.readFileSync(filePath, 'utf8');
+    for (const match of xml.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+      paths.add(pathnameOf(match[1]));
+    }
+  }
+  return paths;
 }
 
 function raceListSlug(content, countryCode) {
@@ -174,8 +208,11 @@ function main() {
     : [];
 
   const pages = [];
-  for (const routePath of readPublishedRoutePaths(distDir)) {
+  const sitemapRoutePaths = calendarPathsFromSitemaps(distDir);
+
+  for (const routePath of sitemapRoutePaths) {
     if (!isCalendarPath(routePath, nativeListPath, englishListPath)) continue;
+    if (isRedirectSource(routePath, redirectMatchers)) continue;
     const htmlPath = htmlPathForRoute(distDir, routePath);
     if (!htmlPath) {
       pages.push({ path: routePath, canonical: '', hreflang: {} });

@@ -12,6 +12,7 @@ import {
 } from './calendarScopeManifest.js';
 import {
   getBrowseCategoryEntries,
+  getIndexableBrowseCategoryEntries,
   getBrowseCityRows,
   getBrowseNeighboringRows,
   getBrowseOverviewData,
@@ -214,7 +215,7 @@ export async function listNativeScopeQueries(countryCode) {
   const locale = 'native';
   const content = loadIndexYaml(countryCode, locale);
   const overview = await getBrowseOverviewData({ countryCode, locale, content });
-  const categories = await getBrowseCategoryEntries({ countryCode, locale, content });
+  const categories = await getIndexableBrowseCategoryEntries({ countryCode, locale, content });
   const neighbors = await getLocalNeighboringRaceEntries({ countryCode, locale, content });
   const typeOptions = content.type_options ?? {};
   const queries = [{ countryCode, locale, kind: 'country' }];

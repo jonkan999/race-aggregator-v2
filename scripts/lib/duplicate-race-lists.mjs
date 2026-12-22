@@ -86,7 +86,21 @@ export function allowlistPairKey(locale, left, right) {
 }
 
 /**
- * @param {Array<{ locale: string, path: string, raceIds: string[], canonicalPath?: string }>} pages
+ * County- and city-scoped calendars are different page types (province vs town intent).
+ * A high Jaccard score here is expected and is not treated as a duplicate URL problem.
+ * Same-slug collisions are handled with region-city-overlap 308s; near-identical race sets
+ * without same slug are allowlisted per market when both pages stay indexable (see CZ pairs).
+ */
+export function isIncomparableBrowseScopePair(left, right) {
+  const leftScope = String(left.scopeKind ?? '');
+  const rightScope = String(right.scopeKind ?? '');
+  return (
+    (leftScope === 'city' && rightScope === 'county') || (leftScope === 'county' && rightScope === 'city')
+  );
+}
+
+/**
+ * @param {Array<{ locale: string, path: string, raceIds: string[], canonicalPath?: string, scopeKind?: string }>} pages
  * @param {{ threshold?: number, allowlist?: Array<{ locale: string, paths: string[] }>, redirectTo?: Map<string, string> }} [options]
  */
 export function findDuplicateRaceLists(pages, options = {}) {
@@ -109,6 +123,7 @@ export function findDuplicateRaceLists(pages, options = {}) {
       path,
       canonicalPath,
       raceIds,
+      scopeKind: page.scopeKind ? String(page.scopeKind) : '',
     });
   }
 
@@ -120,6 +135,7 @@ export function findDuplicateRaceLists(pages, options = {}) {
       if (left.locale !== right.locale) continue;
       if (left.path === right.path) continue;
       if (left.canonicalPath === right.path || right.canonicalPath === left.path) continue;
+      if (isIncomparableBrowseScopePair(left, right)) continue;
       if (allowed.has(allowlistPairKey(left.locale, left.path, right.path))) continue;
       const similarity = jaccardSimilarity(left.raceIds, right.raceIds);
       if (similarity + 1e-12 < threshold) continue;

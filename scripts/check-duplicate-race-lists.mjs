@@ -25,7 +25,7 @@ import { hasEnglishMerge, loadIndexYaml } from '../src/lib/content.ts';
 import { RACE_LIST_PAGE_SIZE } from '../src/lib/raceListConfig.ts';
 import { defaultUpcomingRaceListFilters, getRaceListSnapshot } from '../src/lib/raceListSsg.ts';
 import {
-  getBrowseCategoryEntries,
+  getIndexableBrowseCategoryEntries,
   getBrowseCityRows,
   getBrowseOverviewData,
   raceTypeSlug,
@@ -75,6 +75,7 @@ export async function collectIndexableCalendarPages(countryCode) {
       locale,
       path: getRaceListBaseHref(countryCode, locale, content),
       raceIds: await snapshotKeys(countryCode, upcoming),
+      scopeKind: 'root',
     });
 
     const overview = await getBrowseOverviewData({ countryCode, locale, content });
@@ -85,6 +86,7 @@ export async function collectIndexableCalendarPages(countryCode) {
         locale,
         path: county.href,
         raceIds: await snapshotKeys(countryCode, filters),
+        scopeKind: 'county',
       });
       const page1 = await getRaceListSnapshot(countryCode, filters, 1, RACE_LIST_PAGE_SIZE);
       const typeEntries = getScopedRaceTypeEntries({
@@ -133,7 +135,12 @@ export async function collectIndexableCalendarPages(countryCode) {
 
     for (const city of overview.cities) {
       const rows = await getBrowseCityRows(countryCode, qualifiedCityAliases(countryCode, city.key));
-      addPage(pages, seen, { locale, path: city.href, raceIds: raceKeys(rows) });
+      addPage(pages, seen, {
+        locale,
+        path: city.href,
+        raceIds: raceKeys(rows),
+        scopeKind: 'city',
+      });
     }
 
     for (const typeEntry of overview.types) {
@@ -151,7 +158,7 @@ export async function collectIndexableCalendarPages(countryCode) {
       typeSlugToKey.set(typeSlug, key.trim().toLowerCase());
     }
 
-    const categories = await getBrowseCategoryEntries({ countryCode, locale, content });
+    const categories = await getIndexableBrowseCategoryEntries({ countryCode, locale, content });
     for (const category of categories) {
       const snapshot = await getCategorySnapshot({ countryCode, category });
       addPage(pages, seen, { locale, path: category.href, raceIds: raceKeys(snapshot.rows) });

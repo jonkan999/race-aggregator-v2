@@ -71,8 +71,6 @@ const BE_QUALIFIED_CITY_NAME_PAIRS = new Set(
     ['Marke-en-Famenne', 'Marche-en-Famenne'],
     ['Sint-Gillis', 'Saint-Ghislain'],
     ['Bergen', 'Mons'],
-    ['Kwarengem', 'Quaregnon'],
-    ['Kolmontaine', 'Colfontaine'],
     ['Aarlen', 'Arlon'],
     ['Doornik', 'Tournai'],
     ['Oostende', 'Ostend'],

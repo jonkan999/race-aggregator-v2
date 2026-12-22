@@ -440,7 +440,9 @@ test('hreflang audit rejects a one-way pair and accepts a reciprocal one', () =>
     ],
     isRedirect: (pathname) => pathname === '/lobekalender/kobenhavn/',
   });
-  assert.deepEqual(fixed, []);
+  assert.ok(
+    fixed.some((line) => line.includes('backyard-ultra') && line.includes('no native hreflang')),
+  );
 
   const redirected = auditCalendarHreflang({
     nativeListPath: '/lobekalender/',

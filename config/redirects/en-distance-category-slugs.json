@@ -1,0 +1,114 @@
+{
+  "id": "en-distance-category-slugs",
+  "note": "English CZ calendar distance slugs before category_mapping used Czech labels (Maraton, Půlmaraton). sync-en-distance-slug-redirects.mjs appends new rows when labels differ from stable keys.",
+  "redirects": [
+    {
+      "source": "/en/race-calendar/all-regions/maraton",
+      "destination": "/en/race-calendar/all-regions/marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/maraton/",
+      "destination": "/en/race-calendar/all-regions/marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/maraton/:path*",
+      "destination": "/en/race-calendar/all-regions/marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/road/maraton",
+      "destination": "/en/race-calendar/all-regions/road/marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/road/maraton/",
+      "destination": "/en/race-calendar/all-regions/road/marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/road/maraton/:path*",
+      "destination": "/en/race-calendar/all-regions/road/marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/trail/maraton",
+      "destination": "/en/race-calendar/all-regions/trail/marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/trail/maraton/",
+      "destination": "/en/race-calendar/all-regions/trail/marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/trail/maraton/:path*",
+      "destination": "/en/race-calendar/all-regions/trail/marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/pulmaraton",
+      "destination": "/en/race-calendar/all-regions/half-marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/pulmaraton/",
+      "destination": "/en/race-calendar/all-regions/half-marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/pulmaraton/:path*",
+      "destination": "/en/race-calendar/all-regions/half-marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/road/pulmaraton",
+      "destination": "/en/race-calendar/all-regions/road/half-marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/road/pulmaraton/",
+      "destination": "/en/race-calendar/all-regions/road/half-marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/road/pulmaraton/:path*",
+      "destination": "/en/race-calendar/all-regions/road/half-marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/trail/pulmaraton",
+      "destination": "/en/race-calendar/all-regions/trail/half-marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/trail/pulmaraton/",
+      "destination": "/en/race-calendar/all-regions/trail/half-marathon/",
+      "permanent": true,
+      "market": "cz"
+    },
+    {
+      "source": "/en/race-calendar/all-regions/trail/pulmaraton/:path*",
+      "destination": "/en/race-calendar/all-regions/trail/half-marathon/",
+      "permanent": true,
+      "market": "cz"
+    }
+  ]
+}

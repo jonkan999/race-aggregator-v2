@@ -1,0 +1,22 @@
+{
+  "id": "ro-city-slugs",
+  "market": "ro",
+  "note": "Bucharest was the English qualified-city slug; native capital calendar lives at the same-slug county URL /calendar-alergari/bucuresti/ (city folder retired). Point legacy Bucharest slugs at the final destination, not the retired city folder.",
+  "redirects": [
+    {
+      "source": "/calendar-alergari/orase/bucharest",
+      "destination": "/calendar-alergari/bucuresti/",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/bucharest/",
+      "destination": "/calendar-alergari/bucuresti/",
+      "permanent": true
+    },
+    {
+      "source": "/calendar-alergari/orase/bucharest/:path*",
+      "destination": "/calendar-alergari/bucuresti/:path*",
+      "permanent": true
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "fr-legacy-paths",
+  "market": "fr",
+  "note": "308 migration from English browse/city path segments on the French native calendar.",
+  "redirects": [
+    {
+      "source": "/calendrier-des-courses/cities/:path*",
+      "destination": "/calendrier-des-courses/villes/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/calendrier-des-courses/browse-by-category",
+      "destination": "/calendrier-des-courses/parcourir-par-categorie/",
+      "permanent": true
+    },
+    {
+      "source": "/calendrier-des-courses/browse-by-category/",
+      "destination": "/calendrier-des-courses/parcourir-par-categorie/",
+      "permanent": true
+    },
+    {
+      "source": "/calendrier-des-courses/browse-by-category/:path*",
+      "destination": "/calendrier-des-courses/parcourir-par-categorie/:path*",
+      "permanent": true
+    }
+  ]
+}
