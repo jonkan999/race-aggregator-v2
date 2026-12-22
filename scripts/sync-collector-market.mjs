@@ -2,6 +2,10 @@
 /**
  * Copy one collector-owned market into data/countries/{code}/.
  *
+ * This overwrites the entire data/countries/{code}/ tree from race-collector-v2.
+ * Native index.yaml copy and qualified_cities.yaml fixes must land in the collector
+ * repo first or they will be lost on the next daily sync.
+ *
  * Usage: node scripts/sync-collector-market.mjs lt
  *
  * Source resolution (first match wins):
