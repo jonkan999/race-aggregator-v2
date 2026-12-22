@@ -36,9 +36,15 @@ export function normalizeQualifiedCitiesFromParsed(parsed) {
       const label = typeof entry.name === 'string' ? entry.name.trim() : '';
       if (!label) return null;
 
+      const extraAliases = Array.isArray(entry.aliases)
+        ? entry.aliases
+            .filter((value) => typeof value === 'string')
+            .map((value) => value.trim())
+            .filter(Boolean)
+        : [];
       const aliases = Array.from(
         new Set(
-          [label, entry.original_name]
+          [label, entry.original_name, ...extraAliases]
             .filter((value) => typeof value === 'string')
             .map((value) => value.trim())
             .filter(Boolean),
