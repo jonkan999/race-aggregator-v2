@@ -1023,15 +1023,13 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "13:00",
-    "location": "BestDrive, Fremmerholen, Ålesund",
-    "latitude": 62.4660459,
-    "longitude": 6.378731399999999,
-    "county": "Møre og Romsdal",
-    "nearest_city": "Ålesund",
-    "nearby_cities": [
-      "Ålesund"
-    ],
+    "start_time": null,
+    "location": "BestDrive i Fremmerholen",
+    "latitude": 60.47202399999999,
+    "longitude": 8.468945999999999,
+    "county": "Buskerud",
+    "nearest_city": "Drammen",
+    "nearby_cities": [],
     "distances": "[\"10\", \"5\"]",
     "distance_m": [
       10000,
@@ -1042,7 +1040,7 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": "Ålesundløpene",
+    "organizer": null,
     "contact": "helge@alesundloepene.no",
     "website": "https://xn--lesundlpene-w8a8w.no/vinterkarusellen/",
     "fb_link": null,
@@ -1051,16 +1049,12 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://xn--lesundlpene-w8a8w.no/vinterkarusellen/",
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Ålesund Vinterkarusell is a series of five winter races starting from BestDrive in Fremmerholen on the second Sunday of each month from November to March. Race 2 of the 2026/2027 series is on Sunday 13 December 2026. You can choose between 5 and 10 km on measured courses that run up Brusdalen and turn after 2.5 and 5 km. The 5 km also has a class for joggers without timing.",
-    "course_highlights": [
-      "Measured 5 and 10 km courses",
-      "Start from BestDrive in Fremmerholen",
-      "Medal for everyone who runs three or more races"
-    ],
-    "additional": "The 10 km starts at 13:00 and the 5 km at 13:05. There is usually little traffic on Gamle Brusdals veg, but take care at the turn-off to Hageland and wear reflectors. After the race there is squash, cola, cake and coffee in the finish area, and prizes are drawn after every race. Registration is via EQ Timing.",
+    "description": "Ålesund Winter Series consists of 5 races throughout the winter, with a shared start at 14:00 from BestDrive in Fremmerholen on the second Saturday of November, December, January, February and March. The next race in the 2025/2026 Winter Series is on Saturday, 8 November 2025. The race offers two distances, 5 and 10 km, on officially measured courses heading into Brusdalen, with turnarounds after 2.5 and 5 km. The 5 km distance includes a non-timed recreational class, and there is usually little traffic on Gamle Brusdals veg.",
+    "course_highlights": [],
+    "additional": null,
     "images": [
       {
         "number": 1,
@@ -1104,7 +1098,7 @@
       "website"
     ],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.0,
     "sources": [
       "ranking_bridge",
       "https://terminlista.kondis.no/arrangementer/vinterkarusellen-i-aalesund-2-loep-4"
@@ -1118,14 +1112,87 @@
     "supplied_at": "20261104",
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-22T09:04:31.562768+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": "no",
     "nearby_foreign_cities": [
+      "Göteborg",
+      "Västerås",
+      "Örebro",
+      "Linköping",
+      "Jönköping",
+      "Norrköping",
+      "Gävle",
+      "Borås",
+      "Eskilstuna",
+      "Halmstad",
+      "Karlstad",
+      "Mölndal",
       "Östersund",
+      "Trollhättan",
+      "Borlänge",
+      "Falun",
+      "Skövde",
+      "Uddevalla",
+      "Varberg",
+      "Motala",
+      "Majorna",
+      "Partille",
+      "Karlskoga",
+      "Lerum",
+      "Alingsås",
+      "Sandviken",
+      "Kungälv",
+      "Falkenberg",
+      "Katrineholm",
+      "Vänersborg",
+      "Björlanda",
+      "Lidköping",
+      "Enköping",
+      "Huskvarna",
+      "Värnamo",
+      "Kungsbacka",
+      "Kristinehamn",
+      "Köping",
+      "Nässjö",
+      "Falköping",
+      "Kumla",
+      "Mariestad",
+      "Hudiksvall",
+      "Ludvika",
+      "Kinna",
+      "Billdal",
+      "Tranås",
       "Arvika",
-      "Mora"
+      "Bollnäs",
+      "Strängnäs",
+      "Skoghall",
+      "Stenungsund",
+      "Sala",
+      "Mjölby",
+      "Finspång",
+      "Mora",
+      "Onsala",
+      "Söderhamn",
+      "Avesta",
+      "Fagersta",
+      "Skara",
+      "Nödinge-Nol",
+      "Lindome",
+      "Arboga",
+      "Hallstahammar",
+      "Ulricehamn",
+      "Gislaved",
+      "Eksjö",
+      "Torslanda"
     ],
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "valestrandsmarka_rundt",
@@ -4528,7 +4595,7 @@
       "Lindome",
       "Torslanda"
     ],
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "nyttarslopet_trondheim",
@@ -11835,13 +11902,13 @@
     "race_info_url": "https://liveds.datasport.pl/zawody_files/zawody12963.html",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "The Włoszakowice Charity Ultramarathon is a social off-road run organised by the Sokół gymnastics society in Włoszakowice. The 7th edition is on 31 December 2026, starting and finishing in the Włoszakowice park. The course is about 56 km, mostly on forest and dirt tracks, passing lakes Trzebidzkie, Dominickie and Moszynek and Wilson's Mound. Part of every entry fee goes to charity.",
+    "description": "The Charytatywny Ultramaraton Włoszakowice is a friendly trail run organized by the Towarzystwo Gimnastyczne Sokół in Włoszakowice. The 7th edition will take place on December 31, 2026, starting and finishing in the park in Włoszakowice. The route is about 56 km long and runs mainly through forests and along unpaved roads, passing, among other places, Lake Trzebidzkie, Lake Dominickie, the Moszynki lakes, and Wilson’s Mound. A portion of each entry fee goes to charity.",
     "course_highlights": [
-      "About 56 km on forest and dirt tracks around Włoszakowice",
+      "About 56 km through the forests and along unpaved roads of the Włoszakowice municipality",
       "Five mobile aid stations",
-      "Medal for every participant"
+      "A commemorative medal for all participants"
     ],
-    "additional": "Start at 09:00, check-in at the Sokół clubhouse (Karola Kurpińskiego 29) from 07:30 to 08:30. The course is not marked; participants receive a GPS track by email. Cut-offs at the aid stations: Boguszyn 10:45, Charbielin 12:00, Lake Dominickie 13:00, Papiernia 14:00, Krzyżowiec 15:30. Entry fee 160 PLN, of which 56 PLN goes to charity; registration on datasport.pl until 21 December 2026. Limit 25 runners and 10 cyclists, adults only, no rankings.",
+    "additional": "Start at 9:00. Check-in at the race office (T.G. Sokół headquarters, ul. Karola Kurpińskiego 29) from 7:30 to 8:30. The route is not marked; participants receive the route file by email. Cutoff times at checkpoints: Boguszyn 10:45, Charbielin 12:00, Lake Dominickie 13:00, Papiernia 14:00, Krzyżowiec 15:30. Entry fee: 160 zł, of which 56 zł goes to charity. Limit: 25 runners and 10 cyclists. Adults only; no results classification.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -11879,7 +11946,7 @@
       "Höör",
       "Svedala"
     ],
-    "content_changed_at": "20261114"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "xiv_jonavos_naujametinis_begimas",
@@ -14717,7 +14784,7 @@
       "Lindome",
       "Torslanda"
     ],
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "esbjerg_night_trail_2026_2027_esbjerg_n",
@@ -14742,9 +14809,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": "19:00",
-    "location": "Marbæk Plantage, Esbjerg, Denmark",
-    "latitude": 55.565193,
-    "longitude": 8.3186542,
+    "location": "Esbjerg",
+    "latitude": 55.476466,
+    "longitude": 8.459405,
     "county": "Syddanmark",
     "nearest_city": "Esbjerg",
     "nearby_cities": [
@@ -14768,25 +14835,23 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.sportstiming.dk/",
+    "registration_url": null,
     "race_info_url": "https://sites.google.com/view/nighttrail/startside",
-    "presumed_organizer_email": "kurt.thoroe@gmail.com",
-    "website_emails_found": [
-      "kurt.thoroe@gmail.com"
-    ],
-    "description": "Esbjerg Night Trail is a series of night races organized by Orienteringsklubben Esbjerg in collaboration with local partners. The races take place in forest areas around Esbjerg and Fanø, where participants run with headlamps during the autumn and winter seasons. The series consists of eight races, with a choice of approximately 5 km or 10 km, completed over one or two laps. The race features challenging trail terrain, with the possibility of mud and wet conditions, and focuses on good company and running experiences in the dark. After the race, refreshments are provided, and there is a chance to win sponsor prizes.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Esbjerg Night Trail is a series of trail runs in the dark with headlamps, organized by Orienteringsklubben Esbjerg together with DGI Sydvest, Lustrup/Damhus IF, SGI and Orienteringsklubben West. The 2026/2027 season has 8 races every second Wednesday, 4 before Christmas and 4 after. The races start from places in Esbjerg and on Fanø and in forests near Esbjerg. Runners do about 5 km or about 10 km in one or two laps.",
     "course_highlights": [
-      "Run through dark forests with a headlamp",
-      "Trail terrain with mud and wet conditions",
-      "Approximately 5 km or 10 km routes through forest areas around Esbjerg and Fanø"
+      "Trail running in dark forests with a headlamp",
+      "About 5 km or about 10 km in one or two laps",
+      "After Christmas the races visit Esbjerg Strandskov, Jegum Ferieland, Marbæk Plantage and the OKE clubhouse in Grådybparken"
     ],
-    "additional": "The races are typically held at 19:00, with start locations announced on Facebook shortly before each race. Participants under 15 must be accompanied by an adult. After the race, drinks are served, possibly hot, and there is a chance to win sponsor prizes from Eventyrsport. The series consists of 8 races held during autumn and winter, with start locations in Esbjerg, Fanø, and forest areas near Varde/Ribe. A headlamp is required, and trail shoes that can handle mud are recommended. Runners under 15 must be accompanied by an adult. Registration takes place via Sportstiming.",
+    "additional": "Start time is usually 19:00, and the start location is announced on Facebook a few days before each race. Registration is through Sportstiming. A good headlamp and trail shoes that can handle mud are recommended. After the race there is something to drink, and runners can win a sponsor prize from Eventyrsport.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.88,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/19386"
     ],
@@ -14863,7 +14928,7 @@
       "Eksjö",
       "Torslanda"
     ],
-    "content_changed_at": "20260914"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "naktine_kleboniskio_peda_kaunas",
@@ -15653,7 +15718,7 @@
       "Nödinge-Nol",
       "Torslanda"
     ],
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "asklopet",
@@ -34939,134 +35004,6 @@
     "content_changed_at": "20261221"
   },
   {
-    "domain_name": "bieg_urodzinowy_z_portem_gdynia_bieg_1926",
-    "name": "Bieg Urodzinowy z Portem Gdynia Bieg 1926",
-    "type": "road",
-    "type_local": "Bieg uliczny",
-    "race_dates": [
-      [
-        "20270207",
-        "20270207"
-      ],
-      [
-        "20270221",
-        "20270221"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Aleja Jana Pawła II, Gdynia, Poland",
-    "latitude": 54.3979865,
-    "longitude": 18.6057357,
-    "county": "Pomorskie",
-    "nearest_city": "Gdańsk",
-    "nearby_cities": [
-      "Gdańsk",
-      "Gdynia"
-    ],
-    "distances": "[\"10\", \"1.926\"]",
-    "distance_m": [
-      10000,
-      1926
-    ],
-    "distance_keywords": [
-      "10 km"
-    ],
-    "distance_verbose": "10 km, 1.93 km",
-    "organizer": "Gdyńskie Centrum Sportu",
-    "contact": null,
-    "website": "https://gdyniasport.pl/pl/imprezy/bieg-urodzinowy-gdyni",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "https://gdyniasport.pl/pl/imprezy/bieg-urodzinowy-gdyni",
-    "presumed_organizer_email": "sportszkolny@gdyniasport.pl",
-    "website_emails_found": [
-      "sportszkolny@gdyniasport.pl"
-    ],
-    "description": "The Birthday Run with the Port of Gdynia is an annual running event held in Gdynia and part of the Gdynia Grand Prix. The race takes place on city streets, offering participants the chance to compete over routes of varying lengths. It is open and welcoming to runners of different ability levels, and promotes physical activity and a sense of community.",
-    "course_highlights": [
-      "A street route in central Gdynia",
-      "Views of the port and coastal surroundings",
-      "A range of distances suited to different age groups and ability levels"
-    ],
-    "additional": "Information about the distance and route is from the 2026 edition.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.76,
-    "sources": [
-      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91695",
-      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=86955&bieganie",
-      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91695&bieganie"
-    ],
-    "consolidated_ids": [
-      "0a62bc4d-5cc5-4c64-84e3-d883a00c7b3e"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261114",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": "pl",
-    "nearby_foreign_cities": [
-      "Malmö",
-      "Linköping",
-      "Helsingborg",
-      "Jönköping",
-      "Norrköping",
-      "Lund",
-      "Halmstad",
-      "Växjö",
-      "Kristianstad",
-      "Kalmar",
-      "Karlskrona",
-      "Varberg",
-      "Landskrona",
-      "Nyköping",
-      "Trelleborg",
-      "Falkenberg",
-      "Visby",
-      "Ängelholm",
-      "Huskvarna",
-      "Västervik",
-      "Karlshamn",
-      "Hässleholm",
-      "Värnamo",
-      "Ystad",
-      "Eslöv",
-      "Oskarshamn",
-      "Nässjö",
-      "Ljungby",
-      "Staffanstorp",
-      "Höllviken",
-      "Höganäs",
-      "Tranås",
-      "Vetlanda",
-      "Bunkeflostrand",
-      "Nybro",
-      "Mjölby",
-      "Oxie",
-      "Ronneby",
-      "Lomma",
-      "Höör",
-      "Svedala",
-      "Oxelösund",
-      "Ulricehamn",
-      "Bjuv",
-      "Gislaved",
-      "Eksjö"
-    ],
-    "content_changed_at": "20261218"
-  },
-  {
     "domain_name": "silgan_cwiercmaraton",
     "name": "Silgan Ćwierćmaraton",
     "type": "road",
@@ -37592,132 +37529,6 @@
     "content_changed_at": "20261221"
   },
   {
-    "domain_name": "bieg_walentynkowy_run_in_sopot_ii",
-    "name": "Bieg Walentynkowy Run in Sopot II",
-    "type": "road",
-    "type_local": "Bieg uliczny",
-    "race_dates": [
-      [
-        "20270213",
-        "20270213"
-      ],
-      [
-        "20270220",
-        "20270220"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": "10:00",
-    "location": "Sopot, Poland",
-    "latitude": 54.441581,
-    "longitude": 18.5600956,
-    "county": "Pomorskie",
-    "nearest_city": "Gdynia",
-    "nearby_cities": [
-      "Gdynia",
-      "Gdańsk"
-    ],
-    "distances": "[\"5\"]",
-    "distance_m": [
-      5000
-    ],
-    "distance_keywords": [
-      "5 km"
-    ],
-    "distance_verbose": "5 km",
-    "organizer": null,
-    "contact": null,
-    "website": "https://elektronicznezapisy.pl/event/14002.html",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": "https://elektronicznezapisy.pl/event/event/14002/signup.html",
-    "race_info_url": "https://elektronicznezapisy.pl/event/event/14002.html",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Valentine’s Day Run - Grand Prix of the Tri-City 2/3 - Run in Sopot II is a cross-country race held on Sopot beach, starting near the pier. Participants run towards Gdańsk and back, enjoying scenic coastal views. The event is part of the Winter Grand Prix of Cross-Country Races in Sopot series and includes age categories for runners and Nordic walkers. The race office is located in the concert shell at Skwer Kuracyjny, and the race starts at 10:00.",
-    "course_highlights": [
-      "Cross-country route along the beach with sea views",
-      "Start and finish near the pier in Sopot",
-      "Run towards Gdańsk and back"
-    ],
-    "additional": "The participant limit is 600. The race office is located in the concert shell at Skwer Kuracyjny, before the entrance to the pier. The Nordic walking start is 5 minutes after the race start.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.76,
-    "sources": [
-      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=87413&bieganie",
-      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91700&bieganie"
-    ],
-    "consolidated_ids": [
-      "6e281fec-4bfa-403e-99cb-0f599a27a887"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261114",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": "pl",
-    "nearby_foreign_cities": [
-      "Malmö",
-      "Linköping",
-      "Helsingborg",
-      "Jönköping",
-      "Norrköping",
-      "Lund",
-      "Halmstad",
-      "Växjö",
-      "Kristianstad",
-      "Kalmar",
-      "Karlskrona",
-      "Varberg",
-      "Landskrona",
-      "Nyköping",
-      "Trelleborg",
-      "Falkenberg",
-      "Visby",
-      "Ängelholm",
-      "Huskvarna",
-      "Västervik",
-      "Karlshamn",
-      "Hässleholm",
-      "Värnamo",
-      "Ystad",
-      "Eslöv",
-      "Oskarshamn",
-      "Nässjö",
-      "Ljungby",
-      "Staffanstorp",
-      "Kinna",
-      "Höllviken",
-      "Höganäs",
-      "Tranås",
-      "Nynäshamn",
-      "Vetlanda",
-      "Bunkeflostrand",
-      "Nybro",
-      "Mjölby",
-      "Oxie",
-      "Ronneby",
-      "Lomma",
-      "Höör",
-      "Svedala",
-      "Oxelösund",
-      "Ulricehamn",
-      "Bjuv",
-      "Gislaved",
-      "Eksjö"
-    ],
-    "content_changed_at": "20261218"
-  },
-  {
     "domain_name": "xvi_bieg_gorski",
     "name": "XVI Bieg Górski",
     "type": "trail",
@@ -38420,8 +38231,8 @@
   {
     "domain_name": "bieg_walentynkowy_grand_prix_trojmiast",
     "name": "Bieg Walentynkowy - Grand Prix Trójmiast...",
-    "type": "road",
-    "type_local": "Bieg uliczny",
+    "type": "terrain",
+    "type_local": "Bieg terenowy",
     "race_dates": [
       [
         "20270214",
@@ -38431,41 +38242,48 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Gdynia, Poland",
-    "latitude": 54.518352,
-    "longitude": 18.5291932,
+    "start_time": "09:00",
+    "location": "Plaża w Orłowie, Gdynia",
+    "latitude": 54.481906,
+    "longitude": 18.5653858,
     "county": "Pomorskie",
     "nearest_city": "Gdynia",
     "nearby_cities": [
       "Gdynia",
       "Gdańsk"
     ],
-    "distances": "[]",
-    "distance_m": [],
+    "distances": "[\"2.6\", \"0.55\"]",
+    "distance_m": [
+      2600,
+      550
+    ],
     "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
+    "distance_verbose": "2.6 km, 0.55 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://elektronicznezapisy.pl/event/14961.html",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "40-50 zł",
     "price_tiers": [],
-    "registration_close_date": null,
+    "registration_close_date": "20270212",
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://elektronicznezapisy.pl/event/14961.html",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Bieg Walentynkowy (Valentine's Run) is the second of three rounds of the Grand Prix Trójmiasta 2027, held on 14 February 2027 in Gdynia. It is a cross-country beach race over 2 laps of 2.6 km. The race centre and start are 550 metres from the Orłowo pier towards Sopot. A Nordic walking race starts after the run.",
+    "course_highlights": [
+      "Beach cross-country, 2 laps of 2.6 km",
+      "Start 550 m from the Orłowo pier",
+      "Age group and team classifications"
+    ],
+    "additional": "The race office opens at 7:30, the run starts at 9:00, Nordic walking at 10:00 and the prize ceremony is at 11:30. The field is limited to 500. Online registration closes on 12 February 2027 at 8:00.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91698&bieganie"
     ],
@@ -38485,7 +38303,6 @@
       "Jönköping",
       "Norrköping",
       "Lund",
-      "Borås",
       "Halmstad",
       "Växjö",
       "Kristianstad",
@@ -38494,7 +38311,6 @@
       "Varberg",
       "Landskrona",
       "Nyköping",
-      "Motala",
       "Trelleborg",
       "Falkenberg",
       "Visby",
@@ -38531,7 +38347,7 @@
       "Gislaved",
       "Eksjö"
     ],
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "hamarkarusellen_vinter_lop_5",
@@ -40554,106 +40370,6 @@
     "content_changed_at": "20261218"
   },
   {
-    "domain_name": "botaniczna_piatka_zielona_gora",
-    "name": "Botaniczna Piątka",
-    "type": "trail",
-    "type_local": "Biegi górskie i trailowe",
-    "race_dates": [
-      [
-        "20270220",
-        "20270220"
-      ],
-      [
-        "20270227",
-        "20270227"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": "10:00",
-    "location": "Ogród Botaniczny Uniwersytetu Zielonogórskiego, Zielona Góra, Poland",
-    "latitude": 51.9206442,
-    "longitude": 15.5002592,
-    "county": "Lubuskie",
-    "nearest_city": "Zielona Góra",
-    "nearby_cities": [
-      "Zielona Góra"
-    ],
-    "distances": "[\"5\"]",
-    "distance_m": [
-      5000
-    ],
-    "distance_keywords": [
-      "5 km"
-    ],
-    "distance_verbose": "5 km",
-    "organizer": "Botaniczna Piątka",
-    "contact": null,
-    "website": "https://botaniczna5.pl/",
-    "fb_link": "https://www.facebook.com/biegiwlkp",
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "https://botaniczna5.pl/events/botaniczna-piatka-zielona-gora-edycja-jesienna-2026/",
-    "presumed_organizer_email": "botanicznapiatka@gmail.com",
-    "website_emails_found": [
-      "botanicznapiatka@gmail.com"
-    ],
-    "description": "Botaniczna Piątka is a series of cross-country races organized since 2014 by running enthusiasts who focus on the aesthetic qualities of their routes. The event takes place in scenic locations, such as the University of Zielona Góra Botanical Garden in Zielona Góra. It attracts both recreational and more experienced runners, offering a unique atmosphere and the chance to spend time actively outdoors. The organizers promote running and make cross-country routes appealing.",
-    "course_highlights": [
-      "Cross-country route through the University of Zielona Góra Botanical Garden",
-      "Scenic, attractive surroundings along the route",
-      "The autumn route follows a two-lap course"
-    ],
-    "additional": "The race takes place on a two-lap course. The organizers celebrate the 10th anniversary of Botaniczna Piątka in 2026. The event is part of a series of cross-country races held at various locations in Wielkopolska and beyond.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.66,
-    "sources": [
-      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91563&bieganie",
-      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=87573&bieganie",
-      "https://kalendarzbiegowy.pl/biegi/botaniczna-piatka-zielona-gora-edycja-zimowa/"
-    ],
-    "consolidated_ids": [
-      "5048e1e2-2c68-4c49-8669-482da2e636c2"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261114",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": "pl",
-    "nearby_foreign_cities": [
-      "Malmö",
-      "Helsingborg",
-      "Lund",
-      "Kristianstad",
-      "Karlskrona",
-      "Landskrona",
-      "Trelleborg",
-      "Karlshamn",
-      "Hässleholm",
-      "Ystad",
-      "Eslöv",
-      "Staffanstorp",
-      "Höllviken",
-      "Bunkeflostrand",
-      "Oxie",
-      "Ronneby",
-      "Lomma",
-      "Höör",
-      "Svedala",
-      "Bjuv"
-    ],
-    "content_changed_at": "20261221"
-  },
-  {
     "domain_name": "hallimaraton_su_21_2_2027_pirkkahallissa",
     "name": "Hallimaraton su 21.2.2027 Pirkkahallissa",
     "type": "other",
@@ -41502,6 +41218,132 @@
       "Eksjö"
     ],
     "content_changed_at": "20260510"
+  },
+  {
+    "domain_name": "bieg_urodzinowy_z_portem_gdynia_bieg_1926",
+    "name": "Bieg Urodzinowy z Portem Gdynia Bieg 1926",
+    "type": "road",
+    "type_local": "Bieg uliczny",
+    "race_dates": [
+      [
+        "20270221",
+        "20270221"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": null,
+    "location": "Gdynia",
+    "latitude": 54.518352,
+    "longitude": 18.5291932,
+    "county": "Pomorskie",
+    "nearest_city": "Gdynia",
+    "nearby_cities": [
+      "Gdynia",
+      "Gdańsk"
+    ],
+    "distances": "[\"10\"]",
+    "distance_m": [
+      10000
+    ],
+    "distance_keywords": [
+      "10 km"
+    ],
+    "distance_verbose": "10 km",
+    "organizer": null,
+    "contact": null,
+    "website": "https://www.gdynia.pl/mieszkaniec/sport-2,6827/bieg-urodzinowy-gdyni,600443",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://www.gdynia.pl/mieszkaniec/sport-2,6827/bieg-urodzinowy-gdyni,600443",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Bieg Urodzinowy Gdyni is a run held to mark the 101st anniversary of Gdynia receiving its city rights. It takes place on Sunday 21 February 2027. The main distance is 10 km, and the combined participant limit for all runs is 5,000.",
+    "course_highlights": [
+      "10 km run in Gdynia",
+      "A running celebration of the city's birthday",
+      "Combined limit of 5,000 participants"
+    ],
+    "additional": "Registration opened in December 2026. Until 20 December, 10 km entries were available at a promotional price.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.9,
+    "sources": [
+      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91695",
+      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=86955&bieganie",
+      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91695&bieganie"
+    ],
+    "consolidated_ids": [
+      "0a62bc4d-5cc5-4c64-84e3-d883a00c7b3e"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261114",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": "pl",
+    "nearby_foreign_cities": [
+      "Malmö",
+      "Linköping",
+      "Helsingborg",
+      "Jönköping",
+      "Norrköping",
+      "Lund",
+      "Borås",
+      "Halmstad",
+      "Växjö",
+      "Kristianstad",
+      "Kalmar",
+      "Karlskrona",
+      "Varberg",
+      "Landskrona",
+      "Nyköping",
+      "Motala",
+      "Trelleborg",
+      "Falkenberg",
+      "Visby",
+      "Ängelholm",
+      "Huskvarna",
+      "Västervik",
+      "Karlshamn",
+      "Hässleholm",
+      "Värnamo",
+      "Ystad",
+      "Eslöv",
+      "Oskarshamn",
+      "Nässjö",
+      "Ljungby",
+      "Staffanstorp",
+      "Kinna",
+      "Höllviken",
+      "Höganäs",
+      "Tranås",
+      "Nynäshamn",
+      "Vetlanda",
+      "Bunkeflostrand",
+      "Nybro",
+      "Mjölby",
+      "Finspång",
+      "Oxie",
+      "Ronneby",
+      "Lomma",
+      "Höör",
+      "Svedala",
+      "Oxelösund",
+      "Ulricehamn",
+      "Bjuv",
+      "Gislaved",
+      "Eksjö"
+    ],
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "bieg_zimowy_jarocin",
@@ -43370,6 +43212,106 @@
     "content_changed_at": "20261218"
   },
   {
+    "domain_name": "botaniczna_piatka_zielona_gora",
+    "name": "Botaniczna Piątka",
+    "type": "terrain",
+    "type_local": "Bieg terenowy",
+    "race_dates": [
+      [
+        "20270227",
+        "20270227"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": null,
+    "location": "Ogród Botaniczny Uniwersytetu Zielonogórskiego, Zielona Góra",
+    "latitude": 51.9206442,
+    "longitude": 15.5002592,
+    "county": "Lubuskie",
+    "nearest_city": "Zielona Góra",
+    "nearby_cities": [
+      "Zielona Góra"
+    ],
+    "distances": "[\"5\", \"1\", \"0.5\", \"0.3\", \"0.15\"]",
+    "distance_m": [
+      5000,
+      1000,
+      500,
+      300,
+      150
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "5 km, 1 km, 0.5 km, 0.3 km, 0.15 km",
+    "organizer": "Botaniczna Piątka",
+    "contact": null,
+    "website": "https://botaniczna5.pl/events/botaniczna-piatka-zielona-gora-edycja-zimowa-2027/",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://botaniczna5.pl/events/botaniczna-piatka-zielona-gora-edycja-zimowa-2027/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Botaniczna Piątka Zielona Góra winter edition is a 5 km run in the University of Zielona Góra Botanical Garden. The main course is made up of two loops through the garden. Alongside the main distance there are children's runs of 150 m, 300 m, 500 m and 1000 m. The race office is at Primary School No. 18 on ul. Francuska 10.",
+    "course_highlights": [
+      "5 km in the University of Zielona Góra Botanical Garden",
+      "Course of two loops",
+      "Children's runs from 150 m to 1000 m"
+    ],
+    "additional": "Entries are made through the registration form on the organizer's website, with separate forms for the main distance and the children's runs.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.9,
+    "sources": [
+      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91563&bieganie",
+      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=87573&bieganie",
+      "https://kalendarzbiegowy.pl/biegi/botaniczna-piatka-zielona-gora-edycja-zimowa/",
+      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91582&bieganie",
+      "https://kalendarzbiegowy.pl/biegi/botaniczna-piatka-mikolow-edycja-zimowa-2/"
+    ],
+    "consolidated_ids": [
+      "5048e1e2-2c68-4c49-8669-482da2e636c2"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261114",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": "pl",
+    "nearby_foreign_cities": [
+      "Malmö",
+      "Helsingborg",
+      "Lund",
+      "Kristianstad",
+      "Karlskrona",
+      "Landskrona",
+      "Trelleborg",
+      "Karlshamn",
+      "Hässleholm",
+      "Ystad",
+      "Eslöv",
+      "Staffanstorp",
+      "Höllviken",
+      "Bunkeflostrand",
+      "Oxie",
+      "Ronneby",
+      "Lomma",
+      "Höör",
+      "Svedala",
+      "Bjuv"
+    ],
+    "content_changed_at": "20261222"
+  },
+  {
     "domain_name": "11_bieg_pamieci_zolnierzy_wykletych",
     "name": "11 Bieg Pamięci Żołnierzy Wyklętych",
     "type": "road",
@@ -43922,80 +43864,6 @@
       "Eksjö"
     ],
     "content_changed_at": "20261221"
-  },
-  {
-    "domain_name": "tropem_wilczym_olsztyn",
-    "name": "Tropem Wilczym",
-    "type": "road",
-    "type_local": "Bieg uliczny",
-    "race_dates": [
-      [
-        "20270227",
-        "20270227"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
-    "start_time": null,
-    "location": "Olsztyn, Poland",
-    "latitude": 53.778422,
-    "longitude": 20.4801193,
-    "county": "Warmińsko-Mazurskie",
-    "nearest_city": "Olsztyn",
-    "nearby_cities": [
-      "Olsztyn"
-    ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
-    "organizer": null,
-    "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91567&bieganie"
-    ],
-    "consolidated_ids": [
-      "5e849607-fe89-4093-9d75-5c38b69cd883"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261218",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": "pl",
-    "nearby_foreign_cities": [
-      "Växjö",
-      "Kristianstad",
-      "Kalmar",
-      "Karlskrona",
-      "Visby",
-      "Karlshamn",
-      "Ystad",
-      "Oskarshamn",
-      "Nybro",
-      "Ronneby"
-    ],
-    "content_changed_at": "20261218"
   },
   {
     "domain_name": "sft_skane_frozen_trail",
@@ -45965,46 +45833,49 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Bydgoszcz, Poland",
-    "latitude": 53.12348040000001,
-    "longitude": 18.0084378,
+    "start_time": "12:00",
+    "location": "Muzeum Wodociągów, Las Gdański, Bydgoszcz",
+    "latitude": 53.14841699999999,
+    "longitude": 18.027719,
     "county": "Kujawsko-Pomorskie",
     "nearest_city": "Bydgoszcz",
     "nearby_cities": [
       "Bydgoszcz",
-      "Inowrocław",
-      "Toruń"
+      "Toruń",
+      "Inowrocław"
     ],
-    "distances": "[\"5\"]",
+    "distances": "[\"7\", \"1.963\"]",
     "distance_m": [
-      5000
+      7000,
+      1963
     ],
-    "distance_keywords": [
-      "5 km"
-    ],
-    "distance_verbose": "5 km",
+    "distance_keywords": [],
+    "distance_verbose": "7 km, 1.96 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://b4sportonline.pl/bieg_pamieci_tropem_wilczym",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://b4sportonline.pl/bieg_pamieci_tropem_wilczym",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "The sixth Bydgoszcz edition of the Tropem Wilczym memorial run takes place at the Water Supply Museum and the neighbouring Gdański Forest. Runners choose between 7 km and the symbolic 1963 m distance, and both start together at 12:00. A children's run is held first, and there is also a cycling ride. The event includes a race village with the army, uniformed services and re-enactors.",
+    "course_highlights": [
+      "New venue at the Water Supply Museum in Gdański Forest",
+      "Joint start for 7 km and 1963 m",
+      "Race village with uniformed services"
+    ],
+    "additional": "The race office opens at 9:00. The children's run starts at 11:30 and medals are presented at 13:00.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": true,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://kalendarzbiegowy.pl/biegi/bieg-pamieci-zolnierzy-wykletych-tropem-wilczym-bydgoszcz-2027/"
     ],
@@ -46027,6 +45898,7 @@
       "Karlskrona",
       "Landskrona",
       "Trelleborg",
+      "Visby",
       "Ängelholm",
       "Karlshamn",
       "Hässleholm",
@@ -46046,7 +45918,92 @@
       "Svedala",
       "Bjuv"
     ],
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261222"
+  },
+  {
+    "domain_name": "tropem_wilczym_olsztyn",
+    "name": "Tropem Wilczym",
+    "type": "road",
+    "type_local": "Bieg uliczny",
+    "race_dates": [
+      [
+        "20270228",
+        "20270228"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "estimated",
+    "estimated_dates": true,
+    "start_time": "12:30",
+    "location": "Park im. Janusza Kusocińskiego, Olsztyn",
+    "latitude": 53.7760348,
+    "longitude": 20.5003025,
+    "county": "Warmińsko-Mazurskie",
+    "nearest_city": "Olsztyn",
+    "nearby_cities": [
+      "Olsztyn"
+    ],
+    "distances": "[\"5\", \"2.5\", \"1.963\", \"0.7\"]",
+    "distance_m": [
+      5000,
+      2500,
+      1963,
+      700
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "5 km, 2.5 km, 1.96 km, 0.7 km",
+    "organizer": "Fundacja im. Piotra Poleskiego",
+    "contact": null,
+    "website": "https://superczas.pl/tropemwilczymolsztyn",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": "20270225",
+    "registration_url": null,
+    "race_info_url": "https://superczas.pl/tropemwilczymolsztyn",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Tropem Wilczym is the Cursed Soldiers memorial run in Olsztyn, held in Janusz Kusociński Park. The main Sport Run is 5 km, made up of two 2.5 km loops. The Family Run over 1963 m starts earlier, and the youngest run 300 m and 700 m. It is organized by the Piotr Poleski Foundation, with the Freedom and Democracy Foundation as national organizer.",
+    "course_highlights": [
+      "Sport Run of 2 x 2.5 km in Kusociński Park",
+      "Family Run over the symbolic 1963 m distance",
+      "Children's runs of 300 m and 700 m"
+    ],
+    "additional": "The race office opens at 9:30 at Primary School No. 3, ul. Kołobrzeska 13M. Finishers receive a commemorative medal.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.9,
+    "sources": [
+      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91567&bieganie"
+    ],
+    "consolidated_ids": [
+      "5e849607-fe89-4093-9d75-5c38b69cd883"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261218",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": "pl",
+    "nearby_foreign_cities": [
+      "Växjö",
+      "Kristianstad",
+      "Kalmar",
+      "Karlskrona",
+      "Visby",
+      "Karlshamn",
+      "Ystad",
+      "Oskarshamn",
+      "Nybro",
+      "Ronneby"
+    ],
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "bjorgene_lopskarusell_6_lop",
@@ -48346,8 +48303,8 @@
   {
     "domain_name": "bieg_z_okazji_dnia_kobiet_grand_prix_t",
     "name": "Bieg z okazji Dnia Kobiet — Grand Prix T...",
-    "type": "road",
-    "type_local": "Bieg uliczny",
+    "type": "terrain",
+    "type_local": "Bieg terenowy",
     "race_dates": [
       [
         "20270306",
@@ -48357,8 +48314,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Sopot, Poland",
+    "start_time": "09:00",
+    "location": "Plaża przy molo, Sopot",
     "latitude": 54.441581,
     "longitude": 18.5600956,
     "county": "Pomorskie",
@@ -48367,31 +48324,39 @@
       "Gdynia",
       "Gdańsk"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
+    "distances": "[\"5\"]",
+    "distance_m": [
+      5000
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "5 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://elektronicznezapisy.pl/event/14962/event/pricelist.html",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "25-50 PLN",
     "price_tiers": [],
-    "registration_close_date": null,
+    "registration_close_date": "20270305",
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://elektronicznezapisy.pl/event/14962/event/pricelist.html",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Bieg z okazji Dnia Kobiet (Women's Day Run) is the third and final round of the Grand Prix Trójmiasta 2027 in the RUN IN SOPOT series. It is a cross-country run of about 5 km on the beach in Sopot, starting at the pier and heading towards Gdańsk and back. A Nordic walking event over the same distance starts at 10:00 after the run. It closes the series, which also includes the Three Kings Run in Gdańsk and the Valentine's Run in Gdynia.",
+    "course_highlights": [
+      "About 5 km of beach cross-country in Sopot",
+      "Start at the pier, turnaround towards Gdańsk",
+      "Overall Grand Prix Trójmiasta awards"
+    ],
+    "additional": "The race office opens at 7:30 at the concert shell on the spa square. The limit is 500 participants, and entrants aged 65+ run free.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": true,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91699&bieganie"
     ],
@@ -48454,7 +48419,7 @@
       "Gislaved",
       "Eksjö"
     ],
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "lapland_arctic_ultra",
@@ -55568,13 +55533,13 @@
     "race_info_url": "http://maniacka.kbmaniac.pl/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Recordowa Dziesiątka is a 10 km race in Poznań, previously known as Maniacka Dziesiątka and held since 2005. The organizers promote it as the fastest 10 km race in Poland, and the course has no hills. The 23rd edition will take place in 2027. The day before, the Nocna Recordowa Piątka 5 km race is held.",
+    "description": "Recordowa Dziesiątka is a 10 km road race in Poznań, previously known as Maniacka Dziesiątka. The organizers describe it as Poland’s fastest 10-kilometer race. The event has a long tradition, dating back to the first editions of Maniacka Dziesiątka.",
     "course_highlights": [
-      "Flat course with no hills",
-      "10 km distance",
-      "The Nocna Recordowa Piątka 5 km race takes place the evening before"
+      "A fast 10 km course in Poznań",
+      "One of the most popular 10 km races in Poland",
+      "Continuing the tradition of Maniacka Dziesiątka"
     ],
-    "additional": null,
+    "additional": "The race website provides the regulations, start list, course, and information about the race-pack collection office.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -55624,7 +55589,7 @@
       "Svedala",
       "Bjuv"
     ],
-    "content_changed_at": "20261209"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "bieg_dnia_kobiet",
@@ -59324,8 +59289,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "20:00",
-    "location": "Mosina, Poland",
+    "start_time": null,
+    "location": "Mosina",
     "latitude": 52.2453492,
     "longitude": 16.8469862,
     "county": "Wielkopolskie",
@@ -59334,43 +59299,42 @@
       "Poznań",
       "Leszno"
     ],
-    "distances": "[\"10\"]",
+    "distances": "[\"10\", \"1\", \"0.3\", \"0.15\"]",
     "distance_m": [
-      10000
+      10000,
+      1000,
+      300,
+      150
     ],
     "distance_keywords": [
       "10 km"
     ],
-    "distance_verbose": "10 km",
+    "distance_verbose": "10 km, 1 km, 0.3 km, 0.15 km",
     "organizer": "Ośrodek Sportu i Rekreacji w Mosinie",
     "contact": null,
-    "website": "https://mosinskiegp.pl/index.php/iii-bieg-zimowy-po-wpn-3/",
-    "fb_link": "https://www.facebook.com/OSiRMosina/posts/1430110702458007/",
+    "website": "https://osirmosina.pl/index.php/ruszamy-z-zapisami-10-konstantynova-dycha-by-night/",
+    "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://mosinskiegp.pl/index.php/iii-bieg-zimowy-po-wpn-3/#content",
-    "presumed_organizer_email": "osir@osir.pl",
-    "website_emails_found": [
-      "osir@osir.pl",
-      "estera.wekwert@mosina.pl",
-      "osir@mosina.pl"
-    ],
-    "description": "The 11th KonstantyNOVA DYCHA by NIGHT is a unique 10-kilometer race through the scenic areas of the Konstantynowo Forest District. In 2027, its night edition will be held for the second time, with runners taking on the 10 km distance after dark and required to wear headlamps or carry flashlights. Children’s and youth races take place during the day over shorter distances tailored to different age groups. The event is inclusive and charitable, with an opportunity to support a local association when collecting race packs.",
+    "race_info_url": "https://osirmosina.pl/index.php/ruszamy-z-zapisami-10-konstantynova-dycha-by-night/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "KonstantyNOVA Dycha is a 10 km run through the scenic forests of the Konstantynowo forest district in Mosina municipality. Since 2026 the main race starts after dark, and a headlamp or torch is mandatory. Children's and youth races are held during the day. A public collection for an association from Mosina municipality takes place during the race.",
     "course_highlights": [
-      "The route passes through the scenic areas of the Konstantynowo Forest District",
-      "Night edition of the main 10 km race",
-      "Children’s and youth races over distances from 150 m to 1,000 m"
+      "10 km night run through the Konstantynowo forests",
+      "Headlamp or torch required",
+      "Children's and youth races of 150 m, 300 m and 1000 m"
     ],
-    "additional": "Children’s and youth races start at 16:30. Participants in the main race are required to have a headlamp or flashlight. When collecting race packs, participants can voluntarily support a local association by putting a donation in the collection box. The main race will take place on March 20, 2027; children’s and youth races are scheduled from 16:30. When collecting race packs, participants will be able to make a voluntary donation to support an association from the Municipality of Mosina.",
+    "additional": "Children's and youth races are grouped by year of birth. The organizer is the Sports and Recreation Centre in Mosina (OSiR Mosina).",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.87,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=87660&bieganie",
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91569&bieganie"
@@ -59406,7 +59370,7 @@
       "Svedala",
       "Bjuv"
     ],
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "40_kolobrzeska_15_stka_zaslubin",
@@ -66513,134 +66477,6 @@
     "content_changed_at": "20261114"
   },
   {
-    "domain_name": "ix_cartusia_polmaraton",
-    "name": "IX Cartusia Półmaraton",
-    "type": "road",
-    "type_local": "Bieg uliczny",
-    "race_dates": [
-      [
-        "20270328",
-        "20270328"
-      ],
-      [
-        "20270404",
-        "20270404"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Stadion Miejski, ul. 3 Maja, Kartuzy, Poland",
-    "latitude": 54.3392685,
-    "longitude": 18.2073771,
-    "county": "Pomorskie",
-    "nearest_city": "Gdańsk",
-    "nearby_cities": [
-      "Gdańsk",
-      "Gdynia"
-    ],
-    "distances": "[\"21.098\"]",
-    "distance_m": [
-      21098
-    ],
-    "distance_keywords": [
-      "Półmaraton"
-    ],
-    "distance_verbose": "Półmaraton",
-    "organizer": "Kaszuby Biegają",
-    "contact": null,
-    "website": "http://kartuzypolmaraton.pl/",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": "80 zł dla pierwszych 100 osób",
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "http://kartuzypolmaraton.pl/trasa",
-    "presumed_organizer_email": "biuro@cyklkb.pl",
-    "website_emails_found": [
-      "biuro@cyklkb.pl"
-    ],
-    "description": "The IX Cartusia Half Marathon is a prestigious race in the heart of Kashubia, combining sporting competition with the picturesque landscapes of Kashubian Switzerland and a rich historical heritage. Participants run a certified, fast course through the lakes, forests and post-glacial hills of the Kartuzy region. The start and finish are at the Municipal Stadium in Kartuzy. This event is a true celebration of running for the whole family, with a rich program and regional Kashubian cuisine. The organizers provide attractive prizes, a prize draw and a unique medal for every participant.",
-    "course_highlights": [
-      "A certified, fast course through the picturesque areas of the Kartuzy region",
-      "Route through lakes, forests and post-glacial hills",
-      "Start and finish at the Municipal Stadium in Kartuzy"
-    ],
-    "additional": "The start and finish are at the Municipal Stadium in Kartuzy at ul. 3 Maja. Full facilities are available at Primary School No. 1 (race office, bag drop, changing rooms, showers and changing areas). Safety and medical support is provided by firefighters, police, municipal police, medical staff and volunteers. Race packs include commemorative items, and participants can access a recovery area at the finish. Regional Kashubian cuisine will be available for participants to sample. Prizes will be drawn among all participants in the main race. Start and finish: Municipal Stadium in Kartuzy at ul. 3 Maja. Event facilities are to be located at Primary School No. 1; accompanying races have also been announced, including a race for preschoolers.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.72,
-    "sources": [
-      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=86892&bieganie",
-      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91609&bieganie"
-    ],
-    "consolidated_ids": [
-      "ced3214a-7add-435e-93e6-e5bb46e4d33f"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261114",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": "pl",
-    "nearby_foreign_cities": [
-      "Malmö",
-      "Linköping",
-      "Helsingborg",
-      "Jönköping",
-      "Norrköping",
-      "Lund",
-      "Borås",
-      "Halmstad",
-      "Växjö",
-      "Kristianstad",
-      "Kalmar",
-      "Karlskrona",
-      "Varberg",
-      "Landskrona",
-      "Nyköping",
-      "Trelleborg",
-      "Falkenberg",
-      "Visby",
-      "Ängelholm",
-      "Huskvarna",
-      "Västervik",
-      "Karlshamn",
-      "Hässleholm",
-      "Värnamo",
-      "Ystad",
-      "Eslöv",
-      "Oskarshamn",
-      "Nässjö",
-      "Ljungby",
-      "Staffanstorp",
-      "Kinna",
-      "Höllviken",
-      "Höganäs",
-      "Tranås",
-      "Vetlanda",
-      "Bunkeflostrand",
-      "Nybro",
-      "Mjölby",
-      "Oxie",
-      "Ronneby",
-      "Lomma",
-      "Höör",
-      "Svedala",
-      "Oxelösund",
-      "Ulricehamn",
-      "Bjuv",
-      "Gislaved",
-      "Eksjö"
-    ],
-    "content_changed_at": "20261218"
-  },
-  {
     "domain_name": "kibolska_dycha",
     "name": "Kibolska Dycha",
     "type": "road",
@@ -69630,7 +69466,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-22T09:04:39.383850+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": "no",
     "nearby_foreign_cities": [
       "Göteborg",
@@ -70066,7 +69909,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-22T09:04:43.421404+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": "no",
     "nearby_foreign_cities": [
       "Stockholm",
@@ -74731,6 +74581,128 @@
       "Ronneby"
     ],
     "content_changed_at": "20261114"
+  },
+  {
+    "domain_name": "ix_cartusia_polmaraton",
+    "name": "IX Cartusia Półmaraton",
+    "type": "road",
+    "type_local": "Bieg uliczny",
+    "race_dates": [
+      [
+        "20270404",
+        "20270404"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": "09:50",
+    "location": "Stadion Miejski, ul. 3 Maja 39, Kartuzy",
+    "latitude": 54.3392146,
+    "longitude": 18.2081912,
+    "county": "Pomorskie",
+    "nearest_city": "Gdańsk",
+    "nearby_cities": [
+      "Gdańsk",
+      "Gdynia"
+    ],
+    "distances": "[\"21.097\"]",
+    "distance_m": [
+      21097
+    ],
+    "distance_keywords": [
+      "Półmaraton"
+    ],
+    "distance_verbose": "Półmaraton",
+    "organizer": "Kaszubskie Stowarzyszenie Kultury Fizycznej / Fundacja Aktywne Kaszuby",
+    "contact": null,
+    "website": "https://www.kaszubybiegaja.pl/",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://www.kaszubybiegaja.pl/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Cartusia Półmaraton \"Śladami Kartuskich Mnichów\" is a half marathon in Kartuzy, the capital of Kashubia. The 2027 race is the tenth, jubilee edition. Start and finish are at the municipal stadium on ul. 3 Maja. The course is PZLA certified and loops through Prokowo, Pomieczyńska Huta, Szarłata and Grzybno back to Kartuzy.",
+    "course_highlights": [
+      "Certified 21.097 km half marathon course",
+      "Loop through the Kashubian villages of Prokowo, Pomieczyńska Huta, Szarłata and Grzybno",
+      "Start and finish at the Kartuzy municipal stadium"
+    ],
+    "additional": "The race is organized by Kaszubskie Stowarzyszenie Kultury Fizycznej together with Fundacja Aktywne Kaszuby. Race office is at Primary School no. 1, ul. 3 Maja 14, about 400 m from the start. Children's and youth races are held alongside.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.9,
+    "sources": [
+      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=86892&bieganie",
+      "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91609&bieganie"
+    ],
+    "consolidated_ids": [
+      "ced3214a-7add-435e-93e6-e5bb46e4d33f"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261114",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": "pl",
+    "nearby_foreign_cities": [
+      "Malmö",
+      "Linköping",
+      "Helsingborg",
+      "Jönköping",
+      "Norrköping",
+      "Lund",
+      "Borås",
+      "Halmstad",
+      "Växjö",
+      "Kristianstad",
+      "Kalmar",
+      "Karlskrona",
+      "Varberg",
+      "Landskrona",
+      "Nyköping",
+      "Trelleborg",
+      "Falkenberg",
+      "Visby",
+      "Ängelholm",
+      "Huskvarna",
+      "Västervik",
+      "Karlshamn",
+      "Hässleholm",
+      "Värnamo",
+      "Ystad",
+      "Eslöv",
+      "Oskarshamn",
+      "Nässjö",
+      "Ljungby",
+      "Staffanstorp",
+      "Kinna",
+      "Höllviken",
+      "Höganäs",
+      "Tranås",
+      "Vetlanda",
+      "Bunkeflostrand",
+      "Nybro",
+      "Mjölby",
+      "Oxie",
+      "Ronneby",
+      "Lomma",
+      "Höör",
+      "Svedala",
+      "Oxelösund",
+      "Ulricehamn",
+      "Bjuv",
+      "Gislaved",
+      "Eksjö"
+    ],
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "markowa_dwusetka",
@@ -86721,7 +86693,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "ellandaloppet",
@@ -100275,11 +100247,11 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "SV Emmerstedt 1919 e. V.",
     "contact": null,
-    "website": null,
+    "website": "https://walllauf.de/",
     "fb_link": null,
-    "ig_link": null,
+    "ig_link": "https://www.instagram.com/walllauf/",
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
@@ -100287,15 +100259,19 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "The Helmstedt city run “Rund um die Wälle” invites runners to enjoy a special city experience on Helmstedt’s historic ramparts. The event is organised by SV Emmerstedt 1919 e. V. A KIDS’ run is also part of the programme.",
+    "course_highlights": [
+      "Run on Helmstedt’s historic ramparts",
+      "Route along one of the last fully preserved rampart systems in northern Germany",
+      "A KIDS’ run complements the running programme"
+    ],
+    "additional": "The KIDS’ run has a participant limit of 150. Contact: info@walllauf.de.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.87,
     "sources": [
       "https://www.laufen.de/laufkalender/details/29-stadtlauf-rund-um-die-wälle"
     ],
@@ -100329,7 +100305,7 @@
       "Svedala",
       "Bjuv"
     ],
-    "content_changed_at": "20261012"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "harzquerung",
@@ -101892,41 +101868,51 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Poznań, Poland",
-    "latitude": 52.40567859999999,
-    "longitude": 16.9312766,
+    "start_time": "11:30",
+    "location": "Rusałka, Poznań",
+    "latitude": 52.4265609,
+    "longitude": 16.8787823,
     "county": "Wielkopolskie",
     "nearest_city": "Poznań",
     "nearby_cities": [
       "Poznań",
       "Gniezno"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Mieszana odległość",
+    "distances": "[\"10\", \"5\"]",
+    "distance_m": [
+      10000,
+      5000
+    ],
+    "distance_keywords": [
+      "10 km",
+      "5 km"
+    ],
+    "distance_verbose": "10 km, 5 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://panel.maratonczykpomiarczasu.pl/charytatywny-bieg-z-misiem2027",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "50-85 zł",
     "price_tiers": [],
-    "registration_close_date": null,
+    "registration_close_date": "20270418",
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://panel.maratonczykpomiarczasu.pl/charytatywny-bieg-z-misiem2027",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Charytatywny Bieg z Misiem is a charity run at Lake Rusałka in Poznań. The 2027 race is the tenth edition. Runners choose between 10 km and 5 km, there is a 5 km Nordic walking class, and there are children's and youth races. The entry fee is a donation to the Przedszkolni Przyjaciele association.",
+    "course_highlights": [
+      "10 km and 5 km runs with a shared start at 11:30",
+      "Children's and youth races from 100 m to 1200 m by birth year",
+      "Limit of 600 adults and 300 children"
+    ],
+    "additional": "The fee for 5 km, 10 km and 5 km Nordic walking rises with the order of entry, from 70 zł to 85 zł. Children and youth pay 50 zł. Registration is open until 18 April 2027. Time limits are 1:45 for 10 km and 1:00 for 5 km.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91546&bieganie"
     ],
@@ -101948,6 +101934,7 @@
       "Karlskrona",
       "Landskrona",
       "Trelleborg",
+      "Ängelholm",
       "Karlshamn",
       "Hässleholm",
       "Ystad",
@@ -101963,7 +101950,7 @@
       "Svedala",
       "Bjuv"
     ],
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "balsta_stadslopp",
@@ -106811,87 +106798,50 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": "18:00",
-    "location": "Teieskogen, Tønsberg, Vestfold, Norway",
-    "latitude": 59.2562406,
-    "longitude": 10.3946744,
+    "location": "Teie skole, Teieskogen, Tønsberg",
+    "latitude": 59.25216529999999,
+    "longitude": 10.4027448,
     "county": "Vestfold",
     "nearest_city": "Fredrikstad",
     "nearby_cities": [
       "Fredrikstad",
       "Skien"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Blandet distanse",
-    "organizer": null,
+    "distances": "[\"6.9\", \"4.6\", \"2.3\"]",
+    "distance_m": [
+      6900,
+      4600,
+      2300
+    ],
+    "distance_keywords": [
+      "5 km"
+    ],
+    "distance_verbose": "6.9 km, 4.6 km, 2.3 km",
+    "organizer": "Bedriftsidretten i Vestfold",
     "contact": null,
     "website": "https://vestfold.bedriftsidretten.no/p/34653/vestfold-loepskarusell",
-    "fb_link": "https://www.facebook.com/groups/1123372387683851",
+    "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [
-      {
-        "distance": "Sesongkort",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "900 kr",
-            "deadline": "20261231",
-            "description": "900 kr for medlemmer frem til 31.12.26."
-          },
-          {
-            "label": "tier_2",
-            "price": "1200 kr",
-            "deadline": "20261231",
-            "description": "1200 kr. for ikke medlemmer frem til 31.12.26."
-          }
-        ],
-        "late_fee": {
-          "price": "960 kr",
-          "deadline": "20270526"
-        }
-      },
-      {
-        "distance": "Sesongkort ikke medlemmer",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "1200 kr",
-            "deadline": "20261231",
-            "description": "1200 kr. for ikke medlemmer frem til 31.12.26."
-          }
-        ],
-        "late_fee": {
-          "price": "1260 kr",
-          "deadline": "20270526"
-        }
-      }
-    ],
-    "registration_close_date": "20270526",
-    "registration_url": "https://eqtiming.com",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
     "race_info_url": "https://vestfold.bedriftsidretten.no/p/34653/vestfold-loepskarusell",
-    "presumed_organizer_email": "vestfold@bedriftsidrett.no",
-    "website_emails_found": [
-      "pia.grongaard@bedriftsidretten.no",
-      "vestfold@bedriftsidrett.no",
-      "medlemsservice@bedriftsidretten.no",
-      "christinemoen.hansen@bedriftsidretten.no",
-      "Petter.kjaernes@bedriftsidretten.no"
-    ],
-    "description": "Vestfold Running Series is a series of eight races in the Tønsberg region, offering running enjoyment, community, and a great atmosphere for all levels. Each race has two distances, and participants can choose to enter individual races or buy a season pass for all the races at a discounted price. The races start at 18:00 and use electronic timing via EQ Timing. The courses run through beautiful surroundings in different areas, such as Teieskogen, with the start and finish at the play area by Teie School.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Vestfold løpskarusell 2027 is a series of eight races in the Tønsberg region, and this race takes place in Teieskogen. Start and finish are at the playground by Teie school, and the course is a 2.3 km lap that can be run once, twice or three times. All races start at 18:00 and use electronic timing by EQ Timing. You can enter single races or buy a season card for all eight.",
     "course_highlights": [
-      "Two distances per race, with varying lengths from 2.3 km to 6.9 km in Teieskogen",
-      "Start and finish at the play area by Teie School",
-      "Electronic timing via EQ Timing"
+      "Laps of 2.3 km, 4.6 km or 6.9 km in Teieskogen",
+      "Start and finish at the Teie school playground",
+      "Electronic timing by EQ Timing"
     ],
-    "additional": "Season-pass participants collect their race number at the first race, while single-race participants can collect theirs at the race office 10 minutes before the start. The season pass must be kept throughout the series. Course descriptions and profiles are available in the Facebook group. Everyone can take part, regardless of level, and participants are encouraged to bring friends, colleagues, or family.",
+    "additional": "A season card for all eight races costs 1200 kr for non-members and 900 kr for members until 31.12.26, then 1260 kr and 960 kr. The season card is handed out at the first race. Course description and profile are in the Facebook group.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.05,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/vestfold-loepskarusell-3-loep-esskoskogen-2",
       "https://terminlista.kondis.no/arrangementer/vestfold-loepskarusell-4-loep-teieskogen-2",
@@ -107048,7 +106998,7 @@
       "Kungsängen",
       "Torslanda"
     ],
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "sordalskarusellen_kringsjalopet",
@@ -107064,10 +107014,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "19:00",
-    "location": "Lillehammer, Innlandet, Norway",
-    "latitude": 61.1152713,
-    "longitude": 10.4662306,
+    "start_time": null,
+    "location": "Nordre Ål skole, Lillehammer",
+    "latitude": 61.13282770000001,
+    "longitude": 10.4653058,
     "county": "Innlandet",
     "nearest_city": "Lillehammer",
     "nearby_cities": [
@@ -107082,31 +107032,31 @@
       "3000 meter"
     ],
     "distance_verbose": "3000 meter",
-    "organizer": null,
+    "organizer": "Gudbrandsdal Politi IL",
     "contact": null,
     "website": "https://www.litrim.no/p/9281/kringsjalopet",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
-    "registration_close_date": "20270428",
-    "registration_url": "https://www.litrim.no/next/p/9281/kringsjalopet",
-    "race_info_url": "https://www.litrim.no/next/p/9281/kringsjalopet",
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://www.litrim.no/p/9281/kringsjalopet",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Kringsjåløpet is a traditional race that has been held since 1984 and marks the start of Sørdalskarusellen. The race takes place in Lillehammer on a measured 3 km course featuring varied terrain through residential areas, footpaths and wooded sections. The event offers both a mass start and virtual participation, attracting recreational and competitive runners of all ages. It is a relaxed and enjoyable fitness event with a great atmosphere and many participants and spectators. The start is at the intersection of Gamle Kringsjåvei and Håkon Håkonsensveg, and the finish is at Nordre Ål school.",
+    "description": "Kringsjåløpet is a measured 3 km race in Lillehammer and the first race of the Sørdalskarusellen series. It was first held in 1984 as part of Gatekarusellen, and since 2001 it has opened Sørdalskarusellen. Gudbrandsdal Politi IL has always been the organizer. The course runs through residential streets, footpaths and Ekromskogen woods.",
     "course_highlights": [
-      "Measured 3 km course with 25 metres of elevation gain",
-      "The course passes through residential areas, footpaths and wooded sections",
-      "Start and finish at Nordre Ål school in Lillehammer"
+      "Measured 3 km",
+      "Start at the junction of Gamle Kringsjåvei and Håkon Håkonsensveg",
+      "Finish at Nordre Ål school"
     ],
-    "additional": "Race bibs can be collected the day before at Sport1 Lillehammer, Kirkegata 55, from 12:00 to 18:00, and on race day at Nordre Ål Barneskole from 18:45. There is limited parking near the race area, so walking is recommended. Sport1 Lillehammer offers Sørdalskarusellen participants a 15% discount and will also hold a Hoka shoe demo during the event. Sport1 will provide Fuel sports drink at the finish. The prize-giving takes place after everyone has finished. The race offers both a mass start and virtual participation.",
+    "additional": "The course follows Gamle Kringsjåvei north past Nordre Ål school, through the tunnel to Kringsjåvegen, on towards Balberg and down the footpath to Ekromskogen, before returning via Teigveien to the finish at Nordre Ål school.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.05,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/soerdalskarusellen-2025-kringsjaaloepet-2027-04-28"
     ],
@@ -107235,7 +107185,7 @@
       "Kungsängen",
       "Torslanda"
     ],
-    "content_changed_at": "20261104"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "bolerstafetten",
@@ -108395,13 +108345,13 @@
     "race_info_url": "https://kungsorssk.se/bjornlunken/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Björnlunken är ett terränglopp i Kungsör som arrangeras ideellt av Kungsörs Sportklubb. Banan går längs den tallbevuxna rullstensåsen mellan Alberga och Kungsör, på stigar och grusvägar med lagom kupering och några mer tekniska partier. Löparna väljer mellan 18,3 km, 10 km och 5,5 km, och det finns även MTB, Björnlunken Jr för barn och ungdomar 0 till 13 år samt Dagens Dubbel med MTB och valfri löpdistans. Allt överskott går till föreningens barn- och ungdomsverksamhet.",
+    "description": "Björnlunken är ett terränglopp i skogarna runt Kungsör med lång tradition. Banan går längs den tallbevuxna rullstensåsen mellan Alberga och Kungsör, med lagom kupering och några mer tekniska partier. Löparna väljer mellan 18,3 km, 10 km och 5,5 km, och barn och ungdomar springer Björnlunken Jr. Loppet arrangeras ideellt av Kungsörs Sportklubb.",
     "course_highlights": [
-      "Terräng längs rullstensåsen mellan Alberga och Kungsör",
-      "Löpning på 18,3 km, 10 km och 5,5 km samt MTB",
-      "Dagens Dubbel kombinerar MTB och valfri löpdistans"
+      "Klassisk terränglöpning längs rullstensåsen mellan Alberga och Kungsör",
+      "Tre löpdistanser: 18,3, 10 och 5,5 km",
+      "Dagens Dubbel: MTB plus valfri löpdistans"
     ],
-    "additional": "Tävlingsplatsen är Lockmora i Kungsör. Den som efteranmäler sig hämtar nummerlappen vid målet i Lockmora innan bussen går. Kontakt: info@kungsorssk.se.",
+    "additional": "Start och mål är vid Lockmora i Kungsör. Allt överskott går till föreningens barn- och ungdomsverksamhet, framför allt inom MTB.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -108429,7 +108379,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20260429"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "pop_up_run_akulla_bokskogar",
@@ -109466,8 +109416,8 @@
   {
     "domain_name": "1_mailopet",
     "name": "1. mailøpet",
-    "type": "trail",
-    "type_local": "Trail/Fjelløp",
+    "type": "terrain",
+    "type_local": "Terreng",
     "race_dates": [
       [
         "20270501",
@@ -109478,80 +109428,49 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": "13:00",
-    "location": "Olivinhallen, Åheim, Vanylven, Norway",
+    "location": "Olivinhallen, Åheim",
     "latitude": 62.035973,
     "longitude": 5.5309655,
     "county": "Møre og Romsdal",
     "nearest_city": "Ålesund",
     "nearby_cities": [],
-    "distances": "[\"3\", \"0.9\", \"0.46\", \"0.22\"]",
+    "distances": "[\"3\", \"0.9\", \"0.67\", \"0.46\", \"0.22\"]",
     "distance_m": [
       3000,
       900,
+      670,
       460,
       220
     ],
     "distance_keywords": [
       "3000 meter"
     ],
-    "distance_verbose": "3000 meter, 0.9 km, 0.46 km, 0.22 km",
+    "distance_verbose": "3000 meter, 0.9 km, 0.67 km, 0.46 km, 0.22 km",
     "organizer": "Åheim IL",
     "contact": null,
     "website": "https://www.aaheim.no/p/86983/1.mai-loepet---info",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "70–180 kr",
-    "price_tiers": [
-      {
-        "distance": "alle distanser",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "180 kr",
-            "deadline": "20270429",
-            "description": "Junior, senior, veteran  kr. 180"
-          },
-          {
-            "label": "tier_2",
-            "price": "120 kr",
-            "deadline": "20270429",
-            "description": "Jenter og gutar 13-18 år kr. 120"
-          },
-          {
-            "label": "tier_3",
-            "price": "70 kr",
-            "deadline": "20270429",
-            "description": "Jenter og gutar 5-12 år  kr. 70"
-          }
-        ],
-        "late_fee": {
-          "price": "50 kr",
-          "deadline": "20270501"
-        }
-      }
-    ],
-    "registration_close_date": "20270429",
-    "registration_url": "https://www.aaheim.no/register/apply/application",
+    "price_range": "70-180 kr",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
     "race_info_url": "https://www.aaheim.no/p/86983/1.mai-loepet---info",
-    "presumed_organizer_email": "jon.sivert@gmail.com",
-    "website_emails_found": [
-      "jon.sivert@gmail.com",
-      "olemkv@gmail.com",
-      "lenalandsverk69@gmail.com"
-    ],
-    "description": "Welcome to the 64th May 1st Race in Åheim, a traditional cross-country race starting and finishing at Olivinhallen. The race offers several distances for different age groups, from the youngest recruits to seniors and veterans. The event has a friendly atmosphere, with a kiosk, cakes, a tombola and prize-giving after the race. The senior, junior and veteran races start at 13:00, while the recruits start at around 14:05.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The 1 May race in Åheim is a traditional cross-country race with start and finish at Olivinhallen. Seniors, juniors and veterans run 3000 metres, and there are shorter courses for girls and boys aged 5 to 18. Seniors, juniors and veterans start first at 13:00, and the youngest start from about 14:05. There is a kiosk and a cake raffle, and prizes are awarded at 15:30.",
     "course_highlights": [
-      "Cross-country race starting and finishing at Olivinhallen",
-      "Several distances from 220 metres to 3,000 metres",
-      "Courses for all age groups, including seniors, juniors, veterans and recruits"
+      "3000 metres for seniors, juniors and veterans",
+      "Youth courses of 900, 670, 460 and 220 metres",
+      "Start and finish at Olivinhallen"
     ],
-    "additional": "The start and finish are at Olivinhallen, which also has the event office and changing rooms. Payment can be made by bank transfer, VIPPS or in person, but VIPPS payment does not count as registration. A paid athletics licence for ages 13 and up gives a NOK 20 discount on registration. Perpetual trophies are awarded to women and men; they must be won three times to be kept permanently. Earlier information states that late registration on race day costs an extra NOK 50; prices and practical details for 2027 have not been confirmed.",
+    "additional": "Olivinhallen has the race office and changing rooms. Entry fees are paid by bank transfer, Vipps or on the day, but a Vipps payment does not count as an entry. A paid athletics licence for ages 13 and up gives 20 kr off. Late entry on race day costs 50 kr extra. There are challenge trophies for women and men, kept permanently after three wins.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.88,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/1-mailoepet",
       "https://live.eqtiming.com/66857#dashboard"
@@ -109570,7 +109489,7 @@
       "Arvika",
       "Mora"
     ],
-    "content_changed_at": "20261104"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "sundvolden_challenge",
@@ -111214,8 +111133,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "13:30",
-    "location": "Tjugum Church, Balestrand, Norway",
+    "start_time": null,
+    "location": "Tjugum kirke, Balestrand",
     "latitude": 61.2149799,
     "longitude": 6.5436483,
     "county": "Vestland",
@@ -111233,91 +111152,25 @@
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [
-      {
-        "distance": "Individuell konkurranse",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "100 kr",
-            "deadline": "20270430",
-            "description": "13-16 år for medlemmar i BIL med heilårslisens"
-          },
-          {
-            "label": "tier_2",
-            "price": "130 kr",
-            "deadline": "20270430",
-            "description": "13-16 år for medlemmar i BIL med eingongslisens ( kr.30)"
-          },
-          {
-            "label": "tier_3",
-            "price": "200 kr",
-            "deadline": "20270430",
-            "description": "13-22 år med heilårslisens"
-          },
-          {
-            "label": "tier_4",
-            "price": "230 kr",
-            "deadline": "20270430",
-            "description": "13-22 år med eingongslisens (kr. 30)"
-          },
-          {
-            "label": "tier_5",
-            "price": "400 kr",
-            "deadline": "20270430",
-            "description": "23 år og eldre med heilårslisens"
-          }
-        ],
-        "late_fee": {
-          "price": "540 kr",
-          "deadline": "20270501"
-        }
-      },
-      {
-        "distance": "Stafett",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "100 kr",
-            "deadline": "20270430",
-            "description": "Startpengar konkurranse stafett kr 100,- Stafett 11-12 år (f. 2015 og 2014)"
-          },
-          {
-            "label": "tier_2",
-            "price": "200 kr",
-            "deadline": "20270430",
-            "description": "Stafett 13-16 år (f.2013-2010) - M/K eller M+K."
-          },
-          {
-            "label": "tier_3",
-            "price": "400 kr",
-            "deadline": "20270430",
-            "description": "Stafett 17 år >"
-          }
-        ],
-        "late_fee": null
-      }
-    ],
-    "registration_close_date": "20270501",
-    "registration_url": "https://esefjorden.no/?lop=1&side=8",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
     "race_info_url": "https://esefjorden.no/?lop=1",
-    "presumed_organizer_email": "esefjorden.rundt@esefjorden.no",
-    "website_emails_found": [
-      "esefjorden.rundt@esefjorden.no"
-    ],
-    "description": "Esefjorden Rundt is a beautiful 8.5 km road race on asphalt, with no major elevation changes, around Esefjorden, part of the National Tourist Routes. The race starts at Tjugum Church and finishes at the Balahaugen festival grounds, near the centre of Balestrand. The event has a long tradition and attracts recreational runners and competitive runners of all ages, with a festive atmosphere and beautiful scenery, including the mountains Tjugatoten and Keipen around the fjord. Participants can take a shuttle boat from the centre of Balestrand to the start area, making for a unique experience.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Esefjorden Rundt is an 8.5 km road race around the Esefjord in Balestrand, where the road marks the start of one of Norway's National Tourist Routes. The course is on asphalt without much elevation change. Both the recreational and the competitive classes start at Tjugum church, and the finish is at the Balahaugen festival ground about 1 km from the centre. Runners can take a shuttle boat from Holmen in Balestrand centre across the fjord to the start.",
     "course_highlights": [
-      "8.5 km asphalt course with no major elevation changes",
-      "Starts at Tjugum Church and finishes at the Balahaugen festival grounds",
-      "The course goes around Esefjorden, part of the National Tourist Routes, with beautiful mountain views"
+      "8.5 km on asphalt around the Esefjord",
+      "Shuttle boat from Balestrand centre to the start at Tjugum church",
+      "Finish at the Balahaugen festival ground"
     ],
-    "additional": "Shuttle boats run between Holmen (Balestrand town centre) and Tjugum (the start area) from 09:00 to 16:00. Boat transport ends at 16:00. Shuttle boat tickets cost NOK 80 for adults, NOK 40 for children under 15, and NOK 200 for a family. Parking is available at the finish area, in the town centre, at Tjugum Church and at Bygdahuset. The relay competition has three legs, with a map available. Race numbers must be collected at Tjugum Church within the specified times. A licence is required for participants aged 13 to 80, with a one-time licence available when registering. Recreational and competitive categories. A shuttle boat from Holmen in Balestrand town centre to Tjugum is an option; the finish area at Balahaugen is about 1 km from the town centre.",
+    "additional": "There is a recreational class and a competitive class. The organizer is Balestrand Idrettslag.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.92,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/esefjorden-rundt-2027-05-01"
     ],
@@ -111357,7 +111210,7 @@
       "Nödinge-Nol",
       "Torslanda"
     ],
-    "content_changed_at": "20261104"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "sa_lopet",
@@ -111744,8 +111597,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "10:00",
-    "location": "Skattekista, Lampeland, Flesberg, Norway",
+    "start_time": null,
+    "location": "Skattekista, Lampeland, Flesberg",
     "latitude": 59.8384957,
     "longitude": 9.5724938,
     "county": "Buskerud",
@@ -111759,53 +111612,31 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "6.7 km",
-    "organizer": "Backyard Norge",
+    "organizer": null,
     "contact": null,
     "website": "https://www.backyardultra.no/lampeland/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "600–700 kr, pluss gebyrer",
-    "price_tiers": [
-      {
-        "distance": "Backyard",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "600 NOK",
-            "deadline": null,
-            "description": "600 NOK – 50 første"
-          },
-          {
-            "label": "tier_2",
-            "price": "700 NOK",
-            "deadline": null,
-            "description": "700 NOK – etter 50 første"
-          }
-        ],
-        "late_fee": {
-          "price": "700 NOK + 25 kr adm. + 3% transaksjonsgebyr",
-          "deadline": "20270501"
-        }
-      }
-    ],
-    "registration_close_date": "20270501",
-    "registration_url": "https://www.backyardultra.no/lampeland/#ajax-content-wrap",
+    "price_range": "700 kr + gebyr",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
     "race_info_url": "https://www.backyardultra.no/lampeland/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Backyard Lampeland is a unique ultrarun held in Lampeland, Flesberg. The race consists of a gently undulating 6.7 km loop run every hour on the hour, with a maximum of twelve laps in total. Participants must start each lap to continue, and the last runner to start wins the race. The event has a social focus and a low barrier to entry, with a rest area, refreshments and changing rooms available. Everyone who completes 12 laps receives a cup, and those who run the ultra distance receive a Norwegian-made wooden medal.",
+    "description": "Backyard Lampeland is a backyard ultra at Lampeland in Flesberg. Runners cover a gently hilly 6.7 km loop every hour on the hour, with a maximum of twelve loops. Anyone who misses the next start is out, and the last runner able to start wins. If several runners remain on the last loop, the first to finish wins. The event is social with a low threshold to take part.",
     "course_highlights": [
-      "Gently undulating 6.7 km loop per lap",
-      "Maximum of 12 laps, 80.4 km in total",
-      "The race starts every hour on the hour"
+      "Gently hilly 6.7 km loop",
+      "Maximum twelve loops, 80.4 km in total",
+      "New start every hour on the hour"
     ],
-    "additional": "You must bring your own cup. A reflective vest and headlamp are required if visibility is poor on the final lap. Baked goods, snacks, coffee, water and sausages are available after the seventh lap. A rest area and changing rooms are available in the hall. Maximum 500 participants. Bib collection is Friday 15:00–20:00 and Saturday 08:00–09:15 at Friluftsbua by Lampeland Hotel, or in the hall by the start from 09:30. Use of a race belt for your bib is recommended. The start and finish are at Skattekista, the school and multipurpose hall in Lampeland. Maximum 500 participants.",
+    "additional": "Entry is 700 kr plus an admin fee. Maximum 500 participants. Bibs are handed out at Friluftsbua next to Lampeland Hotel on Friday 15-20 and Saturday 08-09:15, or in the hall at the start from 09:30. Your own cup is mandatory, and a reflective vest and headlamp are required in poor visibility on the last loop. There is a rest area and changing rooms in the hall.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.94,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/backyard-lampeland-ultra-2"
     ],
@@ -111942,7 +111773,7 @@
       "Kungsängen",
       "Torslanda"
     ],
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "grue_halvmaraton_inkl_nm_10_km",
@@ -111959,9 +111790,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Grue, Innlandet, Norway",
-    "latitude": 60.4490066,
-    "longitude": 12.1271282,
+    "location": "Kirkenær, Grue",
+    "latitude": 60.4577642,
+    "longitude": 12.0604581,
     "county": "Innlandet",
     "nearest_city": "Kongsvinger",
     "nearby_cities": [
@@ -111977,31 +111808,31 @@
       "10 km"
     ],
     "distance_verbose": "Halvmaraton, 10 km",
-    "organizer": null,
+    "organizer": "Grue Idrettslag",
     "contact": null,
-    "website": "http://www.grueil.no/",
+    "website": "https://gruehalvmaraton.no/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "http://www.grueil.no/",
+    "race_info_url": "https://gruehalvmaraton.no/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Grue Half Marathon is held in Kirkenær in Grue and offers a half marathon and a 10 km race. The course is described as flat and fast, and both distances have previously been AIMS-certified at A level. In 2027, the Norwegian Championships in the 10 km are part of the event.",
+    "description": "Grue Halvmaraton is organized by Grue Idrettslag in Kirkenær in Grue and offers a flat and fast 21.1 km half marathon. From 2027 the 10 km Gruemila is again part of the event, and in 2027 the 10 km is the Norwegian road championship. There is also a children's race.",
     "course_highlights": [
-      "Flat and fast course",
-      "Half marathon and 10 km at the same event",
-      "The 10 km race will host the Norwegian Championships in 2027"
+      "Flat and fast half marathon through Grue",
+      "Norwegian 10 km road championship on 1 May 2027",
+      "Children's race"
     ],
-    "additional": "Previous editions have started and finished in Kirkenær. The information about course certification refers to a previous edition.",
+    "additional": "Gruemila was held as a separate race later in the season in the two previous years, but from 2027 it is held together with Grue Halvmaraton on 1 May.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.62,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/77195#dashboard",
       "https://terminlista.kondis.no/arrangementer/grue-halvmaraton-inkl-nm-10-km"
@@ -112144,7 +111975,7 @@
       "Kungsängen",
       "Torslanda"
     ],
-    "content_changed_at": "20261104"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "perselopet_50_km_100_km_maraton",
@@ -113647,8 +113478,8 @@
   {
     "domain_name": "grenland_hinderlop",
     "name": "Grenland Hinderløp",
-    "type": "terrain",
-    "type_local": "Terreng",
+    "type": "other",
+    "type_local": "Annet",
     "race_dates": [
       [
         "20270501",
@@ -113658,10 +113489,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "10:00",
-    "location": "Porsgrunn, Telemark, Norway",
-    "latitude": 59.1385567,
-    "longitude": 9.6555147,
+    "start_time": null,
+    "location": "Skien Fritidspark, Moflatvegen 38, Skien",
+    "latitude": 59.1864591,
+    "longitude": 9.5960547,
     "county": "Telemark",
     "nearest_city": "Skien",
     "nearby_cities": [
@@ -113680,58 +113511,27 @@
     "contact": null,
     "website": "https://telemark.bedriftsidretten.no/p/73041/grenland-hinderloep",
     "fb_link": null,
-    "ig_link": "https://www.instagram.com/grenland_hinderlop/",
+    "ig_link": null,
     "price_range": null,
-    "price_tiers": [
-      {
-        "distance": "1,5km KIDS (6-10 år)",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "190 kr",
-            "deadline": null,
-            "description": "1,5km KIDS (6-10år), uten tid kr. 190,-. (Voksen må følge med rundt og bistå der det trengs)."
-          }
-        ],
-        "late_fee": null
-      },
-      {
-        "distance": "4km TWEENS (11-14 år)",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "290 kr",
-            "deadline": null,
-            "description": "4km TWEENS (11-14år), uten tid og påkrevd følge med voksen kr. 290,-"
-          }
-        ],
-        "late_fee": null
-      }
-    ],
+    "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://telemark.bedriftsidretten.no/next/p/87694/priser",
+    "registration_url": null,
     "race_info_url": "https://telemark.bedriftsidretten.no/p/73041/grenland-hinderloep",
-    "presumed_organizer_email": "doksenholt@gmail.com",
-    "website_emails_found": [
-      "doksenholt@gmail.com",
-      "telemark@bedriftsidrett.no",
-      "Thomas.Stornes@bedriftsidretten.no",
-      "medlemsservice@bedriftsidretten.no",
-      "cathrine.korslund@bedriftsidretten.no"
-    ],
-    "description": "Grenland Obstacle Run is an obstacle race held at Skien Leisure Park, where participants can challenge themselves on a course of approximately 4 km with around 20 varied obstacles. You can choose to run one lap (4 km) or two laps (8 km). The course is designed so that everyone can get through the obstacles, with alternative tasks available for obstacles that are too difficult. The event is suitable for both individual participants and teams of 4–5 people, and encourages achievement, cooperation and team building. The start and finish are at the ice rink outside the indoor ice arena. The event has an inclusive, fun focus, with challenges involving mud, water and heavy lifting.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Grenland Hinderløp is an obstacle race at Skien Fritidspark on a course of about 4 km with around 20 obstacles of different sizes and difficulty. Participants choose one lap of 4 km or two laps of 8 km. You can take part alone or in a team of 4-5 people. If an obstacle is too hard, you can do another task instead.",
     "course_highlights": [
-      "Approximately 4 km course with around 20 obstacles of varying size and difficulty",
-      "Choose one or two laps (4 km or 8 km); obstacles are repeated on the longer course",
-      "Start and finish at the ice rink outside the indoor ice arena at Skien Leisure Park"
+      "About 20 obstacles per lap, with water, mud, heavy lifts and pulls",
+      "One lap of 4 km or two laps of 8 km",
+      "Individual or team of 4-5 people"
     ],
-    "additional": "The start and finish are at the ice rink outside the indoor ice arena at Skien Leisure Park. The course has around 20 obstacles of varying difficulty. Participants can compete individually or in teams of 4–5 people. Teams have the opportunity to build teamwork and cooperate. Participants can complete alternative tasks if an obstacle is too difficult. The event is held at the same time as an athletics meet and other activities in the area, attracting a good number of spectators. Previous editions have included a separate 1.5 km KIDS class.",
+    "additional": "The organizer is Telemark bedriftsidrettskrets. Companies can get one combined invoice for their participants.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.78,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/grenland-hinderloep-2027-05-01"
     ],
@@ -113883,7 +113683,7 @@
       "Kungsängen",
       "Torslanda"
     ],
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "breimsmila",
@@ -113977,7 +113777,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Kulturtorvet, Vigeland, Lindesnes, Norway",
+    "location": "Kulturtorvet, Vigeland",
     "latitude": 58.0843691,
     "longitude": 7.304979200000001,
     "county": "Agder",
@@ -113985,39 +113785,41 @@
     "nearby_cities": [
       "Kristiansand"
     ],
-    "distances": "[\"10\"]",
+    "distances": "[\"10\", \"3\"]",
     "distance_m": [
-      10000
+      10000,
+      3000
     ],
     "distance_keywords": [
-      "10 km"
+      "10 km",
+      "3000 meter"
     ],
-    "distance_verbose": "10 km",
+    "distance_verbose": "10 km, 3000 meter",
     "organizer": "IL Giv Akt",
     "contact": null,
     "website": "https://audnamila.no/",
-    "fb_link": "https://www.facebook.com/events/r%C3%A5dhusveien-vigeland/audnamila-2026/1939954184064265/",
+    "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://audnamila.no/#content",
+    "race_info_url": "https://audnamila.no/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Audnamila is a running event in Vigeland for all ages and abilities, with the start and finish at Kulturtorvet. The race offers fast routes along the Audna River and through beautiful areas such as Roland, Fossmoen and Bustad. Distances include 10 km, 3 km and a children’s race, all set in scenic surroundings with varied terrain. IL Giv Akt is the organizer and welcomes everyone to a running festival with great opportunities for both competition and recreational running.",
+    "description": "Audnamila is a running festival in Vigeland on Saturday 1 May 2027, organised by IL Giv Akt. There are distances for all ages, with start and finish at Kulturtorvet. The fast 10 km course follows the Audna river up past Roland and Fossmoen, crosses the suspension bridge to Bustad and returns over the bridge to Kulturtorvet. There is also a fast 3 km and a kids' race around the town hall.",
     "course_highlights": [
-      "10 km route along the Audna River, with a suspension bridge crossing to Bustad",
-      "Fast 3 km route with a climb toward Gamleveien and Vallemoen",
-      "Children’s race around the municipal building and Kulturtorvet, adapted for the youngest participants"
+      "Fast 10 km along the Audna with a suspension bridge to Bustad",
+      "Fast 3 km via Gamleveien and Vallemoen",
+      "Kids' race around the town hall and Kulturtorvet"
     ],
-    "additional": "Race bibs can be collected at Kulturtorvet on Friday 01.05 from 17:00 to 19:00 and Saturday 02.05 from 10:00 to 11:50. Registration must be completed via EQ-timing by 09:00 on race day; there is no in-person registration. The children’s race does not require registration—just show up. Parking is at Peder Claussøns vei 3A, 4520 Lindesnes. The start area is a 5-minute walk from Kulturtorvet in central Vigeland.",
+    "additional": "Bibs are handed out at Kulturtorvet on Friday 30.04 from 17:00 to 19:00 and Saturday 01.05 from 10:00 to 11:50. Entry is only through EQ Timing until 09:00 on race day. The kids' race needs no entry. Parking at Peder Claussøns vei 3A, 4520 Lindesnes, a 5 minute walk from the start area.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.76,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/audnamila-2027-05-01",
       "https://live.eqtiming.com/85132#dashboard"
@@ -114102,7 +113904,7 @@
       "Eksjö",
       "Torslanda"
     ],
-    "content_changed_at": "20261120"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "porkkala_coast_trail",
@@ -122481,6 +122283,88 @@
     "content_changed_at": "20261012"
   },
   {
+    "domain_name": "ottarsloppet",
+    "name": "OTTARSLOPPET",
+    "type": "terrain",
+    "type_local": "Terräng",
+    "race_dates": [
+      [
+        "20270506",
+        "20270506"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "estimated",
+    "estimated_dates": true,
+    "start_time": null,
+    "location": "Ottarsborgs IP, Gryttby",
+    "latitude": 60.133333,
+    "longitude": 17.566667,
+    "county": "Uppsala",
+    "nearest_city": "Uppsala",
+    "nearby_cities": [],
+    "distances": "[\"69\", \"46\", \"23\", \"15\", \"5\", \"2\", \"1.5\"]",
+    "distance_m": [
+      69000,
+      46000,
+      23000,
+      15000,
+      5000,
+      2000,
+      1500
+    ],
+    "distance_keywords": [
+      "50 km",
+      "5 km",
+      "1500 meter"
+    ],
+    "distance_verbose": "69 km, 46 km, 23 km, 15 km, 5 km, 2 km, 1500 meter",
+    "organizer": "IK Rex",
+    "contact": null,
+    "website": "https://www.ottarsloppet.se/lopning/",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://www.ottarsloppet.se/lopning/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Ottarsloppet är en terrängtävling på naturliga stigar och skogsvägar i Vendelåsens terräng, med start och mål vid Ottarsborgs IP cirka 30 km norr om Uppsala. Löpningen avgörs på förmiddagen och på eftermiddagen körs en MTB-tävling. Distanserna är 15 och 23 km samt Ottarsloppet Ultra på 46 eller 69 km, två eller tre varv om 23 km. Det finns också Barnens Ottarslopp och klasser på 1,5 km, 2 km och 5 km.",
+    "course_highlights": [
+      "Naturliga stigar och skogsvägar i Vendelåsen",
+      "Ultra på 46 eller 69 km i varv om 23 km",
+      "Barnlopp och korta klasser på 1,5, 2 och 5 km"
+    ],
+    "additional": "Nummerlappar hämtas från cirka 08.00 tävlingsdagen, för Ultra från 06.00. Vätska serveras tre gånger på 15 km, fyra gånger på 23 km och vid mål, för 46 km även vid varvningen. Ett träningstillfälle i banan hålls den 25 april klockan 10.00. Under december ges 20 procent rabatt på anmälningsavgiften och under januari och februari 10 procent.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.9,
+    "sources": [],
+    "consolidated_ids": [
+      "a2cfd3d2-8c96-4120-a060-e416f6f694a9"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261012",
+    "editors_uid": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-21T09:13:23.664899+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
+    "origin_country": null,
+    "nearby_foreign_cities": null,
+    "content_changed_at": "20261222"
+  },
+  {
     "domain_name": "starloppet_pitea",
     "name": "Starloppet",
     "type": "road",
@@ -125622,47 +125506,44 @@
     "upcoming_dates": [],
     "date_status": "estimated",
     "estimated_dates": true,
-    "start_time": "11:00",
-    "location": "Rålambshovsparken, Kungsholmen, Stockholm",
-    "latitude": 59.3287327,
-    "longitude": 18.0247732,
+    "start_time": null,
+    "location": "Kungsholmen, Stockholm",
+    "latitude": 59.3311812,
+    "longitude": 18.0407362,
     "county": "Stockholms",
     "nearest_city": "Stockholm",
     "nearby_cities": [
       "Stockholm"
     ],
-    "distances": "[\"21.098\", \"10\", \"1.6\", \"1.1\", \"0.6\"]",
+    "distances": "[\"21.098\", \"10\"]",
     "distance_m": [
       21098,
-      10000,
-      1600,
-      1100,
-      600
+      10000
     ],
     "distance_keywords": [
       "Halvmarathon",
       "10 km"
     ],
-    "distance_verbose": "Halvmarathon, 10 km, 1.6 km, 1.1 km, 0.6 km",
-    "organizer": "FK Studenterna",
+    "distance_verbose": "Halvmarathon, 10 km",
+    "organizer": null,
     "contact": null,
-    "website": "https://www.coopkungsholmenrunt.se/info/inbjudan2027",
+    "website": "https://www.coopkungsholmenrunt.se/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "149-499 kr",
+    "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.coopkungsholmenrunt.se/info/inbjudan2027",
+    "race_info_url": "https://www.coopkungsholmenrunt.se/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "COOP Kungsholmen Runt går lördagen den 8 maj 2027 med start och mål i Rålambshovsparken på Kungsholmen i Stockholm. Loppet startades 1981 och arrangeras sedan 2001 av FK Studenterna. Du kan välja mellan 10 km och halvmaraton, och för barn upp till 13 år finns knattelopp på 600 m, 1,1 km och 1,6 km. Banan är snabb med långa flacka rakor under första halvan och en knixigare avslutning, och både milen och halvmaran är kontrollmätta.",
+    "description": "COOP Kungsholmen Runt är ett lopp i Stockholm där du kan välja mellan halvmaraton och 10 km. Loppet arrangeras i maj varje år. Banorna är platta och passar dig som vill springa ett personbästa. Längs banan utlovas folkfest.",
     "course_highlights": [
-      "Start och mål i Rålambshovsparken på Kungsholmen",
-      "Halvmaran går två varv runt Kungsholmen plus en slinga runt Rålis",
-      "Godkänt av World Athletics, med farthållare och liveresultat med mellantider"
+      "Halvmaraton eller 10 km runt Kungsholmen",
+      "Platta banor för personbästa",
+      "Folkfeststämning i Stockholm"
     ],
-    "additional": "10 km startar 11.00 och halvmaraton 12.05. Anmälningsavgiften är 299 till 399 kr för 10 km och 399 till 499 kr för halvmaraton beroende på COOP-medlemskap, och 149 kr för knattelopp. Maxtiden på halvmaraton är tre timmar. Nummerlappar hämtas på Runners' Store, Regeringsgatan 26, 5 till 7 maj klockan 10 till 19. För varje anmälan till 10 km eller halvmaraton går 20 kr till Läkare Utan Gränsers arbete i Ukraina.",
+    "additional": "Anmälan och mer information finns på loppets webbplats.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -125689,7 +125570,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20260429"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "altorp_ultra",
@@ -126107,7 +125988,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "brakneans_dalgang_25_k",
@@ -126264,7 +126145,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "vildmarksleden_100_miles",
@@ -136501,88 +136382,6 @@
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261219"
-  },
-  {
-    "domain_name": "ottarsloppet",
-    "name": "OTTARSLOPPET",
-    "type": "trail",
-    "type_local": "Trail",
-    "race_dates": [
-      [
-        "20270513",
-        "20270513"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
-    "start_time": null,
-    "location": "Ottarsborgs IP, Vendel",
-    "latitude": 60.1673283,
-    "longitude": 17.5982635,
-    "county": "Uppsala",
-    "nearest_city": "Uppsala",
-    "nearby_cities": [],
-    "distances": "[\"69\", \"46\", \"23\", \"15\", \"5\", \"2\", \"1.5\"]",
-    "distance_m": [
-      69000,
-      46000,
-      23000,
-      15000,
-      5000,
-      2000,
-      1500
-    ],
-    "distance_keywords": [
-      "50 km",
-      "5 km",
-      "1500 meter"
-    ],
-    "distance_verbose": "69 km, 46 km, 23 km, 15 km, 5 km, 2 km, 1500 meter",
-    "organizer": "IK Rex",
-    "contact": null,
-    "website": "https://ottarsloppet.se/loppen/lopning/",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "https://ottarsloppet.se/loppen/lopning/",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Ottarsloppet är en löptävling på naturliga stigar och skogsvägar i Vendelåsens terräng, med start och mål vid Ottarsborgs IP cirka 30 km norr om Uppsala, vid väg 709 mellan Läby och Örbyhus. Loppet arrangeras av IK Rex och gick 2026 för 56:e gången. Klasserna sträcker sig från barnlopp och 1,5, 2 och 5 km till 15 och 23 km, och Ottarsloppet Ultra springs som 2 eller 3 varv om 23 km. Arrangemanget har även klasser i mountainbike.",
-    "course_highlights": [
-      "Naturliga stigar och skogsvägar i Vendelåsens terräng",
-      "Ultra på 46 eller 69 km i varv om 23 km",
-      "Vätska tre gånger på 15 km och fyra gånger på 23 km"
-    ],
-    "additional": "Nummerlappar kan hämtas från cirka 08.00 på tävlingsdagen, för Ultra från 06.00. Efteranmälan kostar 50 procent av ordinarie avgift extra, och vid efteranmälan på plats tillkommer ytterligare 50 kr. Kiosk och grill finns vid idrottsplatsen, och ultralöparna får pastasallad efter målgång.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.9,
-    "sources": [],
-    "consolidated_ids": [
-      "a2cfd3d2-8c96-4120-a060-e416f6f694a9"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261012",
-    "editors_uid": [],
-    "pipeline_log": [
-      {
-        "at": "2026-12-21T09:13:23.664899+00:00",
-        "source": "bot_enrichment",
-        "kind": "bot_enrichment_released",
-        "reason": "official_content_changed"
-      }
-    ],
-    "origin_country": null,
-    "nearby_foreign_cities": null,
-    "content_changed_at": "20261012"
   },
   {
     "domain_name": "medakersloppet",
@@ -156770,6 +156569,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
+      },
+      {
+        "at": "2026-12-22T09:05:00.418248+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
       }
     ],
     "origin_country": null,
@@ -164081,7 +163886,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "skatas_ryggar",
@@ -178998,7 +178803,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "sordalskarusellen_sparebank1_kanthauglopet",
@@ -239972,7 +239777,14 @@
     "supplied_at": null,
     "created_date": "20261012",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-22T09:05:07.707560+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261012"
@@ -243965,7 +243777,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "hestane_skyrace",
@@ -285925,7 +285737,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "sandviken_halvmaraton",
@@ -313760,7 +313572,14 @@
     "supplied_at": "20261217",
     "created_date": "20261012",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-22T09:04:54.622542+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261217"
@@ -343805,7 +343624,14 @@
     "supplied_at": null,
     "created_date": "20261114",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-22T09:06:00.305326+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": "pl",
     "nearby_foreign_cities": [
       "Malmö",
@@ -365287,7 +365113,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "birken_gatelop_10_km",
@@ -380667,25 +380493,25 @@
     "distance_m": [],
     "distance_keywords": [],
     "distance_verbose": "Blandet distanse",
-    "organizer": "Vom Dogrun",
+    "organizer": null,
     "contact": null,
     "website": "https://www.dogrun.no/jessheim/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "285-475 kr",
+    "price_range": "285-475 kr + gebyr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
     "race_info_url": "https://www.dogrun.no/jessheim/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Vom Dogrun at Jessheim is a run and walk for you and your dog. Choose the timed competition class, with one dog and one person per bib, or the untimed open class, where you may bring two dogs. The race is held at Nordbytjernet. Every participant gets a medal, a dog bowl and food samples, and the three fastest women and men in the competition class receive trophies.",
+    "description": "VOM Dogrun Jessheim is a run for dogs and their owners. The run takes place at Nordbytjernet, and every participant gets a medal. Choose between a timed competition class, an untimed open class and the free VOM PUPPY WALK. In the competition class one person runs with one dog per bib, while the open class allows two dogs per person.",
     "course_highlights": [
       "Timed competition class and untimed open class",
-      "VOM Puppy Walk for puppies, free",
-      "Free for participants under 18"
+      "Free VOM PUPPY WALK and free entry for under 18s",
+      "Trophies for the top three women and men in the competition class and a prize draw for everyone"
     ],
-    "additional": "Early entry costs NOK 375 per bib plus fee, rising to NOK 475 ten days before the start. The early bird price applies until 31 December. All participants are in the prize draw after the race.",
+    "additional": "Bibs are collected at the race office outside the kiosk in the start area from two hours before the start. The trophy ceremony is one hour after the start.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -380844,7 +380670,7 @@
       "Kungsängen",
       "Torslanda"
     ],
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "idrettsheialopet_27",
@@ -391410,25 +391236,25 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "3.6 km",
-    "organizer": "Vom Dogrun",
+    "organizer": null,
     "contact": null,
     "website": "https://www.dogrun.no/skeikampen/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "285-475 kr",
+    "price_range": "285-475 kr + gebyr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
     "race_info_url": "https://www.dogrun.no/skeikampen/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Vom Dogrun at Skeikampen is a run and walk for you and your dog. Choose the timed competition class, with one dog and one person per bib, or the untimed open class, where you may bring two dogs. Start and finish are at the Skeikampen ski resort in Gausdal, and the competition class runs a big 3.6 km loop. Every participant gets a medal, a dog bowl and food samples, and the three fastest women and men in the competition class receive trophies.",
+    "description": "VOM Dogrun Skeikampen is a run for dogs and their owners. Start and finish are at the Skeikampen ski resort in Gausdal, and the competition class runs a large 3.6 km loop. Choose between a timed competition class, an untimed open class and the free VOM PUPPY WALK. In the competition class one person runs with one dog per bib, while the open class allows two dogs per person.",
     "course_highlights": [
       "Timed competition class and untimed open class",
-      "VOM Puppy Walk for puppies, free",
-      "Free for participants under 18"
+      "Free VOM PUPPY WALK and free entry for under 18s",
+      "Trophies for the top three women and men in the competition class and a prize draw for everyone"
     ],
-    "additional": "Early entry costs NOK 375 per bib plus fee, rising to NOK 475 ten days before the start. The early bird price applies until 31 December. All participants are in the prize draw after the race.",
+    "additional": "The event is held together with Visit Skeikampen. Bibs are collected at the start from two hours before the race. Every participant gets a medal, a dog bowl and food samples.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -391560,7 +391386,7 @@
       "Kungsängen",
       "Torslanda"
     ],
-    "content_changed_at": "20261204"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "romsdal_5_10_halv_hel",
@@ -391585,10 +391411,10 @@
     "nearby_cities": [
       "Molde"
     ],
-    "distances": "[\"42.195\", \"21.098\", \"10\", \"5\"]",
+    "distances": "[\"42.2\", \"21.1\", \"10\", \"5\"]",
     "distance_m": [
-      42195,
-      21098,
+      42200,
+      21100,
       10000,
       5000
     ],
@@ -391611,13 +391437,13 @@
     "race_info_url": "https://www.romsdal510halv.no/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Romsdal 5/10/halv/hel is a race in Hustadvika with certified courses of 5 km, 10 km, half marathon and marathon. Start and finish are at Stavik community hall. The half marathon follows road Fv232 north-east and north, turning shortly before Hustad, and the marathon runs two laps of the same route. Every kilometre is marked, and the race is capped at 100 participants.",
+    "description": "Romsdal 5/10/half/full is the autumn edition of Romsdal 5/10/half, on Sunday 3 October 2027, this time also with a marathon. The courses are measured and run on flat road in fine surroundings. Start and finish are at Stavik community hall in Hustadvika, and the courses follow Fv232 with a turnaround. Kilometre markers are in place.",
     "course_highlights": [
-      "Fast certified courses",
+      "Measured 5 km, 10 km, half marathon and marathon courses",
       "Start and finish at Stavik community hall",
-      "Four distances from 5 km to marathon"
+      "Fast out-and-back courses along Fv232"
     ],
-    "additional": "There are three drink stations with bottled water on the half marathon and marathon. Marathon runners may leave their own food and drink at the start and finish. No recovery drink is served after the race. Parking and toilets are at the community hall.",
+    "additional": "There are toilets at the community hall near the start and finish, and parking at the hall. Entry and results are through EQ Timing.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -391648,7 +391474,7 @@
       "Arvika",
       "Mora"
     ],
-    "content_changed_at": "20261204"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "talvisarjajuoksu_rovaniemi_2",
@@ -396180,25 +396006,25 @@
     "distance_m": [],
     "distance_keywords": [],
     "distance_verbose": "Blandet distanse",
-    "organizer": "Vom Dogrun",
+    "organizer": null,
     "contact": null,
     "website": "https://www.dogrun.no/fetsund/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "285-475 kr",
+    "price_range": "285-475 kr + gebyr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
     "race_info_url": "https://www.dogrun.no/fetsund/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Vom Dogrun in Fetsund is a run and walk for you and your dog. Choose the timed competition class, with one dog and one person per bib, or the untimed open class, where you may bring two dogs. Start and finish are at Hvalstjern ski stadium. Every participant gets a medal, a dog bowl and food samples, and the three fastest women and men in the competition class receive trophies.",
+    "description": "VOM Dogrun Fetsund is a run for dogs and their owners. Start and finish are at Hvalstjern ski stadium, and every participant gets a medal. Choose between a timed competition class, an untimed open class and the free VOM PUPPY WALK. In the competition class one person runs with one dog per bib, while the open class allows two dogs per person.",
     "course_highlights": [
       "Timed competition class and untimed open class",
-      "VOM Puppy Walk for puppies, free",
-      "Free for participants under 18"
+      "Free VOM PUPPY WALK and free entry for under 18s",
+      "Trophies for the top three women and men in the competition class and a prize draw for everyone"
     ],
-    "additional": "Early entry costs NOK 375 per bib plus fee, rising to NOK 475 ten days before the start. The early bird price applies until 31 December. All participants are in the prize draw after the race.",
+    "additional": "Bibs are collected at the start from two hours before the race. Buses run from Lillestrøm bus terminal towards Fetsund and Heia, and there is parking at the ski stadium. The trophy ceremony is one hour after the start.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -396365,7 +396191,7 @@
       "Kungsängen",
       "Torslanda"
     ],
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "rosa_sloyfe_lopet_haugesund",
@@ -396844,25 +396670,25 @@
       "3000 meter"
     ],
     "distance_verbose": "3000 meter",
-    "organizer": "Vom Dogrun",
+    "organizer": null,
     "contact": null,
     "website": "https://www.dogrun.no/fredrikstad/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "285-475 kr",
+    "price_range": "285-475 kr + gebyr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
     "race_info_url": "https://www.dogrun.no/fredrikstad/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Vom Dogrun in Fredrikstad is a run and walk for you and your dog. Choose the timed competition class, with one dog and one person per bib, or the untimed open class, where you may bring two dogs. The race is held at Borredalsdammen together with Fredrikstad Brukshundklubb, and everyone runs one 3 km lap. Every participant gets a medal, a dog bowl and food samples, and the three fastest women and men in the competition class receive trophies.",
+    "description": "VOM Dogrun Fredrikstad is a run for dogs and their owners. Start and finish are at Borredalsdammen, and both the competition class and the open class run one 3 km lap along the church path towards Stordammen and back. Choose between a timed competition class, an untimed open class and the free VOM PUPPY WALK. In the competition class one person runs with one dog per bib, while the open class allows two dogs per person.",
     "course_highlights": [
       "Timed competition class and untimed open class",
-      "VOM Puppy Walk for puppies, free",
-      "Free for participants under 18"
+      "Free VOM PUPPY WALK and free entry for under 18s",
+      "Trophies for the top three women and men in the competition class and a prize draw for everyone"
     ],
-    "additional": "Early entry costs NOK 375 per bib plus fee, rising to NOK 475 ten days before the start. The early bird price applies until 31 December. All participants are in the prize draw after the race.",
+    "additional": "The run is held together with Fredrikstad Brukshundklubb. Bib collection opens at 16:00 at the start.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -397032,7 +396858,7 @@
       "Kungsängen",
       "Torslanda"
     ],
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "fakkellobet_2026",
@@ -415037,25 +414863,25 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "3.5 km",
-    "organizer": "Vom Dogrun",
+    "organizer": null,
     "contact": null,
     "website": "https://www.dogrun.no/ekeberg/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "285-475 kr",
+    "price_range": "285-475 kr + gebyr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
     "race_info_url": "https://www.dogrun.no/ekeberg/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Vom Dogrun at Ekeberg is a run and walk for you and your dog. Choose the timed competition class, with one dog and one person per bib, or the untimed open class, where you may bring two dogs. The race closes the season on Ekebergsletta in Oslo, and the competition class is 3.5 km. Every participant gets a medal, a dog bowl and food samples, and the three fastest women and men in the competition class receive trophies.",
+    "description": "VOM Dogrun Ekeberg is a run for dogs and their owners. The run closes the season on Ekebergsletta in Oslo, and the competition class runs 3.5 km. Choose between a timed competition class, an untimed open class and the free VOM PUPPY WALK. In the competition class one person runs with one dog per bib, while the open class allows two dogs per person.",
     "course_highlights": [
       "Timed competition class and untimed open class",
-      "VOM Puppy Walk for puppies, free",
-      "Free for participants under 18"
+      "Free VOM PUPPY WALK and free entry for under 18s",
+      "Trophies for the top three women and men in the competition class and a prize draw for everyone"
     ],
-    "additional": "Early entry costs NOK 375 per bib plus fee, rising to NOK 475 ten days before the start. The early bird price applies until 31 December. All participants are in the prize draw after the race.",
+    "additional": "Bibs are collected at the start from two hours before the race. Several bus routes run to Ekeberg from central Oslo.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -415218,7 +415044,7 @@
       "Kungsängen",
       "Torslanda"
     ],
-    "content_changed_at": "20261204"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "kankaanpaa_maraton",
@@ -423440,7 +423266,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "hindas_trail",
@@ -455951,7 +455777,7 @@
       "Lindome",
       "Torslanda"
     ],
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "vintarkarusell_eikanger_lop_2",
@@ -456069,7 +455895,7 @@
       "Nödinge-Nol",
       "Torslanda"
     ],
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "kristiansund_backyard_ultra",
@@ -463812,6 +463638,105 @@
     "content_changed_at": "20261217"
   },
   {
+    "domain_name": "team_macody_kvalomilen_4_lop",
+    "name": "Team Macody Kvalømilen - 4. løp",
+    "type": "road",
+    "type_local": "Landevei",
+    "race_dates": [
+      [
+        "20271120",
+        "20271120"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "estimated",
+    "estimated_dates": true,
+    "start_time": null,
+    "location": "AdO Arena, Bergen",
+    "latitude": 60.3856304,
+    "longitude": 5.3377612,
+    "county": "Vestland",
+    "nearest_city": "Bergen",
+    "nearby_cities": [
+      "Bergen"
+    ],
+    "distances": "[\"10\"]",
+    "distance_m": [
+      10000
+    ],
+    "distance_keywords": [
+      "10 km"
+    ],
+    "distance_verbose": "10 km",
+    "organizer": "Team Macody",
+    "contact": null,
+    "website": "https://teammacody.no/",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://teammacody.no/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Team Macody Kvalømilen race 4 is the last of four races in Kvalømilen 2027, on Saturday 20 November. Kvalømilen is a measured 10 km in Bergen with start and finish at AdO Arena. It is a low-threshold race series focused on the joy of running, inclusion and community.",
+    "course_highlights": [
+      "Measured 10 km",
+      "Start and finish at AdO Arena in Bergen",
+      "Fourth and final race of Kvalømilen 2027"
+    ],
+    "additional": "Kvalømilen 2027 has four races: 13 March, 29 May, 21 August and 20 November. All four races cost 599 kr through 2026 and 699 kr after that.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.9,
+    "sources": [
+      "https://terminlista.kondis.no/arrangementer/team-macody-kvaloemilen-4-loep"
+    ],
+    "consolidated_ids": [
+      "9d288045-5c13-4c6f-830d-fac5e68b7a5b"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261205",
+    "editors_uid": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-21T09:13:12.143037+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
+    "origin_country": "no",
+    "nearby_foreign_cities": [
+      "Göteborg",
+      "Karlstad",
+      "Mölndal",
+      "Trollhättan",
+      "Uddevalla",
+      "Majorna",
+      "Partille",
+      "Lerum",
+      "Alingsås",
+      "Kungälv",
+      "Vänersborg",
+      "Björlanda",
+      "Lidköping",
+      "Billdal",
+      "Arvika",
+      "Skoghall",
+      "Stenungsund",
+      "Nödinge-Nol",
+      "Lindome",
+      "Torslanda"
+    ],
+    "content_changed_at": "20261222"
+  },
+  {
     "domain_name": "5_km_sport_glexe",
     "name": "5 Km Sport Glexe",
     "type": "road",
@@ -470900,105 +470825,6 @@
     "content_changed_at": "20261217"
   },
   {
-    "domain_name": "team_macody_kvalomilen_4_lop",
-    "name": "Team Macody Kvalømilen - 4. løp",
-    "type": "road",
-    "type_local": "Landevei",
-    "race_dates": [
-      [
-        "20271127",
-        "20271127"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
-    "start_time": null,
-    "location": "AdO Arena, Bergen",
-    "latitude": 60.3856304,
-    "longitude": 5.3377612,
-    "county": "Vestland",
-    "nearest_city": "Bergen",
-    "nearby_cities": [
-      "Bergen"
-    ],
-    "distances": "[\"10\"]",
-    "distance_m": [
-      10000
-    ],
-    "distance_keywords": [
-      "10 km"
-    ],
-    "distance_verbose": "10 km",
-    "organizer": "Team Macody",
-    "contact": null,
-    "website": "https://teammacody.no/",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "https://teammacody.no/",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Team Macody Kvalømilen is a 10 km race series in Bergen held four times a year, and this is the fourth race of the series. The start and finish are at AdO Arena. It is a low-threshold event focused on the joy of running, inclusion and community. The organiser is Team Macody, which also runs the Team Macody Podcast and the Brooks half marathon in Bergen.",
-    "course_highlights": [
-      "10 km starting and finishing at AdO Arena",
-      "Fourth race in a four-race yearly series",
-      "Low threshold, focused on the joy of running and community"
-    ],
-    "additional": "Registration, race information and results are available through Team Macody's pages.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.9,
-    "sources": [
-      "https://terminlista.kondis.no/arrangementer/team-macody-kvaloemilen-4-loep"
-    ],
-    "consolidated_ids": [
-      "9d288045-5c13-4c6f-830d-fac5e68b7a5b"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261205",
-    "editors_uid": [],
-    "pipeline_log": [
-      {
-        "at": "2026-12-21T09:13:12.143037+00:00",
-        "source": "bot_enrichment",
-        "kind": "bot_enrichment_released",
-        "reason": "official_content_changed"
-      }
-    ],
-    "origin_country": "no",
-    "nearby_foreign_cities": [
-      "Göteborg",
-      "Karlstad",
-      "Mölndal",
-      "Trollhättan",
-      "Uddevalla",
-      "Majorna",
-      "Partille",
-      "Lerum",
-      "Alingsås",
-      "Kungälv",
-      "Vänersborg",
-      "Björlanda",
-      "Lidköping",
-      "Billdal",
-      "Arvika",
-      "Skoghall",
-      "Stenungsund",
-      "Nödinge-Nol",
-      "Lindome",
-      "Torslanda"
-    ],
-    "content_changed_at": "20261217"
-  },
-  {
     "domain_name": "perselopet_5_km_10_km_advent_2026",
     "name": "Perseløpet 5 km, 10 km advent 2026",
     "type": "road",
@@ -473793,7 +473619,7 @@
       "Lindome",
       "Torslanda"
     ],
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "broen_christmas_nightrun_2026",
@@ -482966,7 +482792,7 @@
       "Nödinge-Nol",
       "Torslanda"
     ],
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261222"
   },
   {
     "domain_name": "bunkersen_jule_3km",
