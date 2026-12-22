@@ -27,6 +27,7 @@ import {
 } from './neighborMarkets';
 import { getNeighboringCountryOptions } from './neighboringCountryOptions';
 import { primaryRaceImageUrl } from './raceCardDisplay';
+import { normalizeQualifiedCitiesFromParsed } from './qualifiedCitiesParse.js';
 import {
   getAllRaceListRows,
   type RaceListSnapshotFilters,
@@ -122,14 +123,6 @@ const browseOverviewDataCache = new Map<string, Promise<BrowseOverviewData>>();
 const browseCityRowsCache = new Map<string, Promise<RaceListRow[]>>();
 const browseNeighboringRowsCache = new Map<string, Promise<RaceListRow[]>>();
 const qualifiedCitiesCache = new Map<string, QualifiedCity[]>();
-
-type QualifiedCitiesYaml = {
-  cities?: Array<{
-    name?: string;
-    original_name?: string;
-    nearby_race_count?: number;
-  }>;
-};
 
 type QualifiedCity = {
   label: string;
@@ -540,33 +533,8 @@ function loadQualifiedCities(countryCode: string): QualifiedCity[] {
   if (!fs.existsSync(file)) return [];
 
   try {
-    const parsed = (yaml.load(fs.readFileSync(file, 'utf8')) as QualifiedCitiesYaml) ?? {};
-    if (!Array.isArray(parsed.cities)) return [];
-
-    const cities = parsed.cities
-      .map((entry) => {
-        const label = typeof entry.name === 'string' ? entry.name.trim() : '';
-        if (!label) return null;
-
-        const aliases = Array.from(
-          new Set(
-            [label, entry.original_name]
-              .filter((value): value is string => typeof value === 'string')
-              .map((value) => value.trim())
-              .filter(Boolean),
-          ),
-        );
-
-        return {
-          label,
-          aliases,
-          nearbyRaceCount:
-            typeof entry.nearby_race_count === 'number' && Number.isFinite(entry.nearby_race_count)
-              ? entry.nearby_race_count
-              : 0,
-        } satisfies QualifiedCity;
-      })
-      .filter((entry): entry is QualifiedCity => entry !== null);
+    const parsed = yaml.load(fs.readFileSync(file, 'utf8'));
+    const cities = normalizeQualifiedCitiesFromParsed(parsed) as QualifiedCity[];
     qualifiedCitiesCache.set(countryCode, cities);
     return cities;
   } catch {

@@ -14,6 +14,7 @@ import {
   yearLabelFromRows,
 } from './listHeading.js';
 import { inPhrase, type PlaceForms } from './placePhrases';
+import { qualifiedCitiesEntriesFromParsed } from './qualifiedCitiesParse.js';
 
 export type ListScope =
   | 'country'
@@ -98,8 +99,8 @@ function qualifiedCityNames(countryCode: string): Set<string> {
   const names = new Set<string>();
   const file = path.join(repoRoot, 'data', 'countries', code, 'qualified_cities.yaml');
   if (fs.existsSync(file)) {
-    const parsed = yaml.load(fs.readFileSync(file, 'utf8')) as { cities?: Array<{ name?: string; original_name?: string }> };
-    for (const city of parsed?.cities ?? []) {
+    const parsed = yaml.load(fs.readFileSync(file, 'utf8'));
+    for (const city of qualifiedCitiesEntriesFromParsed(parsed)) {
       for (const value of [city?.name, city?.original_name]) {
         const folded = fold(String(value ?? ''));
         if (folded) names.add(folded);

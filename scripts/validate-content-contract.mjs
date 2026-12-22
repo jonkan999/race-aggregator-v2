@@ -1,3 +1,10 @@
+/**
+ * Content contract checks for synced market YAML.
+ *
+ * scripts/sync-collector-market.mjs overwrites all of data/countries/{code}/ from
+ * race-collector-v2 — native copy and qualified_cities fixes must be committed in the
+ * collector so they survive daily sync.
+ */
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -42,6 +49,102 @@ const SEED_LEAK_IGNORED_PATHS = [
   'privacy_page.contact_email',
 ];
 const EXPECTED_SEO_GENERATOR_VERSION = 'browse-seo-cache-v2';
+const MAPBOX_CENTERS = loadJson(path.join(repoRoot, 'config', 'mapbox-centers.json'), {});
+const MAPBOX_CENTER_TOLERANCE = 0.25;
+
+/** Pairs where Dutch UI label intentionally differs from collector original_name (BE). */
+const BE_QUALIFIED_CITY_NAME_PAIRS = new Set(
+  [
+    ['Luik', 'Liege'],
+    ['Vlerken', 'Fleron'],
+    ['Flémalle-Haute', 'Flemalle-Haute'],
+    ['Visé', 'Vise'],
+    ['Namen', 'Namur'],
+    ['Vleurgat', 'Fleurus'],
+    ['Brussel', 'Brussels'],
+    ['Châtelet', 'Chatelet'],
+    ['La Louvière', 'La Louviere'],
+    ['Pont-à-Celles', 'Pont-a-Celles'],
+    ['Zinnik', 'Soignies'],
+    ['Lessen', 'Lessines'],
+    ['Puurs-Sint-Amands', 'Puurs'],
+    ['Marke-en-Famenne', 'Marche-en-Famenne'],
+    ['Sint-Gillis', 'Saint-Ghislain'],
+    ['Bergen', 'Mons'],
+    ['Kwarengem', 'Quaregnon'],
+    ['Kolmontaine', 'Colfontaine'],
+    ['Aarlen', 'Arlon'],
+    ['Doornik', 'Tournai'],
+    ['Oostende', 'Ostend'],
+    ['Moeskroen', 'Mouscron'],
+    ['Rijsel', 'Lille'],
+  ].map(([name, original]) => `${name}|${original}`),
+);
+
+const BE_FORBIDDEN_QUALIFIED_CITY_PAIRS = new Set(['Schaerbeek|Chaudfontaine']);
+
+function normalizeCityToken(value) {
+  return String(value ?? '')
+    .normalize('NFD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/[^a-z0-9]+/g, ' ')
+    .trim();
+}
+
+function firstCityToken(value) {
+  const normalized = normalizeCityToken(value);
+  const [first] = normalized.split(/\s+/);
+  return first ?? '';
+}
+
+function cityNameTokensRelate(name, originalName) {
+  const a = firstCityToken(name);
+  const b = firstCityToken(originalName);
+  if (!a || !b) return false;
+  if (a === b) return true;
+  if (a.length >= 4 && b.length >= 4 && (a.startsWith(b.slice(0, 4)) || b.startsWith(a.slice(0, 4)))) {
+    return true;
+  }
+  return a.includes(b) || b.includes(a);
+}
+
+function validateBeQualifiedCities(countryDir) {
+  const filePath = path.join(countryDir, 'qualified_cities.yaml');
+  if (!fs.existsSync(filePath)) return [];
+
+  const entries = yaml.load(fs.readFileSync(filePath, 'utf8'));
+  if (!Array.isArray(entries)) {
+    return [`be: qualified_cities.yaml must be an array`];
+  }
+
+  const problems = [];
+  for (const entry of entries) {
+    const name = textValue(entry?.name);
+    const originalName = textValue(entry?.original_name);
+    if (!name || !originalName) continue;
+
+    const pairKey = `${name}|${originalName}`;
+    if (BE_FORBIDDEN_QUALIFIED_CITY_PAIRS.has(pairKey)) {
+      problems.push(
+        `be: qualified_cities entry "${name}" / original_name "${originalName}" is a known corrupted pair (fix in race-collector-v2)`,
+      );
+      continue;
+    }
+
+    if (normalizeCityToken(name) === normalizeCityToken(originalName)) continue;
+
+    if (BE_QUALIFIED_CITY_NAME_PAIRS.has(pairKey)) continue;
+
+    if (!cityNameTokensRelate(name, originalName)) {
+      problems.push(
+        `be: qualified_cities name "${name}" does not match original_name "${originalName}" (unrelated display pair; fix collector or add to BE allowlist if intentional)`,
+      );
+    }
+  }
+
+  return problems;
+}
 
 function loadYaml(filePath) {
   return yaml.load(fs.readFileSync(filePath, 'utf8')) ?? {};
@@ -182,6 +285,10 @@ for (const countryCode of countryCodes) {
 
   const nativeContent = loadYaml(nativeFile);
   const englishContent = loadYaml(englishFile);
+
+  if (countryCode === 'be') {
+    failures.push(...validateBeQualifiedCities(countryDir));
+  }
 
   if (countryCode === 'lt') {
     const folder = String(nativeContent.race_page_folder_name ?? '').trim().normalize('NFC');
@@ -403,6 +510,47 @@ for (const countryCode of countryCodes) {
       if (!payload || typeof payload !== 'object' || typeof payload.plans !== 'object') {
         failures.push(
           `${countryCode}: invalid training plans payload ${path.relative(countryDir, filePath)} (expected object with plans)`,
+        );
+      }
+    }
+  }
+
+  const expectedMapCenter = MAPBOX_CENTERS[countryCode];
+  if (expectedMapCenter && typeof expectedMapCenter.latitude === 'number') {
+    for (const [label, content] of [
+      ['native', nativeContent],
+      ['English', englishContent],
+    ]) {
+      const center = content?.mapbox_center ?? {};
+      const lat = Number(center.latitude);
+      const lng = Number(center.longitude);
+      if (
+        !Number.isFinite(lat) ||
+        !Number.isFinite(lng) ||
+        Math.abs(lat - expectedMapCenter.latitude) > MAPBOX_CENTER_TOLERANCE ||
+        Math.abs(lng - expectedMapCenter.longitude) > MAPBOX_CENTER_TOLERANCE
+      ) {
+        failures.push(
+          `${countryCode}: ${label} mapbox_center must be near ${expectedMapCenter.latitude}, ${expectedMapCenter.longitude} (got ${center.latitude}, ${center.longitude})`,
+        );
+      }
+    }
+
+    for (const wrongCode of ['nl', 'at']) {
+      if (wrongCode === countryCode) continue;
+      const wrongCenter = MAPBOX_CENTERS[wrongCode];
+      if (!wrongCenter) continue;
+      const center = nativeContent?.mapbox_center ?? {};
+      const lat = Number(center.latitude);
+      const lng = Number(center.longitude);
+      if (
+        Number.isFinite(lat) &&
+        Number.isFinite(lng) &&
+        Math.abs(lat - wrongCenter.latitude) <= MAPBOX_CENTER_TOLERANCE &&
+        Math.abs(lng - wrongCenter.longitude) <= MAPBOX_CENTER_TOLERANCE
+      ) {
+        failures.push(
+          `${countryCode}: native mapbox_center matches ${wrongCode} defaults (${wrongCenter.latitude}, ${wrongCenter.longitude}) — use config/mapbox-centers.json for ${countryCode}`,
         );
       }
     }
