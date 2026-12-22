@@ -9,6 +9,11 @@
  * vercel.json already uses `routes` for WAF deny. When `routes` is present,
  * a top-level `redirects` key may be ignored, so this script also prepends
  * equivalent 308 `routes` entries.
+ *
+ * The committed vercel.json must stay a slim baseline (cache routes + filesystem
+ * handle only). Without MARKET_CODE this script strips merged redirects instead
+ * of merging every market, which would exceed Vercel's route budget at git deploy
+ * validation. Production and preview builds set MARKET_CODE per Vercel project.
  */
 import fs from 'node:fs';
 import path from 'node:path';
@@ -311,11 +316,7 @@ export function mergeVercelConfig(vercelJson, configs) {
   return {
     ...vercelJson,
     redirects,
-    routes: [
-      ...redirectRoutes,
-      ...preservedRoutes,
-      ...(fallbackRoutes.length ? [{ handle: 'filesystem' }, ...fallbackRoutes] : []),
-    ],
+    routes: [...redirectRoutes, ...preservedRoutes, { handle: 'filesystem' }, ...fallbackRoutes],
   };
 }
 
@@ -332,19 +333,21 @@ export function mergeVercelRedirects(args = {}) {
   const target = args.vercelPath ?? path.join(root, 'vercel.json');
   const dir = args.redirectsDir ?? path.join(root, 'config', 'redirects');
   const vercelJson = JSON.parse(fs.readFileSync(target, 'utf8'));
-  const market = args.market ?? process.env.MARKET_CODE ?? '';
-  const configs = filterConfigsForMarket(loadRedirectConfigs(dir), market);
+  const market = String(args.market ?? process.env.MARKET_CODE ?? '').trim();
+  const allConfigs = loadRedirectConfigs(dir);
+  const configs = market ? filterConfigsForMarket(allConfigs, market) : [];
   const merged = mergeVercelConfig(vercelJson, configs);
   const changed = writeJsonIfChanged(target, merged);
-  return { changed, redirectCount: merged.redirects.length, configs };
+  return { changed, redirectCount: merged.redirects.length, configs, market };
 }
 
 if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
   const result = mergeVercelRedirects();
   const names = result.configs.map((config) => config.id).join(', ') || '(none)';
+  const marketNote = result.market ? '' : ' (baseline only; set MARKET_CODE to merge redirects)';
   console.log(
     result.changed
-      ? `Merged ${result.redirectCount} durable redirect(s) from ${names} into vercel.json`
-      : `vercel.json already contains ${result.redirectCount} durable redirect(s) from ${names}`,
+      ? `Merged ${result.redirectCount} durable redirect(s) from ${names} into vercel.json${marketNote}`
+      : `vercel.json already contains ${result.redirectCount} durable redirect(s) from ${names}${marketNote}`,
   );
 }

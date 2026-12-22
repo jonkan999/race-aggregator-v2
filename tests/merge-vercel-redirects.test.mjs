@@ -145,8 +145,8 @@ test('merge is idempotent and does not drop existing WAF routes', () => {
     path.join(redirectsDir, 'lt-begimo-puslapiai.json'),
   );
 
-  const first = mergeVercelRedirects({ vercelPath, redirectsDir });
-  const second = mergeVercelRedirects({ vercelPath, redirectsDir });
+  const first = mergeVercelRedirects({ vercelPath, redirectsDir, market: 'lt' });
+  const second = mergeVercelRedirects({ vercelPath, redirectsDir, market: 'lt' });
   const parsed = JSON.parse(fs.readFileSync(vercelPath, 'utf8'));
 
   assert.equal(first.changed, true);
@@ -168,6 +168,19 @@ test('fallbackRoutes go after the filesystem handle and collapse :path* sources'
   assert.equal(merged.routes.filter((r) => r.handle === 'filesystem').length, 1);
   assert.deepEqual(merged.routes.slice(fs + 1), [{ src: '^/a/(.+)/[^/]+/?$', headers: { Location: '/a/$1/' }, status: 308 }]);
   assert.deepEqual(mergeVercelConfig(merged, cfg), merged);
+});
+
+test('committed vercel.json is a slim baseline under the Vercel git validation budget', () => {
+  const vercelJson = JSON.parse(fs.readFileSync(path.join(repoRoot, 'vercel.json'), 'utf8'));
+  const routes = Array.isArray(vercelJson.routes) ? vercelJson.routes : [];
+  const redirects = Array.isArray(vercelJson.redirects) ? vercelJson.redirects : [];
+  assert.ok(
+    routes.length + redirects.length < 64,
+    `committed vercel.json should only hold cache routes and filesystem; got ${routes.length} routes and ${redirects.length} redirects`,
+  );
+  const redirect308 = routes.filter((route) => route?.status === 308 && route.headers?.Location);
+  assert.equal(redirect308.length, 0, 'baseline vercel.json must not embed merged 308 routes');
+  assert.equal(redirects.length, 0, 'baseline vercel.json must not embed merged redirects');
 });
 
 test('committed vercel.json includes immutable cache for content-hashed race-list datasets', () => {
