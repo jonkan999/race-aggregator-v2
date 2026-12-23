@@ -64,6 +64,8 @@ test('spacing guard rejects glued particles and double spaces', () => {
   assert.equal(tokenHasGluedDateParticle('tot'), false);
   assert.equal(tokenHasGluedDateParticle('toDecember'), true);
   assert.equal(tokenHasGluedDateParticle('Toate'), false);
+  assert.equal(tokenHasGluedDateParticle('dos'), false);
+  assert.equal(findRaceListH2SpacingProblems('Todas as corridas em Região Autónoma dos Açores de dezembro 2026 a dezembro 2027').length, 0);
   assert.deepEqual(findRaceListH2SpacingProblems('Alle  Rennen'), ['double-space']);
 });
 

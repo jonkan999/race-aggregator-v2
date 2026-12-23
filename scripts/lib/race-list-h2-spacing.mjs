@@ -12,10 +12,14 @@ export function collapseHeadingSpaces(value) {
   return String(value ?? '').replace(/\s+/g, ' ').trim();
 }
 
+const GLUED_PARTICLE_FALSE_POSITIVES = new Set(['dos', 'das']);
+
 export function tokenHasGluedDateParticle(token) {
   const word = String(token ?? '');
   if (!word) return false;
-  if (H2_DATE_PARTICLES.includes(word.toLocaleLowerCase())) return false;
+  const lower = word.toLocaleLowerCase();
+  if (H2_DATE_PARTICLES.includes(lower)) return false;
+  if (GLUED_PARTICLE_FALSE_POSITIVES.has(lower)) return false;
   return GLUED_PARTICLE_PATTERNS.some((pattern) => pattern.test(word));
 }
 
