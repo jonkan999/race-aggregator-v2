@@ -764,10 +764,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "12:00",
-    "location": "Rynek Główny, Kraków",
-    "latitude": 50.0618971,
-    "longitude": 19.936756,
+    "start_time": null,
+    "location": "Rynek Główny, Kraków, Polska",
+    "latitude": 50.061698,
+    "longitude": 19.9373515,
     "county": "Małopolskie",
     "nearest_city": "Kraków",
     "nearby_cities": [
@@ -785,28 +785,28 @@
     "organizer": null,
     "contact": null,
     "website": "https://krakowskibiegsylwestrowy.pl/",
-    "fb_link": null,
+    "fb_link": "https://www.facebook.com/krakowskibiegsylwestrowy/?locale=pl_PL",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://krakowskibiegsylwestrowy.pl/",
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Smocza Piątka to bieg na 5 km w ramach Krakowskiego Biegu Sylwestrowego. Trasa prowadzi ulicami Krakowa, a start i meta znajdują się na Rynku Głównym w okolicach ulicy Siennej. Większość uczestników biegnie w kreatywnych przebraniach. Dochód z imprezy trafia do Fundacji Schola Cordis Wspierania Kardiochirurgii Dziecięcej.",
+    "description": "Smocza Piątka to pięciokilometrowy bieg uliczny rozgrywany w ramach Krakowskiego Biegu Sylwestrowego. Start i meta znajdują się na Rynku Głównym, a trasa prowadzi przez centrum Krakowa. Bieg łączy sportową zabawę ze świąteczną atmosferą; uczestnicy mogą pobiec w fantazyjnych przebraniach, a wydarzeniu towarzyszy konkurs na najlepszy kostium.",
     "course_highlights": [
       "Start i meta na Rynku Głównym",
-      "Trasa ulicami Krakowa",
-      "Bieg w sylwestrowych przebraniach"
+      "Trasa przez centrum Krakowa",
+      "Wariant 5 km bez wydłużonego odcinka wzdłuż Wisły, obecnego na trasie biegu na 10 km"
     ],
-    "additional": "Start o godzinie 12:00.",
+    "additional": "Centrum obsługi uczestników z biurem zawodów, przebieralniami, depozytami i toaletami mieści się na Placu Szczepańskim. Dochód z imprezy trafia do Fundacji Schola Cordis Wspierania Kardiochirurgii Dziecięcej.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.91,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=90631",
       "https://kalendarzbiegowy.pl/biegi/krakowski-bieg-sylwestrowy-2026/",
@@ -825,11 +825,17 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
+      },
+      {
+        "at": "2026-12-23T09:05:33.592478+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
       }
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261208"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "v_tarnobrzeski_bieg_sylwestrowy",
@@ -1046,6 +1052,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
+      },
+      {
+        "at": "2026-12-23T09:06:00.815778+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
       }
     ],
     "origin_country": null,
@@ -1122,6 +1134,12 @@
     "pipeline_log": [
       {
         "at": "2026-12-08T08:57:41.216097+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      },
+      {
+        "at": "2026-12-23T09:06:01.690597+00:00",
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
@@ -3954,7 +3972,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261222"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "botaniczna_piatka_edycja_nocna_warszawa",
@@ -8270,7 +8288,14 @@
     "supplied_at": null,
     "created_date": "20261023",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-23T09:05:38.879362+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261023"
@@ -12143,7 +12168,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261222"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "wilcze_gronie",
@@ -19390,7 +19415,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261222"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "bieg_z_okazji_dnia_kobiet_grand_prix_t",
@@ -47001,8 +47026,8 @@
   {
     "domain_name": "bieg_krokodyla",
     "name": "Bieg Krokodyla",
-    "type": "road",
-    "type_local": "Bieg uliczny",
+    "type": "terrain",
+    "type_local": "Bieg terenowy",
     "race_dates": [
       [
         "20270515",
@@ -47012,8 +47037,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "09:00",
-    "location": "Jezioro Rusałka, Poznań, Polska",
+    "start_time": null,
+    "location": "Jezioro Rusałka, Poznań",
     "latitude": 52.4265609,
     "longitude": 16.8787823,
     "county": "Wielkopolskie",
@@ -47032,31 +47057,31 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "Stowarzyszenie SamoDzielni",
     "contact": null,
-    "website": "https://panel.maratonczykpomiarczasu.pl/bieg-krokodyla",
+    "website": "https://samodzielni.org/bieg/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://panel.maratonczykpomiarczasu.pl/bieg-krokodyla",
-    "race_info_url": "https://panel.maratonczykpomiarczasu.pl/sites/default/files/regulamin/Regulamin_ver2.pdf",
+    "registration_url": null,
+    "race_info_url": "https://samodzielni.org/bieg/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Bieg Krokodyla to coroczna impreza biegowa odbywająca się nad jeziorem Rusałka w Poznaniu. Zawody obejmują biegi na dystansach 10 km i 5 km, marsz Nordic Walking na 5 km oraz biegi dziecięce i młodzieżowe na krótszych dystansach. Start głównych biegów oraz marszu zaplanowano na godzinę 12:00, natomiast biegi dziecięce rozpoczynają się od godziny 9:00. Uczestnicy mogą wybrać pakiet podstawowy lub rozszerzony z koszulką techniczną. Trasa biegu prowadzi malowniczym terenem wokół jeziora, co zapewnia atrakcyjne widoki i przyjemną atmosferę.",
+    "description": "Bieg Krokodyla to charytatywny bieg nad Jeziorem Rusałka w Poznaniu, organizowany przez Stowarzyszenie SamoDzielni we współpracy z ZSS 102. Do wyboru są biegi na 5 km i 10 km oraz marsz nordic walking. Trasa to oznakowana pętla w okolicy jeziora. Całe opłaty startowe trafiają na działania stowarzyszenia na rzecz młodzieży ze szczególnymi potrzebami.",
     "course_highlights": [
-      "Trasa wokół jeziora Rusałka w Poznaniu",
-      "Dystanse: 10 km, 5 km oraz marsz Nordic Walking 5 km",
-      "Biegi dziecięce i młodzieżowe na krótszych dystansach od 100 m do 1000 m"
+      "Pętla wokół Jeziora Rusałka",
+      "Biegi na 5 km i 10 km oraz nordic walking",
+      "Opłata startowa w całości jako darowizna"
     ],
-    "additional": "Start głównych biegów i marszu o godzinie 12:00. Biegi dziecięce i młodzieżowe startują od godziny 9:00. Lokalizacja startu nad jeziorem Rusałka (GPS: 52.423071, 16.884526). Możliwość wyboru dystansu 5 km lub 10 km dla uczestników w wieku 16-18 lat za zgodą opiekuna.",
+    "additional": "W pakiecie numer z chipem, medal i upominki od partnerów. Wydarzenie jest otwarte dla dzieci, młodzieży, dorosłych oraz drużyn rodzinnych i przyjacielskich.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=88047&bieganie",
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91548&bieganie"
@@ -47071,7 +47096,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "ii_ekstremalny_dzikobieg_edycja_poligonowa",
@@ -48245,10 +48270,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Plac Ratuszowy, Bielsko-Biała, Polska",
-    "latitude": 49.8214514,
-    "longitude": 19.0510179,
+    "start_time": "10:00",
+    "location": "DL Invest Park, ul. Warszawska, Bielsko-Biała",
+    "latitude": 49.84505000000001,
+    "longitude": 19.038709,
     "county": "Śląskie",
     "nearest_city": "Bielsko-Biała",
     "nearby_cities": [
@@ -48267,27 +48292,31 @@
       "10 km"
     ],
     "distance_verbose": "10 km",
-    "organizer": "Urząd Miejski w Bielsku-Białej, Agencja Sportu i Reklamy Andrzej Filipiak",
+    "organizer": "Miasto Bielsko-Biała i Agencja Sportu i Reklamy Andrzej Filipiak",
     "contact": null,
     "website": "https://biegfiata.pl/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "100 zł",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://biegfiata.pl/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "32. Bieg Fiata to coroczny bieg uliczny odbywający się w Bielsku-Białej, który w 2026 roku odbędzie się 17 maja. Trasa o długości 10 km prowadzi ulicami miasta, w tym przez Warszawską, 3 Maja, Zamkową i inne, z metą na Placu Ratuszowym. Bieg jest otwarty dla zawodników powyżej 16 roku życia, a limit uczestników wynosi 1800 osób. Organizatorami są Urząd Miejski w Bielsku-Białej oraz Agencja Sportu i Reklamy Andrzej Filipiak. Impreza ma charakter ulicznego biegu z atestem PZLA i bogatą tradycją w regionie.",
-    "course_highlights": [],
-    "additional": null,
+    "description": "Bieg Fiata to uliczny bieg na 10 km w Bielsku-Białej, którego 33. edycja zaplanowana jest na 16 maja 2027 roku. Trasa z atestem PZLA prowadzi asfaltem ulicami miasta, od bramy głównej DL Invest Park przez ulice Warszawską, 3 Maja i Partyzantów do mety na Placu Ratuszowym. W biegu mogą wystartować osoby, które ukończyły 16 lat. Na trasie rozgrywana jest lotna premia na 3 km.",
+    "course_highlights": [
+      "Atestowana trasa 10 km ulicami Bielska-Białej",
+      "Meta na Placu Ratuszowym",
+      "Lotna premia na 3 km"
+    ],
+    "additional": "Limit wynosi 1800 uczestników, a zapisy prowadzi Datasport. Każdy uczestnik otrzymuje koszulkę techniczną, numer z chipem, medal i wodę na trasie oraz na mecie. Biuro zawodów działa w III LO im. Stefana Żeromskiego przy ul. Bohaterów Warszawy 20.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91522&bieganie",
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=87661&bieganie"
@@ -48302,7 +48331,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "bieg_po_puszczy",
@@ -50028,8 +50057,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "10:00",
-    "location": "Nowa Sól, Lubusz Voivodeship, Polska",
+    "start_time": null,
+    "location": "Nowa Sól",
     "latitude": 51.80344,
     "longitude": 15.71707,
     "county": "Lubuskie",
@@ -50037,43 +50066,39 @@
     "nearby_cities": [
       "Zielona Góra"
     ],
-    "distances": "[\"21.097\", \"10.2\"]",
+    "distances": "[\"21.098\"]",
     "distance_m": [
-      21097,
-      10200
+      21098
     ],
     "distance_keywords": [
-      "Półmaraton",
-      "10 km"
+      "Półmaraton"
     ],
-    "distance_verbose": "Półmaraton, 10.2 km",
-    "organizer": null,
+    "distance_verbose": "Półmaraton",
+    "organizer": "MOSiR Nowa Sól",
     "contact": null,
-    "website": "https://polmaratonsolan.pl/asp/start,0",
+    "website": "https://nowasol.pl/kalendarz-imprez-miejskich/40-polmaraton-solan-im-romana-terlikowskiego",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://polmaratonsolan.pl/asp/,53",
-    "race_info_url": "https://polmaratonsolan.pl/asp/informacje-organizacyjne-dla-uczestnikow-41-polmaratonu-solan,2,artykul,1,74",
-    "presumed_organizer_email": "mosir@nowasol.pl",
-    "website_emails_found": [
-      "mosir@nowasol.pl"
-    ],
-    "description": "41. Półmaraton Solan im. Romana Terlikowskiego to coroczna impreza biegowa odbywająca się w Nowej Soli. Trasa półmaratonu to dwie pętle po ulicach miasta, start i meta zlokalizowane są na al. Wolności w sąsiedztwie Parku Krasnala. Uczestnicy mogą liczyć na profesjonalną organizację, w tym wydawanie pakietów startowych, depozyt, prysznice oraz catering po biegu. Wydarzenie towarzyszą także biegi dla dzieci oraz liczne atrakcje i dekoracje zwycięzców.",
+    "registration_url": null,
+    "race_info_url": "https://nowasol.pl/kalendarz-imprez-miejskich/40-polmaraton-solan-im-romana-terlikowskiego",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Półmaraton Solan im. Romana Terlikowskiego to jeden z najstarszych biegów w Polsce, organizowany przez MOSiR w Nowej Soli. Bieg Solan odbył się po raz pierwszy w 1984 roku, a od 1988 roku rozgrywany jest na dystansie półmaratonu. Od 2000 roku trasa prowadzi ulicami miasta i jest szybka, sprzyjająca biciu rekordów życiowych. Od 2016 roku bieg nosi imię Romana Terlikowskiego, jedynego zawodnika, który pobiegł we wszystkich edycjach za życia.",
     "course_highlights": [
-      "Trasa okrężna składająca się z dwóch pętli ulicami Nowej Soli",
-      "Start i meta na al. Wolności obok Parku Krasnala",
-      "Przebieg trasy przez ulice: Portowa, Korzeniowskiego, Żwirki i Wigury, Bohaterów Getta i inne"
+      "Dystans 21,097 km ulicami Nowej Soli",
+      "Szybka trasa sprzyjająca rekordom życiowym",
+      "Bieg z tradycją sięgającą 1984 roku"
     ],
-    "additional": "Pakiety startowe wydawane są 9 maja (13:00-16:00) oraz 10 maja (7:30-9:15). Uczestnicy mają do dyspozycji bezpłatne parkingi, przebieralnie, depozyt i prysznice w pobliżu startu/mety. Po biegu uczestnicy otrzymują posiłek regeneracyjny i napoje na podstawie bonów z pakietu. W programie przewidziany jest także XXV Mini Bieg Solan dla dzieci oraz uroczysta dekoracja i losowanie nagród.",
+    "additional": "Start, meta i dekoracja odbywają się w centrum Nowej Soli.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=87076&bieganie"
     ],
@@ -50098,7 +50123,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "backyard_ultra_jablonna",
@@ -50313,8 +50338,8 @@
   {
     "domain_name": "ultra_trail_r_malopolska",
     "name": "Ultra-Trail® Malopolska",
-    "type": "other",
-    "type_local": "Övrigt",
+    "type": "trail",
+    "type_local": "Biegi górskie i trailowe",
     "race_dates": [
       [
         "20270521",
@@ -50325,49 +50350,56 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Kasinka Mala",
-    "latitude": 49.5439269,
-    "longitude": 20.1434383,
+    "location": "Mszana Dolna",
+    "latitude": 49.67402999999999,
+    "longitude": 20.07982,
     "county": "Małopolskie",
-    "nearest_city": "Nowy Sącz",
+    "nearest_city": "Kraków",
     "nearby_cities": [
+      "Kraków",
       "Nowy Sącz"
     ],
-    "distances": "[\"249\", \"176\", \"108\", \"65\", \"50\"]",
+    "distances": "[\"240\", \"170\", \"105\", \"64\", \"45\", \"16\"]",
     "distance_m": [
-      249000,
-      176000,
-      108000,
-      65000,
-      50000
+      240000,
+      170000,
+      105000,
+      64000,
+      45000,
+      16000
     ],
     "distance_keywords": [
       "Ultramaraton",
+      "100 mil",
       "100 km",
       "50 km"
     ],
-    "distance_verbose": "249 km, 176 km, 108 km, 65 km, 50 km",
+    "distance_verbose": "240 km, 170 km, 105 km, 64 km, 45 km, 16 km",
     "organizer": "Fundacja 4 Alternatywy",
     "contact": null,
-    "website": "https://utm.run/pl/utm-6/",
+    "website": "https://utm.run/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://utm.run/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Ultra-Trail® Małopolska to festiwal trudnych biegów górskich odbywający się w regionie Małopolski, w górach Gorców i Beskidów. Zawody oferują różnorodne dystanse od 16 do 240 km, które prowadzą przez malownicze i wymagające szlaki górskie. Impreza organizowana jest przez Fundację 4 Alternatywy i przyciąga biegaczy ceniących wyzwania oraz piękno górskiej przyrody. Ultra-Trail® Małopolska to doskonała okazja do sprawdzenia swoich sił na trasach o różnym stopniu trudności i doświadczenia wyjątkowej atmosfery biegów ultra.",
-    "course_highlights": [],
-    "additional": null,
+    "description": "Ultra-Trail Małopolska to festiwal trudnych biegów górskich z bazą w Mszanie Dolnej, organizowany przez Fundację 4 Alternatywy. Edycja 2027 odbywa się w dniach 21-23 maja. Do wyboru są dystanse 16, 45, 64, 105, 170 i 240 km. Najdłuższe biegi dają punkty kwalifikacyjne do Ultra-Trail du Mont-Blanc. Organizator serwuje uczestnikom wyłącznie posiłki wegetariańskie.",
+    "course_highlights": [
+      "Dystanse od 16 do 240 km",
+      "Baza zawodów w Mszanie Dolnej",
+      "Punkty kwalifikacyjne ITRA na najdłuższych trasach"
+    ],
+    "additional": "Fundacja jest członkiem International Trail Running Association. Na zawodach nie ma mięsa ani produktów, które je zawierają.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://itra.run/Races/RaceDetails/Ultra.Trail®.Malopolska.UTM.240/2026/106962",
       "https://itra.run/Races/RaceDetails/Ultra.Trail®.Malopolska.UTM.240/2027/128976"
@@ -50382,7 +50414,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "xxi_ekstremalny_maraton_pieszy_kierat",
@@ -52968,45 +53000,52 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Mosina, Greater Poland Voivodeship, Polska",
-    "latitude": 52.24540690000001,
-    "longitude": 16.8470545,
+    "start_time": "11:15",
+    "location": "Plac 20 Października, Mosina",
+    "latitude": 52.2458064,
+    "longitude": 16.8497403,
     "county": "Wielkopolskie",
     "nearest_city": "Poznań",
     "nearby_cities": [
       "Poznań",
       "Leszno"
     ],
-    "distances": "[\"5\"]",
+    "distances": "[\"5\", \"0.95\", \"0.3\", \"0.2\"]",
     "distance_m": [
-      5000
+      5000,
+      950,
+      300,
+      200
     ],
     "distance_keywords": [
       "5 km"
     ],
-    "distance_verbose": "5 km",
-    "organizer": "Gmina Mosina",
+    "distance_verbose": "5 km, 0.95 km, 0.3 km, 0.2 km",
+    "organizer": "Ośrodek Sportu i Rekreacji w Mosinie",
     "contact": null,
-    "website": "https://panel.maratonczykpomiarczasu.pl/bieg-eleganta2026",
+    "website": "https://osirmosina.pl/index.php/12-bieg-elegant-na-5-ruszamy-z-zapisami/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "55-100 zł",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://osirmosina.pl/index.php/12-bieg-elegant-na-5-ruszamy-z-zapisami/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "XII Bieg \"Elegant na 5\" to coroczna impreza biegowa odbywająca się w Mosinie, która w 2026 roku zaplanowana jest na 24 maja. Zawody obejmują różnorodne dystanse dla dzieci, młodzieży, osób z niepełnosprawnościami oraz bieg główny na 5 km, który prowadzi ulicami gminy Mosina. Start i meta zlokalizowane są na Placu 20 Października, a bieg główny rozpoczyna się o godzinie 11:15. Uczestnicy mogą wybrać pakiet podstawowy lub rozszerzony z koszulką, co czyni wydarzenie atrakcyjnym dla szerokiego grona biegaczy.",
-    "course_highlights": [],
-    "additional": null,
+    "description": "Bieg Elegant na 5 to uliczny bieg na 5 km w Mosinie, organizowany przez Ośrodek Sportu i Rekreacji w Mosinie. Start i meta znajdują się na Placu 20 Października, a bieg główny prowadzi ulicami gminy Mosina. Przed biegiem głównym odbywają się biegi dzieci i młodzieży na 200 m, 300 m i 950 m. Jest też bieg na 200 m dla osób z niepełnosprawnościami.",
+    "course_highlights": [
+      "Bieg główny na 5000 m ulicami Mosiny",
+      "Start i meta na Placu 20 Października",
+      "Biegi dzieci i młodzieży na 200 m, 300 m i 950 m"
+    ],
+    "additional": "Pakiet podstawowy na bieg główny kosztuje 55 zł, a pakiet rozszerzony z koszulką 100 zł. Bieg dla osób z niepełnosprawnościami jest bezpłatny. Pomiar czasu prowadzi Maratończyk Pomiar Czasu.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91583&bieganie",
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=88569&bieganie"
@@ -53021,7 +53060,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "bieg_o_rogatywke_rotmistrza_witolda_pile",
@@ -54543,7 +54582,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
+    "start_time": "09:00",
     "location": "Rynek, Świebodzice",
     "latitude": 50.8593218,
     "longitude": 16.3199536,
@@ -54577,13 +54616,13 @@
     "race_info_url": "https://fundacjathesport.pl/bieg-muflona/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Świebodzicki Półmaraton Muflona to weekend biegowy w Świebodzicach z Rynkiem w centrum wydarzeń. W sobotę rozgrywane są Bieg Muflona na 5 km oraz Bieg Muflonka dla dzieci, a w niedzielę półmaraton na 21,1 km. Trasa 5 km prowadzi ulicami miasta, między innymi Kopernika, Wałbrzyską, Świdnicką, Kolejową, Wolności i Strzegomską. Na pokonanie półmaratonu uczestnicy mają 180 minut, a biegu na 5 km 45 minut.",
+    "description": "Świebodzicki Półmaraton Muflona to weekend biegowy w Świebodzicach, organizowany przez Fundację TheSport. W sobotę 22 maja 2027 roku odbywa się Bieg Muflona na 5 km oraz Bieg Muflonka dla dzieci. W niedzielę 23 maja o 9:00 z Rynku startuje półmaraton na 21,1 km, poprowadzony jedną pętlą przez Świebodzice i okoliczne miejscowości. Biuro zawodów, start i meta wszystkich biegów znajdują się na Rynku.",
     "course_highlights": [
-      "Półmaraton 21,1 km w niedzielę",
-      "Bieg na 5 km w sobotni wieczór z Rynku",
-      "Bieg Muflonka dla dzieci"
+      "Półmaraton jedną pętlą przez Świebodzice i okolice",
+      "Bieg na 5 km ulicami miasta",
+      "Limit czasu w półmaratonie 180 minut"
     ],
-    "additional": "Edycja 2027 odbędzie się 22 i 23 maja. Bieg na 5 km startuje w sobotę o 20:00, a biuro zawodów w sobotę działa od 15:00 do 19:30. Limit biegu na 5 km to 350 osób, a Biegu Muflonka 300 dzieci. Opłaty startowe rosną po wyczerpaniu kolejnych pul miejsc lub z nowym miesiącem.",
+    "additional": "Bieg Muflonka ma charakter rekreacyjny, bez pomiaru czasu i klasyfikacji, i wchodzi w skład cyklu Korona Młodego Biegacza 2027. Na ukończenie biegu na 5 km przewidziano 45 minut.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -54614,7 +54653,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "x_wojewodzkie_mistrzostwa_policji",
@@ -62836,48 +62875,48 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Elbląg, Polska",
-    "latitude": 54.1560613,
-    "longitude": 19.4044897,
+    "start_time": "10:00",
+    "location": "Plac Jagiellończyka, Elbląg",
+    "latitude": 54.1669489,
+    "longitude": 19.406928,
     "county": "Warmińsko-Mazurskie",
     "nearest_city": "Elbląg",
     "nearby_cities": [
       "Elbląg"
     ],
-    "distances": "[\"21.097\", \"10\", \"5\"]",
+    "distances": "[\"21.098\"]",
     "distance_m": [
-      21097,
-      10000,
-      5000
+      21098
     ],
     "distance_keywords": [
-      "Półmaraton",
-      "10 km",
-      "5 km"
+      "Półmaraton"
     ],
-    "distance_verbose": "Półmaraton, 10 km, 5 km",
-    "organizer": null,
+    "distance_verbose": "Półmaraton",
+    "organizer": "Miejski Ośrodek Sportu i Rekreacji w Elblągu",
     "contact": null,
-    "website": null,
+    "website": "https://www.biegpiekarczyka.pl/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "90-130 PLN",
     "price_tiers": [],
-    "registration_close_date": null,
+    "registration_close_date": "20270527",
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.biegpiekarczyka.pl/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "I Elbląski Półmaraton to pierwszy uliczny półmaraton w Elblągu, rozgrywany w ramach 18. Elbląskiego Biegu Piekarczyka. Start znajduje się przy ul. Teatralnej, obok Placu Jagiellończyka, a meta na Placu Jagiellończyka. W 2027 roku impreza potrwa dwa dni i obejmie cztery biegi: dziecięcy Mini Bieg Piekarczyka, biegi na 5 i 10 km oraz półmaraton. Organizatorem jest Miejski Ośrodek Sportu i Rekreacji w Elblągu.",
+    "course_highlights": [
+      "Pierwszy uliczny półmaraton w historii Elbląga",
+      "Start przy ul. Teatralnej i meta na Placu Jagiellończyka",
+      "Strefy startowe według przewidywanego czasu ukończenia"
+    ],
+    "additional": "Półmaraton startuje w niedzielę 6 czerwca 2027 o godz. 10:00. W półmaratonie mogą wziąć udział osoby, które najpóźniej w dniu startu ukończą 18 lat. Zapisy online trwają do 27 maja 2027 do godz. 23:59 lub do wyczerpania limitu. Posiadacze karty wElblągu mają 10% rabatu, a osoby powyżej 70 roku życia startują bezpłatnie.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=91552&bieganie"
     ],
@@ -62891,7 +62930,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "189_pobino_i_73_popekspres",
@@ -68705,8 +68744,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "04:00",
-    "location": "Huwniki, Fredropol, Podkarpackie Voivodeship, Polska",
+    "start_time": null,
+    "location": "Huwniki, Pogórze Przemyskie",
     "latitude": 49.6543491,
     "longitude": 22.7038479,
     "county": "Podkarpackie",
@@ -68714,41 +68753,44 @@
     "nearby_cities": [
       "Przemyśl"
     ],
-    "distances": "[\"75\"]",
+    "distances": "[\"75\", \"48\", \"24\", \"10\"]",
     "distance_m": [
-      75000
+      75000,
+      48000,
+      24000,
+      10000
     ],
     "distance_keywords": [
-      "50 mil"
+      "50 mil",
+      "50 km",
+      "10 km"
     ],
-    "distance_verbose": "75 km",
-    "organizer": null,
+    "distance_verbose": "75 km, 48 km, 24 km, 10 km",
+    "organizer": "Fundacja Biegografia",
     "contact": null,
     "website": "https://www.ultraturnicki.pl/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
-    "registration_close_date": "20270619",
+    "registration_close_date": null,
     "registration_url": null,
     "race_info_url": "https://www.ultraturnicki.pl/",
-    "presumed_organizer_email": "info@ultraturnicki.pl",
-    "website_emails_found": [
-      "info@ultraturnicki.pl"
-    ],
-    "description": "Ultra Turnicki to wyjątkowy festiwal biegowy odbywający się w malowniczym regionie Pogórza Przemyskiego i Gór Sanocko-Turczańskich. Zawody oferują zarówno zimowe, jak i letnie biegi na różnych dystansach, łącząc sportową rywalizację z bogatym programem kulturalnym i festiwalowym. Trasy prowadzą przez unikalne krajobrazy, a uczestnicy mogą liczyć na dobrze zaopatrzone punkty odżywcze oraz integrację z lokalną społecznością. Start i meta zlokalizowane są w Huwnikach, co zapewnia łatwy dojazd i atrakcyjne możliwości noclegowe.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Ultra Turnicki to letni festiwal biegowy na Pogórzu Przemyskim z bazą w Huwnikach. Zawody odbywają się w czasie letniego przesilenia, razem z festiwalem Wianki w Turnickim. Do wyboru są cztery trasy: Rybotyckie Sploty 10 km, Suchy Obycz 24 km, Połoniny Trail 48 km i Pomocna Woda 75 km. Organizator kieruje bieg do biegaczy, którzy szukają mniej uczęszczanych szlaków.",
     "course_highlights": [
-      "Trasy prowadzą przez Pogórze Przemyskie i Góry Sanocko-Turczańskie",
-      "Letni bieg odbywa się podczas festiwalu Wianki z warsztatami i koncertami",
-      "Zimowy bieg oferuje widoki z przełęczy Żytnego i dwa punkty odżywcze na trasie"
+      "Cztery trasy: 10, 24, 48 i 75 km",
+      "Strefy startu w Kamiennej Górce, Huwnikach, na przełęczy pod Suchym Obyczem i w Posadzie Rybotyckiej",
+      "Meta przy świetlicy wiejskiej w Rybotyczach"
     ],
-    "additional": "Letni bieg oferuje cztery dystanse: 10 km, 24 km, 48 km i 75 km, z transportem na start i bogatym programem festiwalowym. Zimowy bieg ma dwa dystanse: 15 km i 36 km, z transportem na start i punktami odżywczymi na trasie. Po biegach organizowane są integracje, prelekcje i ceremonia wręczenia nagród. Możliwość noclegu w gospodarstwach agroturystycznych oraz rozbicia namiotu w sezonie letnim. Transport publiczny i dojazd autostradą oraz koleją do Huwnik.",
+    "additional": "Biuro zawodów działa w świetlicy wiejskiej w Huwnikach. Między parkingiem, strefą startu i metą uczestników przewozi transport organizatora.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.maratonypolskie.pl/mp_index.php?dzial=3&action=5&code=87274&bieganie",
       "https://kalendarzbiegowy.pl/biegi/ultra-turnicki-iv-edycja/"
@@ -68763,7 +68805,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "wieczorna_piatka",
@@ -70811,78 +70853,6 @@
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261217"
-  },
-  {
-    "domain_name": "ultra_turnicki_bircza",
-    "name": "ULTRA TURNICKI",
-    "type": "other",
-    "type_local": "Övrigt",
-    "race_dates": [
-      [
-        "20270619",
-        "20270619"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Bircza, Subcarpathian Voivodeship, Polska",
-    "latitude": 49.6923166,
-    "longitude": 22.4858847,
-    "county": "Podkarpackie",
-    "nearest_city": "Przemyśl",
-    "nearby_cities": [
-      "Przemyśl"
-    ],
-    "distances": "[\"74\", \"48\", \"23\", \"10\"]",
-    "distance_m": [
-      74000,
-      48000,
-      23000,
-      10000
-    ],
-    "distance_keywords": [
-      "Ultramaraton",
-      "50 km",
-      "10 km"
-    ],
-    "distance_verbose": "74 km, 48 km, 23 km, 10 km",
-    "organizer": null,
-    "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://itra.run/Races/RaceDetails/ULTRA.TURNICKI.Pomocna.Woda.75.km/2027/127893"
-    ],
-    "consolidated_ids": [
-      "bf7d6c8a-a242-4ed9-ad6b-f024752c5f73"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261218",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
   },
   {
     "domain_name": "perly_malopolski_wapienne_magura",
@@ -108755,7 +108725,14 @@
     "supplied_at": null,
     "created_date": "20261023",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-23T09:05:43.288718+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261023"
@@ -109292,7 +109269,14 @@
     "supplied_at": null,
     "created_date": "20261023",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-23T09:05:44.507357+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261217"
@@ -109502,7 +109486,14 @@
     "supplied_at": null,
     "created_date": "20261023",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-23T09:05:50.336449+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261221"
@@ -109722,7 +109713,14 @@
     "supplied_at": null,
     "created_date": "20261023",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-23T09:05:56.469029+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261023"
@@ -114451,12 +114449,12 @@
     "race_info_url": "https://polmaratonopole.pl/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Półmaraton Opole to bieg na dystansie półmaratonu ulicami Opola. Trasa edycji 2026 została zmodyfikowana tak, aby uczestnicy przebiegli przez serce miasta, Rynek. Organizatorem jest fundacja \"W działaniu\" z Nysy. W 2026 roku odbyła się 3. edycja.",
+    "description": "Półmaraton Opole to bieg ulicami Opola na dystansie półmaratonu. Organizator określa go jako największą imprezę biegową w regionie. Trasa edycji 2026 została lekko zmodyfikowana, aby biegacze przebiegli przez Rynek. Razem z półmaratonem odbywa się Family Run Opole.",
     "course_highlights": [
       "Dystans półmaratonu 21,1 km",
-      "Trasa przez Rynek w Opolu"
+      "Trasa przez opolski Rynek"
     ],
-    "additional": "W 2026 roku numery startowe i pakiety wydawano w Biurze Zawodów w Hotelu Festiwal przy ul. Okulickiego 26 września w godz. 14:00-20:00, osobiście lub przez osobę z upoważnieniem.",
+    "additional": "W 2026 roku pakiety startowe wydawano w Biurze Zawodów w Hotelu Festiwal przy ul. Okulickiego. Organizatorem jest fundacja \"W działaniu\" z Nysy.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -114478,7 +114476,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "15_tumska_dycha",
@@ -127721,8 +127719,8 @@
   {
     "domain_name": "dragon_cross_marathon",
     "name": "Dragon Cross Marathon",
-    "type": "other",
-    "type_local": "Övrigt",
+    "type": "trail",
+    "type_local": "Biegi górskie i trailowe",
     "race_dates": [
       [
         "20271023",
@@ -127733,9 +127731,9 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": null,
-    "location": "Będkowice, Polska",
-    "latitude": 50.1675,
-    "longitude": 19.7546678,
+    "location": "Brandysówka, Dolina Będkowska",
+    "latitude": 50.1726165,
+    "longitude": 19.741062,
     "county": "Małopolskie",
     "nearest_city": "Kraków",
     "nearby_cities": [
@@ -127753,27 +127751,31 @@
       "Półmaraton"
     ],
     "distance_verbose": "50 km, 30 km, Półmaraton",
-    "organizer": null,
+    "organizer": "Janosik Race Series",
     "contact": null,
-    "website": null,
+    "website": "https://janosikraceseries.com/smok/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://janosikraceseries.com/smok/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
+    "description": "Smok Ultra Race, wcześniej Dragon Cross Marathon, to zawody trailowe w Dolinkach Krakowskich ze startem przy Brandysówce. Organizatorem jest fundacja prowadząca cykl Janosik Race Series. Trasa Smoczysko ma 30 km, a krótszy Smoczek 19 km. Trasy prowadzą przez jurajskie skały i doliny.",
+    "course_highlights": [
+      "Start przy Brandysówce w Dolinie Będkowskiej",
+      "Smoczysko 30 km i Smoczek 19 km",
+      "Jurajski teren Dolinek Krakowskich"
+    ],
     "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://itra.run/Races/RaceDetails/Dragon.Cross.Marathon.The.Big.Dragon/2026/125699"
     ],
@@ -127787,7 +127789,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "cross_roslon_kabaty",
@@ -137180,45 +137182,53 @@
     "upcoming_dates": [],
     "date_status": "estimated",
     "estimated_dates": true,
-    "start_time": null,
-    "location": "Gdańsk, Polska",
-    "latitude": 54.35202520000001,
-    "longitude": 18.6466384,
+    "start_time": "14:00",
+    "location": "Falochron Zachodni, Gdańsk",
+    "latitude": 54.4104957,
+    "longitude": 18.6589444,
     "county": "Pomorskie",
     "nearest_city": "Gdańsk",
     "nearby_cities": [
       "Gdańsk",
       "Gdynia"
     ],
-    "distances": "[\"10\"]",
+    "distances": "[\"10\", \"1\", \"0.5\", \"0.3\", \"0.1\"]",
     "distance_m": [
-      10000
+      10000,
+      1000,
+      500,
+      300,
+      100
     ],
     "distance_keywords": [
       "10 km"
     ],
-    "distance_verbose": "10 km",
+    "distance_verbose": "10 km, 1 km, 0.5 km, 0.3 km, 0.1 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.domety.pl/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.domety.pl/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Bieg Niepodległości z Portem Gdańsk to bieg na 10 km rozgrywany 11 listopada z okazji Święta Niepodległości. Trasa prowadzi nad Zatoką Gdańską od Falochronu Zachodniego przy morskim wejściu do Portu Gdańsk w stronę Jelitkowa. Biegacze pokonują nawierzchnię z kostki brukowej i fragmenty szutru. Limit czasu na 10 km wynosi 90 minut.",
+    "course_highlights": [
+      "Start przy Falochronie Zachodnim przy wejściu do Portu Gdańsk",
+      "Trasa nad Zatoką Gdańską",
+      "Biegi malucha na 100, 300, 500 i 1000 m"
+    ],
+    "additional": "W 2026 roku biegi dzieci i młodzieży startowały o 11:30, a bieg główny o 14:00.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://kalendarzbiegowy.pl/biegi/bieg-niepodleglosci-z-portem-gdansk-2026/"
     ],
@@ -137232,7 +137242,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261118"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "narodowe_biegi_uliczne_slubice",
@@ -137248,10 +137258,10 @@
     "upcoming_dates": [],
     "date_status": "estimated",
     "estimated_dates": true,
-    "start_time": null,
-    "location": "Słubice, Lubusz Voivodeship, Polska",
-    "latitude": 52.351065,
-    "longitude": 14.5604649,
+    "start_time": "14:00",
+    "location": "Stadion SOSIR, ul. Sportowa 1, Słubice",
+    "latitude": 52.3450567,
+    "longitude": 14.5895339,
     "county": "Lubuskie",
     "nearest_city": "Gorzów Wielkopolski",
     "nearby_cities": [],
@@ -137267,25 +137277,29 @@
     "distance_verbose": "10 km, 5 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://panel.maratonczykpomiarczasu.pl/bieg-niepodleglosci-slubice",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://panel.maratonczykpomiarczasu.pl/bieg-niepodleglosci-slubice",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Narodowy Bieg Niepodległości w Słubicach to uliczny bieg rozgrywany 11 listopada. Start i meta znajdują się na stadionie SOSIR przy ul. Sportowej. Do wyboru jest 5 km z nawrotem na 2,5 km oraz 10 km na płaskiej trasie z atestem PZLA. Bieg jest dla osób od 16 lat, z limitem 200 uczestników.",
+    "course_highlights": [
+      "Płaska trasa 10 km z atestem PZLA",
+      "Dystans 5 km z nawrotem na 2,5 km",
+      "Start i meta na stadionie SOSIR"
+    ],
+    "additional": "W pakiecie jest numer z chipem, ręcznik, bidon, woda, catering na mecie i medal. Limit czasu wynosi 2 godziny.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://kalendarzbiegowy.pl/biegi/narodowe-biegi-uliczne-slubice-11-11-2026r/"
     ],
@@ -137299,7 +137313,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261118"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "xii_elblaski_bieg_niepodleglosci",
@@ -141706,8 +141720,8 @@
   {
     "domain_name": "bieg_lovelas",
     "name": "Bieg LoveLas",
-    "type": "other",
-    "type_local": "Övrigt",
+    "type": "trail",
+    "type_local": "Biegi górskie i trailowe",
     "race_dates": [
       [
         "20271119",
@@ -141718,7 +141732,7 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": null,
-    "location": "Przyłęk, Polska",
+    "location": "Przyłęk, Puszcza Sandomierska",
     "latitude": 51.3082164,
     "longitude": 21.7473602,
     "county": "Mazowieckie",
@@ -141727,10 +141741,10 @@
       "Radom",
       "Ostrowiec Świętokrzyski"
     ],
-    "distances": "[\"99\", \"49\", \"25\", \"10\"]",
+    "distances": "[\"100\", \"50\", \"25\", \"10\"]",
     "distance_m": [
-      99000,
-      49000,
+      100000,
+      50000,
       25000,
       10000
     ],
@@ -141739,28 +141753,32 @@
       "50 km",
       "10 km"
     ],
-    "distance_verbose": "99 km, 49 km, 25 km, 10 km",
+    "distance_verbose": "100 km, 50 km, 25 km, 10 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://bieglovelas.pl/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://bieglovelas.pl/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
+    "description": "LoveLas Jesienią to bieg po Puszczy Sandomierskiej w okolicach Mielca. Do wyboru są dystanse 10, 25, 50 i 100 km. Trasy powstają we współpracy z Nadleśnictwem Tuszyma, prywatnymi właścicielami lasów i dróg oraz Stowarzyszeniem Chodźmy Na Rower.",
+    "course_highlights": [
+      "Leśne trasy Puszczy Sandomierskiej",
+      "Najdłuższy dystans Seta z LoveLasem 100 km",
+      "Krótsze trasy 10, 25 i 50 km"
+    ],
     "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://itra.run/Races/RaceDetails/Bieg.LoveLas.Seta.z.LoveLasem/2026/125174"
     ],
@@ -141774,7 +141792,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "ii_mazowiecki_bieg_jesieni",
@@ -142406,8 +142424,8 @@
     "upcoming_dates": [],
     "date_status": "estimated",
     "estimated_dates": true,
-    "start_time": "09:00",
-    "location": "Folwark Łękuk, Łękuk Mały, Polska",
+    "start_time": null,
+    "location": "Folwark Łękuk, Wydminy",
     "latitude": 54.0547222,
     "longitude": 22.1411111,
     "county": "Warmińsko-Mazurskie",
@@ -142428,34 +142446,31 @@
       "10 km"
     ],
     "distance_verbose": "45 km, 30 km, Półmaraton, 10 km",
-    "organizer": "Fundacja Dystans; Wioska Biegaczy",
+    "organizer": null,
     "contact": null,
     "website": "https://boreckatrail.pl/",
-    "fb_link": "https://www.facebook.com/BoreckaLekukTrail/?locale=pl_PL",
+    "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://elektronicznezapisy.pl",
-    "race_info_url": "https://boreckatrail.pl/program-2/",
-    "presumed_organizer_email": "kontakt@wioskabiegaczy.pl",
-    "website_emails_found": [
-      "recepcja@lekuk.pl",
-      "kontakt@wioskabiegaczy.pl"
-    ],
-    "description": "Borecka Łękuk Trail to ultramaraton odbywający się na Mazurach, w malowniczej Puszczy Boreckiej, z bazą w Folwarku Łękuk. Zawodnicy mają do wyboru cztery dystanse: 10 km, 21 km, 30 km oraz 45 km, które prowadzą przez różnorodne leśne i naturalne tereny z umiarkowanymi przewyższeniami. Impreza łączy sportową rywalizację z bliskością natury i promuje aktywność fizyczną oraz turystykę biegową poza sezonem. Organizatorzy dbają o bezpieczeństwo i ekologię, a także oferują bogaty program towarzyszący, w tym konferencje, after party i zajęcia regeneracyjne.",
+    "registration_url": null,
+    "race_info_url": "https://boreckatrail.pl/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Borecka Łękuk Trail to jesienny bieg trailowy w Puszczy Boreckiej na Mazurach. Do wyboru są cztery dystanse: Dubinek 10 km, Wolisko 21 km, Szwałk 30 km i Litygajno 45 km. Biuro zawodów działa w Folwarku Łękuk. Dzień przed biegiem odbywa się program z pasta party, odprawą techniczną i biegami dla dzieci.",
     "course_highlights": [
-      "Trasy prowadzą przez Puszczę Borecką z naturalnym leśnym podłożem",
-      "Dystanse o zróżnicowanym przewyższeniu od +64m do +284m",
-      "Start i meta w hotelu Folwark Łękuk, z transferem na start najdłuższego dystansu"
+      "Trasy przez Puszczę Borecką",
+      "Cztery dystanse od 10 do 45 km",
+      "Transfer na start trasy 30 km zapewnia organizator"
     ],
-    "additional": "Obowiązkowe wyposażenie dla dystansów 30 km i 45 km obejmuje m.in. naładowany telefon, pojemniki na picie, minimum trzy batony lub żele energetyczne, czołówkę lub latarkę, folię NRC, nakrycie głowy oraz kurtkę przeciwdeszczową. Po biegu organizowane jest after party w Restauracji Ogień i Woda. Dla dzieci przewidziano osobne biegi w piątek 20 listopada. Uczestnicy muszą przestrzegać zasad bezpieczeństwa i ekologii, w tym zakazu pozostawiania śmieci na trasie. Biuro zawodów i odbiór pakietów będą działać 20 listopada w Folwarku Łękuk. Na start dystansu 30 km przy Nadleśnictwie Czerwony Dwór organizator zapewnia transfer; indywidualny dojazd na ten start jest zabroniony. Dystans 10 km można pokonać biegiem lub marszem.",
+    "additional": "W piątek przed biegiem odbywają się biegi dziecięce Borecka Kids, pasta party i spotkanie z biegaczami ultra.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.94,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://itra.run/Races/RaceDetails/Borecka.Lekuk.Trail.Litygajno.45km/2026/121664"
     ],
@@ -142469,7 +142484,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "55_bieg_z_okazji_dnia_podchorazego",
@@ -142723,6 +142738,77 @@
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261128"
+  },
+  {
+    "domain_name": "sprawmy_sobie_lomot",
+    "name": "sprawmy sobie ŁOMOT",
+    "type": "terrain",
+    "type_local": "Bieg terenowy",
+    "race_dates": [
+      [
+        "20271120",
+        "20271120"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "estimated",
+    "estimated_dates": true,
+    "start_time": null,
+    "location": "Łąck",
+    "latitude": 52.4506032,
+    "longitude": 19.6362734,
+    "county": "Mazowieckie",
+    "nearest_city": "Płock",
+    "nearby_cities": [
+      "Płock",
+      "Włocławek"
+    ],
+    "distances": "[\"21\"]",
+    "distance_m": [
+      21000
+    ],
+    "distance_keywords": [
+      "Półmaraton"
+    ],
+    "distance_verbose": "Półmaraton",
+    "organizer": null,
+    "contact": null,
+    "website": "http://ryko.run/lomot-21",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "http://ryko.run/lomot-21",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "sprawmy sobie ŁOMOT to jesienny bieg przełajowy w Łącku koło Płocka. Jest ostatnim z trzech biegów Przełajowej Triady Biegowej, obok RYKOwiska i górskiej zaDYSZKI. Zapisy prowadzi organizator przez formularz zgłoszeniowy na stronie biegu.",
+    "course_highlights": [
+      "Trasa przełajowa w okolicy Łącka",
+      "Część Przełajowej Triady Biegowej"
+    ],
+    "additional": null,
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.9,
+    "sources": [
+      "https://kalendarzbiegowy.pl/biegi/sprawmy-sobie-lomot/"
+    ],
+    "consolidated_ids": [
+      "bc502a66-a91b-4e5c-bc1e-fa0e3589e1e0"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261129",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null,
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "xiii_makowska_pietnastka",
@@ -143317,78 +143403,6 @@
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261217"
-  },
-  {
-    "domain_name": "sprawmy_sobie_lomot",
-    "name": "sprawmy sobie ŁOMOT",
-    "type": "trail",
-    "type_local": "Biegi górskie i trailowe",
-    "race_dates": [
-      [
-        "20271121",
-        "20271121"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
-    "start_time": "11:00",
-    "location": "Nadleśnictwo Łąck, ul. Lipowa 4, Łąck, Polska",
-    "latitude": 52.46868749999999,
-    "longitude": 19.6006876,
-    "county": "Mazowieckie",
-    "nearest_city": "Płock",
-    "nearby_cities": [
-      "Płock",
-      "Włocławek"
-    ],
-    "distances": "[\"21.1\"]",
-    "distance_m": [
-      21100
-    ],
-    "distance_keywords": [
-      "Półmaraton"
-    ],
-    "distance_verbose": "Półmaraton",
-    "organizer": "Fundacja Rykowisko oraz Nadleśnictwo Łąck",
-    "contact": null,
-    "website": "http://ryko.run/lomot-21",
-    "fb_link": "https://www.facebook.com/rykowisko.ultra.trail/?locale=pl_PL",
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "http://ryko.run/zawody/lomot/o-biegu",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Sprawmy sobie ŁOMOT to przełajowy bieg terenowy organizowany na terenie Nadleśnictwa Łąck, skierowany do miłośników biegania w naturalnej, leśnej scenerii. Trasa o długości ponad 21 kilometrów jest wymagająca, z licznymi przewyższeniami i trudnymi odcinkami, które wystawią na próbę wytrzymałość uczestników. Zawody mają charakter amatorskiego rajdu terenowego, promują aktywność fizyczną, turystykę pieszą oraz walory przyrodnicze i rekreacyjne regionu. Start i meta znajdują się w Łącku, a organizatorami są Fundacja Rykowisko oraz Nadleśnictwo Łąck. Impreza odbywa się pod koniec listopada, kończąc sezon biegowy solidnym wyzwaniem dla uczestników.",
-    "course_highlights": [
-      "Trasa ponad 21 km z licznymi przewyższeniami",
-      "Bieg w leśnej scenerii Nadleśnictwa Łąck",
-      "Trudne, wymagające odcinki terenowe"
-    ],
-    "additional": "Biuro zawodów mieści się na terenie Nadleśnictwa Łąck przy ul. Lipowej 4. Pakiet startowy można odebrać w dniu zawodów od 8:00 do 10:45. Uroczyste wręczenie nagród nastąpi nie wcześniej niż 30 minut po przekroczeniu mety przez trzeciego zawodnika w danej kategorii. Zawody promują zrównoważoną gospodarkę leśną prowadzoną przez Lasy Państwowe oraz integrują środowisko biegowe. Biuro zawodów mieści się w Nadleśnictwie Łąck przy ul. Lipowej 4; pakiety startowe odbiera się tam w godzinach podanych w programie imprezy.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.94,
-    "sources": [
-      "https://kalendarzbiegowy.pl/biegi/sprawmy-sobie-lomot/"
-    ],
-    "consolidated_ids": [
-      "bc502a66-a91b-4e5c-bc1e-fa0e3589e1e0"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261129",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
   },
   {
     "domain_name": "new_run_2026_i_edycja",
@@ -148771,58 +148785,55 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "01:00",
-    "location": "Kasinka Mała, Mszana Dolna, Lesser Poland Voivodeship, Polska",
-    "latitude": 49.7034274,
-    "longitude": 20.0350091,
+    "start_time": null,
+    "location": "Stadion Miejski, ul. Spadochroniarzy, Mszana Dolna",
+    "latitude": 49.6831762,
+    "longitude": 20.0661139,
     "county": "Małopolskie",
     "nearest_city": "Kraków",
     "nearby_cities": [
       "Kraków",
       "Nowy Sącz"
     ],
-    "distances": "[\"140\", \"105\", \"64\", \"45\", \"16\"]",
+    "distances": "[\"147\", \"108\", \"61\", \"50\", \"13\"]",
     "distance_m": [
-      140000,
-      105000,
-      64000,
-      45000,
-      16000
+      147000,
+      108000,
+      61000,
+      50000,
+      13000
     ],
     "distance_keywords": [
       "Ultramaraton",
       "100 km",
       "50 km"
     ],
-    "distance_verbose": "140 km, 105 km, 64 km, 45 km, 16 km",
-    "organizer": "Fundacja 4 Alternatywy / Ekipa ULTRA-TRAIL® MAŁOPOLSKA",
+    "distance_verbose": "147 km, 108 km, 61 km, 50 km, 13 km",
+    "organizer": null,
     "contact": null,
     "website": "https://utm.run/pl/winter-trail-malopolska/",
-    "fb_link": "https://www.facebook.com/UltraTrailMalopolska/",
+    "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://e-gepard.eu",
-    "race_info_url": "https://utm.run/pl/winter-trail-malopolska/#content",
-    "presumed_organizer_email": "fundacja@utm.run",
-    "website_emails_found": [
-      "fundacja@utm.run",
-      "fundacja4alternatywy@gmail.com"
-    ],
-    "description": "Winter Trail Małopolska 2026 to dziesiąta edycja zimowego festiwalu biegów górskich, będąca jednocześnie 19. zawodami serii ULTRA-TRAIL® MAŁOPOLSKA. Trasy prowadzą przez malownicze tereny Beskidu Wyspowego i Gorców, w najpiękniejszych lasach Małopolski, na obszarach nadleśnictw myślenickiego i limanowskiego. Zawody są wyjątkowo wymagające, dedykowane prawdziwym ultrasom, którzy nie boją się trudnych zimowych warunków. Na mecie czeka gorący posiłek wegetariański oraz serdeczna atmosfera.",
+    "registration_url": null,
+    "race_info_url": "https://utm.run/pl/winter-trail-malopolska/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Winter Trail Małopolska to zimowy bieg górski w lasach nadleśnictw myślenickiego i limanowskiego. Start i meta znajdują się na Stadionie Miejskim w Mszanie Dolnej. Organizator zapowiada trudne zimowe warunki i gorący wegański posiłek na mecie.",
     "course_highlights": [
-      "Trasy przez Beskid Wyspowy i Gorce",
-      "Przebieg przez lasy nadleśnictw myślenickiego i limanowskiego",
-      "Trudne zimowe warunki i wymagające przewyższenia"
+      "Trasy przez lasy nadleśnictw myślenickiego i limanowskiego",
+      "Start i meta na stadionie w Mszanie Dolnej",
+      "Wegański posiłek na mecie"
     ],
-    "additional": "Start i meta na Stadionie Miejskim w Mszanie Dolnej przy ul. Spadochroniarzy. Biuro zawodów i depozyt w Miejskim Ośrodku Kultury w Mszanie Dolnej, otwarte na godzinę przed startem. Brak pakietów startowych, na mecie pakiet finiszera. Obowiązkowe wyposażenie kontrolowane przy rejestracji i na trasie. Na trasie i mecie dostępne punkty wegetariańskie oraz gorący posiłek VEGE. Możliwość zostawienia depozytu (przepak) na trasie dla dystansów WTM 140 i WTM 105. GPS Tracker obowiązkowy dla WTM 140 i WTM 105. Edycja 2026 odbędzie się 12 - 13 grudnia. Dostępne są zapisy, informacje dla uczestników, FAQ i śledzenie online.",
+    "additional": "Biuro zawodów i depozyt działają w Miejskim Ośrodku Kultury w Mszanie Dolnej przy ul. Spadochroniarzy 10.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.92,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://itra.run/Races/RaceDetails/WINTER.TRAIL.MALOPOLSKA.WTM.140/2026/121035",
       "https://itra.run/Races/RaceDetails/WINTER.TRAIL.MALOPOLSKA.WTM.140/2027/128979"
@@ -148837,7 +148848,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261221"
+    "content_changed_at": "20261223"
   },
   {
     "domain_name": "bieg_mikolajkowy",
