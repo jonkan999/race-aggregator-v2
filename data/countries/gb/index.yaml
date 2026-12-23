@@ -1,0 +1,1033 @@
+type_options:
+  road: Road
+  terrain: Cross / Trail
+  trail: Trail
+  track: Track
+  backyard: Backyard Ultra
+  frontyard: Frontyard Ultra
+  relay: Relay
+  time: Timed race
+  other: Other
+category_mapping:
+  5 km:
+    range:
+    - 4
+    - 6
+  10 km:
+    range:
+    - 9
+    - 11
+  Half marathon:
+    range:
+    - 20
+    - 22
+  Marathon:
+    range:
+    - 40
+    - 44
+  Backyard Ultra: backyard
+  50 km:
+    range:
+    - 45
+    - 55
+  100 km:
+    range:
+    - 90
+    - 110
+  Ultra:
+    range:
+    - 42
+    - 500
+distance_mapping:
+  backyard: Backyard Ultra
+  time: Timed race
+  relay: Relay
+verbose_local_distance_mapping:
+  half marathon: Half marathon
+  marathon: Marathon
+  fallback: Mixed distances
+distance_units:
+- range:
+  - 20.9
+  - 21.3
+  label: Half marathon
+- range:
+  - 41.9
+  - 42.4
+  label: Marathon
+race_page_estimated_date_label: Estimated date
+race_page_estimated_disclaimer: We have not received an official date for this race.
+primary_language: en
+country_code: gb
+country_language_code: en-GB
+Ultra Marathon:
+  range:
+  - 42
+  - 500
+about_us:
+  title: About RunningCalendarUK
+  meta_description: RunningCalendarUK – your guide to running races in United Kingdom
+  content:
+    intro: Welcome to RunningCalendarUK, the running race calendar for United Kingdom.
+    mission: Our mission is to make it easy for runners to find and share information about races, training and everything related to running.
+    story: RunningCalendarUK brings together road races, marathons, half marathons, 10K events and trail runs across United Kingdom’s 20 districts so you can find your next goal.
+    features:
+    - title: Complete race calendar
+      description: We gather popular running races across United Kingdom in one place, from local events to major destination races.
+    - title: Community-driven
+      description: Runners like you can submit races, suggest updates and join forum discussions.
+    - title: Free tools
+      description: Pace calculator, finish-time estimator, training plans and route measurement – completely free.
+    closing: We keep improving the platform based on community feedback. Have a suggestion? Get in touch.
+accessibility:
+  back_to_top_label: Back to top
+  breadcrumb_label: Breadcrumbs
+  main_navigation_label: Main navigation
+  social_facebook_label: Facebook
+  social_instagram_label: Instagram
+  social_tiktok_label: TikTok
+  social_youtube_label: YouTube
+add_distance_button: Add
+add_race_additional_label: Additional information
+add_race_additional_placeholder: e.g. start and finish location, start groups, etc.
+add_race_description_label: Describe the race
+add_race_description_placeholder: The City Marathon is a flat course with long stretches...
+add_race_images_label: Upload images (At least 4 recommended)
+add_race_map_not_configured: The map could not be loaded right now.
+add_race_meta_description: Add your race to RunningCalendarUK
+add_race_mp_title: Add your race
+add_race_remove_image_label: Remove image
+add_race_title: Add a new race
+add_race_upload_limit_message: You can only upload {count} more images.
+all_cities: Show all cities
+all_counties: Show all regions
+alt_prefix: 'Image for '
+alternate_locale_link_text: ""
+auth_modal:
+  account_created: Account created!
+  account_created_details: You are now logged in as
+  already_logged_in: You are already logged in as
+  as_email: with email
+  auth_unavailable: Authentication is not configured yet.
+  back_to_login: Back to login
+  continue_as_user: Continue as this user
+  continue_with_google: Continue with Google
+  continue_with_google_create: Create account with Google
+  create_account: Create account
+  create_account_prompt: Create account instead
+  email_placeholder: Your email
+  error_email_not_found: Email not found
+  error_invalid_credential: Invalid email or password
+  error_too_many_requests: Too many attempts. Please try again later.
+  error_wrong_password: Wrong password
+  forgot_password: Forgot password?
+  google_in_progress: Continuing with Google...
+  logout_and_switch: Log out and switch user
+  name_placeholder: Your name
+  oauth_divider: or
+  password_placeholder: Password
+  please_verify: Please verify your email address
+  prompt_create_account: Do you want to create an account with this email?
+  prompt_reset_password: Do you want to reset your password?
+  submit_create_account: Create account
+  submit_reset_password: Send reset link
+  submit_sign_in: Sign in
+  title_create_account: Create account
+  title_reset_password: Reset password
+  title_sign_in: Sign in
+  verification_email_sent: A verification link has been sent to your email
+auth_pages:
+  confirm_error: Could not confirm your email address.
+  confirm_ready: You can now continue using the site.
+  confirm_success: Your email has been confirmed and your account is now active.
+  reset_confirm_label: Confirm password
+  reset_intro: Enter a new password for your account.
+  reset_invalid_link_error: Invalid or missing recovery link.
+  reset_mismatch_error: Passwords do not match.
+  reset_success: Your password has been updated. You can now sign in.
+auxiliary_pages:
+  about-us: About Us
+  contact: Contact Us
+  faq: FAQ
+  privacy-policy: Privacy Policy
+  race-page-preview: Preview Race
+  terms-of-service: Terms of Service
+backyard_ultra_button: Backyard Ultra
+base_url: https://www.runningcalendaruk.com/
+browse_by_category:
+  button: Browse by category
+  categories: Categories
+  cities: Cities
+  counties: Regions
+  helper_text: Find races through predefined filters and combinations
+  months: Month
+  neighboring: Neighboring Countries
+  overview: Overview
+  types: Race types
+browse_categories:
+  meta_description: Find races by distance and category.
+  title: Browse by category
+browse_cities:
+  meta_description: Find races in your city.
+  title: Browse by city
+browse_counties:
+  meta_description: Find races in your region.
+  title: Browse by region
+browse_months:
+  meta_description: Find races by month.
+  title: Browse by month
+browse_neighboring:
+  title: Races in neighboring countries
+  meta_description: Discover races in Spain.
+browse_overview:
+  meta_description: Find races by region, type or category
+  title: Browse all races
+browse_seo_indexing:
+  category_pages:
+    allowed_category_keys:
+    - 5_km
+    - 10_km
+    - half_marathon
+    - marathon
+    - backyard
+    - 50_km
+    - 100_km
+    - 50_miles
+    - 100_miles
+    min_race_count: 8
+  city_pages:
+    min_race_count: 5
+    require_qualified_city: true
+  county_pages:
+    min_race_count: 5
+  month_pages:
+    min_race_count: 8
+  race_type_category_pages:
+    allowed_category_keys:
+    - 5_km
+    - 10_km
+    - half_marathon
+    - marathon
+    - backyard
+    - 50_km
+    - 100_km
+    - 50_miles
+    - 100_miles
+    allowed_race_type_keys:
+    - road
+    - trail
+    - backyard
+    enabled: true
+    min_race_count: 5
+  race_type_city_pages:
+    allowed_race_type_keys:
+    - road
+    - trail
+    - backyard
+    enabled: false
+    min_race_count: 5
+  race_type_county_pages:
+    allowed_race_type_keys:
+    - road
+    - trail
+    - backyard
+    enabled: true
+    min_race_count: 5
+  race_type_month_pages:
+    allowed_race_type_keys:
+    - road
+    - trail
+    - backyard
+    enabled: true
+    min_race_count: 6
+  race_type_pages:
+    allowed_race_type_keys:
+    - road
+    - trail
+    - terrain
+    - backyard
+    min_race_count: 8
+browse_types:
+  meta_description: Find races by type of race.
+  title: Browse by race type
+calculate_button_text: Calculate times
+category_1_races_sub_ref_1: marathon
+category_1_races_sub_ref_2: 50-miles
+category_1_races_sub_ref_3: 100-miles
+category_1_races_sub_title_1: Trail Marathon
+category_1_races_sub_title_2: Trail Ultra
+category_1_races_sub_title_3: Trail Ultra 100 miles
+category_2_races_sub_ref_1: marathon
+category_2_races_sub_ref_2: half-marathon
+category_2_races_sub_ref_3: 10-km
+category_2_races_sub_title_1: Marathon
+category_2_races_sub_title_2: Half Marathon
+category_2_races_sub_title_3: 10 km
+category_header_1: Trail Running
+category_header_2: Road Races
+category_label_text: Race Category
+category_type_1: trail
+category_type_2: road
+choose_pictures_button: Choose images
+clear_form_button: Clear form
+clear_images_button: Clear images
+clear_route: Clear route
+comments_suffix: Comments
+contact:
+  title: Contact us
+  meta_description: Contact RunningCalendarUK – we are here to help
+  content:
+    intro: 'We would love to hear from you. Here is how to reach us:'
+    email:
+      title: Email
+      address: info@runningcalendaruk.com
+      description: We usually reply within 24 hours on weekdays.
+    social:
+      title: Social media
+      description: 'Follow us for the latest news and updates:'
+    feedback:
+      title: Feedback
+      description: We appreciate any feedback that helps us improve RunningCalendarUK.
+coordinates_display_prefix: Race coordinates
+country: United Kingdom
+country_language: English
+country_native: United Kingdom
+county_label_text: All regions
+county_mapping:
+  Aveiro: Aveiro
+  Beja: Beja
+  Braga: Braga
+  Bragança: Bragança
+  Castelo Branco: Castelo Branco
+  Coimbra: Coimbra
+  Évora: Évora
+  Faro: Faro
+  Guarda: Guarda
+  Leiria: Leiria
+  Lisboa: Lisboa
+  Portalegre: Portalegre
+  Porto: Porto
+  Santarém: Santarém
+  Setúbal: Setúbal
+  Viana do Castelo: Viana do Castelo
+  Vila Real: Vila Real
+  Viseu: Viseu
+  Região Autónoma dos Açores: Região Autónoma dos Açores
+  Região Autónoma da Madeira: Região Autónoma da Madeira
+cta_add: Add a Race
+cta_all_races: Show all races
+cta_forum: Show All Posts
+cta_search: Find Race
+date_text: Date
+days_ago: days ago
+description: RunningCalendarUK.com helps runners across United Kingdom discover races, compare options, and plan their next starts.
+disclaimer_link: contact us
+disclaimer_text_1: 'All information on this page is based on open source data. We do our best to keep it updated but
+
+  cannot guarantee that everything is correct. If you see any inaccuracies,
+
+  '
+disclaimer_text_2: and we will correct it as soon as possible.
+disclaimer_text_3: Something more you wish to add to your race?
+disclaimer_text_4: and we will try to help!
+distance_header: Distance
+distance_label: 'Distances:'
+distance_placeholder: Enter distance in km
+drag_drop_text: Drag and drop images here or click to select
+edit_race_button: Edit
+end_date_text: End date
+fifty_miles_button: 50 miles
+filter_categories: All categories
+filter_county: All regions
+filter_date_from: From
+filter_date_to: To
+filter_distance: All distances
+filter_months: All year
+filter_race_type: All race types
+finish_time_header: Estimated finish time
+flat_pace_per_km_header: Min/km (flat)
+flat_pace_per_mile_header: Min/mile (flat)
+flat_time_header: Time (flat)
+footer:
+  about_heading: About RunningCalendarUK
+  copyright_year: 2023-2025
+  privacy: Privacy Policy
+  races_heading: Races
+  rights_text: All rights reserved.
+  site_name: RunningCalendarUK.com
+  social_links: {}
+  tools_heading: Tools
+forum:
+  back_to_category: '← Back to '
+  back_to_forum: ← Back to forum
+  categories:
+  - description: Discussions about training and technique
+    name: Training
+    slug: training
+  - description: Discuss upcoming races
+    name: Races & Events
+    slug: races
+  - description: Help with injuries and recovery
+    name: Injuries & Rehab
+    slug: injuries
+  - description: Discuss routes and maps
+    name: Routes & Maps
+    slug: routes
+  - description: Discuss travel and travel-related running
+    name: Travel & Related
+    slug: travel
+  - description: Discuss diet and nutrition
+    name: Diet & Nutrition
+    slug: nutrition
+  - description: Discuss clothing, shoes and gear
+    name: Clothing, Shoes & Gear
+    slug: gear
+  - description: Discuss buying and selling runner products
+    name: Buy & Sell
+    slug: buysell
+  - description: Everything else
+    name: Miscellaneous
+    slug: misc
+  create_new_thread: Create new thread
+  create_thread_button: Create new thread
+  empty_category_state: No threads yet. Get the discussion going by creating the first thread!
+  empty_state: No posts yet. Be the first to write!
+  empty_state_thread: No posts yet. Be the first to write!
+  empty_thread_state: No posts yet. Be the first to write!
+  login_prompt: Log in to participate in the discussion
+  meta_description: Talk about running and running life with other runners in our forum. Everything about training, competitions, injuries, nutrition, clothes, gear and much more.
+  new_thread_content_placeholder: Write your first post...
+  new_thread_title_placeholder: Title of your new thread
+  posts_label: posts
+  reply_label: reply
+  reply_placeholder: Write your reply...
+  reply_title: Reply to thread
+  show_less_threads: Show fewer threads
+  show_more_threads: Show more threads
+  showing_threads_count: Showing {x} of {y} threads
+  submit_button: Send
+  thread_created_back_link: Back to category
+  thread_created_message: Your thread will be reviewed and added to the page shortly.
+  thread_created_title: Thank you for creating a new thread!
+  title: Forum - Talk about running and race life with other runners in United Kingdom
+frontyard_ultra_button: Frontyard Ultra
+half_marathon_button: Half Marathon
+hill_adjustment_header: Hilly adjustment
+hilly_course_label: Hilly course
+home_tools:
+  measure_route:
+    description: Measure a route idea and get a quick distance estimate before you head out.
+  pace_calculator:
+    description: Convert pace, speed, and finish time across common race distances while planning training.
+  racetime_estimator:
+    description: Estimate a realistic finish time from earlier results and compare different goal scenarios.
+  training_plans:
+    description: Find training plans for different goals, levels, and race distances to shape your next block.
+homepage_hero_accent: United Kingdom
+homepage_hero_lead: All about running in
+hundred_miles_button: 100 miles
+important_keywords_racelist:
+- spain running calendar
+- spain race calendar
+- running races spain
+- trail running spain
+- marathon spain
+- half marathon spain
+known_distance_label: Select distance where you have a previous result
+known_time_label: Enter your time
+local_name_for_race: race
+main_bullet_1: Find your next race
+main_bullet_2: ' - Or add it here'
+main_bullet_3: Browse our marketplace
+main_bullet_4: Read the latest news or join the discussion in our forum
+map:
+  list: list
+  map: map
+  show_list: Show list
+  show_map: Show map
+map_markers_load_error: Could not load map markers.
+map_message: Place your race by clicking on the map
+map_not_configured: Map is not configured (missing map key).
+map_toggle_desktop: Show map
+map_toggle_desktop_active: Hide map
+map_toggle_mobile: Map
+map_toggle_mobile_list: List
+mapbox_center:
+  latitude: 54.5
+  longitude: -2.5
+mapbox_zoom: '5.5'
+marathon_button: Marathon
+measure_route_description: Click on the map to mark points along your route. Total distance is calculated automatically.
+measure_route_title: Measure your route
+meta_description: 'United Kingdom running calendar: road races, trail running, mountain running, ultras and more.'
+missing_race: Missing a race? Add it here!
+month_mapping:
+  '01': January
+  '02': February
+  '03': March
+  '04': April
+  '05': May
+  '06': June
+  '07': July
+  '08': August
+  '09': September
+  '10': October
+  '11': November
+  '12': December
+month_mapping_short:
+  '01': Jan
+  '02': Feb
+  '03': Mar
+  '04': Apr
+  '05': May
+  '06': Jun
+  '07': Jul
+  '08': Aug
+  '09': Sep
+  '10': Oct
+  '11': Nov
+  '12': Dec
+multi_day_toggle: Multi-day event
+name_label: 'Race name:'
+name_placeholder: e.g. City Marathon
+navigation:
+  about-us: About Us
+  add-race: Add Race
+  contact: Contact Us
+  forum: Forum
+  main: All
+  measure-route: Measure Your Route
+  neighboring: Neighboring Countries
+  pace-calculator: Pace Converter
+  race-list: Race calendar
+  racetime-estimator: Estimate Your Finish Time
+  training-plans: Training Plans
+neighboring_countries_all_neighbors_native: All neighboring countries
+neighboring_countries_description: Here are races held in neighboring countries.
+neighboring_countries_description_specific_country: Here we list races held in {country_name}.
+neighboring_countries_neighbors_native: Neighboring countries
+neighboring_countries_show_all: Show all
+neighboring_countries_title: Races in United Kingdom and neighboring countries
+neighboring_countries_title_specific_country: Races in {country_name}
+neighboring_races_title: Races in neighboring countries
+newest_race_badge: Latest addition
+newsletter_popup:
+  benefits:
+    date_changes: Date changes instantly
+    local_picks: More races nearby
+    nearby_races: Cross-border races near you
+    new_races: New races first
+    opening_reminders: Reminders before spots disappear
+    race_updates: Updates about this race
+    selected_offers: Selected offers
+    similar_races: Similar races near you
+  browse_category:
+    body: We send new {category} races, relevant nearby alternatives and important dates so you do not have to keep searching manually.
+    eyebrow: More of the right races
+    title: Do not miss new {category} races
+  browse_category_type:
+    body: Subscribe for more {race_type} races within {category}, nearby alternatives and date changes delivered straight to your inbox.
+    eyebrow: More of the right races
+    title: Get more {race_type} races within {category}
+  browse_city:
+    body: Subscribe and get new races, nearby alternatives and important dates for {city} sent straight to your inbox.
+    eyebrow: Local races first
+    title: Want more races in {city}?
+  browse_county:
+    body: Keep up with new races, updated dates and smart picks for {county} without checking the calendar all the time.
+    eyebrow: Local races first
+    title: Get more races in {county}
+  browse_month:
+    body: When races in {month} open, move or become especially interesting, you hear about it right away in your inbox.
+    eyebrow: Plan the season
+    title: Get the best races in {month} first
+  browse_neighboring:
+    body: Subscribe for new races, smart cross-border picks and date changes from {region} delivered straight to your inbox.
+    eyebrow: Broaden your calendar
+    title: Get races from neighboring countries too
+  browse_neighboring_country:
+    body: We send new races, date changes and relevant nearby alternatives when something interesting appears in {region}.
+    eyebrow: Broaden your calendar
+    title: Get more races in {region}
+  browse_type:
+    body: We send new {race_type} races, similar alternatives and key dates so you can act before spots disappear.
+    eyebrow: The right race style
+    title: Get more {race_type} races in your inbox
+  close_aria_label: Close subscription popup
+  dismiss_button: Not now
+  email_placeholder: Your email address
+  generic:
+    body: Subscribe to our newsletter and get new races, updated dates and hand-picked tips in {country} straight to your inbox.
+    eyebrow: Do not miss the next race
+    title: Get new races and date changes before everyone else
+  invalid_email: Please enter a valid email address.
+  privacy_note: New races, date changes and selected offers. Unsubscribe whjanver you want.
+  race_detail:
+    body: Subscribe to get updates about {race_name}, similar races in {county} and important changes sent straight to your inbox.
+    eyebrow: Follow this race
+    title: Want updates about {race_name}?
+  submit_button: Send me the updates
+  submit_error: We could not save your subscription right now. Please try again.
+  submitting_text: Saving...
+  success_message: Thanks! Race updates are on the way to your inbox.
+optional_label: Optional
+organizer_contact_label: 'Contact email:'
+organizer_contact_placeholder: Running Club
+organizer_label: 'Organizer:'
+organizer_mail_placeholder: info@organizer.com
+pace_calculator_description: A simple tool for converting your running speed between different units
+pace_calculator_title: Pace Converter
+pace_conversion_note: 1 kilometer per hour (kph) = 0.62 mile per hour (mph)
+pace_per_km_header: Min/km
+pace_per_mile_header: Min/mile
+pace_table_header_10k: 10k
+pace_table_header_5k: 5k
+pace_table_header_full: Marathon
+pace_table_header_half: Half Marathon
+pace_table_header_kph: Kilometers per hour
+pace_table_header_min_km: Minutes per kilometer
+pace_table_header_min_mile: Minutes per mile
+pace_table_header_mph: Miles per hour
+page_name: RunningCalendarUK
+pagination:
+  events_text: Races
+  next_text: Next
+  of_text: of
+  page_text: Page
+  previous_text: Previous
+  results_text: of
+place_label: 'Location name:'
+place_placeholder: e.g. Central Park, New York
+popular_cities_title: Find races in your city
+popular_counties_title: Find races in your region
+popular_subcategories_title: Popular subcategories
+predicted_time_header: Estimated time
+predicted_times_title: Estimated times
+preview_button: Preview
+preview_exit_button: Close preview
+preview_title: Preview
+price_range_label: 'Price range:'
+price_range_placeholder: e.g. $20-50
+privacy_page:
+  contact_email: info@runningcalendaruk.com
+  contact_intro: 'For privacy-related questions and requests, please contact us at:'
+  last_updated_date: March 27, 2026
+  last_updated_label: Last updated
+  meta_description: Privacy policy and how RunningCalendarUK handles personal data and cookies.
+  sections:
+  - bullets:
+    - Create an account
+    - Submit race information
+    - Post in the forum
+    - Contact us
+    intro: 'We collect information that you provide directly to us when you:'
+    title: 1. Information We Collect
+  - bullets:
+    - Remember your preferences
+    - Maintain your session and login state
+    - Analyze traffic and site usage
+    - Show relevant advertising and improve the experience
+    intro: 'We use cookies to:'
+    title: 2. Cookies and Tracking
+  - bullets:
+    - Provide and improve our services
+    - Send important notifications and updates
+    - Respond to requests and support questions
+    - Prevent fraud and abuse
+    intro: 'Your information helps us to:'
+    title: 3. How We Use Your Information
+  - bullets:
+    - Access your personal data
+    - Correct inaccurate or incomplete data
+    - Request deletion of your data
+    - Object to certain processing activities
+    - Request data portability
+    intro: 'Under GDPR, you have the right to:'
+    title: 4. Your Rights
+  - intro: If you have questions about how we process personal data or use cookies, you are always welcome to reach out.
+    title: 5. Contact Us
+  title: Privacy Policy
+race_card_cta_text: More info & registration
+race_list_data_error: Could not load races. Please try again later.
+race_list_empty: No races matched your filters.
+race_list_loading: Loading…
+race_list_meta_description_1: Find running races and dates from across United Kingdom
+race_list_meta_description_2: 'United Kingdom race calendar: road, trail, ultras, marathons and half marathons in every region.'
+race_list_name: Race calendar
+race_list_remote_required: For more pages or filters the database (Supabase) is required. Add PUBLIC_SUPABASE_URL and PUBLIC_SUPABASE_PUBLISHABLE_KEY to your .env file.
+race_list_title: The most complete list of marathons, half marathons, and other running competitions
+race_local: Race
+race_page:
+  forum_section:
+    empty_state: No questions yet. Be the first to ask a question!
+    error_message_no_login: Log in or create an account to ask a question
+    login_prompt: Log in to ask a question
+    placeholder: Ask a question to the organizer...
+    submit_button: Send question
+    title: Questions & Answers
+race_page_additional_label: Additional information
+race_page_alt_prefix: 'Image for '
+race_page_back_to_list: Back to race calendar
+race_page_course_highlights_label: Highlights
+race_page_date_label: 'Date:'
+race_page_description_label: Race description
+race_page_detailed_info_label: Detailed information
+race_page_discover_category_link: More {category} races
+race_page_discover_county_link: All races in {county}
+race_page_discover_overview_link: Browse all race categories
+race_page_discover_title: Explore more races
+race_page_discover_type_county_link: '{type} races in {county}'
+race_page_discover_type_link: More {type} races
+race_page_distances_label: 'Distances:'
+race_page_favorites_body: Create an account and save this race to your favorites so you can receive updates, news and selected offers when favorites launch.
+race_page_favorites_cta: Save race to favorites
+race_page_favorites_title: Do not miss race updates
+race_page_folder_name: race-pages
+race_page_info_cta: More information
+race_page_layout_title: Race page for
+race_page_map_zoom: '{default_map_zoom}'
+race_page_place_label: 'Location:'
+race_page_preview_title: This is how your race will look
+race_page_price_deadline_label: Valid until
+race_page_price_late_fee_label: Late registration
+race_page_pricing_title: Registration and pricing
+race_page_registration_close_label: Registration closes
+race_page_registration_cta: Register now
+race_page_registration_link: Registration link
+race_page_similar_body: More races with similar distance, type or nearby location.
+race_page_similar_title: Similar races
+race_page_social_links_label: Follow the race
+race_page_surface_label: 'Surface:'
+race_page_visit_organizer_website: To organizer website & registration
+races_count: races
+races_views: views
+racetime_estimator_description: Based on a previous race, you can estimate your finish time for other distances.
+racetime_estimator_title: Estimate your finish time
+recent_races_title: Recently added races
+remove_last_point: Remove last point
+running_local: Running
+section_race_card_category_prefix: All
+section_race_card_category_suffix: races
+section_race_card_header_date_range_from: 'from '
+section_race_card_header_date_range_single: 'in '
+section_race_card_header_date_range_to: 'to '
+section_race_card_header_nieghbors_default: United Kingdom and neighboring countries
+section_race_card_header_region_default: United Kingdom
+section_race_card_header_separator: in
+selected_races_title: Featured Races
+selected_races_top_title: Race of the week
+seo_cities_folder_name: cities
+seo_county_folder_name: All regions
+seo_generation:
+  browse_guidance:
+    category: User wants a specific distance or race category.
+    city: User wants races connected to a city or nearby city.
+    county: User wants races in one region.
+    month: User wants races by month.
+    race_type: User wants a specific race type.
+    race_type_category: User wants a specific distance/category inside one race type.
+    race_type_city: User wants a specific race type connected to one city.
+    race_type_county: User wants a specific race type in one region.
+    race_type_month: User wants a specific race type in one month.
+  browse_model: gpt-6-luna
+  browse_system_prompt: 'You write evergreen SEO copy for indexable running race browse pages. Write for humans first, search intent second. Output valid JSON only. Keep the copy timeless: never mention a current year, current counts, limited-time wording, or freshness claims. Avoid keyword stuffing, hype, clickbait, superlatives, and unverifiable claims. Make each page clearly distinct based on the provided route context. Use natural English suitable for a running calendar in United Kingdom. Prefer concise titles, concise H1s, meta descriptions around 120-160 characters when practical, and a paragraph of 2-3 short sentences.'
+seo_templates:
+  browse_page_templates:
+    category:
+      h1: '{label} races in {market}'
+      meta_description: Browse {label} races in {market}. Compare dates, race types, locations and practical details before deciding on your next event.
+      paragraph: This distance and category page brings together races that match {label} so it is easier to compare relevant options in one place. It is designed for runners who want a faster path from broad browsing to a shortlist of realistic races.
+      title: '{label} races in {market} | {site_name}'
+    city:
+      h1: Races near {label}
+      meta_description: Find running races linked to {label}. Compare dates, distances, nearby options and practical details before choosing your next race.
+      paragraph: This city page helps you browse running races connected to {label}, including nearby alternatives that are relevant when planning a race day or trip. It is built to make local race discovery faster and easier to compare.
+      title: '{label} races | {site_name}'
+    county:
+      h1: Races in {label}
+      meta_description: Browse running races in {label}. Compare dates, distances, race formats and practical details before choosing your next race.
+      paragraph: This landing page gathers running races in {label} so it is easier to compare dates, distances, race formats and practical details in one place. Use it when you want a clearer overview before choosing your next race.
+      title: '{label} races | {site_name}'
+    month:
+      h1: Races in {label}
+      meta_description: Browse running races in {label} in {market}. Compare dates, distances, race types and practical details before planning your season.
+      paragraph: This page is for runners who want a month-based view of the calendar and need a quicker way to compare what happens in {label}. It helps you narrow the field before drilling into distances, surfaces and race locations.
+      title: '{label} races | {site_name}'
+    race_type:
+      h1: '{label} races in {market}'
+      meta_description: Browse {label_lower} races in {market}. Compare dates, distances, locations and practical details before choosing a race that fits you.
+      paragraph: This page focuses on {label_lower} races and gives you a cleaner overview when the race format matters as much as the distance. Use it to compare options across regions, dates and practical details without starting from the full calendar.
+      title: '{label} races in {market} | {site_name}'
+    race_type_category:
+      h1: '{label} races in {market} ({secondary_label})'
+      meta_description: Browse {label} races in {market} within the {secondary_label_lower} race type. Compare dates, locations and practical details before choosing your next event.
+      paragraph: This page narrows the calendar to {label} races within the {secondary_label_lower} race type, which is helpful when both distance and race format shape the right choice. Use it to compare like-for-like options before committing to a race.
+      title: '{label} {secondary_label} races in {market} | {site_name}'
+    race_type_city:
+      h1: '{secondary_label} races near {label}'
+      meta_description: Browse {secondary_label_lower} races linked to {label}. Compare dates, distances and nearby options before choosing your next race.
+      paragraph: This page gathers {secondary_label_lower} races connected to {label} to make local race discovery faster to compare. It is useful when you want a specific race format near one city without starting from the full calendar.
+      title: '{secondary_label} races near {label} | {site_name}'
+    race_type_county:
+      h1: '{secondary_label} races in {label}'
+      meta_description: Browse {secondary_label_lower} races in {label}. Compare dates, distances and practical details before choosing your next race.
+      paragraph: This page focuses on {secondary_label_lower} races in {label} so it is easier to compare more relevant options within the same region. It is useful when both geography and race format shape the shortlist.
+      title: '{secondary_label} races in {label} | {site_name}'
+    race_type_month:
+      h1: '{secondary_label} races in {label}'
+      meta_description: Browse {secondary_label_lower} races in {label_lower}. Compare dates, distances and practical details while planning your season.
+      paragraph: This page gathers {secondary_label_lower} races in {label_lower} for runners who plan around the calendar first. It helps you compare similar race formats before narrowing further by place or distance.
+      title: '{secondary_label} races in {label} | {site_name}'
+  paragraph_templates:
+    category_location: Discover {category} races in {location}.
+    category_only: Find {category} races across United Kingdom.
+    category_race: Explore {category} {race_type} races across United Kingdom.
+    category_race_location: Find {category} {race_type}races in {location}.
+    default_suffix: Here you will find dates, distances and all the information you need to plan your next race.
+    location_only: See all types of races in {location}.
+    race_location: See all {race_type}races in {location}.
+    race_only: Explore {race_type}races in all regions.
+  title_parts:
+    category: '{category} races'
+    default: All races
+    location: in {location}
+    race_type: '{race_type}'
+show_local: Show
+start_time_label: 'Start time:'
+start_time_placeholder: 09:00
+submission_flow:
+  logged_in_as: Logged in as organizer
+  missing_fields: Something is missing. Make sure all required fields are filled and a location has been selected on the map.
+  new_account_created: To manage the race, you must confirm your email address. A confirmation link has been sent to the provided email address.
+  password_reset_sent: Password reset sent. Check your inbox.
+  processing_submission: Processing submission...
+  race_exists: The race already exists in the database.
+  race_submitted: Race has been submitted!
+  submission_failed: Could not submit the race. Please try again.
+  submitting_new_race: submitting new race
+  unexpected_error: An error occurred. Please try again.
+submit_button: Submit
+supabase_auth_email:
+  change_email:
+    body: You requested to change the email address for your account on {site_name}. Confirm the change by clicking the button below.
+    button_label: Confirm new email address
+    ignore_note: If you did not request the change, you can ignore this email.
+  confirm_signup:
+    body: Thank you for signing up for {site_name}. Confirm your email address to activate your account and manage your submitted races.
+    button_label: Confirm email address
+    ignore_note: If you did not create the account, you can ignore this email.
+  primary_color: '#00925e'
+  reset_password:
+    body: We received a request to reset your password for {site_name}. Click the button below to choose a new password.
+    button_label: Reset password
+    ignore_note: If you did not request this, you can ignore the email.
+  shared:
+    closing_salutation: Best regards,
+    greeting: Hello!
+    link_fallback_intro: 'If the button does not work, copy this link into your browser:'
+title: All about running in United Kingdom
+home_seo_title: Running race calendar in United Kingdom 2027 – Road, trail and ultra
+to_race_page_cta: To race page
+today: today
+tools_title: Tools for your next race
+total_distance: Total distance
+training_plans:
+  description: Create a customized training plan based on your goal
+  disclaimer_link_tp: Contact us
+  disclaimer_text_tp_1: Our training plans are gjanrated using AI, and then adapted to your stated goals and preferences. The programs are not guaranteed to be perfect or work for everyone.
+  disclaimer_text_tp_2: if you have feedback or suggestions for improvements.
+  errors:
+    invalid_training_days: The number of training days does not match the plan requirements
+    loading_plans: Error loading training plans
+    no_matching_plan: No matching training plan found
+    no_matching_variations: No matching variations found
+    required_fields: Please fill in all required fields
+  form:
+    hours_placeholder: Hours
+    is_hilly_label: Hilly terrain
+    minutes_placeholder: Minutes
+    plan_type_label: Plan type
+    race_date_label: Race date
+    seconds_placeholder: Seconds
+    session_time:
+      options:
+        30-45: 30-45 minutes
+        45-60: 45-60 minutes
+        60-90: 60-90 minutes
+        90+: 90+ minutes
+      placeholder: Select time per session
+    session_time_label: Time available per session
+    submit_button: Gjanrate training plan
+    target_distance:
+      options:
+        '10000': 10 km
+        '21097': Half Marathon
+        '42195': Marathon
+        '5000': 5 km
+      placeholder: Select distance
+    target_distance_label: Target distance
+    target_time_label: Target time
+    training_days:
+      options:
+        '3': 3 days
+        '4': 4 days
+        '5': 5 days
+        '6': 6 days
+      placeholder: Select number of days
+    training_days_label: Training days per week
+  hilly_terrain_note: adapted for hilly terrain
+  messages:
+    hilly_terrain_note: adapted for hilly terrain
+    week_label: Week
+    weeks: weeks
+  plan_structure:
+    phases:
+      base:
+        duration_percent: 40
+        focus: Building basic endurance
+        weekly_template:
+          monday:
+            description: Easy distance run
+            type: easy
+          saturday:
+            description: Long run
+            type: long
+          sunday:
+            description: Recovery
+            type: recovery
+          wednesday:
+            description: Tempo run
+            type: tempo
+      build:
+        duration_percent: 40
+        focus: Increased intensity and distance
+        weekly_template:
+          friday:
+            description: Tempo run
+            type: tempo
+          monday:
+            description: Easy distance run
+            type: easy
+          sunday:
+            description: Long run
+            type: long
+          wednesday:
+            description: Intervals
+            type: intervals
+      peak:
+        duration_percent: 15
+        focus: Peaking and specific training
+        weekly_template:
+          saturday:
+            description: Long run
+            type: long
+          sunday:
+            description: Recovery
+            type: recovery
+          thursday:
+            description: Tempo run
+            type: tempo
+          tuesday:
+            description: Quality session
+            type: intervals
+      taper:
+        duration_percent: 5
+        focus: Tapering
+        weekly_template:
+          saturday:
+            description: Very easy run
+            type: easy
+          thursday:
+            description: Short tempo run
+            type: tempo
+          tuesday:
+            description: Easy run
+            type: easy
+    session_types:
+      easy:
+        cooldown: 5-10 min easy jog
+        duration_range:
+          max: 60
+          min: 30
+        intensity_adjustment: 60
+        warmup: 10-15 min easy jog
+      intervals:
+        cooldown: 10-15 min easy jog
+        duration_range:
+          max: 75
+          min: 45
+        intensity_adjustment: -30
+        warmup: 20 min incl. drills and strides
+      long:
+        cooldown: 5-10 min walk/light jog
+        duration_range:
+          max: 180
+          min: 60
+        intensity_adjustment: 30
+        warmup: 10-15 min very easy jog
+      recovery:
+        cooldown: 5-10 min walk
+        duration_range:
+          max: 45
+          min: 30
+        intensity_adjustment: 90
+        warmup: 5-10 min walk
+      tempo:
+        cooldown: 10-15 min cool-down
+        duration_range:
+          max: 70
+          min: 40
+        intensity_adjustment: -20
+        warmup: 15-20 min progressive warm-up
+    terrain_adjustment: 15
+  plan_variation:
+    distribution_label: Distribution
+    focus_label: Focus
+    select_button: Select this plan
+    sessions_per_week: sessions per week
+    weekly_structure_label: Weekly structure
+  regenerate:
+    button_text: Gjanrate new variant
+    confirmation: Are you sure you want to gjanrate a new variant?
+  results:
+    export_button: Export to PDF
+    plan_details:
+      duration_label: 'Program length:'
+      weekly_distance_label: 'Weekly distance:'
+    regenerate_button: Show other variants
+    title: Your training plan
+    variations:
+      title: 'Choose a variant that suits you:'
+  title: Training Plans
+  week: Week
+  weekdays:
+    friday: Friday
+    monday: Monday
+    saturday: Saturday
+    sunday: Sunday
+    thursday: Thursday
+    tuesday: Tuesday
+    wednesday: Wednesday
+  weeks: weeks
+  workout_components:
+    cooldown_label: Cool-down
+    duration_label: Time
+    intensity_label: Pace
+    main_workout_label: Session description
+    warmup_label: Warm-up
+  workout_types:
+    easy: Easy run
+    intervals: Intervals
+    long: Long run
+    rest: Rest
+    tempo: Tempo run
+trending_races_description: Here are the races that have received the most attention from runners.
+trending_races_most_viewed: Most popular right now
+trending_races_title: Trending races
+trending_races_views_last_30_days: views in the last 30 days
+type_select_placeholder: Select surface / race type
+type_text: Surface / Race type
+view_all_races: View all races in
+website_label: 'Organizer website:'
+website_placeholder: https://organizer.com/
+yesterday: yesterday

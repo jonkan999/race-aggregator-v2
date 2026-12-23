@@ -1,4 +1,10 @@
 ---
+import { englishMirrorSingleStaticPaths } from '../../lib/englishMirror';
+
+export function getStaticPaths() {
+  return englishMirrorSingleStaticPaths();
+}
+
 import '../../styles/add-race.css';
 import AuxiliaryLayout from '../../layouts/AuxiliaryLayout.astro';
 import AddRaceFormIsland from '../../components/AddRaceFormIsland';

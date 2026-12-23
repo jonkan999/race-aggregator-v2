@@ -13,6 +13,27 @@
   },
   "routes": [
     {
+      "src": "^/en$",
+      "headers": {
+        "Location": "/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en/$",
+      "headers": {
+        "Location": "/"
+      },
+      "status": 308
+    },
+    {
+      "src": "^/en(?:/(.*))?$",
+      "headers": {
+        "Location": "/$1"
+      },
+      "status": 308
+    },
+    {
       "src": "/(.*)",
       "has": [
         {
@@ -64,5 +85,21 @@
       "handle": "filesystem"
     }
   ],
-  "redirects": []
+  "redirects": [
+    {
+      "source": "/en",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/en/:path*",
+      "destination": "/:path*",
+      "permanent": true
+    }
+  ]
 }

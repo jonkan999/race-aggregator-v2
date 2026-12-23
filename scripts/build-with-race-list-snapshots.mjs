@@ -4,7 +4,8 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { loadLocalEnvFiles } from './lib/load-env.mjs';
-import { getActiveMarketCode } from './lib/market-config.mjs';
+import { getActiveMarketCode, resolveCountriesRoot } from './lib/market-config.mjs';
+import { hasEnglishLocaleMirror } from '../src/lib/marketLocale.shared.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..');
@@ -25,6 +26,24 @@ function runNodeScript(scriptPath, args = [], extraEnv = {}, nodeArgs = []) {
     });
     child.on('error', reject);
   });
+}
+
+function hideEnglishMirrorPagesForBuild(marketCode) {
+  const enDir = path.join(root, 'src', 'pages', 'en');
+  const hiddenDir = path.join(root, 'src', 'pages', '.en-mirror-off');
+  if (hasEnglishLocaleMirror(resolveCountriesRoot(root), marketCode)) {
+    return () => {};
+  }
+  if (!fs.existsSync(enDir)) return () => {};
+  fs.rmSync(hiddenDir, { recursive: true, force: true });
+  fs.renameSync(enDir, hiddenDir);
+  console.log(`Native-English market ${marketCode}: excluded src/pages/en from this build.`);
+  return () => {
+    if (fs.existsSync(hiddenDir)) {
+      fs.rmSync(enDir, { recursive: true, force: true });
+      fs.renameSync(hiddenDir, enDir);
+    }
+  };
 }
 
 function runAstroBuild(extraEnv = {}) {
@@ -51,6 +70,7 @@ async function main() {
   fs.rmSync(snapshotDir, { recursive: true, force: true });
   fs.mkdirSync(snapshotDir, { recursive: true });
 
+  const restoreEnglishMirrorPages = hideEnglishMirrorPagesForBuild(activeMarketCode);
   try {
     await runNodeScript('./scripts/export-race-list-snapshots.mjs', process.argv.slice(2), {
       RACE_LIST_BUILD_SNAPSHOT_DIR: snapshotDir,
@@ -97,6 +117,7 @@ async function main() {
     );
     await runNodeScript('./scripts/check-redirect-chains.mjs', [], {}, ['--experimental-strip-types']);
   } finally {
+    restoreEnglishMirrorPages();
     if (markersBackup == null) {
       fs.rmSync(markersPath, { force: true });
     } else {

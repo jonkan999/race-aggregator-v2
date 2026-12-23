@@ -79,7 +79,7 @@ Race Aggregator v2 replaces the legacy static Jinja site with an SEO-first Astro
 
 ## Market Expansion
 
-- Public deployment is one market per domain: native pages belong at `/`, and that market's English pages belong at `/en/`.
+- Public deployment is one market per domain: native pages belong at `/`, and bilingual markets also publish an English mirror at `/en/`. Markets with `primary_language: en` in `index.yaml` are native-English only (no `/en/` mirror, no `sitemap-en.xml`, self-referencing `hreflang` such as `en-GB` plus `x-default`).
 - The active production market is selected with `MARKET_CODE`; local development should follow the same route shape as production.
 - Production deploy automation should build one isolated Vercel job per enabled market so generated route wrappers and `.vercel` state never leak between markets.
 - GitHub Actions should treat market deploys as independent siblings rather than an all-or-nothing rollout; one market failure must not cancel the others.

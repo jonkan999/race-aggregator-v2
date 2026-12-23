@@ -1,7 +1,7 @@
 // Pure SEO helpers (plain JS so node --test can import them directly).
 
 const MARKET_CURRENCY = {
-  se: 'SEK', dk: 'DKK', pl: 'PLN', cz: 'CZK', hu: 'HUF', ro: 'RON', rs: 'RSD', no: 'NOK',
+  se: 'SEK', dk: 'DKK', pl: 'PLN', cz: 'CZK', hu: 'HUF', ro: 'RON', rs: 'RSD', no: 'NOK', gb: 'GBP',
 };
 
 export function marketCurrency(countryCode) {
@@ -89,14 +89,31 @@ export function organizationSameAsUrls(socialLinks) {
   return urls;
 }
 
+export function hreflangTagFromLanguageCode(languageCode) {
+  const raw = String(languageCode ?? '').trim();
+  if (!raw) return '';
+  if (raw.includes('-') || raw.includes('_')) {
+    const [lang, region] = raw.replace('_', '-').split('-');
+    return region ? `${lang.toLowerCase()}-${region.toUpperCase()}` : lang.toLowerCase();
+  }
+  return raw.toLowerCase();
+}
+
 /** hreflang entries for a page with a native and an English variant. */
 export function buildHreflangLinks({ locale, nativeLang, currentUrl, alternateUrl }) {
   if (!currentUrl) return [];
-  if (!alternateUrl) return [{ hreflang: locale === 'en' ? 'en' : nativeLang, href: currentUrl }];
+  const nativeTag = hreflangTagFromLanguageCode(nativeLang);
+  if (!alternateUrl) {
+    const selfTag = locale === 'en' ? 'en' : nativeTag;
+    return [
+      { hreflang: selfTag, href: currentUrl },
+      { hreflang: 'x-default', href: currentUrl },
+    ];
+  }
   const nativeUrl = locale === 'en' ? alternateUrl : currentUrl;
   const englishUrl = locale === 'en' ? currentUrl : alternateUrl;
   return [
-    { hreflang: nativeLang, href: nativeUrl },
+    { hreflang: nativeTag, href: nativeUrl },
     { hreflang: 'en', href: englishUrl },
     { hreflang: 'x-default', href: nativeUrl },
   ];

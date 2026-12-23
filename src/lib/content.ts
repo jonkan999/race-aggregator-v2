@@ -6,6 +6,10 @@ import { resolveMarketDataRoot } from './market';
 import { loadPlaceForms } from './placeFormsLoad';
 import type { PlaceForms } from './placePhrases';
 import { slugify } from './slugify';
+import {
+  hasEnglishLocaleMirror,
+  isNativeEnglishMarket as isNativeEnglishMarketOnDisk,
+} from './marketLocale.shared.mjs';
 
 export type Locale = 'native' | 'en';
 
@@ -64,6 +68,8 @@ export type IndexYaml = {
   country_code?: string;
   country_language?: string;
   country_language_code?: string;
+  /** When `en`, the site is native English at `/` with no `/en/` mirror. */
+  primary_language?: string;
   /** Native locative phrases. Attached at load time for the native locale. */
   place_forms?: PlaceForms;
   race_list_title?: string;
@@ -273,11 +279,14 @@ export function listCountryCodes(): string[] {
   return [...cachedCountryCodes];
 }
 
-/** English routes use `merged_index_int.yaml` per market. */
+/** Native-English markets (`primary_language: en`) publish only at `/`. */
+export function isNativeEnglishMarket(countryCode: string): boolean {
+  return isNativeEnglishMarketOnDisk(dataCountriesDir(), countryCode);
+}
+
+/** English `/en/*` mirror routes use `merged_index_int.yaml` when present. */
 export function hasEnglishMerge(countryCode: string): boolean {
-  return fs.existsSync(
-    path.join(dataCountriesDir(), countryCode, 'merged_index_int.yaml'),
-  );
+  return hasEnglishLocaleMirror(dataCountriesDir(), countryCode);
 }
 
 export function loadIndexYaml(countryCode: string, locale: Locale): IndexYaml {

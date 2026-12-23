@@ -9,6 +9,8 @@ import { getActiveMarketCode, resolveCountriesRoot } from './lib/market-config.m
 import { compileRedirectMatchers, isRedirectSource } from './lib/redirect-match.mjs';
 import { slugify } from '../src/lib/slugify.ts';
 import { readPublishedRoutePaths } from './lib/sitemap-plan.mjs';
+import { hasEnglishLocaleMirror } from '../src/lib/marketLocale.shared.mjs';
+import { hreflangTagFromLanguageCode } from '../src/lib/seoMeta.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const root = path.join(__dirname, '..');
@@ -196,11 +198,16 @@ function main() {
   }
 
   const country = getActiveMarketCode();
+  const countriesRoot = resolveCountriesRoot(root);
   const nativeContent = loadMarketYaml(country, 'index.yaml');
-  const englishContent = loadMarketYaml(country, 'merged_index_int.yaml');
   const nativeListPath = `/${raceListSlug(nativeContent, country)}/`;
-  const englishListPath = `/en/${raceListSlug(englishContent, country)}/`;
-  const expectedNativeLang = String(nativeContent.country_language_code ?? country).trim().toLowerCase() || country;
+  const englishMirror = hasEnglishLocaleMirror(countriesRoot, country);
+  const englishListPath = englishMirror
+    ? `/en/${raceListSlug(loadMarketYaml(country, 'merged_index_int.yaml'), country)}/`
+    : `${nativeListPath}__no_en_mirror__`;
+  const expectedNativeLang = hreflangTagFromLanguageCode(
+    String(nativeContent.country_language_code ?? country).trim() || country,
+  );
 
   const vercelPath = path.join(root, 'vercel.json');
   const redirectMatchers = fs.existsSync(vercelPath)
@@ -222,13 +229,32 @@ function main() {
     pages.push({ path: routePath, canonical: extracted.canonical, hreflang: extracted.hreflang });
   }
 
-  const mismatches = auditCalendarHreflang({
+  let mismatches = auditCalendarHreflang({
     nativeListPath,
     englishListPath,
     expectedNativeLang,
     pages,
     isRedirect: (pathname) => isRedirectSource(pathname, redirectMatchers),
   });
+  if (!englishMirror) {
+    mismatches = mismatches.filter(
+      (line) =>
+        !line.includes('missing a reciprocal hreflang pair') &&
+        !line.includes('has no native hreflang') &&
+        !line.includes('points hreflang="en"'),
+    );
+    for (const page of pages) {
+      if (!isCalendarPath(page.path, nativeListPath, englishListPath)) continue;
+      const langs = page.hreflang ?? {};
+      if (langs.en) mismatches.push(`${page.path} must not emit hreflang="en" on a native-English market`);
+      if (!langs[expectedNativeLang]) {
+        mismatches.push(`${page.path} missing hreflang="${expectedNativeLang}"`);
+      }
+      if (!langs['x-default']) {
+        mismatches.push(`${page.path} missing hreflang="x-default"`);
+      }
+    }
+  }
 
   console.log(
     `Calendar hreflang: checked ${pages.length} sitemap URLs under ${nativeListPath} and ${englishListPath}, ${mismatches.length} mismatches.`,

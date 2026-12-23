@@ -10,7 +10,7 @@ import {
   isCollapsedEnglishBackyardRaceTypeCategory,
   parseCategoryFilterOptions,
 } from '../src/lib/categoryFilterOptions.ts';
-import { loadIndexYaml } from '../src/lib/content.ts';
+import { hasEnglishMerge, loadIndexYaml } from '../src/lib/content.ts';
 import {
   getBrowseCategoryEntries,
   getBrowseOverviewData,
@@ -107,6 +107,7 @@ test('English backyard race-type categories collapse to the all-regions backyard
     .filter((entry) => entry.isDirectory() && entry.name !== 'int')
     .map((entry) => entry.name);
   for (const code of codes) {
+    if (!hasEnglishMerge(code)) continue;
     const english = loadIndexYaml(code, 'en');
     const options = categoryFilterOptionsFromYaml(
       english.category_mapping,
