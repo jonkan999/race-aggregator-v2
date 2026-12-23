@@ -12,7 +12,10 @@ function countriesRoot(): string {
 
 export function trainingPlansLocaleCode(countryCode: string, locale: Locale): string {
   if (locale === 'en') return 'en';
-  return String(loadIndexYaml(countryCode, 'native').country_language_code ?? countryCode).trim() || countryCode;
+  const nativeContent = loadIndexYaml(countryCode, 'native');
+  if (String(nativeContent.primary_language ?? '').trim().toLowerCase() === 'en') return 'en';
+  const raw = String(nativeContent.country_language_code ?? countryCode).trim() || countryCode;
+  return raw.split('-')[0] || countryCode;
 }
 
 export function trainingPlansFilename(countryCode: string, locale: Locale): string {

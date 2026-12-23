@@ -217,7 +217,9 @@ function trainingPlansEnabled(content) {
 
 function trainingPlansLocaleCode(countryCode, nativeContent, locale) {
   if (locale === 'en') return 'en';
-  return textValue(nativeContent?.country_language_code) || countryCode;
+  if (textValue(nativeContent?.primary_language).toLowerCase() === 'en') return 'en';
+  const raw = textValue(nativeContent?.country_language_code) || countryCode;
+  return raw.split('-')[0] || countryCode;
 }
 
 function loadJson(filePath, fallback = {}) {
