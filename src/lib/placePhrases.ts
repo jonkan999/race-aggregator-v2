@@ -6,6 +6,46 @@
  * Loading the YAML is `loadPlaceForms` in `placeFormsLoad.ts` (server only).
  */
 
+import { truncateAtWord } from './seoMeta.js';
+
+export const HOME_TITLE_HARD_MAX = 70;
+
+function cleanText(value: unknown): string {
+  return String(value ?? '').replace(/\s+/g, ' ').trim();
+}
+
+/**
+ * Document `<title>` for home when a brand is present: shorten the lead at a word
+ * boundary so the full brand survives within `max` (never truncate the brand).
+ */
+export function composeHomeDocumentTitle(
+  lead: string,
+  brand: string,
+  max: number = HOME_TITLE_HARD_MAX,
+): string {
+  const head = cleanText(lead);
+  const brandName = cleanText(brand);
+  if (!brandName) return head;
+  const withBrand = `${head} | ${brandName}`;
+  if (withBrand.length <= max) return withBrand;
+  const suffix = ` | ${brandName}`;
+  const budget = max - suffix.length;
+  if (budget < 12) return withBrand;
+  const shortened = truncateAtWord(head, budget).replace(/…$/u, '').trim();
+  return `${shortened}${suffix}`;
+}
+
+function stripEmbeddedBrand(lead: string, brand: string): string {
+  const head = cleanText(lead);
+  const brandName = cleanText(brand);
+  if (!head || !brandName) return head;
+  const pipe = head.lastIndexOf('|');
+  if (pipe < 0) return head;
+  const tail = head.slice(pipe + 1).trim();
+  if (tail === brandName || tail.startsWith(brandName)) return head.slice(0, pipe).trim();
+  return head;
+}
+
 export type PlaceFormEntry = {
   nominative?: string;
   locative?: string;
@@ -198,7 +238,16 @@ export function homeTitle(
   content: Record<string, unknown>,
   locale: 'native' | 'en' = 'native',
 ): string {
-  const base = String(content.title ?? '').trim();
+  const brand = cleanText(content.page_name);
+  const homeSeo = cleanText(content.home_seo_title);
+  if (homeSeo && brand) return composeHomeDocumentTitle(homeSeo, brand);
+
+  let base = cleanText(content.title);
+  if (brand && base.includes('|')) {
+    base = stripEmbeddedBrand(base, brand);
+    return composeHomeDocumentTitle(base, brand);
+  }
+
   const countryNative = String(content.country_native ?? '').trim();
   const countryEn = String(content.country ?? '').trim();
   const forms = (content.place_forms as PlaceForms | undefined) ?? null;
@@ -215,6 +264,10 @@ export function heroTitleParts(
   content: Record<string, unknown>,
   locale: 'native' | 'en' = 'native',
 ): { lead: string; accent: string } {
+  const heroLead = cleanText(content.homepage_hero_lead);
+  const heroAccent = cleanText(content.homepage_hero_accent);
+  if (heroLead) return { lead: heroLead, accent: heroAccent };
+
   const base = String(content.title ?? '').trim();
   const countryNative = String(content.country_native ?? '').trim();
   const countryEn = String(content.country ?? '').trim();

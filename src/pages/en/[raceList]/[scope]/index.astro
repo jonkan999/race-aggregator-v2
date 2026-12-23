@@ -234,6 +234,7 @@ const alternateRaceListHref = alternateQuery
       currentHref,
     })
   : undefined;
+const missingNativeAlternate = Boolean(alternateQuery && !alternateRaceListHref);
 ---
 
 <BrowseLayout
@@ -244,6 +245,7 @@ const alternateRaceListHref = alternateQuery
   locale="en"
   content={content}
   alternateRaceListHref={alternateRaceListHref}
+  noindex={missingNativeAlternate}
   activeTab={activeTab}
   overviewHref={overviewHref}
   categoriesHref={categoriesHref}

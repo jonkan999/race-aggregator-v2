@@ -21,7 +21,7 @@ category_mapping:
     range:
     - 20
     - 22
-  Maratona:
+  Maratón:
     range:
     - 40
     - 44
@@ -41,10 +41,10 @@ category_mapping:
 distance_mapping:
   backyard: Backyard Ultra
   time: Corrida por tiempo
-  relay: Estafetas
+  relay: Relevos
 verbose_local_distance_mapping:
   half marathon: Meia maratona
-  marathon: Maratona
+  marathon: Maratón
   fallback: Distâncias variadas
 distance_units:
 - range:
@@ -54,9 +54,9 @@ distance_units:
 - range:
   - 41.9
   - 42.4
-  label: Maratona
+  label: Maratón
 race_page_estimated_date_label: Data estimada
-race_page_estimated_disclaimer: Todavía no tjanmos una fecha oficial para esta corrida.
+race_page_estimated_disclaimer: Ainda não temos uma data oficial para esta corrida.
 country_code: pt
 country_language_code: pt
 navigation:
@@ -74,7 +74,7 @@ navigation:
 race_list_name: Calendário de corridas
 alternate_locale_link_text: English
 auxiliary_pages:
-  race-page-preview: Vista previa de la corrida
+  race-page-preview: Pré-visualização da corrida
   terms-of-service: Termos de utilização
   privacy-policy: Política de privacidade
   about-us: Sobre nós
@@ -85,62 +85,63 @@ base_url: https://www.calendariocorridas.com/
 supabase_auth_email:
   primary_color: '#00925e'
   shared:
-    greeting: ¡Olá!
-    closing_salutation: Un saludo,
-    link_fallback_intro: 'Si no botão no funciona, copia este enlace en el navegador:'
+    greeting: Olá!
+    closing_salutation: Com os melhores cumprimentos,
+    link_fallback_intro: 'Se o botão não funcionar, copia esta liga no navegador:'
   confirm_signup:
-    body: Obrigado por te registares en {site_name}. Confirma o teu correio eletrónico para activar la cuenta y gestionar tus corridas.
+    body: Obrigado por te registares em {site_name}. Confirma o teu correio eletrónico para ativar a conta e gerir as tuas corridas.
     button_label: Confirmar correio eletrónico
-    ignore_note: Se não creado tú la cuenta, podes ignorar este correio.
+    ignore_note: Se não criaste tu a conta, podes ignorar este correio.
   reset_password:
-    body: Hemos recibido una solicitud para restablecer la palavra-passe de {site_name}. Haz clic en no botão para elegir una nueva palavra-passe.
-    button_label: Restablecer palavra-passe
-    ignore_note: Se não solicitado este cambio, podes ignorar el correio. La palavra-passe no cambiará hasta que elijas una nueva.
+    body: Recebemos um pedido para restablecer a palavra-passe de {site_name}. Clica no botão para escolher uma nova palavra-passe.
+    button_label: Repor palavra-passe
+    ignore_note: Se não pediste este alteração, podes ignorar o correio. A palavra-passe não muda até escolheres uma nova.
   change_email:
-    body: Pediste para cambiar el correio eletrónico de tu cuenta en {site_name}. Confirma el cambio clicando en no botão.
-    button_label: Confirmar nuevo correio
-    ignore_note: Se não solicitado este cambio, podes ignorar el correio.
-title: Calendario de corridas en Portugal 2027 – Ruta, trail y ultra | CalendarioCorridas Portugal
+    body: Pediste para alterar o correio eletrónico de o teu cuenta em {site_name}. Confirma o alteração clicando no botón.
+    button_label: Confirmar novo correio
+    ignore_note: Se não pediste este alteração, podes ignorar o correio.
+title: Calendário de corridas em Portugal 2027 – Estrada, trail e ultra
+home_seo_title: Calendário de corridas em Portugal 2027 – Estrada, trail e ultra
 country_native: Portugal
 country: Portugal
-meta_description: 'El calendario de corridas más completo de Portugal: populares en ruta, maratones, medias maratones, trails y corridas de montanha en las 19 distritos.'
+meta_description: 'O calendário de corridas mais completo de Portugal: populares em estrada, maratonas, meias maratonas, trails e corridas de montanha nos 20 distritos.'
 country_language: Português
 local_name_for_race: corrida
-main_bullet_1: Todas as corridas de estrada, trail y montaña en Portugal, en un solo sitio
-main_bullet_2: Filtra por distrito, distancia, mes y tipo de corrida
-main_bullet_3: Mapa interactivo de corridas en Portugal y países vizinhos
-main_bullet_4: Planos de treino, calculadora de ritmo y estimador de tiempos gratis
-description: CalendarioCorridas reúne en un solo calendario las corridas populares, maratones, medias maratones, trails y ultras de todo Portugal.
+main_bullet_1: Todas as corridas de estrada, trail e montanha em Portugal, num único sítio
+main_bullet_2: Filtra por distrito, distância, mês e tipo de corrida
+main_bullet_3: Mapa interativo de corridas em Portugal e países vizinhos
+main_bullet_4: Planos de treino, calculadora de ritmo e estimador de tempos gratuitos
+description: O CalendarioCorridas reúne num único calendário as corridas populares, maratonas, meias maratonas, trails e ultras em todo Portugal.
 cta_search: Explorar o calendário
-cta_add: Adezionar corrida
+cta_add: Adicionar corrida
 selected_races_title: Corridas destacadas
-selected_races_top_title: Corrida de la semana
-cta_all_races: Ver todas las corridas
+selected_races_top_title: Corrida da semana
+cta_all_races: Ver todas as corridas
 show_local: Mostrar
 race_local: Corrida
-running_local: Running
-alt_prefix: 'Imagem de '
-race_list_title: 'Calendario de corridas en Portugal: maratones, medias maratones, trails y populares en ruta'
-race_list_meta_description_1: Encontra corridas y sus fechas em todo Portugal
-race_list_meta_description_2: 'Calendario de corridas en Portugal: ruta, trail, ultra, maratones y medias maratones em cada distrito.'
-race_list_data_error: Não foi possível cargar las corridas. Tenta novamente más tarde.
-race_list_remote_required: Para mais páginas o filtros é necessária la base de datos (Supabase). Adeziona PUBLIC_SUPABASE_URL y PUBLIC_SUPABASE_PUBLISHABLE_KEY al ficheiro .env.
-race_list_empty: Nenhuma corrida coincide con los filtros seleccionados.
+running_local: Corrida
+alt_prefix: Imagen de
+race_list_title: 'Calendário de corridas em Portugal: maratonas, meias maratonas, trails e populares em estrada'
+race_list_meta_description_1: Encontra corridas e respetivas datas em todo Portugal
+race_list_meta_description_2: 'Calendário de corridas em Portugal: estrada, trail, ultra, maratonas e meias maratonas em cada distrito.'
+race_list_data_error: Não foi possível carregar as corridas. Tenta novamente mais tarde.
+race_list_remote_required: Para mais páginas ou filtros é necessária a base de dados (Supabase). Adiciona PUBLIC_SUPABASE_URL e PUBLIC_SUPABASE_PUBLISHABLE_KEY ao ficheiro .env.
+race_list_empty: Nenhuma corrida coincide com os filtros selecionados.
 race_list_loading: A carregar…
-race_card_cta_text: Mais informação e inscrição
+race_card_cta_text: Mais información e inscrição
 section_race_card_category_prefix: Todas as
 section_race_card_category_suffix: corridas
 section_race_card_header_separator: em
 section_race_card_header_region_default: Portugal
-section_race_card_header_date_range_from: 'de '
-section_race_card_header_date_range_to: 'a '
-section_race_card_header_date_range_single: 'em '
+section_race_card_header_date_range_from: do
+section_race_card_header_date_range_to: al
+section_race_card_header_date_range_single: em
 filter_date_from: Desde
 filter_date_to: Hasta
 filter_county: Todos os distritos
 filter_race_type: Todos os tipos
 filter_categories: Todas as categorias
-filter_months: Todo o ano
+filter_months: Todo o año
 filter_distance: Todas as distâncias
 month_mapping:
   '01': janeiro
@@ -150,8 +151,8 @@ month_mapping:
   '05': maio
   '06': junho
   '07': julho
-  '08': agosto
-  '09': setembro
+  08: agosto
+  09: setembro
   '10': outubro
   '11': novembro
   '12': dezembro
@@ -163,8 +164,8 @@ month_mapping_short:
   '05': may
   '06': jun
   '07': jul
-  '08': ago
-  '09': set
+  08: ago
+  09: set
   '10': out
   '11': nov
   '12': dez
@@ -190,122 +191,122 @@ county_mapping:
   Viseu: Viseu
   Região Autónoma dos Açores: Região Autónoma dos Açores
   Região Autónoma da Madeira: Região Autónoma da Madeira
-category_label_text: Categoria
+category_label_text: Categoría
 Ultra Marathon:
   range:
   - 42
   - 500
-to_race_page_cta: Ir a la ficha de la corrida
+to_race_page_cta: Ir a a ficha da corrida
 map_toggle_desktop: Mostrar mapa
 map_toggle_desktop_active: Ocultar mapa
 map_toggle_mobile: Mapa
-map_toggle_mobile_list: Lista
-map_markers_load_error: Não foi possível cargar los marcadores del mapa.
-map_not_configured: O mapa não está configurado (falta a chave).
+map_toggle_mobile_list: Listado
+map_markers_load_error: Não foi possível carregar os marcadores do mapa.
+map_not_configured: El mapa no está configurado (falta a clave).
 race_page_map_zoom: '{default_map_zoom}'
 pagination:
   results_text: de
   events_text: Corridas
   previous_text: Anterior
-  next_text: Seguinte
+  next_text: Siguiente
   page_text: Página
   of_text: de
-add_race_title: Adezionar una nueva corrida
-add_race_meta_description: Adeziona tu corrida al calendario de CalendarioCorridas
-map_message: Coloca la corrida clicando en el mapa
+add_race_title: Adicionar uma nova corrida
+add_race_meta_description: Adiciona o teu corrida al calendário de CalendarioCorridas
+map_message: Coloca a corrida clicando no mapa
 mapbox_center:
   latitude: 39.6945
   longitude: -8.1306
 mapbox_zoom: '6.2'
-date_text: Fecha
-multi_day_toggle: Evento de varios días
-end_date_text: Fecha de fin
+date_text: Data
+multi_day_toggle: Evento de vários dias
+end_date_text: Data de fim
 type_text: Superficie / tipo de corrida
-type_select_placeholder: Selecciona superficie / tipo de corrida
-name_label: 'Nombre de la corrida:'
-name_placeholder: p. ej. Maratona de Madrid
-distance_label: 'Distancias:'
-distance_placeholder: Introduce la distancia en km
-add_distance_button: Adezionar
+type_select_placeholder: Seleciona superfície / tipo de corrida
+name_label: 'Nome da corrida:'
+name_placeholder: p. ej. Maratón de Madrid
+distance_label: 'Distâncias:'
+distance_placeholder: Introduz a distância em km
+add_distance_button: Adicionar
 half_marathon_button: Meia maratona
-marathon_button: Maratona
+marathon_button: Maratón
 backyard_ultra_button: Backyard Ultra
 frontyard_ultra_button: Frontyard Ultra
 fifty_miles_button: 50 miles
 hundred_miles_button: 100 miles
-place_label: 'Lugar:'
-place_placeholder: p. ej. Parque del Retiro, Madrid
+place_label: 'Local:'
+place_placeholder: p. ej. Parque do Retiro, Madrid
 organizer_label: 'Organizador:'
 organizer_contact_placeholder: Club de atletismo
-organizer_contact_label: 'Correo de contacto:'
-organizer_mail_placeholder: info@organizador.es
-website_label: 'Web del organizador:'
-website_placeholder: https://organizador.es/
-start_time_label: 'Hora de salida:'
+organizer_contact_label: 'Correio de contacto:'
+organizer_mail_placeholder: info@organizador.pt
+website_label: 'Web do organizador:'
+website_placeholder: https://organizador.pt/
+start_time_label: 'Hora de partida:'
 start_time_placeholder: 09:00
-price_range_label: 'Rango de precios:'
+price_range_label: 'Intervalo de preços:'
 price_range_placeholder: p. ej. 20-50 €
-add_race_description_label: Describe la corrida
-add_race_description_placeholder: La meia maratona urbana transcurre por un recorrido llano y rápido…
-add_race_additional_label: Información adezional
+add_race_description_label: Descreve a corrida
+add_race_description_placeholder: A media maratón urbana transcurre por un recorrido llano e rápido…
+add_race_additional_label: Informação adicional
 add_race_additional_placeholder: p. ej. salida, meta, dorsales, avituallamientos…
-add_race_images_label: Subir imágjans (se recomiendan al menos 4)
-choose_pictures_button: Elegir imágjans
-drag_drop_text: Arrastra las imágjans aquí o haz clic para seleccionarlas
+add_race_images_label: Carregar imagens (se recomiendan al menos 4)
+choose_pictures_button: Escolher imagens
+drag_drop_text: Arrasta as imagens para aqui ou clica para as selecionar
 add_race_remove_image_label: Eliminar imagen
-coordinates_display_prefix: Coordenadas de la corrida
-add_race_upload_limit_message: Solo puedes subir {count} imágjans más.
-add_race_map_not_configured: No se ha podido cargar el mapa en este momento.
-clear_images_button: Eliminar imágjans
-clear_form_button: Vaciar formulario
-preview_button: Vista previa
+coordinates_display_prefix: Coordenadas da corrida
+add_race_upload_limit_message: Solo puedes subir {count} imágenes mais.
+add_race_map_not_configured: Não foi possível carregar o mapa neste momento.
+clear_images_button: Eliminar imágenes
+clear_form_button: Limpar formulário
+preview_button: Pré-visualização
 submit_button: Enviar
-preview_title: Vista previa
-preview_exit_button: Cerrar vista previa
+preview_title: Pré-visualização
+preview_exit_button: Datar pré-visualização
 optional_label: Opcional
 comments_suffix: Comentarios
-cta_forum: Ver todas las publicaciones
-race_page_preview_title: Así se verá tu corrida
+cta_forum: Ver todas as publicaciones
+race_page_preview_title: Assim será a tua corrida
 edit_race_button: Editar
-race_page_description_label: Descripción de la corrida
-race_page_course_highlights_label: Lo más destacado del recorrido
-race_page_additional_label: Información adezional
-race_page_detailed_info_label: Información detallada
-race_page_social_links_label: Sigue la corrida
-race_page_place_label: 'Localidad:'
-race_page_distances_label: 'Distancias:'
+race_page_description_label: Descripción da corrida
+race_page_course_highlights_label: Destaques do percurso
+race_page_additional_label: Informação adicional
+race_page_detailed_info_label: Informação detalhada
+race_page_social_links_label: Sigue a corrida
+race_page_place_label: 'Localidade:'
+race_page_distances_label: 'Distâncias:'
 race_page_surface_label: 'Tipo:'
-race_page_date_label: 'Fecha:'
-race_page_registration_link: Enlace de inscripción
-race_page_registration_cta: Inscribirme ahora
-race_page_info_cta: Más información
-race_page_registration_close_label: Cierre de inscripciones
-race_page_pricing_title: Inscripción y precios
-race_page_price_deadline_label: Válido hasta
+race_page_date_label: 'Data:'
+race_page_registration_link: Liga de inscrição
+race_page_registration_cta: Inscrever-me agora
+race_page_info_cta: Mais información
+race_page_registration_close_label: Fecho das inscrições
+race_page_pricing_title: Inscrição e preços
+race_page_price_deadline_label: Válido até
 race_page_price_late_fee_label: Late registration
-race_page_back_to_list: Volver al calendario de corridas
-race_page_favorites_title: No te pierdas las novedades de la corrida
-race_page_favorites_body: Crea una cuenta y guarda esta corrida en favoritos para recibir actualizaciones, noticias y ofertas seleccionadas.
-race_page_favorites_cta: Guardar corrida en favoritos
-race_page_similar_title: Corridas similares
-race_page_similar_body: Más corridas con distancia, tipo o zona parecidos.
-race_page_discover_title: Scopri altre corridas
-race_page_discover_county_link: Tutte le corridas in {county}
-race_page_discover_type_link: Altre corridas {type}
-race_page_discover_category_link: Outras corridas {category}
-race_page_discover_type_county_link: Corridas {type} em {county}
-race_page_discover_overview_link: Explorar todas las categorías de corrida
-disclaimer_text_1: 'Toda la información de esta página se basa en datos públicos. Hacemos todo lo posible por mantjanrla actualizada, pero no podemos corridantizar que siempre sea exacta. Si ves algún error, '
-disclaimer_link: contacta-nos
-disclaimer_text_2: ' y lo corregiremos lo antes posible.'
-disclaimer_text_3: '¿Queres adezionar mais informação sobre tu corrida? '
-disclaimer_text_4: ' e tentaremos ayudarte.'
-race_page_visit_organizer_website: Site do organizador e inscrição
+race_page_back_to_list: Voltar ao calendário de corridas
+race_page_favorites_title: Não percas as novedades da corrida
+race_page_favorites_body: Cria uma conta e guarda esta corrida em favoritos para recibir atualizações, notícias e ofertas selecionadas.
+race_page_favorites_cta: Guardar corrida nos favoritos
+race_page_similar_title: Corridas semelhantes
+race_page_similar_body: Mais corridas con distância, tipo o zona parecidos.
+race_page_discover_title: Descobre mais corridas
+race_page_discover_county_link: Todas as corridas em {county}
+race_page_discover_type_link: Mais corridas {type}
+race_page_discover_category_link: Mais corridas {category}
+race_page_discover_type_county_link: Corridas {type} in {county}
+race_page_discover_overview_link: Explorar todas as categorias de corrida
+disclaimer_text_1: Toda a información de esta página se basa em datos públicos. Hacemos todo lo posible por mantenerla actualizada, pero no podemos carrerantizar que siempre sea exacta. Si ves algún error,
+disclaimer_link: contáctanos
+disclaimer_text_2: e corrigimos o mais rapidamente possível.
+disclaimer_text_3: Quieres adicionar mais información sobre o teu corrida?
+disclaimer_text_4: e intentaremos ayudarte.
+race_page_visit_organizer_website: Web do organizador e inscrição
 race_page_folder_name: provas
-race_page_alt_prefix: 'Image for '
+race_page_alt_prefix: Image for
 seo_county_folder_name: Todos os distritos
 seo_cities_folder_name: cidades
-popular_subcategories_title: Popular subcategories
+popular_subcategories_title: Subcategorias populares
 important_keywords_racelist:
 - calendário corridas portugal
 - calendário running portugal
@@ -317,76 +318,76 @@ seo_templates:
   title_parts:
     category: Corridas {category}
     race_type: '{race_type}'
-    location: en {location}
+    location: em {location}
     default: Todas as corridas
   paragraph_templates:
-    category_race_location: Encontra corridas {category} ({race_type}) en {location}.
+    category_race_location: Encontra corridas {category} ({race_type}) em {location}.
     category_race: Explora corridas {category} ({race_type}) em todo Portugal.
-    category_location: Descobre corridas {category} en {location}.
-    race_location: Ver todas las corridas {race_type} en {location}.
+    category_location: Descobre corridas {category} em {location}.
+    race_location: Ver todas as corridas {race_type} em {location}.
     category_only: Encontra corridas {category} em todo Portugal.
-    race_only: Explora corridas {race_type} em todos las distritos.
-    location_only: Ver tudos os tipos de corrida en {location}.
-    default_suffix: Aquí encontrarás fechas, distancias y todo la información útil para planificar tu próxima corrida.
+    race_only: Explora corridas {race_type} em todos os distritos.
+    location_only: Ver todos os tipos de corrida em {location}.
+    default_suffix: Aqui encontras datas, distâncias e toda a informação útil para planear a tua próxima corrida.
   browse_page_templates:
     county:
       title: Corridas {label} | {site_name}
-      meta_description: Descobre corridas populares en {label}. Compara fechas, distancias, formatos y detalles prácticos antes de elegir tu próxima corrida.
-      h1: Corridas en {label}
-      paragraph: Esta página reúne corridas populares en {label} para comparar fechas, distancias, formatos y detalles prácticos en un solo lugar.
+      meta_description: Descobre corridas populares em {label}. Compara datas, distâncias, formatos e detalhes práticos antes de escolheres a tua próxima corrida.
+      h1: Corridas em {label}
+      paragraph: Esta página reúne corridas populares em {label} para comparar datas, distâncias, formatos e detalhes práticos num único lugar.
     city:
       title: Corridas {label} | {site_name}
-      meta_description: Encontra corridas relacionadas con {label}. Compara fechas, distancias, opciones cercanas y detalles prácticos.
-      h1: Corridas cerca de {label}
-      paragraph: Esta página te ayuda a explorar corridas vinculadas a {label} y alrededores para comparar recorridos y fechas con más rapidez.
+      meta_description: Encontra corridas relacionadas com {label}. Compara datas, distâncias, opções próximas e detalhes práticos.
+      h1: Corridas perto de {label}
+      paragraph: Esta página ajuda-te a explorar corridas ligadas a {label} e arredores para comparar percursos e datas com mais rapidez.
     month:
       title: Corridas {label} | {site_name}
-      meta_description: Explora corridas de {label} en {market}. Compara fechas, distancias, tipos y detalles prácticos para planificar la temporada.
-      h1: Corridas en {label}
-      paragraph: Esta página ofrece una vista mensual del calendario para comparar con rapidez las corridas previstas en {label}.
+      meta_description: Explora corridas de {label} em {market}. Compara datas, distâncias, tipos e detalhes práticos para planear a época.
+      h1: Corridas em {label}
+      paragraph: Esta página oferece uma vista mensal do calendário para comparar rapidamente as corridas previstas em {label}.
     race_type:
-      title: '{label} en {market} | {site_name}'
-      meta_description: Descobre corridas de {label_lower} en {market}. Compara fechas, distancias, localidades y detalles prácticos.
-      h1: '{label} en {market}'
-      paragraph: Esta página reúne corridas de {label_lower} en {market} para comparar fechas, distritoes y distancias sin revisar todo el calendario.
+      title: '{label} em {market} | {site_name}'
+      meta_description: Descobre corridas de {label_lower} em {market}. Compara datas, distâncias, localidades e detalhes práticos.
+      h1: '{label} em {market}'
+      paragraph: Esta página reúne corridas de {label_lower} em {market} para comparar datas, distritos e distâncias sem reveres todo o calendário.
     category:
-      title: '{label} en {market} | {site_name}'
-      meta_description: Descobre corridas en la distancia {label} en {market}. Compara fechas, tipos, localidades y detalles prácticos antes de inscribirte.
-      h1: '{label} en {market}'
-      paragraph: Esta página dedezada a la categoría {label} agrupa las corridas correspondientes en {market} para comparar opciones según tus objetivos.
+      title: '{label} em {market} | {site_name}'
+      meta_description: Descobre corridas em distância {label} em {market}. Compara datas, tipos, localidades e detalhes práticos antes de te inscreveres.
+      h1: '{label} em {market}'
+      paragraph: Esta página dedicada à categoria {label} agrupa as corridas correspondentes em {market} para comparar opções conforme os teus objetivos.
     race_type_category:
-      title: '{label} {secondary_label} en {market} | {site_name}'
-      meta_description: Explora corridas {label} de tipo {secondary_label_lower} en {market}. Compara fechas, localidades y detalles prácticos.
-      h1: '{label} en {market} ({secondary_label})'
-      paragraph: Esta página filtra el calendario en corridas {label} del tipo {secondary_label_lower}, útil cuando importan a la vez distancia y formato.
+      title: '{label} {secondary_label} em {market} | {site_name}'
+      meta_description: Explora corridas {label} de tipo {secondary_label_lower} em {market}. Compara datas, localidades e detalhes práticos.
+      h1: '{label} em {market} ({secondary_label})'
+      paragraph: Esta página filtra o calendário em corridas {label} do tipo {secondary_label_lower}, útil quando interessam ao mêsmo tempo distância e formato.
     race_type_county:
-      title: '{secondary_label} en {label} | {site_name}'
-      meta_description: Descobre corridas de {secondary_label_lower} en {label}. Compara fechas, distancias y detalles prácticos en tu distrito.
-      h1: '{secondary_label} en {label}'
-      paragraph: Esta página muestra corridas de {secondary_label_lower} en {label} para comparar opciones dentro de la misma distrito.
+      title: '{secondary_label} em {label} | {site_name}'
+      meta_description: Descobre corridas de {secondary_label_lower} em {label}. Compara datas, distâncias e detalhes práticos no teu distrito.
+      h1: '{secondary_label} em {label}'
+      paragraph: Esta página mostra corridas de {secondary_label_lower} em {label} para comparar opções dentro do mesmo distrito.
     race_type_month:
-      title: '{secondary_label} en {label} | {site_name}'
-      meta_description: Explora corridas de {secondary_label_lower} en {label_lower}. Compara fechas, distancias y detalles al planificar la temporada.
-      h1: '{secondary_label} en {label}'
-      paragraph: Esta página agrupa corridas de {secondary_label_lower} previstas en {label_lower} para quien planifica mes a mes.
+      title: '{secondary_label} em {label} | {site_name}'
+      meta_description: Explora corridas de {secondary_label_lower} em {label_lower}. Compara datas, distâncias e detalhes ao planear a época.
+      h1: '{secondary_label} em {label}'
+      paragraph: Esta página agrupa corridas de {secondary_label_lower} previstas em {label_lower} para quem planeia mês a mês.
     race_type_city:
       title: '{secondary_label} cerca de {label} | {site_name}'
-      meta_description: Encontra corridas de {secondary_label_lower} relacionadas con {label}. Compara fechas, distancias y opciones cercanas.
-      h1: '{secondary_label} cerca de {label}'
-      paragraph: Esta página reúne corridas de {secondary_label_lower} vinculadas a {label} para una búsqueda local más rápida.
+      meta_description: Encontra corridas de {secondary_label_lower} relacionadas com {label}. Compara datas, distâncias e opções próximas.
+      h1: '{secondary_label} perto de {label}'
+      paragraph: Esta página reúne corridas de {secondary_label_lower} ligadas a {label} para uma pesquisa local mais rápida.
 seo_generation:
   browse_model: gpt-6-luna
-  browse_system_prompt: 'Redactas textos SEO perennes en português europeu natural para páginas indexables de un calendario de corridas populares. Prioriza al corredor y luego la intención de búsqueda. Responde solo con JSON válido. Mantén el texto atemporal: no menciones el año en curso, cifras actuales ni mensajes promocionales. Evita keyword stuffing, hipérboles y afirmaciones inverificables. Cada página debe diferenciarse según el contexto de la URL. Prefiere títulos concisos, H1 claros, meta descriptions de unos 120-160 caracteres y un párrafo de 2-3 frases cortas.'
+  browse_system_prompt: 'Rediges textos SEO perenes em português europeu natural para páginas indexáveis de um calendário de corridas. Prioriza o corredor e depois a intenção de pesquisa. Responde apenas com JSON válido. Mantém o texto atemporal: não menciones o ano em curso, números atuais nem mensagens promocionais. Evita excesso de palavras-chave, hipérboles e afirmações não verificáveis. Cada página deve diferenciar-se conforme o contexto do URL. Prefere títulos concisos, H1 claros, meta descriptions com cerca de 120-160 caracteres e um parágrafo de 2-3 frases curtas.'
   browse_guidance:
-    county: El usuario busca corridas en una distrito portuguêsa.
-    city: El usuario busca corridas vinculadas a una ciudad o alrededores.
-    month: El usuario busca corridas por mes.
-    race_type: El usuario busca un tipo concreto de corrida.
-    category: El usuario busca una distancia o categoría concreta.
-    race_type_category: El usuario busca una distancia dentro de un tipo de corrida.
-    race_type_county: El usuario busca un tipo de corrida en una distrito.
-    race_type_month: El usuario busca un tipo de corrida en un mes concreto.
-    race_type_city: El usuario busca un tipo de corrida cerca de una ciudad.
+    county: O utilizador procura corridas num distrito português.
+    city: O utilizador procura corridas ligadas a uma cidade ou arredores.
+    month: O utilizador procura corridas por mês.
+    race_type: O utilizador procura um tipo específico de corrida.
+    category: O utilizador procura uma distância ou categoria específica.
+    race_type_category: O utilizador procura uma distância dentro de um tipo de corrida.
+    race_type_county: O utilizador procura um tipo de corrida num distrito.
+    race_type_month: O utilizador procura um tipo de corrida num mês específico.
+    race_type_city: O utilizador procura um tipo de corrida perto de uma cidade.
 browse_seo_indexing:
   county_pages:
     min_race_count: 5
@@ -454,7 +455,7 @@ browse_seo_indexing:
     - backyard
 browse_by_category:
   button: Explorar por categoria
-  helper_text: Encontra corridas con filtros predefinidos y combinaciones
+  helper_text: Encontra corridas com filtros predefinidos e combinações
   overview: Resumo
   counties: Distritos
   cities: Cidades
@@ -463,8 +464,8 @@ browse_by_category:
   categories: Categorias
   neighboring: Países vizinhos
 browse_overview:
-  title: Explorar todas las corridas
-  meta_description: Encontra corridas por distrito, tipo o categoría
+  title: Explorar todas as corridas
+  meta_description: Encontra corridas por distrito, tipo ou categoria
 browse_types:
   title: Explorar por tipo de corrida
   meta_description: Encontra corridas por superfície e tipo de percurso.
@@ -473,270 +474,270 @@ browse_counties:
   meta_description: Encontra corridas no teu distrito.
 browse_cities:
   title: Explorar por cidade
-  meta_description: Encontra corridas en tu ciudad.
+  meta_description: Encontra corridas na tua cidade.
 browse_categories:
   title: Explorar por categoria
-  meta_description: Encontra corridas por distancia y categoría.
+  meta_description: Encontra corridas por distância e categoria.
 browse_months:
   title: Explorar por mês
-  meta_description: Encontra corridas por mes.
+  meta_description: Encontra corridas por mês.
 auth_modal:
   title_sign_in: Iniciar sessão
   title_create_account: Criar conta
-  title_reset_password: Restablecer palavra-passe
-  auth_unavailable: La autenticación aún no está configurada.
-  name_placeholder: Tu nombre
-  email_placeholder: Tu correio eletrónico
+  title_reset_password: Repor palavra-passe
+  auth_unavailable: A autenticação ainda não está configurada.
+  name_placeholder: O teu nome
+  email_placeholder: O teu correio eletrónico
   password_placeholder: Palavra-passe
   submit_sign_in: Iniciar sessão
   submit_create_account: Criar conta
-  submit_reset_password: Enviar enlace de restablecimiento
+  submit_reset_password: Enviar liga de recuperação
   create_account: Criar conta
-  forgot_password: ¿Has olvidado la palavra-passe?
-  back_to_login: Volver al inicio de sesión
-  error_wrong_password: Palavra-passe incorrecta
-  error_email_not_found: Correo no encontrado
-  prompt_reset_password: ¿Queres restablecer tu palavra-passe?
-  prompt_create_account: ¿Queres crear una cuenta con este correio?
-  already_logged_in: Ya has iniciado sesión como
-  as_email: con el correio
-  continue_as_user: Continuar con este usuario
-  logout_and_switch: Cerrar sesión y cambiar de usuario
-  account_created: ¡Cuenta creada!
-  account_created_details: You are now logged in as
-  verification_email_sent: Hemos enviado un enlace de verificación a tu correio
-  please_verify: Verifica tu correio eletrónico
-  error_invalid_credential: Correo o palavra-passe no válidos
-  create_account_prompt: Crear una cuenta
-  error_too_many_requests: Demasiados intentos. Inténtalo más tarde.
-  continue_with_google: Continuar con Google
-  continue_with_google_create: Criar conta con Google
-  google_in_progress: Conectando con Google…
-  oauth_divider: o
+  forgot_password: Esqueceste-te da palavra-passe?
+  back_to_login: Voltar ao início de sessão
+  error_wrong_password: Palavra-passe incorreta
+  error_email_not_found: Correio não encontrado
+  prompt_reset_password: Queres repor a tua palavra-passe?
+  prompt_create_account: Queres criar uma conta com este correio?
+  already_logged_in: Já iniciaste sessão como
+  as_email: com o correio
+  continue_as_user: Continuar com este utilizador
+  logout_and_switch: Terminar sessão e mudar de utilizador
+  account_created: Conta criada!
+  account_created_details: Iniciaste sessão como
+  verification_email_sent: Enviámos uma liga de verificação para o teu correio
+  please_verify: Verifica o teu correio eletrónico
+  error_invalid_credential: Correio ou palavra-passe inválidos
+  create_account_prompt: Criar uma conta
+  error_too_many_requests: Demasiadas tentativas. Tenta novamente mais tarde.
+  continue_with_google: Continuar com o Google
+  continue_with_google_create: Criar conta com o Google
+  google_in_progress: A ligar ao Google…
+  oauth_divider: ou
 auth_pages:
-  confirm_success: Tu correio eletrónico está confirmado y tu cuenta ya está activa.
-  confirm_ready: Ya puedes seguir usando el sitio.
-  confirm_error: No hemos podido confirmar tu correio eletrónico.
-  reset_intro: Introduce una nueva palavra-passe para tu cuenta.
+  confirm_success: O teu correio eletrónico está confirmado e a tua conta já está ativa.
+  confirm_ready: Já podes continuar a usar o site.
+  confirm_error: Não foi possível confirmar o teu correio eletrónico.
+  reset_intro: Introduz uma nova palavra-passe para a tua conta.
   reset_confirm_label: Confirmar palavra-passe
-  reset_mismatch_error: Las palavra-passes no coinciden.
+  reset_mismatch_error: As palavras-passe não coincidem.
   reset_invalid_link_error: Enlace de recuperación no válido o ausente.
-  reset_success: Tu palavra-passe se ha actualizado. Ya puedes iniciar sesión.
+  reset_success: Teu palavra-passe se ha actualizado. Ya puedes iniciar sessão.
 newsletter_popup:
-  email_placeholder: Tu correio eletrónico
+  email_placeholder: Teu correio eletrónico
   submit_button: Recibir novedades
   dismiss_button: Ahora no
-  invalid_email: Introduce un correio eletrónico válido.
-  submit_error: No hemos podido guardar tu suscripción. Tenta novamente.
+  invalid_email: Introduz un correio eletrónico válido.
+  submit_error: No hemos podido guardar o teu suscripción. Tenta novamente de nuevo.
   submitting_text: Guardando…
-  success_message: ¡Gracias! Las novedades del calendario llegarán a tu correio.
-  privacy_note: Nuevas corridas, cambios de fecha y ofertas seleccionadas. Puedes darte de baja cuando quieras.
-  close_aria_label: Cerrar ventana de suscripción
+  success_message: Gracias! As novidades do calendário llegarán a o teu correio.
+  privacy_note: Nuevas corridas, alteraçãos de fecha e ofertas selecionadas. Puedes darte de baja cuando quieras.
+  close_aria_label: Datar ventana de suscripción
   benefits:
     new_races: Nuevas corridas antes que nadie
     date_changes: Cambios de fecha al instante
-    selected_offers: Ofertas seleccionadas
-    similar_races: Corridas similares cerca de ti
-    local_picks: Más corridas en tu zona
-    opening_reminders: Recordatorios antes del cierre de inscripciones
+    selected_offers: Ofertas selecionadas
+    similar_races: Corridas semelhantes cerca de ti
+    local_picks: Mais corridas em o teu zona
+    opening_reminders: Recordatorios antes do cierre de inscrições
     race_updates: Novedades de esta corrida
-    nearby_races: Corridas en países vizinhos
+    nearby_races: Corridas em países vizinhos
   generic:
-    eyebrow: No te pierdas la próxima corrida
-    title: Recibe nuevas corridas y cambios de fecha antes que nadie
-    body: Suscríbete para recibir nuevas corridas, fechas actualizadas y consejos seleccionados en {country} por correio.
+    eyebrow: Não percas a próxima corrida
+    title: Recebe novas corridas e alteraçãos de fecha antes que nadie
+    body: Subscreve-te para recibir nuevas corridas, datas actualizadas e consejos selecionados em {country} por correio.
   race_detail:
     eyebrow: Seguir esta corrida
-    title: ¿Queres novedades sobre {race_name}?
-    body: Suscríbete para recibir novedades sobre {race_name}, corridas similares en {county} y cambios importantes por correio.
+    title: Quieres novedades sobre {race_name}?
+    body: Subscreve-te para recibir novedades sobre {race_name}, corridas similares em {county} e alteraçãos importantes por correio.
   browse_category:
-    eyebrow: Más corridas para ti
-    title: No te pierdas nuevas corridas {category}
-    body: Te enviamos corridas {category}, alternativas cercanas y fechas clave para no tjanr que buscar a mano.
+    eyebrow: Mais corridas para ti
+    title: Não percas nuevas corridas {category}
+    body: Te enviamos corridas {category}, alternativas cercanas e datas clave para no tener que buscar a mano.
   browse_category_type:
-    eyebrow: Más corridas para ti
-    title: Más corridas {race_type} en {category}
-    body: Suscríbete para recibir corridas {race_type} en {category}, alternativas cercanas y cambios de fecha por correio.
+    eyebrow: Mais corridas para ti
+    title: Mais corridas {race_type} em {category}
+    body: Subscreve-te para recibir corridas {race_type} em {category}, alternativas cercanas e alteraçãos de fecha por correio.
   browse_county:
-    eyebrow: Primero lo local
-    title: Más corridas en {county}
-    body: Entérate de nuevas corridas, fechas actualizadas y nuestros destacados de {county} sin revisar el calendario a diario.
+    eyebrow: Primeiro o local
+    title: Mais corridas em {county}
+    body: Fica a par de nuevas corridas, datas actualizadas e nuestros destacados de {county} sin revisar o calendário a diario.
   browse_city:
-    eyebrow: Primero lo local
-    title: ¿Más corridas cerca de {city}?
-    body: Suscríbete para recibir nuevas corridas, alternativas cercanas y fechas importantes de {city} por correio.
+    eyebrow: Primeiro o local
+    title: Mais corridas cerca de {city}?
+    body: Subscreve-te para recibir nuevas corridas, alternativas cercanas e datas importantes de {city} por correio.
   browse_type:
-    eyebrow: Tu tipo de corrida
-    title: Más corridas {race_type} por correio
-    body: Te enviamos nuevas corridas {race_type}, alternativas parecidas y fechas clave para inscribirte a tiempo.
+    eyebrow: Teu tipo de corrida
+    title: Mais corridas {race_type} por correio
+    body: Te enviamos nuevas corridas {race_type}, alternativas parecidas e datas clave para inscribirte a tiempo.
   browse_month:
-    eyebrow: Planifica la temporada
+    eyebrow: Planifica a época
     title: Las mejores corridas de {month} primero
-    body: Cuando las corridas de {month} abren inscripción o cambian de fecha, lo sabrás al momento por correio.
+    body: Cuando as corridas de {month} abren inscrição o cambian de fecha, lo sabrás al momento por correio.
   browse_neighboring:
-    eyebrow: Amplía tu calendario
-    title: Corridas en países vizinhos también
-    body: Suscríbete a nuevas corridas, selección transfronteriza y cambios de fecha desde {region} por correio.
+    eyebrow: Alarga o o teu calendário
+    title: Corridas em países vizinhos también
+    body: Subscreve-te a nuevas corridas, selección transfronteriza e alteraçãos de fecha desde {region} por correio.
   browse_neighboring_country:
-    eyebrow: Amplía tu calendario
-    title: Más corridas en {region}
-    body: Te enviamos nuevas corridas, cambios de fecha y alternativas cercanas cuando surja algo interesante en {region}.
+    eyebrow: Alarga o o teu calendário
+    title: Mais corridas em {region}
+    body: Te enviamos nuevas corridas, alteraçãos de fecha e alternativas cercanas cuando surja algo interesante em {region}.
 submission_flow:
-  logged_in_as: Sesión iniciada como organizador
-  submitting_new_race: enviando una nueva corrida
-  new_account_created: Para gestionar la corrida debes confirmar tu correio. Hemos enviado un enlace de confirmación.
-  password_reset_sent: Enlace de restablecimiento enviado. Revisa tu correio.
-  unexpected_error: Ha ocurrido un error. Inténtalo más tarde.
+  logged_in_as: Sessão iniciada como organizador
+  submitting_new_race: enviando uma nova corrida
+  new_account_created: Para gestionar a corrida debes confirmar o teu correio. Hemos enviado un enlace de confirmación.
+  password_reset_sent: Enlace de restablecimiento enviado. Revisa o teu correio.
+  unexpected_error: Ocorreu um erro. Tenta novamente mais tarde.
   processing_submission: Enviando…
-  race_exists: Esta corrida ya existe en la base de datos.
-  race_submitted: ¡Corrida enviada!
-  submission_failed: No se ha podido enviar la corrida. Inténtalo más tarde.
-  missing_fields: Faltan datos. Completa los campos obligatorios y elige una ubicación en el mapa.
+  race_exists: Esta corrida já existe em base de dados.
+  race_submitted: Corrida enviada!
+  submission_failed: No se ha podido enviar a corrida. Tenta novamente mais tarde.
+  missing_fields: Faltam dados. Completa os campos obligatorios e elige una ubicación no mapa.
 race_page:
   forum_section:
-    title: Preguntas y respuestas
-    placeholder: Haz una pregunta al organizador…
-    submit_button: Enviar pregunta
-    login_prompt: Inicia sesión para hacer una pregunta
-    empty_state: Todavía no hay preguntas. ¡Sé el primero en preguntar!
-    error_message_no_login: Inicia sesión o crea una cuenta para hacer una pregunta
+    title: Perguntas e respostas
+    placeholder: Faz uma pergunta al organizador…
+    submit_button: Enviar pergunta
+    login_prompt: Inicia sessão para hacer una pregunta
+    empty_state: Ainda não há preguntas. Sé o primero em preguntar!
+    error_message_no_login: Inicia sessão o crea una cuenta para hacer una pregunta
 map:
   show_map: Mostrar mapa
   show_list: Mostrar lista
   map: mapa
   list: lista
 forum:
-  title: 'Foro: habla con otros corredores en Portugal'
-  meta_description: Comparte experiencias de running, entrenamiento, lesiones, material y próximas corridas con la distrito en Portugal.
+  title: 'Fórum: habla con otros corredores em Portugal'
+  meta_description: Partilha experiências de corrida, entrenamiento, lesiones, material e próximas corridas con a distrito em Portugal.
   categories:
   - name: Entrenamiento
     slug: training
-    description: Discusiones sobre entrenamiento y técnica
-  - name: Corridas y eventos
+    description: Debates sobre entrenamiento e técnica
+  - name: Corridas e eventos
     slug: corridas
-    description: Habla de las próximas corridas
-  - name: Lesiones y recuperación
+    description: Fala das próximas corridas
+  - name: Lesiones e recuperación
     slug: injuries
-    description: Consejos sobre lesiones y vuelta a la actividad
-  - name: Rutas y mapas
+    description: Conselhos sobre lesiones e vuelta a a actividad
+  - name: Rutas e mapas
     slug: routes
-    description: Comparte rutas y trazados GPS
-  - name: Viajes y desplazamientos
+    description: Partilha percursos e trazados GPS
+  - name: Viajes e desplazamientos
     slug: travel
-    description: Organiza viajes para corridas
-  - name: Alimentación y nutrición
+    description: Organiza viagens para corridas
+  - name: Alimentación e nutrición
     slug: nutrition
-    description: Nutrición e hidratación para corredores
-  - name: Ropa, zapatillas y material
+    description: Nutrição e hidratación para corredores
+  - name: Ropa, zapatillas e material
     slug: gear
-    description: Ropa, zapatillas y equipamiento
-  - name: Compra y venta
+    description: Ropa, zapatillas e equipamiento
+  - name: Compra e venta
     slug: buysell
-    description: Anuncios entre corredores
+    description: Anúncios entre corredores
   - name: Varios
     slug: misc
-    description: Todo lo demás
-  empty_category_state: Todavía no hay debates. ¡Abre el primero!
-  empty_state_thread: Todavía no hay mensajes. ¡Escribe el primero!
-  empty_state: Todavía no hay mensajes. ¡Escribe el primero!
-  reply_placeholder: Escribe tu respuesta…
+    description: Tudo o resto
+  empty_category_state: Ainda não há debates. Abre o primero!
+  empty_state_thread: Ainda não há mensajes. Escribe o primero!
+  empty_state: Ainda não há mensajes. Escribe o primero!
+  reply_placeholder: Escribe o teu respuesta…
   submit_button: Enviar
-  login_prompt: Inicia sesión para participar en el foro
-  new_thread_title_placeholder: Título de tu nuevo debate
-  new_thread_content_placeholder: Escribe tu primer mensaje…
+  login_prompt: Inicia sessão para participar no fórum
+  new_thread_title_placeholder: Título de o teu nuevo debate
+  new_thread_content_placeholder: Escribe o teu primer mensaje…
   create_thread_button: Crear nuevo debate
-  back_to_forum: ← Volver al foro
-  back_to_category: '← Volver a '
-  empty_thread_state: Todavía no hay mensajes. ¡Escribe el primero!
+  back_to_forum: ← Volver al fórum
+  back_to_category: ← Volver a
+  empty_thread_state: Ainda não há mensajes. Escribe o primero!
   posts_label: mensajes
   reply_label: respuesta
-  thread_created_title: ¡Obrigado por crear un nuevo debate!
-  thread_created_message: Tu debate se revisará y se publicará en breve.
-  thread_created_back_link: Volver a la categoría
-  show_more_threads: Mostrar más debates
+  thread_created_title: Gracias por crear un nuevo debate!
+  thread_created_message: Teu debate se revisará e se publicará em breve.
+  thread_created_back_link: Volver a a categoria
+  show_more_threads: Mostrar mais debates
   show_less_threads: Mostrar menos debates
   create_new_thread: Crear nuevo debate
   reply_title: Responder al debate
   showing_threads_count: Mostrando {x} de {y} debates
 about_us:
   title: Sobre CalendarioCorridas
-  meta_description: 'CalendarioCorridas: tu guía de corridas populares en Portugal'
+  meta_description: 'CalendarioCorridas: o teu guía de corridas populares em Portugal'
   content:
-    intro: Bienvenido a CalendarioCorridas, el calendario de corridas populares en Portugal.
-    mission: Queremos facilitar encontrar y compartir información sobre corridas, entrenamiento y todo lo relacionado con el running.
-    story: Reunimos corridas en ruta, maratones, medias maratones, 10 km y trails en las 19 distritos para ayudarte a elegir tu próximo objetivo.
+    intro: Bem-vindo ao CalendarioCorridas, o calendário de corridas populares em Portugal.
+    mission: Queremos facilitar encontrar e partilhar informação sobre corridas, treino e tudo o que está relacionado com a corrida.
+    story: Reunimos corridas em estrada, maratonas, meias maratonas, 10 km e trails nas 20 distritos para ayudarte a elegir o o teu próximo objetivo.
     features:
-    - title: Calendario completo de corridas
-      description: Agrupamos las corridas populares en Portugal en un solo sitio, desde corridas locales hasta grandes maratones y ultratrails.
-    - title: Impulsado por la distrito
-      description: Cualquier corredor puede proponer una corrida, sugerir cambios y participar en los debates del foro.
+    - title: Calendário completo de corridas
+      description: Agrupamos as corridas populares em Portugal em um único sítio, desde corridas locales hasta grandes maratonas e ultratrails.
+    - title: Impulsado por a distrito
+      description: Cualquier corredor puede proponer una corrida, sugerir alteraçãos e participar nos debates do fórum.
     - title: Herramientas gratuitas
-      description: Calculadora de ritmo, estimador de tiempos, planes de entrenamiento y medezión de rutas, totalmente gratis.
-    closing: Mejoramos la plataforma con la ayuda de la distrito. ¿Tijans sugerencias? Escríbenos.
+      description: Calculadora de ritmo, estimador de tiempos, planes de entrenamiento e medición de rutas, totalmente gratis.
+    closing: Melhoramos a plataforma con a ayuda da distrito. Tienes sugerencias? Escríbenos.
 contact:
   title: Contacto
   meta_description: Contacta con CalendarioCorridas
   content:
-    intro: 'Nos encantará saber de ti. Así puedes contactarnos:'
+    intro: 'Gostaríamos saber de ti. Así puedes contactarnos:'
     email:
-      title: Correo electrónico
+      title: Correio electrónico
       address: info@calendariocorridas.com
-      description: Solemos responder en un plazo de 24 horas en días laborables.
+      description: Normalmente respondemos em un plazo de 24 horas em días laborables.
     social:
       title: Redes sociales
-      description: 'Síguenos en redes para las últimas novedades:'
+      description: 'Síguenos em redes para as últimas novedades:'
     feedback:
-      title: Comentarios y sugerencias
-      description: Agradecemos cualquier sugerencia que nos ayude a mejorar CalendarioCorridas.
+      title: Comentarios e sugerencias
+      description: Agradecemos qualquer sugerencia que nos ayude a mejorar CalendarioCorridas.
 privacy_page:
-  title: Política de privacidade
-  meta_description: Política de privacidade y tratamiento de datos personales en CalendarioCorridas.
-  last_updated_label: Última actualización
-  last_updated_date: 27 de março de 2026
-  contact_intro: 'Para consultas o solicitudes sobre privacidad, escríbenos a:'
+  title: Política de privacidad
+  meta_description: Política de privacidad e tratamiento de datos personales em CalendarioCorridas.
+  last_updated_label: Última atualização
+  last_updated_date: 27 de marzo de 2026
+  contact_intro: 'Para questões o solicitudes sobre privacidad, escríbenos a:'
   contact_email: info@calendariocorridas.com
   sections:
-  - title: 1. Datos que recopilamos
-    intro: 'Recopilamos la información que nos facilitas directamente cuando:'
+  - title: 1. Dados que recolhemos
+    intro: 'Recopilamos a información que nos facilitas directamente cuando:'
     bullets:
     - Creas una cuenta
     - Envías datos de una corrida
-    - Publicas en el foro
+    - Publicas no fórum
     - Nos contactas
-  - title: 2. Cookies y seguimiento
+  - title: 2. Cookies e rastreio
     intro: 'Usamos cookies para:'
     bullets:
-    - Recordar tus preferencias
-    - Mantjanr tu sesión e inicio de sesión
-    - Analizar el tráfico y el uso del sitio
-    - Mostrar publicidad relevante y mejorar la experiencia
-  - title: 3. Cómo usamos tus datos
+    - Recordar os teus preferencias
+    - Manter a tua sessão e início de sessão
+    - Analizar o tráfico e o uso do sitio
+    - Mostrar publicidad relevante e mejorar a experiencia
+  - title: 3. Cómo usamos os teus datos
     intro: 'Tus datos nos ayudan a:'
     bullets:
-    - Ofrecer y mejorar nuestros servicios
-    - Enviar notificaciones y avisos importantes
-    - Responder a solicitudes y consultas de soporte
-    - Prevenir fraude y abusos
-  - title: 4. Tus derechos
-    intro: 'Según el RGPD, tijans derecho a:'
+    - Ofrecer e mejorar nuestros servicios
+    - Enviar notificaciones e avisos importantes
+    - Responder a solicitudes e consultas de soporte
+    - Prevenir fraude e abusos
+  - title: 4. Os os teus direitos
+    intro: 'Según o RGPD, tienes derecho a:'
     bullets:
-    - Acceder a tus datos personales
+    - Acceder a os teus datos personales
     - Rectificar datos inexactos o incompletos
-    - Solicitar la supresión de tus datos
+    - Solicitar a supresión de os teus datos
     - Oponerte a determinados tratamientos
-    - Solicitar la portabilidad de tus datos
+    - Solicitar a portabilidad de os teus datos
   - title: 5. Contacto
-    intro: Si tijans dudas sobre el tratamiento de datos personales o el uso de cookies, puedes escribirnos en cualquier momento.
-racetime_estimator_title: Estima tu tiempo en meta
-racetime_estimator_description: A partir de una corrida anterior, estima tu tiempo en otras distancias.
-known_distance_label: Elige una distancia en la que ya tengas un resultado
-known_time_label: Introduce tu tiempo
+    intro: Se tiveres dúvidas sobre o tratamiento de datos personales o o uso de cookies, puedes escribirnos em cualquier momento.
+racetime_estimator_title: Estima o teu tiempo em meta
+racetime_estimator_description: A partir de una corrida anterior, estima o teu tiempo em otras distâncias.
+known_distance_label: Escolhe uma distância em que ya tengas un resultado
+known_time_label: Introduz o teu tiempo
 calculate_button_text: Calcular tiempos
 predicted_times_title: Tiempos estimados
 distance_header: Distancia
 predicted_time_header: Tiempo estimado
 hilly_course_label: Recorrido con desnivel
-finish_time_header: Tiempo estimado en meta
+finish_time_header: Tiempo estimado em meta
 pace_per_km_header: Min/km
 pace_per_mile_header: Min/milla
 flat_time_header: Tiempo (llano)
@@ -744,7 +745,7 @@ flat_pace_per_km_header: Min/km (llano)
 flat_pace_per_mile_header: Min/milla (llano)
 hill_adjustment_header: Ajuste por desnivel
 pace_calculator_title: Calculadora de ritmo
-pace_calculator_description: Herramienta sencilla para convertir tu velocidad de corrida entre distintas unidades
+pace_calculator_description: Ferramenta simples para convertir o teu velocidad de corrida entre distintas unidades
 pace_table_header_kph: Kilómetros por hora
 pace_table_header_mph: Millas por hora
 pace_table_header_min_km: Minutos por kilómetro
@@ -752,66 +753,66 @@ pace_table_header_min_mile: Minutos por milla
 pace_table_header_5k: 5 km
 pace_table_header_10k: 10 km
 pace_table_header_half: Meia maratona
-pace_table_header_full: Maratona
+pace_table_header_full: Maratón
 pace_conversion_note: 1 kilómetro por hora (km/h) = 0,62 millas por hora (mph)
 measure_route_title: Medir percurso
-measure_route_description: Haz clic en el mapa para marcar puntos del recorrido. La distancia total se calcula automáticamente.
-remove_last_point: Eliminar último punto
-clear_route: Borrar recorrido
-total_distance: Distancia total
+measure_route_description: Clica no mapa para marcar puntos do percurso. A distância total é calculada automáticamente.
+remove_last_point: Remover último ponto
+clear_route: Apagar percurso
+total_distance: Distância total
 training_plans:
   title: Planos de treino
-  description: Crea un plan de entrenamiento personalizado según tu objetivo
-  disclaimer_text_tp_1: Nuestros planes de entrenamiento se gjanran con apoyo de IA y se adaptan a tus objetivos y preferencias. Los resultados pueden variar según la persona.
-  disclaimer_link_tp: Contáctanos
-  disclaimer_text_tp_2: si tijans comentarios o sugerencias de mejora.
+  description: Crea un plan de entrenamiento personalizado según o teu objetivo
+  disclaimer_text_tp_1: Os nossos planos de entrenamiento são gerados com apoio de IA e se adaptan a os teus objetivos e preferencias. Os resultados pueden variar según a persona.
+  disclaimer_link_tp: Contacta-nos
+  disclaimer_text_tp_2: si tienes comentarios o sugerencias de mejora.
   form:
-    race_date_label: Fecha de la corrida
+    race_date_label: Data da corrida
     plan_type_label: Tipo de plan
     target_distance_label: Distancia objetivo
     target_time_label: Tiempo objetivo
     training_days_label: Días de entrenamiento por semana
-    session_time_label: Tiempo disponible por sesión
+    session_time_label: Tempo disponível por sessão
     is_hilly_label: Terreno con desnivel
     hours_placeholder: Horas
     minutes_placeholder: Minutos
     seconds_placeholder: Segundos
-    submit_button: Gjanrar plan de entrenamiento
+    submit_button: Generar plan de entrenamiento
     target_distance:
-      placeholder: Elige una distancia
+      placeholder: Escolhe uma distância
       options:
         '5000': 5 km
         '10000': 10 km
         '21097': Meia maratona
-        '42195': Maratona
+        '42195': Maratón
     training_days:
-      placeholder: Elige el número de días
+      placeholder: Elige o número de días
       options:
         '3': 3 días
         '4': 4 días
         '5': 5 días
         '6': 6 días
     session_time:
-      placeholder: Elige la duración por sesión
+      placeholder: Escolhe a duração por sessão
       options:
         30-45: 30-45 minutos
         45-60: 45-60 minutos
         60-90: 60-90 minutos
-        90+: Más de 90 minutos
+        90+: Mais de 90 minutos
   results:
-    title: Tu plan de entrenamiento
+    title: Teu plan de entrenamiento
     variations:
-      title: 'Elige la variante que mejor te encaje:'
+      title: 'Elige a variante que mejor te encaje:'
     plan_details:
-      duration_label: 'Duración del programa:'
+      duration_label: 'Duración do programa:'
       weekly_distance_label: 'Volumen semanal:'
-    regenerate_button: Mostrar otras variantes
-    export_button: Exportar a PDF
+    regenerate_button: Mostrar outras variantes
+    export_button: Exportar para PDF
   workout_types:
-    easy: Trote suave
+    easy: Corrida suave
     tempo: Corrida a ritmo fuerte
     intervals: Series / intervalos
-    long: Tirada larga
+    long: Longão
     rest: Descanso
   messages:
     weeks: semanas
@@ -821,14 +822,14 @@ training_plans:
     focus_label: Enfoque
     weekly_structure_label: Estructura semanal
     distribution_label: Distribución
-    sessions_per_week: sesiones por semana
-    select_button: Elegir este plan
+    sessions_per_week: sessões por semana
+    select_button: Escolher este plano
   errors:
-    loading_plans: Error al cargar los planes de entrenamiento
-    required_fields: Completa todos los campos obligatorios
-    no_matching_plan: No se ha encontrado un plan que coincida
+    loading_plans: Error al cargar os planes de entrenamiento
+    required_fields: Completa todos os campos obligatorios
+    no_matching_plan: Não foi encontrado un plan que coincida
     no_matching_variations: No se han encontrado variantes coincidentes
-    invalid_training_days: El número de días no coincide con los requisitos del plan
+    invalid_training_days: O número de dias não coincide com os requisitos do plan
   week: Semana
   weeks: semanas
   hilly_terrain_note: adaptado a terreno con desnivel
@@ -836,7 +837,7 @@ training_plans:
     phases:
       base:
         duration_percent: 40
-        focus: Desarrollo de la resistencia básica
+        focus: Desarrollo da resistencia básica
         weekly_template:
           monday:
             type: easy
@@ -846,17 +847,17 @@ training_plans:
             description: Corrida a ritmo fuerte
           saturday:
             type: long
-            description: Tirada larga
+            description: Longão
           sunday:
             type: recovery
             description: Recuperación
       build:
         duration_percent: 40
-        focus: Mayor intensidad y distancia
+        focus: Mayor intensidad e distância
         weekly_template:
           monday:
             type: easy
-            description: Trote suave
+            description: Corrida suave
           wednesday:
             type: intervals
             description: Series / intervalos
@@ -865,30 +866,30 @@ training_plans:
             description: Corrida a ritmo fuerte
           sunday:
             type: long
-            description: Tirada larga
+            description: Longão
       peak:
         duration_percent: 15
-        focus: Picco di forma specifico corrida
+        focus: Pico de forma specifico corrida
         weekly_template:
           tuesday:
             type: intervals
             description: Sesión de calidad
           thursday:
             type: tempo
-            description: Ritmo corrida
+            description: Ritmo de corrida
           saturday:
             type: long
-            description: Tirada larga
+            description: Longão
           sunday:
             type: recovery
             description: Recuperación
       taper:
         duration_percent: 5
-        focus: Scarico pre-corrida
+        focus: Descarga pré-corrida
         weekly_template:
           tuesday:
             type: easy
-            description: Trote suave
+            description: Corrida suave
           thursday:
             type: tempo
             description: Corrida a ritmo fuerte corta
@@ -933,14 +934,14 @@ training_plans:
         cooldown: 5-10 min walk
     terrain_adjustment: 15
   workout_components:
-    warmup_label: Warm-up
-    main_workout_label: Session description
-    cooldown_label: Cool-down
+    warmup_label: Aquecimento
+    main_workout_label: Descrição da sessão
+    cooldown_label: Recuperação
     intensity_label: Pace
     duration_label: Time
   regenerate:
-    button_text: Gjanrate new variant
-    confirmation: Are you sure you want to gjanrate a new variant?
+    button_text: Generate new variant
+    confirmation: Are you sure you want to generate a new variant?
   weekdays:
     monday: Monday
     tuesday: Tuesday
@@ -951,37 +952,37 @@ training_plans:
     sunday: Sunday
 footer:
   races_heading: Corridas
-  tools_heading: Tools
+  tools_heading: Ferramentas
   about_heading: Sobre CalendarioCorridas
-  privacy: Privacy Policy
+  privacy: Política de privacidade
   copyright_year: 2023-2025
   site_name: CalendarioCorridas.com
-  rights_text: All rights reserved.
+  rights_text: Todos os direitos reservados.
   social_links: {}
 accessibility:
-  main_navigation_label: Main navigation
-  breadcrumb_label: Breadcrumbs
-  back_to_top_label: Back to top
+  main_navigation_label: Navegação principal
+  breadcrumb_label: Navegação estrutural
+  back_to_top_label: Voltar ao topo
   social_facebook_label: Facebook
   social_instagram_label: Instagram
   social_youtube_label: YouTube
   social_tiktok_label: TikTok
 trending_races_title: Corridas populares
-trending_races_description: Corridas que han recibido más atención de los corredores en Portugal en las últimas semanas.
-trending_races_views_last_30_days: visitas en los últimos 30 días
-trending_races_most_viewed: Las más vistas
+trending_races_description: Corridas que han recibido mais atención de os corredores em Portugal nas últimas semanas.
+trending_races_views_last_30_days: visitas nos últimos 30 días
+trending_races_most_viewed: Las mais vistas
 races_views: visitas
-recent_races_title: Corridas añadidas recientemente
-today: today
-yesterday: yesterday
-days_ago: days ago
-newest_race_badge: Latest addition
+recent_races_title: Corridas adicionadas recentemente
+today: hoje
+yesterday: ontem
+days_ago: dias atrás
+newest_race_badge: Última adição
 races_count: corridas
-popular_counties_title: Encontra una corrida en tu distrito
+popular_counties_title: Encontra una corrida no o teu distrito
 popular_cities_title: Encontra una corrida cerca de ti
-all_counties: Ver todas las distritoes
+all_counties: Ver todos os distritos
 all_cities: Ver todas as cidades
-category_header_1: Trail Running
+category_header_1: Trail running
 category_type_1: trail
 category_1_races_sub_title_1: Trail Marathon
 category_1_races_sub_ref_1: marathon
@@ -989,31 +990,31 @@ category_1_races_sub_title_2: Trail Ultra
 category_1_races_sub_ref_2: 50-miles
 category_1_races_sub_title_3: Trail Ultra 100 miles
 category_1_races_sub_ref_3: 100-miles
-category_header_2: Corrida en ruta
+category_header_2: Corrida em estrada
 category_type_2: road
-category_2_races_sub_title_1: Maratona
+category_2_races_sub_title_1: Maratón
 category_2_races_sub_ref_1: marathon
 category_2_races_sub_title_2: Meia maratona
 category_2_races_sub_ref_2: half-marathon
 category_2_races_sub_title_3: 10k
 category_2_races_sub_ref_3: 10-km
-view_all_races: Ver todas las corridas en
-tools_title: Herramientas para tu próxima corrida
+view_all_races: Ver todas as corridas em
+tools_title: Ferramentas para a tua próxima corrida
 home_tools:
   measure_route:
-    description: Mide una ruta en el mapa y obtén una distancia aproximada antes de salir a correr.
+    description: Mide una estrada no mapa e obtén una distância aproximada antes de salir a correr.
   training_plans:
-    description: Encontra planes de entrenamiento según tu objetivo, nivel y distancia para tu próximo bloque.
+    description: Encontra planos de entrenamiento según o teu objetivo, nivel e distância para o o teu próximo bloque.
   racetime_estimator:
-    description: Estima un tiempo realista a partir de resultados anteriores y compara objetivos.
+    description: Estima um tempo realista a partir de resultados anteriores e compara objetivos.
   pace_calculator:
-    description: Convierte ritmo, velocidad y tiempos en meta en las distancias más habituales.
-missing_race: ¿Falta una corrida? ¡Añádela aquí!
-add_race_mp_title: Adeziona tu corrida
+    description: Converte ritmo, velocidad e tiempos em meta nas distâncias mais habituales.
+missing_race: Falta uma corrida? Adiciona-a aqui!
+add_race_mp_title: Adiciona o teu corrida
 neighboring_countries_title: Corridas em Portugal e países vizinhos
-neighboring_countries_title_specific_country: Corridas en {country_name}
+neighboring_countries_title_specific_country: Corridas em {country_name}
 neighboring_countries_description: Aqui aparecem corridas em países vizinhos de Portugal.
-neighboring_countries_description_specific_country: Aquí aparecen corridas que se celebran en {country_name}.
+neighboring_countries_description_specific_country: Aquí aparecen corridas que se celebran em {country_name}.
 neighboring_countries_neighbors_native: Países vizinhos
 neighboring_countries_all_neighbors_native: Todos os países vizinhos
 section_race_card_header_nieghbors_default: Portugal e países vizinhos
@@ -1021,7 +1022,7 @@ browse_neighboring:
   title: Corridas em países vizinhos
   meta_description: Descobre corridas em Espanha.
 neighboring_races_title: Corridas em países vizinhos
-neighboring_countries_show_all: Ver tudo
-race_page_layout_title: Página de la corrida
-homepage_hero_lead: Calendario de corridas en Portugal 2027 – Ruta, trail y ultra | CalendarioCorridas
+neighboring_countries_show_all: Ver todo
+race_page_layout_title: Página da corrida
+homepage_hero_lead: Calendário de corridas em Portugal 2027 – Estrada, trail e ultra
 homepage_hero_accent: Portugal
