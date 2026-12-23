@@ -99,6 +99,15 @@ test('Norway is an enabled deploy market and cross-links its Nordic neighbors', 
   assert.deepEqual(liveNeighbors('no'), ['se', 'dk', 'fi']);
 });
 
+test('Spain and Portugal cross-link each other and France lists Spain as a neighbor', () => {
+  const neighbors = loadJson('config/neighbor-markets.json').markets;
+  assert.deepEqual(neighbors.es, ['pt', 'fr']);
+  assert.deepEqual(neighbors.pt, ['es']);
+  assert.ok(neighbors.fr.includes('es'));
+  assert.deepEqual(liveNeighbors('es'), ['pt', 'fr']);
+  assert.deepEqual(liveNeighbors('pt'), ['es']);
+});
+
 test('Netherlands lists Germany and Belgium as live neighbors now that Belgium is enabled', () => {
   const neighbors = loadJson('config/neighbor-markets.json').markets;
   assert.deepEqual(neighbors.nl, ['de', 'be']);
