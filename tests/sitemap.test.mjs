@@ -9,6 +9,7 @@ import {
   buildUrlsetXml,
   classifySitemapGroup,
   groupSitemapEntries,
+  SITEMAP_GROUPS,
   nativeAddRacePath,
   planSitemapEntries,
   readPublishedRoutePaths,
@@ -172,6 +173,7 @@ test('sitemap audit accepts a complete index and rejects a past race and a missi
     racesByDomain: races,
     context,
     today: '2026-12-08',
+    sitemapGroups: SITEMAP_GROUPS,
   });
   assert.deepEqual(ok, []);
   assert.deepEqual(readPublishedRoutePaths(dir).sort(), Object.keys(pages).sort());
@@ -186,6 +188,7 @@ test('sitemap audit accepts a complete index and rejects a past race and a missi
     racesByDomain: races,
     context,
     today: '2026-12-08',
+    sitemapGroups: SITEMAP_GROUPS,
   });
   assert.ok(pastFailures.some((failure) => failure.includes('past-dated')));
   assert.ok(pastFailures.some((failure) => failure.includes('no built HTML')));

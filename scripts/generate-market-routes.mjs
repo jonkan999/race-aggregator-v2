@@ -6,6 +6,7 @@ import {
   preserveRacePageFolderName,
   transliterateForSlug,
 } from '../src/lib/slugifyShared.js';
+import { hasEnglishLocaleMirror } from '../src/lib/marketLocale.shared.mjs';
 
 const repoRoot = path.resolve(path.dirname(new URL(import.meta.url).pathname), '..');
 const pagesDir = path.join(repoRoot, 'src', 'pages');
@@ -177,7 +178,10 @@ function writeRaceDetailFolder(locale, folderName, generatedFiles) {
 }
 
 const nativeContent = loadYaml(path.join(countriesDir, country, 'index.yaml'));
-const englishContent = loadYaml(path.join(countriesDir, country, 'merged_index_int.yaml'));
+const englishMirror = hasEnglishLocaleMirror(countriesDir, country);
+const englishContent = englishMirror
+  ? loadYaml(path.join(countriesDir, country, 'merged_index_int.yaml'))
+  : {};
 const generatedFiles = [];
 const previousManifest = loadPreviousManifest();
 
@@ -200,13 +204,15 @@ for (const [pageKey, templateSegment] of Object.entries(nativeTemplates)) {
   generatedFiles.push(path.relative(repoRoot, target));
 }
 
-for (const [pageKey, templateSegment] of Object.entries(englishTemplates)) {
-  const segment = routeSegment(englishContent, pageKey, 'en');
-  if (segment === templateSegment) continue;
-  const target = path.join(pagesDir, 'en', `${segment}.astro`);
-  const template = path.join(pagesDir, 'en', `${templateSegment}.astro`);
-  writeFileIfChanged(target, auxiliaryWrapperContent(target, template));
-  generatedFiles.push(path.relative(repoRoot, target));
+if (englishMirror) {
+  for (const [pageKey, templateSegment] of Object.entries(englishTemplates)) {
+    const segment = routeSegment(englishContent, pageKey, 'en');
+    if (segment === templateSegment) continue;
+    const target = path.join(pagesDir, 'en', `${segment}.astro`);
+    const template = path.join(pagesDir, 'en', `${templateSegment}.astro`);
+    writeFileIfChanged(target, auxiliaryWrapperContent(target, template));
+    generatedFiles.push(path.relative(repoRoot, target));
+  }
 }
 
 const nativeRaceFolder = racePageFolder(nativeContent, 'native');
@@ -216,11 +222,13 @@ if (nativeRaceFolder !== 'loppsidor') {
   if (nativeAlias) writeRaceDetailFolder('native', nativeAlias, generatedFiles);
 }
 
-const englishRaceFolder = racePageFolder(englishContent, 'en');
-if (englishRaceFolder !== 'race-pages') {
-  writeRaceDetailFolder('en', englishRaceFolder, generatedFiles);
-  const englishAlias = asciiAliasRacePageFolder(englishRaceFolder);
-  if (englishAlias) writeRaceDetailFolder('en', englishAlias, generatedFiles);
+if (englishMirror) {
+  const englishRaceFolder = racePageFolder(englishContent, 'en');
+  if (englishRaceFolder !== 'race-pages') {
+    writeRaceDetailFolder('en', englishRaceFolder, generatedFiles);
+    const englishAlias = asciiAliasRacePageFolder(englishRaceFolder);
+    if (englishAlias) writeRaceDetailFolder('en', englishAlias, generatedFiles);
+  }
 }
 
 saveManifest([...new Set([...previousManifest.filter(isGeneratedRaceDetailRoute), ...generatedFiles])]);

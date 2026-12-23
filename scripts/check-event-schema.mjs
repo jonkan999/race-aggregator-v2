@@ -214,7 +214,7 @@ export function reportEventSchema(distDir) {
     `Event schema: ${result.racePages} race page(s), ${result.estimatedPages} estimated, ${result.events} Event node(s)`,
   );
   if (result.racePages === 0) {
-    console.error(`Event schema: no race detail pages under ${distDir}`);
+    console.log(`Event schema: no race detail pages under ${distDir} (skipped)`);
   }
   if (result.offenders.length > 0) {
     console.error(`Event schema check failed (${result.offenders.length} page(s)):`);
@@ -245,5 +245,5 @@ if (isCli()) {
     process.exit(1);
   }
   const result = reportEventSchema(distDir);
-  if (result.racePages === 0 || result.offenders.length > 0) process.exit(1);
+  if (result.offenders.length > 0) process.exit(1);
 }

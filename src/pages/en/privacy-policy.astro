@@ -1,4 +1,10 @@
 ---
+import { englishMirrorSingleStaticPaths } from '../../lib/englishMirror';
+
+export function getStaticPaths() {
+  return englishMirrorSingleStaticPaths();
+}
+
 import Page from './privacy.astro';
 ---
 

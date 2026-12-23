@@ -7,6 +7,7 @@ import {
   transliterateForSlug,
 } from '../../src/lib/slugifyShared.js';
 import { contentChangedOn, racePageIsPast, todayIsoUtc } from '../../src/lib/raceContentChangedAt.mjs';
+import { hasEnglishLocaleMirror } from '../../src/lib/marketLocale.shared.mjs';
 
 export const SITEMAP_GROUPS = [
   ['races', 'sitemap-races.xml'],
@@ -14,6 +15,13 @@ export const SITEMAP_GROUPS = [
   ['en', 'sitemap-en.xml'],
   ['static', 'sitemap-static.xml'],
 ];
+
+export function sitemapGroupsForMarket(countriesRoot, countryCode) {
+  if (!hasEnglishLocaleMirror(countriesRoot, countryCode)) {
+    return SITEMAP_GROUPS.filter(([group]) => group !== 'en');
+  }
+  return SITEMAP_GROUPS;
+}
 
 const NATIVE_ADD_RACE_FALLBACK = 'lagg-till-lopp';
 
@@ -191,8 +199,8 @@ export function buildSitemapIndexXml(baseUrl, children) {
   return `${lines.join('\n')}\n`;
 }
 
-export function groupSitemapEntries(entries) {
-  const grouped = new Map(SITEMAP_GROUPS.map(([group]) => [group, []]));
+export function groupSitemapEntries(entries, groups = SITEMAP_GROUPS) {
+  const grouped = new Map(groups.map(([group]) => [group, []]));
   for (const entry of entries) {
     const bucket = grouped.get(entry.group) ?? grouped.get('static');
     bucket.push(entry);

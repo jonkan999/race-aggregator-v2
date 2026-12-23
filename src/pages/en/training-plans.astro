@@ -1,4 +1,10 @@
 ---
+import { englishMirrorSingleStaticPaths } from '../../lib/englishMirror';
+
+export function getStaticPaths() {
+  return englishMirrorSingleStaticPaths();
+}
+
 import AuxiliaryLayout from '../../layouts/AuxiliaryLayout.astro';
 import AuxiliaryPageIntro from '../../components/AuxiliaryPageIntro.astro';
 import TrainingPlansIsland from '../../components/TrainingPlansIsland';

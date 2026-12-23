@@ -1,4 +1,5 @@
 ---
+import { hasEnglishMerge } from '../../../lib/content';
 import RaceListLayout from '../../../layouts/RaceListLayout.astro';
 import RaceListPageIsland from '../../../components/RaceListPageIsland';
 import RaceScopeLinkIndex from '../../../components/RaceScopeLinkIndex.astro';
@@ -19,6 +20,7 @@ import { rowHasUpcomingRaceWithinWindow } from '../../../lib/upcomingRaceWindow'
 
 export function getStaticPaths() {
   const country = (process.env.MARKET_CODE ?? 'se').trim().toLowerCase();
+  if (!hasEnglishMerge(country)) return [];
   const content = loadIndexYaml(country, 'en');
   return [{ params: { raceList: raceListSlug(content, country) } }];
 }

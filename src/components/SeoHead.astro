@@ -1,7 +1,8 @@
 ---
 // Shared canonical / hreflang / Open Graph / Twitter tags for every layout.
 import { loadIndexYaml, type IndexYaml, type Locale } from '../lib/content';
-import { buildHreflangLinks, robotsMetaContent } from '../lib/seoMeta.js';
+import { buildHreflangLinks, hreflangTagFromLanguageCode, robotsMetaContent } from '../lib/seoMeta.js';
+import { isNativeEnglishMarket } from '../lib/content';
 
 interface Props {
   country: string;
@@ -29,7 +30,12 @@ const fallbackImage = baseUrl ? `${baseUrl}/og/${country.toLowerCase()}.jpg` : u
 const usingFallbackImage = !image;
 const ogImage = image ? (/^https?:/.test(image) ? image : `${baseUrl}${image.startsWith('/') ? '' : '/'}${image}`) : fallbackImage;
 const siteName = String(nativeContent.page_name ?? '').trim();
-const ogLocale = locale === 'en' ? 'en_GB' : `${nativeLang}_${country.toUpperCase()}`;
+const ogLocale = (() => {
+  if (locale === 'en' && !isNativeEnglishMarket(country)) return 'en_GB';
+  const tag = hreflangTagFromLanguageCode(nativeLang);
+  if (tag.includes('-')) return tag.replace('-', '_');
+  return `${nativeLang}_${country.toUpperCase()}`;
+})();
 ---
 {robotsContent && <meta name="robots" content={robotsContent} />}
 {!disableCanonical && absoluteCurrent && <link rel="canonical" href={absoluteCurrent} />}

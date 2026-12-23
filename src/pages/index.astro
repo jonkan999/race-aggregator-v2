@@ -1,7 +1,7 @@
 ---
 import HomePage from '../components/HomePage.astro';
 import HomeLayout from '../layouts/HomeLayout.astro';
-import { loadIndexYaml } from '../lib/content';
+import { hasEnglishMerge, loadIndexYaml } from '../lib/content';
 import { getHomePageData } from '../lib/homePage';
 
 const country = (process.env.MARKET_CODE ?? 'se').trim().toLowerCase();
@@ -17,7 +17,7 @@ const data = await getHomePageData({ countryCode: country, locale, content });
   country={country}
   locale={locale}
   content={content}
-  alternateHref="/en/"
+  alternateHref={hasEnglishMerge(country) ? '/en/' : undefined}
 >
   <HomePage country={country} locale={locale} content={content} data={data} />
 </HomeLayout>

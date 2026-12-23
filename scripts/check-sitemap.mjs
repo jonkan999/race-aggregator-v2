@@ -8,11 +8,11 @@ import { getActiveMarketCode, resolveCountriesRoot } from './lib/market-config.m
 import { compileRedirectMatchers, isRedirectSource } from './lib/redirect-match.mjs';
 import { racePageIsPast, todayIsoUtc } from '../src/lib/raceContentChangedAt.mjs';
 import {
-  SITEMAP_GROUPS,
   loadRacesByDomain,
   loadSitemapContext,
   raceDomainForRoute,
   readPublishedRoutePaths,
+  sitemapGroupsForMarket,
 } from './lib/sitemap-plan.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -71,6 +71,7 @@ export function auditSitemapDist({
   context,
   redirectMatchers = [],
   today = todayIsoUtc(),
+  sitemapGroups,
 }) {
   const failures = [];
   const indexPath = path.join(distDir, 'sitemap.xml');
@@ -82,9 +83,18 @@ export function auditSitemapDist({
     failures.push('sitemap.xml is not a sitemap index');
   }
   const childNames = [...indexXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map((match) => pathnameOf(match[1]).split('/').pop());
-  for (const [, file] of SITEMAP_GROUPS) {
-    if (!childNames.includes(file)) failures.push(`sitemap index is missing ${file}`);
-    else if (!fs.existsSync(path.join(distDir, file))) failures.push(`missing child sitemap ${file}`);
+  if (!sitemapGroups?.length) {
+    failures.push('auditSitemapDist requires sitemapGroups');
+    return failures;
+  }
+  const raceCatalogEmpty = racesByDomain.size === 0;
+  for (const [, file] of sitemapGroups) {
+    if (!childNames.includes(file)) {
+      if (file === 'sitemap-races.xml' && raceCatalogEmpty) continue;
+      failures.push(`sitemap index is missing ${file}`);
+      continue;
+    }
+    if (!fs.existsSync(path.join(distDir, file))) failures.push(`missing child sitemap ${file}`);
   }
 
   const robots = fs.existsSync(path.join(distDir, 'robots.txt'))
@@ -136,9 +146,9 @@ export function auditSitemapDist({
     }
   }
 
-  if (raceUrls === 0) {
+  if (raceUrls === 0 && !raceCatalogEmpty) {
     failures.push('sitemap has no race URLs');
-  } else if (raceWithLastmod / raceUrls < 0.9) {
+  } else if (raceUrls > 0 && raceWithLastmod / raceUrls < 0.9) {
     failures.push(`race lastmod coverage ${raceWithLastmod}/${raceUrls} is under 90%`);
   }
   const todayCount = raceLastmodDays.get(today) ?? 0;
@@ -163,7 +173,8 @@ function main() {
   const redirectMatchers = fs.existsSync(vercelPath)
     ? compileRedirectMatchers(JSON.parse(fs.readFileSync(vercelPath, 'utf8')))
     : [];
-  const failures = auditSitemapDist({ distDir, racesByDomain, context, redirectMatchers });
+  const sitemapGroups = sitemapGroupsForMarket(countriesRoot, countryCode);
+  const failures = auditSitemapDist({ distDir, racesByDomain, context, redirectMatchers, sitemapGroups });
   const routeCount = fs.existsSync(path.join(distDir, 'sitemap.xml')) ? readPublishedRoutePaths(distDir).length : 0;
   console.log(
     `Sitemap check: ${routeCount} URLs, native add-race ${context.nativeAddRacePath}, ${failures.length} failures.`,

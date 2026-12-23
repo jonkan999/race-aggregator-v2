@@ -1,4 +1,10 @@
 ---
+import { englishMirrorSingleStaticPaths } from '../../../lib/englishMirror';
+
+export function getStaticPaths() {
+  return englishMirrorSingleStaticPaths();
+}
+
 import BrowseLayout from '../../../layouts/BrowseLayout.astro';
 import { loadIndexYaml } from '../../../lib/content';
 import {

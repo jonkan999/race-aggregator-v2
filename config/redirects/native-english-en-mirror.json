@@ -1,0 +1,41 @@
+{
+  "id": "native-english-en-mirror",
+  "redirects": [
+    {
+      "source": "/en",
+      "destination": "/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/en/",
+      "destination": "/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/en/:path*",
+      "destination": "/:path*",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/en",
+      "destination": "/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/en/",
+      "destination": "/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/en/:path*",
+      "destination": "/:path*",
+      "permanent": true,
+      "market": "ie"
+    }
+  ]
+}

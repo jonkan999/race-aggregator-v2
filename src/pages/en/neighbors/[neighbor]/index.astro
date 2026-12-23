@@ -1,4 +1,5 @@
 ---
+import { hasEnglishMerge } from '../../../../lib/content';
 import BrowseLayout from '../../../../layouts/BrowseLayout.astro';
 import BrowsePopularLinks from '../../../../components/BrowsePopularLinks.astro';
 import RaceListPageIsland from '../../../../components/RaceListPageIsland';
@@ -24,6 +25,7 @@ import { RACE_LIST_PAGE_SIZE } from '../../../../lib/raceListConfig';
 
 export async function getStaticPaths() {
   const country = (process.env.MARKET_CODE ?? 'se').trim().toLowerCase();
+  if (!hasEnglishMerge(country)) return [];
   const content = loadIndexYaml(country, 'en');
   const entries = await getLocalNeighboringRaceEntries({ countryCode: country, locale: 'en', content });
   return entries.map((entry) => ({

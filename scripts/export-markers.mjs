@@ -219,14 +219,19 @@ async function main() {
   const supplementByDomain = readSupplementalJson();
   let markers = await fromDatabase(supplementByDomain);
   if (!markers) {
-    if (supplementByDomain.size === 0) {
-      const resolvedPath = path.join(countriesRoot, country, 'final_races.json');
-      console.error(`No database credentials and no file: ${resolvedPath}`);
+  const localRacesPath = fs.existsSync(path.join(countriesRoot, country, 'final_races_w_neighbors.json'))
+    ? path.join(countriesRoot, country, 'final_races_w_neighbors.json')
+    : path.join(countriesRoot, country, 'final_races.json');
+  if (supplementByDomain.size === 0 && !fs.existsSync(localRacesPath)) {
+      console.error(`No database credentials and no file: ${localRacesPath}`);
       process.exit(1);
     }
-    markers = Array.from(supplementByDomain.values())
-      .map(fromJsonRace)
-      .filter(Boolean);
+    markers =
+      supplementByDomain.size === 0
+        ? []
+        : Array.from(supplementByDomain.values())
+            .map(fromJsonRace)
+            .filter(Boolean);
   }
   writeMarkers(markers);
 }

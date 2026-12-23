@@ -1,4 +1,5 @@
 ---
+import { hasEnglishMerge } from '../../../../lib/content';
 import BrowseLayout from '../../../../layouts/BrowseLayout.astro';
 import BrowsePopularLinks from '../../../../components/BrowsePopularLinks.astro';
 import RaceListPageIsland from '../../../../components/RaceListPageIsland';
@@ -38,6 +39,7 @@ import { defaultUpcomingRaceListFilters, getRaceListScopeRows, getRaceListSnapsh
 
 export async function getStaticPaths() {
   const country = (process.env.MARKET_CODE ?? 'se').trim().toLowerCase();
+  if (!hasEnglishMerge(country)) return [];
   const content = loadIndexYaml(country, 'en');
   const paths: { params: { raceList: string; scope: string } }[] = [];
   const overviewData = await getBrowseOverviewData({ countryCode: country, locale: 'en', content });

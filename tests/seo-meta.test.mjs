@@ -2,6 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import {
   buildHreflangLinks,
+  hreflangTagFromLanguageCode,
   fitMetaDescription,
   INDEXABLE_ROBOTS_CONTENT,
   marketCurrency,
@@ -47,6 +48,22 @@ test('hreflang: native page lists self, en and x-default', () => {
       { hreflang: 'x-default', href: 'https://www.a.de/' },
     ],
   );
+});
+
+test('hreflang: single-language native English uses BCP47 and x-default', () => {
+  assert.deepEqual(
+    buildHreflangLinks({
+      locale: 'native',
+      nativeLang: 'en-GB',
+      currentUrl: 'https://www.runningcalendaruk.com/race-calendar/',
+      alternateUrl: undefined,
+    }),
+    [
+      { hreflang: 'en-GB', href: 'https://www.runningcalendaruk.com/race-calendar/' },
+      { hreflang: 'x-default', href: 'https://www.runningcalendaruk.com/race-calendar/' },
+    ],
+  );
+  assert.equal(hreflangTagFromLanguageCode('en_IE'), 'en-IE');
 });
 
 test('hreflang: en page points native language at the native url (not sv)', () => {

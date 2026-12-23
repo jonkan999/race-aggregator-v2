@@ -4,12 +4,13 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { getActiveMarketCode, resolveCountriesRoot } from './lib/market-config.mjs';
+import { hasEnglishLocaleMirror } from '../src/lib/marketLocale.shared.mjs';
 import { compileRedirectMatchers, isRedirectSource } from './lib/redirect-match.mjs';
 import {
-  SITEMAP_GROUPS,
   buildSitemapIndexXml,
   buildUrlsetXml,
   groupSitemapEntries,
+  sitemapGroupsForMarket,
   loadRacesByDomain,
   loadSitemapContext,
   newestLastmod,
@@ -163,9 +164,10 @@ function main() {
     context,
     baseUrl,
   });
-  const grouped = groupSitemapEntries(entries);
+  const sitemapGroups = sitemapGroupsForMarket(countriesDir, countryCode);
+  const grouped = groupSitemapEntries(entries, sitemapGroups);
   const children = [];
-  for (const [group, file] of SITEMAP_GROUPS) {
+  for (const [group, file] of sitemapGroups) {
     const groupEntries = grouped.get(group) ?? [];
     if (groupEntries.length === 0) continue;
     fs.writeFileSync(path.join(distDir, file), buildUrlsetXml(groupEntries), 'utf8');
@@ -180,7 +182,7 @@ function main() {
       `(${entries.length} URLs, ${skippedPast} past races omitted, ${skippedRedirectSources} redirect sources skipped). ` +
       `Race lastmod ${raceWithLastmod}/${raceEntries.length}.`,
   );
-  for (const [group, file] of SITEMAP_GROUPS) {
+  for (const [group, file] of sitemapGroups) {
     const count = grouped.get(group)?.length ?? 0;
     if (count > 0) console.log(`  ${file}: ${count}`);
   }
@@ -189,7 +191,7 @@ function main() {
     'User-agent: *',
     'Allow: /',
     'Disallow: /auth/',
-    'Disallow: /en/auth/',
+    ...(hasEnglishLocaleMirror(countriesDir, countryCode) ? ['Disallow: /en/auth/'] : []),
     '',
     '# sitemap.xml is the index of race, calendar, English, and static sitemaps.',
     `Sitemap: ${baseUrl}/sitemap.xml`,

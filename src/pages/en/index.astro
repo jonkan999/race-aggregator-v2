@@ -1,4 +1,10 @@
 ---
+import { englishMirrorSingleStaticPaths } from '../../lib/englishMirror';
+
+export function getStaticPaths() {
+  return englishMirrorSingleStaticPaths();
+}
+
 import HomePage from '../../components/HomePage.astro';
 import HomeLayout from '../../layouts/HomeLayout.astro';
 import { loadIndexYaml } from '../../lib/content';

@@ -110,10 +110,10 @@ test('Spain and Portugal cross-link each other and France lists Spain as a neigh
 
 test('Netherlands lists Germany and Belgium as live neighbors now that Belgium is enabled', () => {
   const neighbors = loadJson('config/neighbor-markets.json').markets;
-  assert.deepEqual(neighbors.nl, ['de', 'be']);
+  assert.deepEqual(neighbors.nl, ['de', 'be', 'gb']);
   assert.ok(neighbors.de.includes('nl'));
-  assert.deepEqual(neighbors.be, ['nl', 'de', 'fr']);
-  assert.deepEqual(liveNeighbors('nl'), ['de', 'be']);
+  assert.deepEqual(neighbors.be, ['nl', 'de', 'fr', 'gb']);
+  assert.deepEqual(liveNeighbors('nl'), ['de', 'be', 'gb']);
   assert.ok(liveNeighbors('nl').includes('be'));
   assert.ok(liveNeighbors('de').includes('nl')); // DE lists NL (config/neighbor-markets.json)
 });
