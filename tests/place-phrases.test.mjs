@@ -6,6 +6,7 @@ import { fileURLToPath } from 'node:url';
 import { loadIndexYaml } from '../src/lib/content.ts';
 import { loadPlaceForms } from '../src/lib/placeFormsLoad.ts';
 import {
+  composeHomeDocumentTitle,
   formatDateRange,
   heroTitleParts,
   homeTitle,
@@ -17,6 +18,19 @@ import { loadRedirectConfigs, redirectToRoute } from '../scripts/merge-vercel-re
 import { getBrowseCityRows, getBrowseOverviewData, qualifiedCityAliases, rowMatchesCityAliases } from '../src/lib/raceBrowse.ts';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+
+test('home document title keeps the full brand within the hard max', () => {
+  const lead = 'Calendario de carreras en España 2027 – Ruta, trail y ultra';
+  const brand = 'CalendarioCorredores';
+  const title = composeHomeDocumentTitle(lead, brand);
+  assert.match(title, /\| CalendarioCorredores$/);
+  assert.ok(title.length <= 70, title);
+  assert.doesNotMatch(title, /CalendarioCorredor$/);
+
+  const pt = loadIndexYaml('pt', 'native');
+  const ptTitle = homeTitle(pt, 'native');
+  assert.match(ptTitle, /\| CalendarioCorridas$/);
+});
 
 test('homepage titles do not append a second country name', () => {
   const pl = loadIndexYaml('pl', 'native');
