@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { getActiveMarketCode, resolveCountriesRoot } from './lib/market-config.mjs';
 import { transliterateForSlug } from '../src/lib/slugifyShared.js';
+import { trainingPlansProcessedLocaleCode } from '../src/lib/trainingPlansLocale.shared.mjs';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const countriesDir = resolveCountriesRoot(repoRoot);
@@ -25,6 +26,7 @@ const ignoredPaths = [
   'distance_mapping',
   'language_settings',
   'languages',
+  'primary_language',
 ];
 const disallowedTopLevelKeys = new Set(['language_settings', 'languages']);
 const SWEDISH_NATIVE_SEED_TERMS = [
@@ -213,11 +215,6 @@ function trainingPlansEnabled(content) {
     textValue(content?.navigation?.['training-plans']) ||
       textValue(content?.training_plans?.title),
   );
-}
-
-function trainingPlansLocaleCode(countryCode, nativeContent, locale) {
-  if (locale === 'en') return 'en';
-  return textValue(nativeContent?.country_language_code) || countryCode;
 }
 
 function loadJson(filePath, fallback = {}) {
@@ -491,7 +488,7 @@ for (const countryCode of countryCodes) {
       path.join(
         countryDir,
         'json',
-        `training_plans_processed_${trainingPlansLocaleCode(countryCode, nativeContent, 'native')}.json`,
+        `training_plans_processed_${trainingPlansProcessedLocaleCode({ countryCode, nativeContent, locale: 'native' })}.json`,
       ),
       path.join(countryDir, 'json', 'training_plans_processed_en.json'),
     ];
