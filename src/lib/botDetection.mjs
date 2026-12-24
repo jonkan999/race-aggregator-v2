@@ -7,6 +7,7 @@
 export const BOT_USER_AGENT_MARKERS = [
   'meta-externalagent',
   'facebookexternalhit',
+  'facebot',
   'facebookcatalog',
   'bingpreview',
   'bytespider',
@@ -76,7 +77,6 @@ export function requestLooksLikeBot(headers) {
 
   // Operators and preview tools sometimes send these without a classic bot UA.
   if (normalized['x-purpose']?.toLowerCase() === 'preview') return true;
-  if (normalized['x-fb-http-engine'] || normalized['x-fb-signature']) return true;
   if (normalized['from']?.toLowerCase().includes('googlebot')) return true;
 
   return false;
