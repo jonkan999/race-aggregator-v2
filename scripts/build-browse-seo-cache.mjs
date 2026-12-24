@@ -18,7 +18,12 @@ const repoRoot = path.join(__dirname, '..');
 loadLocalEnvFiles(repoRoot);
 const resolvedCountriesRoot = resolveCountriesRoot(repoRoot);
 const GENERATOR_VERSION = 'browse-seo-cache-v2';
-const DEFAULT_OPENAI_MODEL = 'gpt-5-nano';
+const DEFAULT_OPENAI_MODEL = 'gpt-4.1-mini';
+
+const DEPRECATED_OPENAI_MODEL_ALIASES = {
+  'gpt-5-mini': 'gpt-4.1-mini',
+  'gpt-5-nano': 'gpt-4.1-mini',
+};
 const DEFAULT_CHUNK_SIZE = Number.parseInt(process.env.BROWSE_SEO_CHUNK_SIZE ?? '5', 10) || 5;
 const DEFAULT_OPENAI_TIMEOUT_MS =
   Number.parseInt(process.env.OPENAI_REQUEST_TIMEOUT_MS ?? '45000', 10) || 45000;
@@ -907,9 +912,14 @@ function responseSchema() {
   };
 }
 
-function resolveOpenAiModel(content, overrideModel) {
+export function resolveOpenAiModel(content, overrideModel) {
   const configuredModel = cleanWhitespace(content?.seo_generation?.browse_model);
-  return cleanWhitespace(overrideModel) || configuredModel || DEFAULT_OPENAI_MODEL;
+  const envModel = cleanWhitespace(
+    process.env.BROWSE_SEO_OPENAI_MODEL || process.env.OPENAI_BROWSE_MODEL,
+  );
+  const picked =
+    cleanWhitespace(overrideModel) || envModel || configuredModel || DEFAULT_OPENAI_MODEL;
+  return DEPRECATED_OPENAI_MODEL_ALIASES[picked] ?? picked;
 }
 
 function extractTextFromOpenAiResponse(data) {

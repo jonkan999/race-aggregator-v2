@@ -20,6 +20,7 @@ import {
   type NewsletterPopupResolvedContent,
   type NewsletterPopupTrigger,
 } from '../lib/newsletterPopup';
+import { browserLooksLikeBot } from '../lib/botDetection.mjs';
 import { isSupabaseConfigured } from '../lib/supabase';
 
 type Props = {
@@ -76,10 +77,6 @@ function isIOS(): boolean {
   if (typeof navigator === 'undefined') return false;
   const ua = navigator.userAgent ?? '';
   return /iPad|iPhone|iPod/.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-}
-
-function isAutomatedBrowser(): boolean {
-  return typeof navigator !== 'undefined' && navigator.webdriver;
 }
 
 function createClientId(): string {
@@ -168,7 +165,7 @@ function servingPlan(
 function canShowPopup(config: NewsletterPopupConfig, force = false): boolean {
   if (typeof window === 'undefined') return false;
   if (!force && !isSupabaseConfigured()) return false;
-  if (!force && isAutomatedBrowser()) return false;
+  if (!force && browserLooksLikeBot()) return false;
   if (!force && document.body.classList.contains('auth-modal-open')) return false;
   if (!force && readStorage(sessionStorage, 'authUser')) return false;
   if (readStorage(localStorage, storageKey(config.siteKey, 'subscribed')) === 'true') return false;

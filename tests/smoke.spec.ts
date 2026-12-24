@@ -651,9 +651,9 @@ test('newsletter popup on race detail references the current race', async ({ pag
 test('newsletter popup tracking uses the standard serving variant', async ({ page }) => {
   const calls: Array<Record<string, unknown>> = [];
 
-  page.on('request', (request) => {
-    if (!request.url().endsWith('/rpc/record_newsletter_popup_event')) return;
-    calls.push(request.postDataJSON() as Record<string, unknown>);
+  await page.route('**/api/newsletter-popup-event', async (route) => {
+    calls.push(route.request().postDataJSON() as Record<string, unknown>);
+    await route.fulfill({ status: 204, body: '' });
   });
 
   await page.goto('/loppkalender/');
@@ -663,26 +663,21 @@ test('newsletter popup tracking uses the standard serving variant', async ({ pag
   });
 
   await expect.poll(() =>
-    calls.some((call) => call.p_event_type === 'impression' && call.p_popup_variant === 'standard'),
+    calls.some(
+      (call) => call.eventType === 'impression' && call.popupVariant === 'standard',
+    ),
   ).toBe(true);
-  expect(calls.every((call) => call.p_popup_variant === 'standard')).toBe(true);
+  expect(calls.every((call) => call.popupVariant === 'standard')).toBe(true);
 });
 
 test('race detail page view tracker records one hit per detail-page load', async ({ page }) => {
   const calls: Array<Record<string, unknown>> = [];
 
-  await page.route(
-    'https://race-aggregator-tests.supabase.co/rest/v1/rpc/record_race_detail_page_view',
-    async (route) => {
-      const payload = route.request().postDataJSON() as Record<string, unknown>;
-      calls.push(payload);
-      await route.fulfill({
-        status: 200,
-        contentType: 'application/json',
-        body: 'null',
-      });
-    },
-  );
+  await page.route('**/api/race-detail-page-view', async (route) => {
+    const payload = route.request().postDataJSON() as Record<string, unknown>;
+    calls.push(payload);
+    await route.fulfill({ status: 204, body: '' });
+  });
 
   await page.goto('/loppkalender/');
   const raceHref = await page.locator('.race-card').first().getAttribute('href');
@@ -690,15 +685,15 @@ test('race detail page view tracker records one hit per detail-page load', async
 
   await page.goto(raceHref!);
   await expect.poll(() => calls.length).toBe(1);
-  const nativeDomainName = String(calls[0]?.p_domain_name ?? '');
+  const nativeDomainName = String(calls[0]?.domainName ?? '');
   expect(nativeDomainName).not.toBe('');
-  expect(calls[0]?.p_country_code).toBe('se');
-  expect(calls[0]?.p_locale).toBe('sv');
-  expect(String(calls[0]?.p_page_path ?? '')).toContain(`/loppsidor/${nativeDomainName}/`);
+  expect(calls[0]?.countryCode).toBe('se');
+  expect(calls[0]?.localeCode).toBe('sv');
+  expect(String(calls[0]?.pagePath ?? '')).toContain(`/loppsidor/${nativeDomainName}/`);
 
   await page.goto(`/en/race-pages/${nativeDomainName}/`);
   await expect.poll(() => calls.length).toBe(2);
-  expect(calls[1]?.p_domain_name).toBe(nativeDomainName);
-  expect(calls[1]?.p_locale).toBe('en');
-  expect(String(calls[1]?.p_page_path ?? '')).toContain(`/en/race-pages/${nativeDomainName}/`);
+  expect(calls[1]?.domainName).toBe(nativeDomainName);
+  expect(calls[1]?.localeCode).toBe('en');
+  expect(String(calls[1]?.pagePath ?? '')).toContain(`/en/race-pages/${nativeDomainName}/`);
 });

@@ -61,19 +61,29 @@ export function excerptDescription(text: string | null | undefined, maxLen = 140
   return `${t.slice(0, maxLen).trimEnd()}…`;
 }
 
+function formatWholeKilometerMeters(segment: string): string {
+  const match = segment.trim().match(/^(\d+(?:[.,]\d+)?)\s*m(?:eters?|etres?)$/i);
+  if (!match) return segment;
+  const meters = Number(match[1].replace(',', '.'));
+  if (!Number.isFinite(meters) || meters < 1000 || meters % 1000 !== 0) return segment;
+  const km = meters / 1000;
+  return Number.isInteger(km) ? `${km} km` : segment;
+}
+
 /** Map a single distance phrase (legacy Jinja `map_verbose_distance`). */
 export function formatDistanceSegment(
   segment: string,
   mapping: Record<string, string> | undefined,
 ): string {
-  const normalized = segment.trim();
-  if (!mapping || !normalized) return segment;
+  const meterFormatted = formatWholeKilometerMeters(segment);
+  const normalized = meterFormatted.trim();
+  if (!mapping || !normalized) return meterFormatted;
   const key = normalized.toLowerCase();
   for (const [from, to] of Object.entries(mapping)) {
     if (from === 'fallback') continue;
     if (key === from.toLowerCase()) return to;
   }
-  return normalized;
+  return meterFormatted;
 }
 
 export function splitDistanceVerbose(verbose: string | null | undefined): string[] {
