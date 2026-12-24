@@ -1083,6 +1083,24 @@
       "market": "de"
     },
     {
+      "source": "/running-calendar/cities/london",
+      "destination": "/running-calendar/london/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/running-calendar/cities/london/",
+      "destination": "/running-calendar/london/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/running-calendar/cities/london/:path*",
+      "destination": "/running-calendar/london/:path*",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
       "source": "/futonaptar/varosok/budapest",
       "destination": "/futonaptar/budapest/",
       "permanent": true,
@@ -1117,6 +1135,132 @@
       "destination": "/en/race-calendar/budapest/:path*",
       "permanent": true,
       "market": "hu"
+    },
+    {
+      "source": "/running-calendar/cities/dublin",
+      "destination": "/running-calendar/dublin/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/dublin/",
+      "destination": "/running-calendar/dublin/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/dublin/:path*",
+      "destination": "/running-calendar/dublin/:path*",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/cork",
+      "destination": "/running-calendar/cork/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/cork/",
+      "destination": "/running-calendar/cork/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/cork/:path*",
+      "destination": "/running-calendar/cork/:path*",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/galway",
+      "destination": "/running-calendar/galway/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/galway/",
+      "destination": "/running-calendar/galway/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/galway/:path*",
+      "destination": "/running-calendar/galway/:path*",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/limerick",
+      "destination": "/running-calendar/limerick/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/limerick/",
+      "destination": "/running-calendar/limerick/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/limerick/:path*",
+      "destination": "/running-calendar/limerick/:path*",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/wexford",
+      "destination": "/running-calendar/wexford/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/wexford/",
+      "destination": "/running-calendar/wexford/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/wexford/:path*",
+      "destination": "/running-calendar/wexford/:path*",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/kilkenny",
+      "destination": "/running-calendar/kilkenny/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/kilkenny/",
+      "destination": "/running-calendar/kilkenny/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/kilkenny/:path*",
+      "destination": "/running-calendar/kilkenny/:path*",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/waterford",
+      "destination": "/running-calendar/waterford/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/waterford/",
+      "destination": "/running-calendar/waterford/",
+      "permanent": true,
+      "market": "ie"
+    },
+    {
+      "source": "/running-calendar/cities/waterford/:path*",
+      "destination": "/running-calendar/waterford/:path*",
+      "permanent": true,
+      "market": "ie"
     },
     {
       "source": "/hardloopkalender/steden/utrecht",
@@ -1281,24 +1425,6 @@
       "market": "pt"
     },
     {
-      "source": "/calendario-de-corridas/cidades/braga",
-      "destination": "/calendario-de-corridas/braga/",
-      "permanent": true,
-      "market": "pt"
-    },
-    {
-      "source": "/calendario-de-corridas/cidades/braga/",
-      "destination": "/calendario-de-corridas/braga/",
-      "permanent": true,
-      "market": "pt"
-    },
-    {
-      "source": "/calendario-de-corridas/cidades/braga/:path*",
-      "destination": "/calendario-de-corridas/braga/:path*",
-      "permanent": true,
-      "market": "pt"
-    },
-    {
       "source": "/calendario-de-corridas/cidades/guarda",
       "destination": "/calendario-de-corridas/guarda/",
       "permanent": true,
@@ -1349,6 +1475,24 @@
     {
       "source": "/calendario-de-corridas/cidades/leiria/:path*",
       "destination": "/calendario-de-corridas/leiria/:path*",
+      "permanent": true,
+      "market": "pt"
+    },
+    {
+      "source": "/calendario-de-corridas/cidades/braga",
+      "destination": "/calendario-de-corridas/braga/",
+      "permanent": true,
+      "market": "pt"
+    },
+    {
+      "source": "/calendario-de-corridas/cidades/braga/",
+      "destination": "/calendario-de-corridas/braga/",
+      "permanent": true,
+      "market": "pt"
+    },
+    {
+      "source": "/calendario-de-corridas/cidades/braga/:path*",
+      "destination": "/calendario-de-corridas/braga/:path*",
       "permanent": true,
       "market": "pt"
     },
@@ -1569,24 +1713,6 @@
       "market": "pt"
     },
     {
-      "source": "/en/race-calendar/cities/braga",
-      "destination": "/en/race-calendar/braga/",
-      "permanent": true,
-      "market": "pt"
-    },
-    {
-      "source": "/en/race-calendar/cities/braga/",
-      "destination": "/en/race-calendar/braga/",
-      "permanent": true,
-      "market": "pt"
-    },
-    {
-      "source": "/en/race-calendar/cities/braga/:path*",
-      "destination": "/en/race-calendar/braga/:path*",
-      "permanent": true,
-      "market": "pt"
-    },
-    {
       "source": "/en/race-calendar/cities/guarda",
       "destination": "/en/race-calendar/guarda/",
       "permanent": true,
@@ -1637,6 +1763,24 @@
     {
       "source": "/en/race-calendar/cities/leiria/:path*",
       "destination": "/en/race-calendar/leiria/:path*",
+      "permanent": true,
+      "market": "pt"
+    },
+    {
+      "source": "/en/race-calendar/cities/braga",
+      "destination": "/en/race-calendar/braga/",
+      "permanent": true,
+      "market": "pt"
+    },
+    {
+      "source": "/en/race-calendar/cities/braga/",
+      "destination": "/en/race-calendar/braga/",
+      "permanent": true,
+      "market": "pt"
+    },
+    {
+      "source": "/en/race-calendar/cities/braga/:path*",
+      "destination": "/en/race-calendar/braga/:path*",
       "permanent": true,
       "market": "pt"
     },
