@@ -1,6 +1,6 @@
 import { getAllRaceListRows } from './raceListSsg';
 import { isDomesticOrigin } from './neighboringSelection';
-import { loadIndexYaml, raceListSlug, type IndexYaml, type Locale } from './content';
+import { hasEnglishMerge, loadIndexYaml, raceListSlug, type IndexYaml, type Locale } from './content';
 import type { RaceListRow } from './raceListRow';
 import { localRacePageFolder } from './routeSegments';
 
@@ -29,7 +29,7 @@ export async function loadRaceDetailRoute(args: {
       allRows: RaceListRow[];
       row: RaceListRow;
       canonicalPath: string;
-      alternateHref: string;
+      alternateHref?: string;
       isAliasPath: boolean;
     }
 > {
@@ -51,15 +51,18 @@ export async function loadRaceDetailRoute(args: {
   const englishFolder = localRacePageFolder(englishContent, 'en');
   const canonicalPath =
     locale === 'en' ? `/en/${englishFolder}/${domain}/` : `/${nativeFolder}/${domain}/`;
-  const alternateHref =
-    locale === 'en' ? `/${nativeFolder}/${domain}/` : `/en/${englishFolder}/${domain}/`;
+  const alternateHref = hasEnglishMerge(countryCode)
+    ? locale === 'en'
+      ? `/${nativeFolder}/${domain}/`
+      : `/en/${englishFolder}/${domain}/`
+    : undefined;
 
   return {
     content,
     allRows: allRows.rows,
     row,
     canonicalPath,
-    alternateHref,
+    ...(alternateHref ? { alternateHref } : {}),
     isAliasPath: false,
   };
 }

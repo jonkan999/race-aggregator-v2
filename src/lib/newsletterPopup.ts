@@ -1,3 +1,4 @@
+import { browserLooksLikeBot } from './botDetection.mjs';
 import { getSupabaseBrowserClient, isSupabaseConfigured } from './supabase';
 
 type NewsletterPopupVariantCopy = {
@@ -403,28 +404,36 @@ export async function recordNewsletterPopupEvent({
   meta,
 }: NewsletterPopupEventArgs): Promise<void> {
   if (!isSupabaseConfigured()) return;
+  if (browserLooksLikeBot()) return;
 
-  const supabase = getSupabaseBrowserClient();
-  const { error } = await supabase.rpc('record_newsletter_popup_event', {
-    p_session_id: sessionId ?? null,
-    p_impression_id: impressionId,
-    p_event_type: eventType,
-    p_popup_variant: popupVariant,
-    p_popup_surface: popupSurface,
-    p_popup_context: popupContext,
-    p_trigger_type: triggerType,
-    p_site_key: siteKey,
-    p_site_name: siteName,
-    p_country_code: countryCode,
-    p_locale: localeCode,
-    p_page_path: pagePath ?? null,
-    p_page_url: pageUrl ?? null,
-    p_referrer: referrer ?? null,
-    p_context_data: contextData ?? {},
-    p_meta: meta ?? {},
+  const response = await fetch('/api/newsletter-popup-event', {
+    method: 'POST',
+    headers: { 'content-type': 'application/json' },
+    body: JSON.stringify({
+      sessionId,
+      impressionId,
+      eventType,
+      popupVariant,
+      popupSurface,
+      popupContext,
+      triggerType,
+      siteKey,
+      siteName,
+      countryCode,
+      localeCode,
+      pagePath,
+      pageUrl,
+      referrer,
+      contextData,
+      meta,
+    }),
+    keepalive: true,
   });
 
-  if (error) throw error;
+  if (response.status === 204) return;
+  if (!response.ok) {
+    throw new Error(`newsletter_popup_event_failed:${response.status}`);
+  }
 }
 
 export async function subscribeNewsletterPopup({
@@ -446,6 +455,7 @@ export async function subscribeNewsletterPopup({
   if (!isSupabaseConfigured()) {
     throw new Error('Supabase is not configured');
   }
+  if (browserLooksLikeBot()) return;
 
   const supabase = getSupabaseBrowserClient();
   const { error } = await supabase.rpc('subscribe_newsletter_popup', {
