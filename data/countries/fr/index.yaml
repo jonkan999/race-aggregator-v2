@@ -150,8 +150,8 @@ month_mapping:
   '05': Mai
   '06': Juin
   '07': Juillet
-  08: Août
-  09: Septembre
+  '08': Août
+  '09': Septembre
   '10': Octobre
   '11': Novembre
   '12': Décembre
@@ -163,8 +163,8 @@ month_mapping_short:
   '05': Mai
   '06': Juin
   '07': Juil.
-  08: Août
-  09: Sept.
+  '08': Août
+  '09': Sept.
   '10': Oct.
   '11': Nov.
   '12': Déc.
@@ -286,7 +286,7 @@ race_page_discover_title: Découvrir d'autres courses
 race_page_discover_county_link: Toutes les courses en {county}
 race_page_discover_type_link: Plus de courses {type}
 race_page_discover_category_link: Plus de courses {category}
-race_page_discover_type_county_link: 'Courses {type} en {county}'
+race_page_discover_type_county_link: Courses {type} en {county}
 race_page_discover_overview_link: Parcourir toutes les catégories
 disclaimer_text_1: 'Les informations de cette page reposent sur des données publiques. Nous faisons de notre mieux pour les tenir à jour, mais nous ne pouvons pas garantir qu''elles soient toujours exactes. Si vous constatez une erreur,
 
@@ -326,17 +326,17 @@ seo_templates:
     default_suffix: Vous trouverez ici dates, distances et toutes les informations utiles pour planifier votre prochaine course.
   browse_page_templates:
     county:
-      title: 'Courses à pied {label} | {site_name}'
+      title: Courses à pied {label} | {site_name}
       meta_description: Découvrez les courses à pied en {label}. Comparez dates, distances, formats et détails pratiques avant de choisir votre prochaine course.
       h1: Courses à pied en {label}
       paragraph: Cette page rassemble les courses à pied en {label} pour comparer facilement dates, distances, formats et détails pratiques au même endroit.
     city:
-      title: 'Courses à pied {label} | {site_name}'
+      title: Courses à pied {label} | {site_name}
       meta_description: Trouvez des courses à pied liées à {label}. Comparez dates, distances, options à proximité et détails pratiques.
       h1: Courses près de {label}
       paragraph: Cette page vous aide à explorer les courses liées à {label} et ses environs, pour comparer plus vite parcours et dates.
     month:
-      title: 'Courses à pied {label} | {site_name}'
+      title: Courses à pied {label} | {site_name}
       meta_description: Parcourez les courses à pied de {label} en {market}. Comparez dates, distances, types de course et détails pratiques pour planifier votre saison.
       h1: Courses à pied en {label}
       paragraph: Cette page offre une vue mensuelle du calendrier pour comparer rapidement les courses prévues en {label}.
@@ -676,7 +676,7 @@ contact:
     intro: 'Nous serions ravis d''avoir de vos nouvelles ! Voici comment nous joindre :'
     email:
       title: E-mail
-      address: joel@calendriercourseapied.com
+      address: contact@calendriercourseapied.com
       description: Nous répondons en général sous 24 h les jours ouvrés.
     social:
       title: Réseaux sociaux
@@ -690,7 +690,7 @@ privacy_page:
   last_updated_label: Dernière mise à jour
   last_updated_date: 27 mars 2026
   contact_intro: 'Pour toute question ou demande liée à la confidentialité, contactez-nous à :'
-  contact_email: joel@calendriercourseapied.com
+  contact_email: contact@calendriercourseapied.com
   sections:
   - title: 1. Données que nous collectons
     intro: 'Nous collectons les informations que vous nous fournissez directement lorsque vous :'
@@ -1019,6 +1019,5 @@ browse_neighboring:
 neighboring_races_title: Courses dans les pays voisins
 neighboring_countries_show_all: Tout afficher
 race_page_layout_title: Fiche course pour
-homepage_hero_lead: Tout sur la course à pied en
-homepage_hero_accent: France
-
+homepage_hero_lead: Tout sur la course à pied
+homepage_hero_accent: en France
