@@ -2252,9 +2252,7 @@
     "supplied_fields": [],
     "is_series": false,
     "max_description_relevance": 0.9,
-    "sources": [
-      "trailrunning_sweden_se"
-    ],
+    "sources": [],
     "consolidated_ids": [
       "b3925dcc-e08f-4092-9a39-2a078251baa2"
     ],
@@ -2654,7 +2652,6 @@
     "is_series": false,
     "max_description_relevance": 0.9,
     "sources": [
-      "friidrott_se_langlopp",
       "https://sundbybergsik.myclub.se/menu/pages/19020"
     ],
     "consolidated_ids": [
@@ -7076,7 +7073,7 @@
     "max_description_relevance": 0.93,
     "sources": [
       "http://heleneholmsif.se",
-      "friidrott_se_langlopp"
+      "http://heleneholmsif.se"
     ],
     "consolidated_ids": [
       "e175ad06-872b-4b12-84e3-c0e100dd0bc0"
@@ -7274,7 +7271,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261224"
+    "content_changed_at": "20261225"
   },
   {
     "domain_name": "ellandaloppet",
@@ -7359,8 +7356,8 @@
       ]
     ],
     "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
+    "date_status": "confirmed",
+    "estimated_dates": false,
     "start_time": "10:00",
     "location": "Kinnekulle, Västra Götaland County, Sverige",
     "latitude": 58.5833333,
@@ -7429,7 +7426,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20260429"
+    "content_changed_at": "20261225"
   },
   {
     "domain_name": "varruset_stockholm",
@@ -12043,7 +12040,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261224"
+    "content_changed_at": "20261225"
   },
   {
     "domain_name": "brakneans_dalgang_25_k",
@@ -12200,7 +12197,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261224"
+    "content_changed_at": "20261225"
   },
   {
     "domain_name": "vildmarksleden_100_miles",
@@ -15695,8 +15692,7 @@
     "is_series": false,
     "max_description_relevance": 0.9,
     "sources": [
-      "https://www.goteborgsvarvet.se/varvetveckan/specialvarvet",
-      "friidrott_se_langlopp"
+      "https://www.goteborgsvarvet.se/varvetveckan/specialvarvet"
     ],
     "consolidated_ids": [
       "7c385216-07dd-4dfe-bed0-1d3c15229857"
@@ -16139,7 +16135,6 @@
     "is_series": true,
     "max_description_relevance": 0.9,
     "sources": [
-      "friidrott_se_langlopp",
       "https://blodomloppet.se/vara-lopp/karlskrona/"
     ],
     "consolidated_ids": [
@@ -19790,7 +19785,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261224"
+    "content_changed_at": "20261225"
   },
   {
     "domain_name": "skatas_ryggar",
@@ -21308,7 +21303,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261224"
+    "content_changed_at": "20261225"
   },
   {
     "domain_name": "nattmilen_2026_sundsvall",
@@ -21542,6 +21537,81 @@
     "content_changed_at": "20261012"
   },
   {
+    "domain_name": "flosjon_edstjarn",
+    "name": "Flosjön-Edstjärn",
+    "type": "road",
+    "type_local": "Landsväg",
+    "race_dates": [
+      [
+        "20270605",
+        "20270605"
+      ],
+      [
+        "20270612",
+        "20270612"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "estimated",
+    "estimated_dates": true,
+    "start_time": null,
+    "location": "Flosjön–Edstjärn, Gagnef Municipality, Dalarna County, Sverige",
+    "latitude": 60.53471860000001,
+    "longitude": 14.8322917,
+    "county": "Dalarnas",
+    "nearest_city": "Borlänge",
+    "nearby_cities": [],
+    "distances": "[\"21.1\"]",
+    "distance_m": [
+      21100
+    ],
+    "distance_keywords": [
+      "Halvmarathon"
+    ],
+    "distance_verbose": "Halvmarathon",
+    "organizer": "Edstjärns IK",
+    "contact": null,
+    "website": "https://www.eik.one/p/halvmaran.html",
+    "fb_link": "https://www.facebook.com/EdstjarnsIK",
+    "ig_link": null,
+    "price_range": null,
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://www.eik.one/p/banstrackning-halvmaran.html",
+    "presumed_organizer_email": "hej@eik.one",
+    "website_emails_found": [
+      "halvmaran@eik.one",
+      "hej@eik.one",
+      "ordforande@eik.one"
+    ],
+    "description": "Flosjön-Edstjärn är en halvmaraton som arrangeras årligen av Edstjärns Idrottsklubb i Gagnef. Loppet är öppet för alla och går genom natursköna områden runt Flosjön och Edstjärn. Det är ett väl etablerat evenemang som främjar idrott och gemenskap, särskilt bland ungdomar. Klubben uppmuntrar deltagande i olika former av idrott och erbjuder en fin möjlighet att uppleva vacker natur under löpningen.",
+    "course_highlights": [
+      "Halvmaratonlopp runt Flosjön och Edstjärn",
+      "Natursköna vyer och varierad terräng",
+      "Arrangeras av ideella Edstjärns IK med fokus på ungdomsidrott"
+    ],
+    "additional": "Alla anmälningar är bindande och deltagande sker på egen risk. Personuppgifter hanteras av Edstjärns IK och Mitt Lopp. Namn och resultat publiceras på www.eik.one. Arrangören kan avbryta loppet vid behov för deltagarnas hälsa och säkerhet.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.48,
+    "sources": [],
+    "consolidated_ids": [
+      "f7615a30-967d-4264-a0f4-65335a8deb91"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261012",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null,
+    "content_changed_at": "20261225"
+  },
+  {
     "domain_name": "soder_runt",
     "name": "Söder Runt",
     "type": "road",
@@ -21628,8 +21698,8 @@
     "is_series": false,
     "max_description_relevance": 0.96,
     "sources": [
-      "https://raceid.com/races/13879/about",
-      "http://www.soderrunt.se"
+      "http://www.soderrunt.se",
+      "https://raceid.com/races/13879/about"
     ],
     "consolidated_ids": [
       "7beae6a3-ba19-425a-8a4c-f6824a85c799"
@@ -22220,8 +22290,7 @@
     "is_series": false,
     "max_description_relevance": 0.0,
     "sources": [
-      "http://www.paradisloppet.se",
-      "friidrott_se_langlopp"
+      "http://www.paradisloppet.se"
     ],
     "consolidated_ids": [
       "084f46ae-32ea-47e9-871f-df2813d27c62"
@@ -22585,7 +22654,6 @@
     "is_series": false,
     "max_description_relevance": 0.9,
     "sources": [
-      "friidrott_se_langlopp",
       "https://blodomloppet.se/"
     ],
     "consolidated_ids": [
@@ -23293,77 +23361,6 @@
     ],
     "consolidated_ids": [
       "db71f1d0-f7ba-44c8-bfbc-8ac6ab40236f"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261012",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null,
-    "content_changed_at": "20261012"
-  },
-  {
-    "domain_name": "flosjon_edstjarn",
-    "name": "Flosjön-Edstjärn",
-    "type": "road",
-    "type_local": "Landsväg",
-    "race_dates": [
-      [
-        "20270612",
-        "20270612"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
-    "start_time": null,
-    "location": "Flosjön–Edstjärn, Gagnef Municipality, Dalarna County, Sverige",
-    "latitude": 60.53471860000001,
-    "longitude": 14.8322917,
-    "county": "Dalarnas",
-    "nearest_city": "Borlänge",
-    "nearby_cities": [],
-    "distances": "[\"21.1\"]",
-    "distance_m": [
-      21100
-    ],
-    "distance_keywords": [
-      "Halvmarathon"
-    ],
-    "distance_verbose": "Halvmarathon",
-    "organizer": "Edstjärns IK",
-    "contact": null,
-    "website": "https://www.eik.one/p/halvmaran.html",
-    "fb_link": "https://www.facebook.com/EdstjarnsIK",
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "https://www.eik.one/p/banstrackning-halvmaran.html",
-    "presumed_organizer_email": "hej@eik.one",
-    "website_emails_found": [
-      "halvmaran@eik.one",
-      "hej@eik.one",
-      "ordforande@eik.one"
-    ],
-    "description": "Flosjön-Edstjärn är en halvmaraton som arrangeras årligen av Edstjärns Idrottsklubb i Gagnef. Loppet är öppet för alla och går genom natursköna områden runt Flosjön och Edstjärn. Det är ett väl etablerat evenemang som främjar idrott och gemenskap, särskilt bland ungdomar. Klubben uppmuntrar deltagande i olika former av idrott och erbjuder en fin möjlighet att uppleva vacker natur under löpningen.",
-    "course_highlights": [
-      "Halvmaratonlopp runt Flosjön och Edstjärn",
-      "Natursköna vyer och varierad terräng",
-      "Arrangeras av ideella Edstjärns IK med fokus på ungdomsidrott"
-    ],
-    "additional": "Alla anmälningar är bindande och deltagande sker på egen risk. Personuppgifter hanteras av Edstjärns IK och Mitt Lopp. Namn och resultat publiceras på www.eik.one. Arrangören kan avbryta loppet vid behov för deltagarnas hälsa och säkerhet.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.48,
-    "sources": [],
-    "consolidated_ids": [
-      "f7615a30-967d-4264-a0f4-65335a8deb91"
     ],
     "supplied_ids": [],
     "supplied_at": null,
@@ -24548,9 +24545,7 @@
     "supplied_fields": [],
     "is_series": false,
     "max_description_relevance": 0.88,
-    "sources": [
-      "trailrunning_sweden_se"
-    ],
+    "sources": [],
     "consolidated_ids": [
       "0f569ae0-f5ab-4b63-9f8e-349090210a94"
     ],
@@ -27474,7 +27469,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261224"
+    "content_changed_at": "20261225"
   },
   {
     "domain_name": "semesterhalvmaran",
@@ -31943,7 +31938,6 @@
     "is_series": false,
     "max_description_relevance": 0.9,
     "sources": [
-      "friidrott_se_langlopp",
       "https://www.kk-joggen.se/"
     ],
     "consolidated_ids": [
@@ -33918,7 +33912,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261224"
+    "content_changed_at": "20261225"
   },
   {
     "domain_name": "sandviken_halvmaraton",
@@ -42041,8 +42035,6 @@
     "is_series": false,
     "max_description_relevance": 0.9,
     "sources": [
-      "trailrunning_sweden_se",
-      "https://itra.run/Races/RaceDetails/USWE.Paradiset.STHLM.Helan...26.km/2026/111268",
       "https://itra.run/Races/RaceDetails/USWE.Paradiset.STHLM.Helan...26.km/2027/127467"
     ],
     "consolidated_ids": [
@@ -43206,8 +43198,8 @@
       ]
     ],
     "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
+    "date_status": "confirmed",
+    "estimated_dates": false,
     "start_time": null,
     "location": "First Camp Hökensås, Tidaholm Municipality, Sverige",
     "latitude": 58.098119,
@@ -43261,7 +43253,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261023"
+    "content_changed_at": "20261225"
   },
   {
     "domain_name": "coop_linkoping_runt",
@@ -43325,8 +43317,8 @@
     "is_series": false,
     "max_description_relevance": 0.83,
     "sources": [
-      "http://www.cooplinkopingrunt.se",
-      "http://www.linkopingrunt.se"
+      "http://www.linkopingrunt.se",
+      "http://www.cooplinkopingrunt.se"
     ],
     "consolidated_ids": [
       "12620bf8-7941-45b0-b18d-2c91994002b6"
@@ -43543,8 +43535,7 @@
     "is_series": false,
     "max_description_relevance": 0.9,
     "sources": [
-      "https://www.lidingoloppet.se/sv/Site/tcs-lidingoloppshelgen/",
-      "friidrott_se_langlopp"
+      "https://www.lidingoloppet.se/sv/Site/tcs-lidingoloppshelgen/"
     ],
     "consolidated_ids": [
       "6a729408-b22d-43bd-99ec-07936579accc"
@@ -43722,9 +43713,7 @@
     "is_series": false,
     "max_description_relevance": 0.0,
     "sources": [
-      "trailrunning_sweden_se",
-      "https://itra.run/Races/RaceDetails/Östgöta.Ultra.Trail.165K/2027/127527",
-      "https://itra.run/Races/RaceDetails/Östgöta.Ultra.Trail.165K/2026/113551"
+      "https://itra.run/Races/RaceDetails/Östgöta.Ultra.Trail.165K/2027/127527"
     ],
     "consolidated_ids": [
       "e114ef90-52b6-4fce-84b3-7204ccd3d8ea"
@@ -43994,7 +43983,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261224"
+    "content_changed_at": "20261225"
   },
   {
     "domain_name": "tcs_lilla_lidingoloppet_rosa_bandet_loppet",
@@ -45882,8 +45871,8 @@
     "is_series": false,
     "max_description_relevance": 0.9,
     "sources": [
-      "http://www.skryllechallenge.se",
-      "https://itra.run/Races/RaceDetails/Skrylle.Challenge.Skrylle.Challenge.25km/2027/128291"
+      "https://itra.run/Races/RaceDetails/Skrylle.Challenge.Skrylle.Challenge.25km/2027/128291",
+      "http://www.skryllechallenge.se"
     ],
     "consolidated_ids": [
       "f349ef5f-6468-4e70-9159-8c974b919801"
@@ -48744,7 +48733,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261224"
+    "content_changed_at": "20261225"
   },
   {
     "domain_name": "hindas_trail",
@@ -49360,8 +49349,6 @@
     "is_series": false,
     "max_description_relevance": 0.9,
     "sources": [
-      "",
-      "friidrott_se_langlopp",
       "http://www.johnbauertrailrun.se"
     ],
     "consolidated_ids": [
