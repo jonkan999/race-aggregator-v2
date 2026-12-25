@@ -19,14 +19,14 @@ cities:
   population: 605000
   latitude: 56.9676941
   longitude: 24.1056221
-  nearby_race_count: 25
+  nearby_race_count: 32
   qualification: population_anchor
 - name: Valmiera
   original_name: Valmiera
   population: 22000
   latitude: 57.5312529
   longitude: 25.4083677
-  nearby_race_count: 13
+  nearby_race_count: 14
   qualification: coverage
 - name: Ventspils
   original_name: Ventspils
@@ -63,13 +63,11 @@ cities:
   longitude: 26.5464985
   nearby_race_count: 3
   qualification: coverage
-skipped_cities:
 - name: Jūrmala
   original_name: Jurmala
   population: 50000
   latitude: 56.9684476
   longitude: 23.7737546
-  nearby_race_count: 22
-  qualification: skipped_overlap
-  overlaps: Rīga
-  overlap_jaccard: 0.88
+  nearby_race_count: 27
+  qualification: population_anchor
+skipped_cities: []
