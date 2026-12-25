@@ -1,1300 +1,1312 @@
+selection_rule:
+  nearby_radius_km: 30.0
+  target_city_count: 40
+  min_eligible_races: 3
+  similarity_distance_km: 14.0
+  similarity_jaccard: 0.85
+  anchor_population_fraction: 0.05
+  anchor_min_population: 50000
+  anchor_min_races: 5
+  embedded_radius_km: 15.0
+  embedded_jaccard: 0.8
+  embedded_population_ratio: 3.0
+  new_city_overlap_jaccard: 0.85
+  retain_existing_cities: true
+  population_anchors: applied
+cities:
 - name: Chaudfontaine
   original_name: Chaudfontaine
+  population: 20960
   latitude: 50.5828
   longitude: 5.6341
-  population: 20960
-  county: Luik
-  eligible_races: 64
+  nearby_race_count: 71
+  qualification: retained
 - name: Spa
   original_name: Spa
+  population: 10000
   latitude: 50.4922
   longitude: 5.8647
-  population: 10000
-  county: Luik
-  eligible_races: 62
+  nearby_race_count: 69
+  qualification: retained
 - name: Seraing
   original_name: Seraing
+  population: 60737
   latitude: 50.5836
   longitude: 5.50115
-  population: 60737
-  county: Luik
-  eligible_races: 61
+  nearby_race_count: 65
+  qualification: retained
 - name: Luik
   original_name: Liege
+  population: 182597
   latitude: 50.6337
   longitude: 5.56749
-  population: 182597
-  county: Luik
-  eligible_races: 58
+  nearby_race_count: 61
+  qualification: population_anchor
 - name: Verviers
   original_name: Verviers
+  population: 52824
   latitude: 50.5891
   longitude: 5.86241
-  population: 52824
-  county: Luik
-  eligible_races: 58
+  nearby_race_count: 63
+  qualification: population_anchor
 - name: Vlerken
   original_name: Fleron
+  population: 15994
   latitude: 50.6152
   longitude: 5.68062
-  population: 15994
-  county: Luik
-  eligible_races: 58
+  nearby_race_count: 64
+  qualification: retained
 - name: Flémalle-Haute
   original_name: Flemalle-Haute
+  population: 25144
   latitude: 50.5999
   longitude: 5.44471
-  population: 25144
-  county: Luik
-  eligible_races: 56
+  nearby_race_count: 58
+  qualification: retained
 - name: Herve
   original_name: Herve
+  population: 16544
   latitude: 50.6408
   longitude: 5.79353
-  population: 16544
-  county: Luik
-  eligible_races: 56
+  nearby_race_count: 59
+  qualification: retained
 - name: Herstal
   original_name: Herstal
+  population: 36503
   latitude: 50.6642
   longitude: 5.62346
-  population: 36503
-  county: Luik
-  eligible_races: 54
+  nearby_race_count: 58
+  qualification: retained
 - name: Ans
   original_name: Ans
+  population: 27297
   latitude: 50.6623
   longitude: 5.52029
-  population: 27297
-  county: Luik
-  eligible_races: 54
+  nearby_race_count: 56
+  qualification: retained
 - name: Oupeye
   original_name: Oupeye
+  population: 23594
   latitude: 50.7118
   longitude: 5.6468
-  population: 23594
-  county: Luik
-  eligible_races: 53
+  nearby_race_count: 56
+  qualification: retained
 - name: Visé
   original_name: Vise
+  population: 17054
   latitude: 50.7376
   longitude: 5.69907
-  population: 17054
-  county: Luik
-  eligible_races: 46
+  nearby_race_count: 51
+  qualification: retained
 - name: Huy
   original_name: Huy
+  population: 19973
   latitude: 50.5189
   longitude: 5.23284
-  population: 19973
-  county: Luik
-  eligible_races: 45
+  nearby_race_count: 50
+  qualification: retained
 - name: Stavelot
   original_name: Stavelot
+  population: 7200
   latitude: 50.3947
   longitude: 5.9311
-  population: 7200
-  county: Luik
-  eligible_races: 43
+  nearby_race_count: 48
+  qualification: retained
 - name: Nivelles
   original_name: Nivelles
+  population: 24149
   latitude: 50.5983
   longitude: 4.32848
-  population: 24149
-  county: Waals-Brabant
-  eligible_races: 38
+  nearby_race_count: 39
+  qualification: retained
 - name: Eupen
   original_name: Eupen
+  population: 18029
   latitude: 50.6279
   longitude: 6.03647
-  population: 18029
-  county: Luik
-  eligible_races: 38
+  nearby_race_count: 41
+  qualification: retained
 - name: Malmedy
   original_name: Malmedy
+  population: 12800
   latitude: 50.4267
   longitude: 6.0278
-  population: 12800
-  county: Luik
-  eligible_races: 37
+  nearby_race_count: 40
+  qualification: coverage
 - name: Tongeren
   original_name: Tongeren
+  population: 29816
   latitude: 50.7805
   longitude: 5.46484
-  population: 29816
-  county: Limburg
-  eligible_races: 36
+  nearby_race_count: 44
+  qualification: coverage
 - name: Louvain-la-Neuve
   original_name: Louvain-la-Neuve
+  population: 29521
   latitude: 50.6683
   longitude: 4.61443
-  population: 29521
-  county: Waals-Brabant
-  eligible_races: 36
+  nearby_race_count: 39
+  qualification: retained
 - name: Gembloux
   original_name: Gembloux
+  population: 21676
   latitude: 50.5615
   longitude: 4.69889
-  population: 21676
-  county: Namen
-  eligible_races: 36
+  nearby_race_count: 40
+  qualification: retained
 - name: Riemst
   original_name: Riemst
+  population: 15809
   latitude: 50.81
   longitude: 5.60131
-  population: 15809
-  county: Limburg
-  eligible_races: 35
+  nearby_race_count: 38
+  qualification: retained
 - name: Durbuy
   original_name: Durbuy
+  population: 11500
   latitude: 50.3522
   longitude: 5.4561
-  population: 11500
-  county: Luxemburg
-  eligible_races: 35
+  nearby_race_count: 40
+  qualification: coverage
 - name: Namen
   original_name: Namur
+  population: 106284
   latitude: 50.4669
   longitude: 4.86746
-  population: 106284
-  county: Namen
-  eligible_races: 34
+  nearby_race_count: 40
+  qualification: population_anchor
 - name: Vleurgat
   original_name: Fleurus
+  population: 22080
   latitude: 50.4835
   longitude: 4.55006
-  population: 22080
-  county: Henegouwen
-  eligible_races: 34
+  nearby_race_count: 37
+  qualification: retained
 - name: Rixensart
   original_name: Rixensart
+  population: 21616
   latitude: 50.7123
   longitude: 4.52529
-  population: 21616
-  county: Waals-Brabant
-  eligible_races: 33
+  nearby_race_count: 34
+  qualification: retained
 - name: Waterloo
   original_name: Waterloo
+  population: 29778
   latitude: 50.7147
   longitude: 4.3991
-  population: 29778
-  county: Waals-Brabant
-  eligible_races: 32
+  nearby_race_count: 33
+  qualification: retained
 - name: Andenne
   original_name: Andenne
+  population: 24055
   latitude: 50.4894
   longitude: 5.09513
-  population: 24055
-  county: Namen
-  eligible_races: 32
+  nearby_race_count: 38
+  qualification: coverage
 - name: Brussel
   original_name: Brussels
+  population: 1019022
   latitude: 50.8504
   longitude: 4.34878
-  population: 1019022
-  county: Brussel
-  eligible_races: 31
+  nearby_race_count: 28
+  qualification: population_anchor
 - name: Braine-l'Alleud
   original_name: Braine-l'Alleud
+  population: 37512
   latitude: 50.6836
   longitude: 4.36784
-  population: 37512
-  county: Waals-Brabant
-  eligible_races: 31
+  nearby_race_count: 31
+  qualification: coverage
 - name: Overijse
   original_name: Overijse
+  population: 23486
   latitude: 50.7744
   longitude: 4.53461
-  population: 23486
-  county: Vlaams-Brabant
-  eligible_races: 31
+  nearby_race_count: 32
+  qualification: retained
 - name: Châtelet
   original_name: Chatelet
+  population: 35238
   latitude: 50.4034
   longitude: 4.52826
-  population: 35238
-  county: Henegouwen
-  eligible_races: 30
+  nearby_race_count: 33
+  qualification: retained
 - name: Wavre
   original_name: Wavre
+  population: 32112
   latitude: 50.7172
   longitude: 4.60138
-  population: 32112
-  county: Waals-Brabant
-  eligible_races: 29
+  nearby_race_count: 32
+  qualification: coverage
 - name: Sint-Genesius-Rode
   original_name: Sint-Genesius-Rode
+  population: 17990
   latitude: 50.7464
   longitude: 4.35754
-  population: 17990
-  county: Vlaams-Brabant
-  eligible_races: 29
+  nearby_race_count: 29
+  qualification: retained
 - name: Halle
   original_name: Halle
+  population: 34479
   latitude: 50.7338
   longitude: 4.23454
-  population: 34479
-  county: Vlaams-Brabant
-  eligible_races: 28
+  nearby_race_count: 27
+  qualification: retained
 - name: Sint-Pieters-Leeuw
   original_name: Sint-Pieters-Leeuw
+  population: 30446
   latitude: 50.7793
   longitude: 4.24355
-  population: 30446
-  county: Vlaams-Brabant
-  eligible_races: 28
+  nearby_race_count: 27
+  qualification: retained
 - name: Beersel
   original_name: Beersel
+  population: 23228
   latitude: 50.7659
   longitude: 4.3002
-  population: 23228
-  county: Vlaams-Brabant
-  eligible_races: 28
+  nearby_race_count: 27
+  qualification: retained
 - name: Tubize
   original_name: Tubize
+  population: 21859
   latitude: 50.6906
   longitude: 4.2009
-  population: 21859
-  county: Waals-Brabant
-  eligible_races: 28
+  nearby_race_count: 27
+  qualification: retained
 - name: Dinant
   original_name: Dinant
+  population: 13500
   latitude: 50.2608
   longitude: 4.9122
-  population: 13500
-  county: Namen
-  eligible_races: 28
+  nearby_race_count: 34
+  qualification: coverage
 - name: La Louvière
   original_name: La Louviere
+  population: 76668
   latitude: 50.4866
   longitude: 4.18785
-  population: 76668
-  county: Henegouwen
-  eligible_races: 27
+  nearby_race_count: 26
+  qualification: population_anchor
 - name: Zaventem
   original_name: Zaventem
+  population: 28188
   latitude: 50.8837
   longitude: 4.47298
-  population: 28188
-  county: Vlaams-Brabant
-  eligible_races: 27
+  nearby_race_count: 29
+  qualification: retained
 - name: Tervuren
   original_name: Tervuren
+  population: 20623
   latitude: 50.8237
   longitude: 4.51418
-  population: 20623
-  county: Vlaams-Brabant
-  eligible_races: 27
+  nearby_race_count: 28
+  qualification: retained
 - name: Courcelles
   original_name: Courcelles
+  population: 29473
   latitude: 50.4638
   longitude: 4.3747
-  population: 29473
-  county: Henegouwen
-  eligible_races: 26
+  nearby_race_count: 27
+  qualification: retained
 - name: Braine-le-Comte
   original_name: Braine-le-Comte
+  population: 20133
   latitude: 50.6098
   longitude: 4.14658
-  population: 20133
-  county: Henegouwen
-  eligible_races: 26
+  nearby_race_count: 32
+  qualification: retained
 - name: Kortenberg
   original_name: Kortenberg
+  population: 17774
   latitude: 50.8898
   longitude: 4.54353
-  population: 17774
-  county: Vlaams-Brabant
-  eligible_races: 26
+  nearby_race_count: 27
+  qualification: retained
 - name: Pont-à-Celles
   original_name: Pont-a-Celles
+  population: 15909
   latitude: 50.5052
   longitude: 4.36887
-  population: 15909
-  county: Henegouwen
-  eligible_races: 26
+  nearby_race_count: 28
+  qualification: retained
 - name: Dilbeek
   original_name: Dilbeek
+  population: 39482
   latitude: 50.848
   longitude: 4.25972
-  population: 39482
-  county: Vlaams-Brabant
-  eligible_races: 25
+  nearby_race_count: 23
+  qualification: retained
 - name: Bilzen
   original_name: Bilzen
+  population: 29622
   latitude: 50.8732
   longitude: 5.5184
-  population: 29622
-  county: Limburg
-  eligible_races: 25
+  nearby_race_count: 29
+  qualification: retained
 - name: Vilvoorde
   original_name: Vilvoorde
+  population: 36955
   latitude: 50.9281
   longitude: 4.42938
-  population: 36955
-  county: Vlaams-Brabant
-  eligible_races: 24
+  nearby_race_count: 24
+  qualification: retained
 - name: Grimbergen
   original_name: Grimbergen
+  population: 33561
   latitude: 50.9341
   longitude: 4.37213
-  population: 33561
-  county: Vlaams-Brabant
-  eligible_races: 23
+  nearby_race_count: 22
+  qualification: retained
 - name: Asse
   original_name: Asse
+  population: 28985
   latitude: 50.9101
   longitude: 4.19836
-  population: 28985
-  county: Vlaams-Brabant
-  eligible_races: 23
+  nearby_race_count: 21
+  qualification: retained
 - name: Zemst
   original_name: Zemst
+  population: 21096
   latitude: 50.9832
   longitude: 4.46079
-  population: 21096
-  county: Vlaams-Brabant
-  eligible_races: 23
+  nearby_race_count: 25
+  qualification: retained
 - name: Charleroi
   original_name: Charleroi
+  population: 200132
   latitude: 50.4114
   longitude: 4.44448
-  population: 200132
-  county: Henegouwen
-  eligible_races: 22
+  nearby_race_count: 23
+  qualification: population_anchor
 - name: Lanaken
   original_name: Lanaken
+  population: 24771
   latitude: 50.8932
   longitude: 5.6468
-  population: 24771
-  county: Limburg
-  eligible_races: 22
+  nearby_race_count: 26
+  qualification: retained
 - name: Meise
   original_name: Meise
+  population: 18497
   latitude: 50.9393
   longitude: 4.32655
-  population: 18497
-  county: Vlaams-Brabant
-  eligible_races: 22
+  nearby_race_count: 19
+  qualification: retained
 - name: Mechelen
   original_name: Mechelen
+  population: 77530
   latitude: 51.0257
   longitude: 4.47762
-  population: 77530
-  county: Antwerpen
-  eligible_races: 21
+  nearby_race_count: 23
+  qualification: population_anchor
 - name: Ninove
   original_name: Ninove
+  population: 34795
   latitude: 50.8278
   longitude: 4.02657
-  population: 34795
-  county: Oost-Vlaanderen
-  eligible_races: 21
+  nearby_race_count: 21
+  qualification: retained
 - name: Zinnik
   original_name: Soignies
+  population: 24869
   latitude: 50.579
   longitude: 4.07129
-  population: 24869
-  county: Henegouwen
-  eligible_races: 21
+  nearby_race_count: 21
+  qualification: retained
 - name: La Roche-en-Ardenne
   original_name: La Roche-en-Ardenne
+  population: 4200
   latitude: 50.1833
   longitude: 5.5756
-  population: 4200
-  county: Luxemburg
-  eligible_races: 21
+  nearby_race_count: 23
+  qualification: coverage
 - name: Lebbeke
   original_name: Lebbeke
+  population: 17372
   latitude: 51.0046
   longitude: 4.13457
-  population: 17372
-  county: Oost-Vlaanderen
-  eligible_races: 20
+  nearby_race_count: 16
+  qualification: retained
 - name: Londerzeel
   original_name: Londerzeel
+  population: 17274
   latitude: 51.0047
   longitude: 4.30304
-  population: 17274
-  county: Vlaams-Brabant
-  eligible_races: 20
+  nearby_race_count: 19
+  qualification: retained
 - name: Denderleeuw
   original_name: Denderleeuw
+  population: 16969
   latitude: 50.8851
   longitude: 4.07601
-  population: 16969
-  county: Oost-Vlaanderen
-  eligible_races: 20
+  nearby_race_count: 18
+  qualification: retained
 - name: Leuven
   original_name: Leuven
+  population: 92892
   latitude: 50.8796
   longitude: 4.70093
-  population: 92892
-  county: Vlaams-Brabant
-  eligible_races: 19
+  nearby_race_count: 21
+  qualification: population_anchor
 - name: Aalst
   original_name: Aalst
+  population: 77534
   latitude: 50.936
   longitude: 4.0355
-  population: 77534
-  county: Oost-Vlaanderen
-  eligible_races: 19
+  nearby_race_count: 17
+  qualification: population_anchor
 - name: Dendermonde
   original_name: Dendermonde
+  population: 43055
   latitude: 51.0287
   longitude: 4.10106
-  population: 43055
-  county: Oost-Vlaanderen
-  eligible_races: 19
+  nearby_race_count: 12
+  qualification: retained
 - name: Willebroek
   original_name: Willebroek
+  population: 22808
   latitude: 51.0604
   longitude: 4.36019
-  population: 22808
-  county: Antwerpen
-  eligible_races: 19
+  nearby_race_count: 19
+  qualification: retained
 - name: Sint-Katelijne-Waver
   original_name: Sint-Katelijne-Waver
+  population: 19487
   latitude: 51.0669
   longitude: 4.53469
-  population: 19487
-  county: Antwerpen
-  eligible_races: 19
+  nearby_race_count: 20
+  qualification: retained
 - name: Morlanwelz-Mariemont
   original_name: Morlanwelz-Mariemont
+  population: 18233
   latitude: 50.455
   longitude: 4.24519
-  population: 18233
-  county: Henegouwen
-  eligible_races: 19
+  nearby_race_count: 20
+  qualification: retained
 - name: Lessen
   original_name: Lessines
+  population: 17687
   latitude: 50.711
   longitude: 3.83579
-  population: 17687
-  county: Henegouwen
-  eligible_races: 19
+  nearby_race_count: 17
+  qualification: retained
 - name: Duffel
   original_name: Duffel
+  population: 16011
   latitude: 51.0955
   longitude: 4.50903
-  population: 16011
-  county: Antwerpen
-  eligible_races: 19
+  nearby_race_count: 13
+  qualification: retained
 - name: Puurs-Sint-Amands
   original_name: Puurs
+  population: 15944
   latitude: 51.0741
   longitude: 4.28844
-  population: 15944
-  county: Antwerpen
-  eligible_races: 19
+  nearby_race_count: 16
+  qualification: retained
 - name: Ronse
   original_name: Ronse
+  population: 24204
   latitude: 50.7457
   longitude: 3.6005
-  population: 24204
-  county: Oost-Vlaanderen
-  eligible_races: 18
+  nearby_race_count: 13
+  qualification: retained
 - name: Herent
   original_name: Herent
+  population: 19218
   latitude: 50.9086
   longitude: 4.67056
-  population: 19218
-  county: Vlaams-Brabant
-  eligible_races: 18
+  nearby_race_count: 21
+  qualification: retained
 - name: Haaltert
   original_name: Haaltert
+  population: 17129
   latitude: 50.9063
   longitude: 4.00093
-  population: 17129
-  county: Oost-Vlaanderen
-  eligible_races: 17
+  nearby_race_count: 15
+  qualification: retained
 - name: Marke-en-Famenne
   original_name: Marche-en-Famenne
+  population: 16856
   latitude: 50.2268
   longitude: 5.34416
-  population: 16856
-  county: Luxemburg
-  eligible_races: 17
+  nearby_race_count: 20
+  qualification: retained
 - name: Peruwelz
   original_name: Peruwelz
+  population: 16647
   latitude: 50.5082
   longitude: 3.59373
-  population: 16647
-  county: Henegouwen
-  eligible_races: 17
+  nearby_race_count: 17
+  qualification: coverage
 - name: Waregem
   original_name: Waregem
+  population: 35896
   latitude: 50.889
   longitude: 3.42756
-  population: 35896
-  county: West-Vlaanderen
-  eligible_races: 16
+  nearby_race_count: 16
+  qualification: retained
 - name: Sint-Gillis
   original_name: Saint-Ghislain
+  population: 22500
   latitude: 50.4482
   longitude: 3.81886
-  population: 22500
-  county: Henegouwen
-  eligible_races: 16
+  nearby_race_count: 17
+  qualification: retained
 - name: Diepenbeek
   original_name: Diepenbeek
+  population: 17699
   latitude: 50.9077
   longitude: 5.41875
-  population: 17699
-  county: Limburg
-  eligible_races: 16
+  nearby_race_count: 16
+  qualification: retained
 - name: Boom
   original_name: Boom
+  population: 15810
   latitude: 51.0924
   longitude: 4.3717
-  population: 15810
-  county: Antwerpen
-  eligible_races: 16
+  nearby_race_count: 16
+  qualification: retained
 - name: Bergen
   original_name: Mons
+  population: 91277
   latitude: 50.4541
   longitude: 3.95229
-  population: 91277
-  county: Henegouwen
-  eligible_races: 15
+  nearby_race_count: 14
+  qualification: population_anchor
 - name: Sint-Truiden
   original_name: Sint-Truiden
+  population: 37859
   latitude: 50.8168
   longitude: 5.18647
-  population: 37859
-  county: Limburg
-  eligible_races: 15
+  nearby_race_count: 20
+  qualification: coverage
 - name: Boussu
   original_name: Boussu
+  population: 20058
   latitude: 50.4342
   longitude: 3.7944
-  population: 20058
-  county: Henegouwen
-  eligible_races: 15
+  nearby_race_count: 16
+  qualification: retained
 - name: Quaregnon
   original_name: Quaregnon
-  aliases:
-  - Kwarengem
-  - Kwaregnon
+  population: 18491
   latitude: 50.4407
   longitude: 3.8653
-  population: 18491
-  county: Henegouwen
-  eligible_races: 15
+  nearby_race_count: 15
+  qualification: retained
 - name: Walcourt
   original_name: Walcourt
+  population: 17501
   latitude: 50.254
   longitude: 4.43796
-  population: 17501
-  county: Namen
-  eligible_races: 15
+  nearby_race_count: 16
+  qualification: coverage
 - name: Oudenaarde
   original_name: Oudenaarde
+  population: 27935
   latitude: 50.8517
   longitude: 3.60891
-  population: 27935
-  county: Oost-Vlaanderen
-  eligible_races: 14
+  nearby_race_count: 13
+  qualification: retained
 - name: Bornem
   original_name: Bornem
+  population: 19997
   latitude: 51.0972
   longitude: 4.24364
-  population: 19997
-  county: Antwerpen
-  eligible_races: 14
+  nearby_race_count: 8
+  qualification: retained
 - name: Lede
   original_name: Lede
+  population: 16813
   latitude: 50.9663
   longitude: 3.98594
-  population: 16813
-  county: Oost-Vlaanderen
-  eligible_races: 14
+  nearby_race_count: 6
+  qualification: retained
 - name: Genk
   original_name: Genk
+  population: 63666
   latitude: 50.965
   longitude: 5.50082
-  population: 63666
-  county: Limburg
-  eligible_races: 13
+  nearby_race_count: 11
+  qualification: population_anchor
 - name: Zwevegem
   original_name: Zwevegem
+  population: 23358
   latitude: 50.8127
   longitude: 3.33848
-  population: 23358
-  county: West-Vlaanderen
-  eligible_races: 13
+  nearby_race_count: 14
+  qualification: retained
 - name: Frameries
   original_name: Frameries
+  population: 20598
   latitude: 50.4058
   longitude: 3.89603
-  population: 20598
-  county: Henegouwen
-  eligible_races: 13
+  nearby_race_count: 13
+  qualification: retained
 - name: Colfontaine
   original_name: Colfontaine
-  aliases:
-  - Kolmontaine
+  population: 19964
   latitude: 50.4141
   longitude: 3.85569
-  population: 19964
-  county: Henegouwen
-  eligible_races: 13
+  nearby_race_count: 12
+  qualification: retained
 - name: Houffalize
   original_name: Houffalize
+  population: 5200
   latitude: 50.1325
   longitude: 5.7897
-  population: 5200
-  county: Luxemburg
-  eligible_races: 13
+  nearby_race_count: 16
+  qualification: retained
 - name: Tienen
   original_name: Tienen
+  population: 31743
   latitude: 50.8074
   longitude: 4.9378
-  population: 31743
-  county: Vlaams-Brabant
-  eligible_races: 12
+  nearby_race_count: 14
+  qualification: coverage
 - name: Geraardsbergen
   original_name: Geraardsbergen
+  population: 30807
   latitude: 50.7734
   longitude: 3.88223
-  population: 30807
-  county: Oost-Vlaanderen
-  eligible_races: 12
+  nearby_race_count: 11
+  qualification: retained
 - name: Zottegem
   original_name: Zottegem
+  population: 24434
   latitude: 50.8695
   longitude: 3.81052
-  population: 24434
-  county: Oost-Vlaanderen
-  eligible_races: 12
+  nearby_race_count: 8
+  qualification: retained
 - name: Dour
   original_name: Dour
+  population: 16861
   latitude: 50.3958
   longitude: 3.77792
-  population: 16861
-  county: Henegouwen
-  eligible_races: 12
+  nearby_race_count: 11
+  qualification: retained
 - name: Herzele
   original_name: Herzele
+  population: 16523
   latitude: 50.8868
   longitude: 3.89014
-  population: 16523
-  county: Oost-Vlaanderen
-  eligible_races: 12
+  nearby_race_count: 7
+  qualification: retained
 - name: Kortrijk
   original_name: Kortrijk
+  population: 73879
   latitude: 50.828
   longitude: 3.26487
-  population: 73879
-  county: West-Vlaanderen
-  eligible_races: 11
+  nearby_race_count: 11
+  qualification: population_anchor
 - name: Maasmechelen
   original_name: Maasmechelen
+  population: 36251
   latitude: 50.9655
   longitude: 5.69452
-  population: 36251
-  county: Limburg
-  eligible_races: 11
+  nearby_race_count: 13
+  qualification: retained
 - name: Lier
   original_name: Lier
+  population: 33272
   latitude: 51.1313
   longitude: 4.57041
-  population: 33272
-  county: Antwerpen
-  eligible_races: 11
+  nearby_race_count: 11
+  qualification: retained
 - name: Aarlen
   original_name: Arlon
+  population: 26179
   latitude: 49.6833
   longitude: 5.81667
-  population: 26179
-  county: Luxemburg
-  eligible_races: 11
+  nearby_race_count: 11
+  qualification: coverage
 - name: Harelbeke
   original_name: Harelbeke
+  population: 25978
   latitude: 50.8534
   longitude: 3.30935
-  population: 25978
-  county: West-Vlaanderen
-  eligible_races: 11
+  nearby_race_count: 12
+  qualification: retained
 - name: Hamme
   original_name: Hamme
+  population: 22891
   latitude: 51.0982
   longitude: 4.13705
-  population: 22891
-  county: Oost-Vlaanderen
-  eligible_races: 11
+  nearby_race_count: 8
+  qualification: retained
 - name: Doornik
   original_name: Tournai
+  population: 67721
   latitude: 50.6072
   longitude: 3.38932
-  population: 67721
-  county: Henegouwen
-  eligible_races: 10
+  nearby_race_count: 11
+  qualification: population_anchor
 - name: Heist-op-den-Berg
   original_name: Heist-op-den-Berg
+  population: 37873
   latitude: 51.0754
   longitude: 4.72827
-  population: 37873
-  county: Antwerpen
-  eligible_races: 10
+  nearby_race_count: 11
+  qualification: coverage
 - name: Izegem
   original_name: Izegem
+  population: 26382
   latitude: 50.914
   longitude: 3.21378
-  population: 26382
-  county: West-Vlaanderen
-  eligible_races: 10
+  nearby_race_count: 11
+  qualification: retained
 - name: Wetteren
   original_name: Wetteren
+  population: 22930
   latitude: 51.0053
   longitude: 3.88341
-  population: 22930
-  county: Oost-Vlaanderen
-  eligible_races: 10
+  nearby_race_count: 5
+  qualification: retained
 - name: Oostkamp
   original_name: Oostkamp
+  population: 21489
   latitude: 51.1543
   longitude: 3.23128
-  population: 21489
-  county: West-Vlaanderen
-  eligible_races: 10
+  nearby_race_count: 11
+  qualification: retained
 - name: Nijlen
   original_name: Nijlen
+  population: 20792
   latitude: 51.161
   longitude: 4.67008
-  population: 20792
-  county: Antwerpen
-  eligible_races: 10
+  nearby_race_count: 11
+  qualification: retained
 - name: Deurne
   original_name: Deurne
+  population: 78747
   latitude: 51.2213
   longitude: 4.46595
-  population: 78747
-  county: Antwerpen
-  eligible_races: 9
+  nearby_race_count: 9
+  qualification: retained
 - name: Hasselt
   original_name: Hasselt
+  population: 69222
   latitude: 50.9311
   longitude: 5.33781
-  population: 69222
-  county: Limburg
-  eligible_races: 9
+  nearby_race_count: 10
+  qualification: population_anchor
 - name: Oostende
   original_name: Ostend
+  population: 69011
   latitude: 51.2155
   longitude: 2.927
-  population: 69011
-  county: West-Vlaanderen
-  eligible_races: 9
+  nearby_race_count: 10
+  qualification: population_anchor
 - name: Mortsel
   original_name: Mortsel
+  population: 24525
   latitude: 51.167
   longitude: 4.45127
-  population: 24525
-  county: Antwerpen
-  eligible_races: 9
+  nearby_race_count: 9
+  qualification: retained
 - name: Maldegem
   original_name: Maldegem
+  population: 22092
   latitude: 51.2074
   longitude: 3.44511
-  population: 22092
-  county: Oost-Vlaanderen
-  eligible_races: 9
+  nearby_race_count: 8
+  qualification: coverage
 - name: Zedelgem
   original_name: Zedelgem
+  population: 21968
   latitude: 51.1424
   longitude: 3.1368
-  population: 21968
-  county: West-Vlaanderen
-  eligible_races: 9
+  nearby_race_count: 12
+  qualification: retained
 - name: Edegem
   original_name: Edegem
+  population: 21839
   latitude: 51.1566
   longitude: 4.44504
-  population: 21839
-  county: Antwerpen
-  eligible_races: 9
+  nearby_race_count: 9
+  qualification: retained
 - name: Schilde
   original_name: Schilde
+  population: 20373
   latitude: 51.2411
   longitude: 4.58336
-  population: 20373
-  county: Antwerpen
-  eligible_races: 9
+  nearby_race_count: 10
+  qualification: retained
 - name: Kontich
   original_name: Kontich
+  population: 20290
   latitude: 51.1321
   longitude: 4.44706
-  population: 20290
-  county: Antwerpen
-  eligible_races: 9
+  nearby_race_count: 9
+  qualification: retained
 - name: Zele
   original_name: Zele
+  population: 20236
   latitude: 51.0657
   longitude: 4.0403
-  population: 20236
-  county: Oost-Vlaanderen
-  eligible_races: 9
+  nearby_race_count: 4
+  qualification: retained
 - name: Tielt
   original_name: Tielt
+  population: 19299
   latitude: 50.9993
   longitude: 3.32707
-  population: 19299
-  county: West-Vlaanderen
-  eligible_races: 9
+  nearby_race_count: 9
+  qualification: retained
 - name: Torhout
   original_name: Torhout
+  population: 18933
   latitude: 51.0656
   longitude: 3.10085
-  population: 18933
-  county: West-Vlaanderen
-  eligible_races: 9
+  nearby_race_count: 12
+  qualification: retained
 - name: Bastogne
   original_name: Bastogne
+  population: 16500
   latitude: 50.0036
   longitude: 5.7186
-  population: 16500
-  county: Luxemburg
-  eligible_races: 9
+  nearby_race_count: 10
+  qualification: coverage
 - name: Antwerpen
   original_name: Antwerpen
+  population: 459805
   latitude: 51.2199
   longitude: 4.40346
-  population: 459805
-  county: Antwerpen
-  eligible_races: 8
+  nearby_race_count: 9
+  qualification: population_anchor
 - name: Sint-Niklaas
   original_name: Sint-Niklaas
+  population: 69010
   latitude: 51.1651
   longitude: 4.1437
-  population: 69010
-  county: Oost-Vlaanderen
-  eligible_races: 8
+  nearby_race_count: 8
+  qualification: population_anchor
 - name: Roeselare
   original_name: Roeselare
+  population: 56016
   latitude: 50.9465
   longitude: 3.12269
-  population: 56016
-  county: West-Vlaanderen
-  eligible_races: 8
+  nearby_race_count: 10
+  qualification: population_anchor
 - name: Moeskroen
   original_name: Mouscron
+  population: 52069
   latitude: 50.745
   longitude: 3.20639
-  population: 52069
-  county: Henegouwen
-  eligible_races: 8
+  nearby_race_count: 9
+  qualification: population_anchor
 - name: Brasschaat
   original_name: Brasschaat
+  population: 37040
   latitude: 51.2912
   longitude: 4.49182
-  population: 37040
-  county: Antwerpen
-  eligible_races: 8
+  nearby_race_count: 8
+  qualification: retained
 - name: Hoboken
   original_name: Hoboken
+  population: 34443
   latitude: 51.1761
   longitude: 4.34844
-  population: 34443
-  county: Antwerpen
-  eligible_races: 8
+  nearby_race_count: 9
+  qualification: retained
 - name: Schoten
   original_name: Schoten
+  population: 33622
   latitude: 51.2525
   longitude: 4.50268
-  population: 33622
-  county: Antwerpen
-  eligible_races: 8
+  nearby_race_count: 8
+  qualification: retained
 - name: Aarschot
   original_name: Aarschot
+  population: 27656
   latitude: 50.9871
   longitude: 4.83695
-  population: 27656
-  county: Vlaams-Brabant
-  eligible_races: 8
+  nearby_race_count: 6
+  qualification: retained
 - name: Temse
   original_name: Temse
+  population: 26054
   latitude: 51.1279
   longitude: 4.21372
-  population: 26054
-  county: Oost-Vlaanderen
-  eligible_races: 8
+  nearby_race_count: 8
+  qualification: retained
 - name: Diest
   original_name: Diest
+  population: 22516
   latitude: 50.9892
   longitude: 5.05062
-  population: 22516
-  county: Vlaams-Brabant
-  eligible_races: 8
+  nearby_race_count: 12
+  qualification: retained
 - name: Eeklo
   original_name: Eeklo
+  population: 19116
   latitude: 51.187
   longitude: 3.55654
-  population: 19116
-  county: Oost-Vlaanderen
-  eligible_races: 8
+  nearby_race_count: 6
+  qualification: retained
 - name: Zwijndrecht
   original_name: Zwijndrecht
+  population: 18249
   latitude: 51.2198
   longitude: 4.32664
-  population: 18249
-  county: Antwerpen
-  eligible_races: 8
+  nearby_race_count: 9
+  qualification: retained
 - name: Ranst
   original_name: Ranst
+  population: 17405
   latitude: 51.1898
   longitude: 4.56533
-  population: 17405
-  county: Antwerpen
-  eligible_races: 8
+  nearby_race_count: 9
+  qualification: retained
 - name: Stekene
   original_name: Stekene
+  population: 16989
   latitude: 51.2099
   longitude: 4.03651
-  population: 16989
-  county: Oost-Vlaanderen
-  eligible_races: 8
+  nearby_race_count: 8
+  qualification: retained
 - name: Gent
   original_name: Gent
+  population: 231493
   latitude: 51.05
   longitude: 3.71667
-  population: 231493
-  county: Oost-Vlaanderen
-  eligible_races: 7
+  nearby_race_count: 2
+  qualification: retained
 - name: Beveren
   original_name: Beveren
+  population: 45179
   latitude: 51.2119
   longitude: 4.25633
-  population: 45179
-  county: Oost-Vlaanderen
-  eligible_races: 7
+  nearby_race_count: 8
+  qualification: retained
 - name: Lokeren
   original_name: Lokeren
+  population: 37567
   latitude: 51.1036
   longitude: 3.99339
-  population: 37567
-  county: Oost-Vlaanderen
-  eligible_races: 7
+  nearby_race_count: 4
+  qualification: retained
 - name: Wevelgem
   original_name: Wevelgem
+  population: 30954
   latitude: 50.8
   longitude: 3.16667
-  population: 30954
-  county: West-Vlaanderen
-  eligible_races: 7
+  nearby_race_count: 8
+  qualification: retained
 - name: Houthalen
   original_name: Houthalen
+  population: 30050
   latitude: 51.0343
   longitude: 5.37429
-  population: 30050
-  county: Limburg
-  eligible_races: 7
+  nearby_race_count: 8
+  qualification: retained
 - name: Helchteren
   original_name: Helchteren
+  population: 30050
   latitude: 51.0559
   longitude: 5.38244
-  population: 30050
-  county: Limburg
-  eligible_races: 7
+  nearby_race_count: 7
+  qualification: retained
 - name: Deinze
   original_name: Deinze
+  population: 29815
   latitude: 50.9818
   longitude: 3.53096
-  population: 29815
-  county: Oost-Vlaanderen
-  eligible_races: 7
+  nearby_race_count: 6
+  qualification: retained
 - name: Westerlo
   original_name: Westerlo
+  population: 22579
   latitude: 51.0905
   longitude: 4.91544
-  population: 22579
-  county: Antwerpen
-  eligible_races: 7
+  nearby_race_count: 7
+  qualification: retained
 - name: Zonhoven
   original_name: Zonhoven
+  population: 19922
   latitude: 50.9906
   longitude: 5.36819
-  population: 19922
-  county: Limburg
-  eligible_races: 7
+  nearby_race_count: 8
+  qualification: retained
 - name: Lochristi
   original_name: Lochristi
+  population: 19696
   latitude: 51.0964
   longitude: 3.83194
-  population: 19696
-  county: Oost-Vlaanderen
-  eligible_races: 7
+  nearby_race_count: 2
+  qualification: retained
 - name: Aalter
   original_name: Aalter
+  population: 18802
   latitude: 51.0902
   longitude: 3.44693
-  population: 18802
-  county: Oost-Vlaanderen
-  eligible_races: 7
+  nearby_race_count: 7
+  qualification: retained
 - name: Middelkerke
   original_name: Middelkerke
+  population: 17789
   latitude: 51.1853
   longitude: 2.82077
-  population: 17789
-  county: West-Vlaanderen
-  eligible_races: 7
+  nearby_race_count: 8
+  qualification: retained
 - name: Destelbergen
   original_name: Destelbergen
+  population: 16853
   latitude: 51.0595
   longitude: 3.79899
-  population: 16853
-  county: Oost-Vlaanderen
-  eligible_races: 7
+  nearby_race_count: 2
+  qualification: retained
 - name: Tessenderlo
   original_name: Tessenderlo
+  population: 16574
   latitude: 51.0651
   longitude: 5.08856
-  population: 16574
-  county: Limburg
-  eligible_races: 7
+  nearby_race_count: 11
+  qualification: retained
 - name: Diksmuide
   original_name: Diksmuide
+  population: 15515
   latitude: 51.0325
   longitude: 2.86384
-  population: 15515
-  county: West-Vlaanderen
-  eligible_races: 7
+  nearby_race_count: 9
+  qualification: coverage
 - name: Brugge
   original_name: Brugge
+  population: 116709
   latitude: 51.2089
   longitude: 3.22424
-  population: 116709
-  county: West-Vlaanderen
-  eligible_races: 6
+  nearby_race_count: 8
+  qualification: population_anchor
 - name: Menen
   original_name: Menen
+  population: 31916
   latitude: 50.7972
   longitude: 3.12245
-  population: 31916
-  county: West-Vlaanderen
-  eligible_races: 6
+  nearby_race_count: 7
+  qualification: retained
 - name: Kapellen
   original_name: Kapellen
+  population: 26410
   latitude: 51.3138
   longitude: 4.43539
-  population: 26410
-  county: Antwerpen
-  eligible_races: 6
+  nearby_race_count: 8
+  qualification: retained
 - name: Herentals
   original_name: Herentals
+  population: 25912
   latitude: 51.1766
   longitude: 4.83248
-  population: 25912
-  county: Antwerpen
-  eligible_races: 6
+  nearby_race_count: 10
+  qualification: retained
 - name: Brecht
   original_name: Brecht
+  population: 25908
   latitude: 51.3502
   longitude: 4.63829
-  population: 25908
-  county: Antwerpen
-  eligible_races: 6
+  nearby_race_count: 8
+  qualification: retained
 - name: Merelbeke
   original_name: Merelbeke
+  population: 22047
   latitude: 50.9945
   longitude: 3.74621
-  population: 22047
-  county: Oost-Vlaanderen
-  eligible_races: 6
+  nearby_race_count: 3
+  qualification: retained
 - name: Zoersel
   original_name: Zoersel
+  population: 20642
   latitude: 51.2682
   longitude: 4.71296
-  population: 20642
-  county: Antwerpen
-  eligible_races: 6
+  nearby_race_count: 9
+  qualification: retained
 - name: Wuustwezel
   original_name: Wuustwezel
+  population: 18117
   latitude: 51.3921
   longitude: 4.59546
-  population: 18117
-  county: Antwerpen
-  eligible_races: 6
+  nearby_race_count: 8
+  qualification: retained
 - name: Sint-Gillis-Waas
   original_name: Sint-Gillis-Waas
+  population: 17658
   latitude: 51.2191
   longitude: 4.12374
-  population: 17658
-  county: Oost-Vlaanderen
-  eligible_races: 6
+  nearby_race_count: 8
+  qualification: retained
 - name: Wervik
   original_name: Wervik
+  population: 17340
   latitude: 50.7807
   longitude: 3.03854
-  population: 17340
-  county: West-Vlaanderen
-  eligible_races: 6
+  nearby_race_count: 7
+  qualification: retained
 - name: Stabroek
   original_name: Stabroek
+  population: 17294
   latitude: 51.3319
   longitude: 4.37127
-  population: 17294
-  county: Antwerpen
-  eligible_races: 6
+  nearby_race_count: 8
+  qualification: retained
 - name: Sint-Kruis
   original_name: Sint-Kruis
+  population: 16000
   latitude: 51.214
   longitude: 3.24949
-  population: 16000
-  county: West-Vlaanderen
-  eligible_races: 6
+  nearby_race_count: 8
+  qualification: retained
 - name: Rijsel
   original_name: Lille
+  population: 15466
   latitude: 51.242
   longitude: 4.82313
-  population: 15466
-  county: Antwerpen
-  eligible_races: 6
+  nearby_race_count: 9
+  qualification: retained
 - name: Geel
   original_name: Geel
+  population: 34697
   latitude: 51.1656
   longitude: 4.98917
-  population: 34697
-  county: Antwerpen
-  eligible_races: 5
+  nearby_race_count: 5
+  qualification: coverage
 - name: Knokke-Heist
   original_name: Knokke-Heist
+  population: 33781
   latitude: 51.3408
   longitude: 3.2856
-  population: 33781
-  county: West-Vlaanderen
-  eligible_races: 5
+  nearby_race_count: 6
+  qualification: coverage
 - name: Evergem
   original_name: Evergem
+  population: 31615
   latitude: 51.1131
   longitude: 3.70976
-  population: 31615
-  county: Oost-Vlaanderen
-  eligible_races: 5
+  nearby_race_count: 3
+  qualification: coverage
 - name: Heusden
   original_name: Heusden
+  population: 31017
   latitude: 51.0366
   longitude: 5.28013
-  population: 31017
-  county: Limburg
-  eligible_races: 5
+  nearby_race_count: 9
+  qualification: retained
 - name: Koksijde
   original_name: Koksijde
+  population: 21027
   latitude: 51.1164
   longitude: 2.63772
-  population: 21027
-  county: West-Vlaanderen
-  eligible_races: 5
+  nearby_race_count: 5
+  qualification: coverage
 - name: Balen
   original_name: Balen
+  population: 19978
   latitude: 51.1684
   longitude: 5.17027
-  population: 19978
-  county: Antwerpen
-  eligible_races: 5
+  nearby_race_count: 9
+  qualification: retained
 - name: Blankenberge
   original_name: Blankenberge
+  population: 18230
   latitude: 51.3131
   longitude: 3.13227
-  population: 18230
-  county: West-Vlaanderen
-  eligible_races: 5
+  nearby_race_count: 6
+  qualification: retained
 - name: Kasterlee
   original_name: Kasterlee
+  population: 17765
   latitude: 51.2412
   longitude: 4.96651
-  population: 17765
-  county: Antwerpen
-  eligible_races: 5
+  nearby_race_count: 4
+  qualification: retained
 - name: Peer
   original_name: Peer
+  population: 15551
   latitude: 51.1303
   longitude: 5.45952
-  population: 15551
-  county: Limburg
-  eligible_races: 5
+  nearby_race_count: 6
+  qualification: retained
 - name: Bouillon
   original_name: Bouillon
+  population: 5400
   latitude: 49.7944
   longitude: 5.0669
-  population: 5400
-  county: Luxemburg
-  eligible_races: 5
+  nearby_race_count: 5
+  qualification: coverage
 - name: Beringen
   original_name: Beringen
+  population: 40930
   latitude: 51.0495
   longitude: 5.22606
-  population: 40930
-  county: Limburg
-  eligible_races: 4
+  nearby_race_count: 8
+  qualification: coverage
 - name: Ieper
   original_name: Ieper
+  population: 35089
   latitude: 50.8511
   longitude: 2.88569
-  population: 35089
-  county: West-Vlaanderen
-  eligible_races: 4
+  nearby_race_count: 5
+  qualification: coverage
 - name: Mol
   original_name: Mol
+  population: 32659
   latitude: 51.1919
   longitude: 5.11662
-  population: 32659
-  county: Antwerpen
-  eligible_races: 4
+  nearby_race_count: 9
+  qualification: retained
 - name: Kalmthout
   original_name: Kalmthout
+  population: 17485
   latitude: 51.3844
   longitude: 4.47556
-  population: 17485
-  county: Antwerpen
-  eligible_races: 4
+  nearby_race_count: 6
+  qualification: retained
 - name: Essen
   original_name: Essen
+  population: 16754
   latitude: 51.4679
   longitude: 4.46901
-  population: 16754
-  county: Antwerpen
-  eligible_races: 4
+  nearby_race_count: 6
+  qualification: retained
 - name: Turnhout
   original_name: Turnhout
+  population: 39654
   latitude: 51.3225
   longitude: 4.94471
-  population: 39654
-  county: Antwerpen
-  eligible_races: 3
+  nearby_race_count: 4
+  qualification: coverage
 - name: Lommel
   original_name: Lommel
+  population: 31993
   latitude: 51.2307
   longitude: 5.31349
-  population: 31993
-  county: Limburg
-  eligible_races: 3
+  nearby_race_count: 9
+  qualification: retained
 - name: Poperinge
   original_name: Poperinge
+  population: 19537
   latitude: 50.8539
   longitude: 2.72659
-  population: 19537
-  county: West-Vlaanderen
-  eligible_races: 3
+  nearby_race_count: 4
+  qualification: retained
 - name: Hoogstraten
   original_name: Hoogstraten
+  population: 18524
   latitude: 51.4003
   longitude: 4.76034
-  population: 18524
-  county: Antwerpen
-  eligible_races: 3
+  nearby_race_count: 5
+  qualification: retained
 - name: Beerse
   original_name: Beerse
+  population: 16208
   latitude: 51.3193
   longitude: 4.85304
-  population: 16208
-  county: Antwerpen
-  eligible_races: 3
+  nearby_race_count: 5
+  qualification: retained
 - name: Neerpelt
   original_name: Neerpelt
+  population: 16122
   latitude: 51.2281
   longitude: 5.4427
-  population: 16122
-  county: Limburg
-  eligible_races: 3
+  nearby_race_count: 7
+  qualification: retained
+skipped_cities: []

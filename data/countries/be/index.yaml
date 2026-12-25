@@ -80,8 +80,7 @@ distance_units:
   - 42.4
   label: Marathon
 race_page_estimated_date_label: Geschatte datum
-race_page_estimated_disclaimer: We hebben nog geen officiële datum voor deze wedstrijd
-  ontvangen.
+race_page_estimated_disclaimer: We hebben nog geen officiële datum voor deze wedstrijd ontvangen.
 country_code: be
 country_language_code: nl
 navigation:
@@ -114,35 +113,28 @@ supabase_auth_email:
     closing_salutation: Met vriendelijke groet,
     link_fallback_intro: 'Werkt de knop niet, kopieer dan deze link:'
   confirm_signup:
-    body: Bedankt dat je je hebt aangemeld bij {site_name}. Bevestig je e-mailadres
-      om je account te activeren en de wedstrijden te beheren die je hebt ingezonden.
+    body: Bedankt dat je je hebt aangemeld bij {site_name}. Bevestig je e-mailadres om je account te activeren en de wedstrijden te beheren die je hebt ingezonden.
     button_label: Bevestig e-mailadres
     ignore_note: Als jij dit account niet hebt aangemaakt, kun je deze e-mail negeren.
   reset_password:
-    body: We hebben een verzoek ontvangen om je wachtwoord voor {site_name} te resetten.
-      Klik op de knop hieronder om een nieuw wachtwoord te kiezen.
+    body: We hebben een verzoek ontvangen om je wachtwoord voor {site_name} te resetten. Klik op de knop hieronder om een nieuw wachtwoord te kiezen.
     button_label: Wachtwoord resetten
-    ignore_note: Als jij dit niet hebt aangevraagd, kun je deze e-mail negeren. Je
-      wachtwoord verandert pas wanneer je een nieuw wachtwoord kiest.
+    ignore_note: Als jij dit niet hebt aangevraagd, kun je deze e-mail negeren. Je wachtwoord verandert pas wanneer je een nieuw wachtwoord kiest.
   change_email:
-    body: Je hebt gevraagd om het e-mailadres van je account bij {site_name} te wijzigen.
-      Bevestig de wijziging door op de knop hieronder te klikken.
+    body: Je hebt gevraagd om het e-mailadres van je account bij {site_name} te wijzigen. Bevestig de wijziging door op de knop hieronder te klikken.
     button_label: Bevestig nieuw e-mailadres
-    ignore_note: Als jij deze wijziging niet hebt aangevraagd, kun je deze e-mail
-      negeren.
+    ignore_note: Als jij deze wijziging niet hebt aangevraagd, kun je deze e-mail negeren.
 title: Alles over hardlopen in België
 country_native: België
 country: Belgium
-meta_description: Loopwedstrijden | De meest complete loopkalender en hardloopcommunity
-  van België
+meta_description: Loopwedstrijden | De meest complete loopkalender en hardloopcommunity van België
 country_language: Dutch
 local_name_for_race: wedstrijd
 main_bullet_1: Vind je volgende wedstrijd
 main_bullet_2: ' - Of voeg hem hier toe'
 main_bullet_3: Ontdek onze marktplaats
 main_bullet_4: Lees het laatste nieuws of doe mee in ons forum
-description: Dit community-initiatief brengt hardlopers uit heel België samen. Het
-  platform groeit nog, maar met jouw hulp maken we de complete Belgische loopkalender.
+description: Dit community-initiatief brengt hardlopers uit heel België samen. Het platform groeit nog, maar met jouw hulp maken we de complete Belgische loopkalender.
 cta_search: Vind wedstrijd
 cta_add: Voeg een wedstrijd toe
 selected_races_title: Uitgelichte wedstrijden
@@ -152,14 +144,11 @@ show_local: Toon
 race_local: wedstrijd
 running_local: Hardlopen
 alt_prefix: 'Afbeelding bij '
-race_list_title: De meest complete lijst van marathons, halve marathons en andere
-  hardloopwedstrijden in België
+race_list_title: De meest complete lijst van marathons, halve marathons en andere hardloopwedstrijden in België
 race_list_meta_description_1: Vind hardloopwedstrijden en data uit heel België
-race_list_meta_description_2: ✔️Complete loopkalender ✔️Trail, backyard, weg en marathon
-  ✔️Wedstrijden uit heel België
+race_list_meta_description_2: ✔️Complete loopkalender ✔️Trail, backyard, weg en marathon ✔️Wedstrijden uit heel België
 race_list_data_error: Wedstrijden konden niet worden geladen. Probeer het later opnieuw.
-race_list_remote_required: Voor meer pagina's of filters is de database (Supabase)
-  nodig. Voeg PUBLIC_SUPABASE_URL en PUBLIC_SUPABASE_PUBLISHABLE_KEY toe aan je .env-bestand.
+race_list_remote_required: Voor meer pagina's of filters is de database (Supabase) nodig. Voeg PUBLIC_SUPABASE_URL en PUBLIC_SUPABASE_PUBLISHABLE_KEY toe aan je .env-bestand.
 race_list_empty: Geen wedstrijden komen overeen met je filters.
 race_list_loading: Laden…
 race_card_cta_text: Meer info en inschrijven
@@ -185,8 +174,8 @@ month_mapping:
   '05': Mei
   '06': Juni
   '07': Juli
-  08: Augustus
-  09: September
+  '08': Augustus
+  '09': September
   '10': Oktober
   '11': November
   '12': December
@@ -198,8 +187,8 @@ month_mapping_short:
   '05': mei
   '06': jun.
   '07': jul.
-  08: aug.
-  09: sep.
+  '08': aug.
+  '09': sep.
   '10': okt.
   '11': nov.
   '12': dec.
@@ -264,7 +253,7 @@ place_placeholder: bijv. Kralingse Bos, Rotterdam
 organizer_label: 'Organisator:'
 organizer_contact_placeholder: Hardloopvereniging
 organizer_contact_label: 'Contact-e-mail:'
-organizer_mail_placeholder: info@organizer.com
+organizer_mail_placeholder: loppkartan@gmail.com
 website_label: 'Website van de organisator:'
 website_placeholder: https://organisator.nl/
 start_time_label: 'Starttijd:'
@@ -272,8 +261,7 @@ start_time_placeholder: 09:00
 price_range_label: 'Prijsindicatie:'
 price_range_placeholder: bijv. 15-40 euro
 add_race_description_label: Beschrijf de wedstrijd
-add_race_description_placeholder: De Rotterdam Marathon is een vlak parcours door
-  de stad...
+add_race_description_placeholder: De Rotterdam Marathon is een vlak parcours door de stad...
 add_race_additional_label: Aanvullende informatie
 add_race_additional_placeholder: bijv. start en finish, startgroepen enz.
 add_race_images_label: Upload afbeeldingen (minstens 4 aanbevolen)
@@ -312,22 +300,17 @@ race_page_price_deadline_label: Geldig tot
 race_page_price_late_fee_label: Late inschrijving
 race_page_back_to_list: Terug naar de loopkalender
 race_page_favorites_title: Mis geen updates over de wedstrijd
-race_page_favorites_body: Maak een account en bewaar deze wedstrijd als favoriet,
-  zodat je updates, nieuws en geselecteerde aanbiedingen kunt krijgen wanneer favorieten
-  live gaan.
+race_page_favorites_body: Maak een account en bewaar deze wedstrijd als favoriet, zodat je updates, nieuws en geselecteerde aanbiedingen kunt krijgen wanneer favorieten live gaan.
 race_page_favorites_cta: Bewaar wedstrijd als favoriet
 race_page_similar_title: Vergelijkbare wedstrijden
-race_page_similar_body: Meer wedstrijden met vergelijkbare afstand, type of locatie
-  in de buurt.
+race_page_similar_body: Meer wedstrijden met vergelijkbare afstand, type of locatie in de buurt.
 race_page_discover_title: Ontdek meer wedstrijden
 race_page_discover_county_link: Alle wedstrijden in {county}
 race_page_discover_type_link: Meer {type}-wedstrijden
 race_page_discover_category_link: Meer {category}-wedstrijden
 race_page_discover_type_county_link: '{type}-wedstrijden in {county}'
 race_page_discover_overview_link: Bekijk alle wedstrijdcategorieën
-disclaimer_text_1: 'Alle informatie op deze pagina is gebaseerd op open brondata.
-  We doen ons best om die actueel te houden, maar kunnen niet garanderen dat alles
-  klopt. Zie je onjuistheden, '
+disclaimer_text_1: 'Alle informatie op deze pagina is gebaseerd op open brondata. We doen ons best om die actueel te houden, maar kunnen niet garanderen dat alles klopt. Zie je onjuistheden, '
 disclaimer_link: neem contact met ons op
 disclaimer_text_2: dan corrigeren we het zo snel mogelijk.
 disclaimer_text_3: Wil je nog iets toevoegen aan jouw wedstrijd?
@@ -361,103 +344,63 @@ seo_templates:
     category_only: Vind {category}-wedstrijden in heel België.
     race_only: Ontdek {race_type}wedstrijden in alle provincies.
     location_only: Bekijk alle soorten wedstrijden in {location}.
-    default_suffix: Hier vind je data, afstanden en alle informatie die je nodig hebt
-      om je volgende wedstrijd te plannen.
+    default_suffix: Hier vind je data, afstanden en alle informatie die je nodig hebt om je volgende wedstrijd te plannen.
   browse_page_templates:
     county:
       title: '{label} wedstrijden | {site_name}'
-      meta_description: Bekijk hardloopwedstrijden in {label}. Vergelijk data, afstanden,
-        loopvormen en praktische details voordat je je volgende wedstrijd kiest.
+      meta_description: Bekijk hardloopwedstrijden in {label}. Vergelijk data, afstanden, loopvormen en praktische details voordat je je volgende wedstrijd kiest.
       h1: Wedstrijden in {label}
-      paragraph: Deze pagina verzamelt hardloopwedstrijden in {label}, zodat je data,
-        afstanden, loopvormen en praktische details op één plek kunt vergelijken.
-        Gebruik hem als je een duidelijker overzicht wilt voordat je je volgende wedstrijd
-        kiest.
+      paragraph: Deze pagina verzamelt hardloopwedstrijden in {label}, zodat je data, afstanden, loopvormen en praktische details op één plek kunt vergelijken. Gebruik hem als je een duidelijker overzicht wilt voordat je je volgende wedstrijd kiest.
     city:
       title: '{label} wedstrijden | {site_name}'
-      meta_description: Vind hardloopwedstrijden rond {label}. Vergelijk data, afstanden,
-        nabije opties en praktische details voordat je je volgende wedstrijd kiest.
+      meta_description: Vind hardloopwedstrijden rond {label}. Vergelijk data, afstanden, nabije opties en praktische details voordat je je volgende wedstrijd kiest.
       h1: Wedstrijden bij {label}
-      paragraph: Deze stedenpagina helpt je hardloopwedstrijden rond {label} te bekijken,
-        inclusief nabije alternatieven die relevant zijn als je een wedstrijddag of
-        een uitstap plant. Zo vergelijk je lokale wedstrijden sneller.
+      paragraph: Deze stedenpagina helpt je hardloopwedstrijden rond {label} te bekijken, inclusief nabije alternatieven die relevant zijn als je een wedstrijddag of een uitstap plant. Zo vergelijk je lokale wedstrijden sneller.
     month:
       title: '{label} wedstrijden | {site_name}'
-      meta_description: Bekijk hardloopwedstrijden in {label} in {market}. Vergelijk
-        data, afstanden, looptypes en praktische details voordat je je seizoen plant.
+      meta_description: Bekijk hardloopwedstrijden in {label} in {market}. Vergelijk data, afstanden, looptypes en praktische details voordat je je seizoen plant.
       h1: Wedstrijden in {label}
-      paragraph: Deze pagina is voor hardlopers die de kalender per maand willen zien
-        en sneller willen vergelijken wat er in {label} gebeurt. Zo beperk je de keuze
-        voordat je verder filtert op afstand, ondergrond en locatie.
+      paragraph: Deze pagina is voor hardlopers die de kalender per maand willen zien en sneller willen vergelijken wat er in {label} gebeurt. Zo beperk je de keuze voordat je verder filtert op afstand, ondergrond en locatie.
     race_type:
       title: '{label}-wedstrijden in {market} | {site_name}'
-      meta_description: Bekijk {label_lower}-wedstrijden in {market}. Vergelijk data,
-        afstanden, locaties en praktische details voordat je een wedstrijd kiest die
-        bij je past.
+      meta_description: Bekijk {label_lower}-wedstrijden in {market}. Vergelijk data, afstanden, locaties en praktische details voordat je een wedstrijd kiest die bij je past.
       h1: '{label}-wedstrijden in {market}'
-      paragraph: Deze pagina richt zich op {label_lower}-wedstrijden en geeft een
-        duidelijker overzicht wanneer het looptype even belangrijk is als de afstand.
-        Gebruik hem om opties in provincies, data en praktische details te vergelijken.
+      paragraph: Deze pagina richt zich op {label_lower}-wedstrijden en geeft een duidelijker overzicht wanneer het looptype even belangrijk is als de afstand. Gebruik hem om opties in provincies, data en praktische details te vergelijken.
     category:
       title: '{label}-wedstrijden in {market} | {site_name}'
-      meta_description: Bekijk {label}-wedstrijden in {market}. Vergelijk data, looptypes,
-        locaties en praktische details voordat je je volgende wedstrijd kiest.
+      meta_description: Bekijk {label}-wedstrijden in {market}. Vergelijk data, looptypes, locaties en praktische details voordat je je volgende wedstrijd kiest.
       h1: '{label}-wedstrijden in {market}'
-      paragraph: Deze afstand- en categoriepagina verzamelt wedstrijden die bij {label}
-        passen, zodat je relevante opties op één plek vergelijkt. Hij is bedoeld voor
-        lopers die sneller van een breed overzicht naar een korte lijst willen.
+      paragraph: Deze afstand- en categoriepagina verzamelt wedstrijden die bij {label} passen, zodat je relevante opties op één plek vergelijkt. Hij is bedoeld voor lopers die sneller van een breed overzicht naar een korte lijst willen.
     race_type_category:
       title: '{label} {secondary_label}-wedstrijden in {market} | {site_name}'
-      meta_description: Bekijk {label}-wedstrijden in {market} binnen het looptype
-        {secondary_label_lower}. Vergelijk data, locaties en praktische details voordat
-        je je volgende wedstrijd kiest.
+      meta_description: Bekijk {label}-wedstrijden in {market} binnen het looptype {secondary_label_lower}. Vergelijk data, locaties en praktische details voordat je je volgende wedstrijd kiest.
       h1: '{label}-wedstrijden in {market} ({secondary_label})'
-      paragraph: Deze pagina beperkt de kalender tot {label}-wedstrijden binnen het
-        looptype {secondary_label_lower}, wat handig is als zowel afstand als loopvorm
-        de keuze bepalen. Gebruik hem om vergelijkbare opties te bekijken voordat
-        je je inschrijft.
+      paragraph: Deze pagina beperkt de kalender tot {label}-wedstrijden binnen het looptype {secondary_label_lower}, wat handig is als zowel afstand als loopvorm de keuze bepalen. Gebruik hem om vergelijkbare opties te bekijken voordat je je inschrijft.
     race_type_county:
       title: '{secondary_label}-wedstrijden in {label} | {site_name}'
-      meta_description: Bekijk {secondary_label_lower}-wedstrijden in {label}. Vergelijk
-        data, afstanden en praktische details voordat je je volgende wedstrijd kiest.
+      meta_description: Bekijk {secondary_label_lower}-wedstrijden in {label}. Vergelijk data, afstanden en praktische details voordat je je volgende wedstrijd kiest.
       h1: '{secondary_label}-wedstrijden in {label}'
-      paragraph: Deze pagina richt zich op {secondary_label_lower}-wedstrijden in
-        {label}, zodat je relevantere opties in dezelfde provincie vergelijkt. Handig
-        wanneer zowel de regio als het looptype je shortlist bepalen.
+      paragraph: Deze pagina richt zich op {secondary_label_lower}-wedstrijden in {label}, zodat je relevantere opties in dezelfde provincie vergelijkt. Handig wanneer zowel de regio als het looptype je shortlist bepalen.
     race_type_month:
       title: '{secondary_label}-wedstrijden in {label} | {site_name}'
-      meta_description: Bekijk {secondary_label_lower}-wedstrijden in {label_lower}.
-        Vergelijk data, afstanden en praktische details terwijl je je seizoen plant.
+      meta_description: Bekijk {secondary_label_lower}-wedstrijden in {label_lower}. Vergelijk data, afstanden en praktische details terwijl je je seizoen plant.
       h1: '{secondary_label}-wedstrijden in {label}'
-      paragraph: Deze pagina verzamelt {secondary_label_lower}-wedstrijden in {label_lower}
-        voor lopers die eerst op de kalender plannen. Zo vergelijk je vergelijkbare
-        loopvormen voordat je verder filtert op plaats of afstand.
+      paragraph: Deze pagina verzamelt {secondary_label_lower}-wedstrijden in {label_lower} voor lopers die eerst op de kalender plannen. Zo vergelijk je vergelijkbare loopvormen voordat je verder filtert op plaats of afstand.
     race_type_city:
       title: '{secondary_label}-wedstrijden bij {label} | {site_name}'
-      meta_description: Bekijk {secondary_label_lower}-wedstrijden rond {label}. Vergelijk
-        data, afstanden en nabije opties voordat je je volgende wedstrijd kiest.
+      meta_description: Bekijk {secondary_label_lower}-wedstrijden rond {label}. Vergelijk data, afstanden en nabije opties voordat je je volgende wedstrijd kiest.
       h1: '{secondary_label}-wedstrijden bij {label}'
-      paragraph: Deze pagina verzamelt {secondary_label_lower}-wedstrijden rond {label},
-        zodat lokale wedstrijden sneller te vergelijken zijn. Handig als je een bepaald
-        looptype bij één stad wilt zonder de hele kalender te openen.
+      paragraph: Deze pagina verzamelt {secondary_label_lower}-wedstrijden rond {label}, zodat lokale wedstrijden sneller te vergelijken zijn. Handig als je een bepaald looptype bij één stad wilt zonder de hele kalender te openen.
 seo_generation:
   browse_model: gpt-5-mini
-  browse_system_prompt: 'Je schrijft tijdloze SEO-teksten voor indexeerbare loopkalender-pagina''s.
-    Schrijf eerst voor mensen, daarna voor zoekintentie. Geef alleen geldige JSON.
-    Houd de tekst tijdloos: noem nooit een huidig jaar, aantallen, tijdelijke claims
-    of versheid. Vermijd keyword stuffing, hype, clickbait, superlatieven en niet-verifieerbare
-    claims. Maak elke pagina duidelijk onderscheidend op basis van de routecontext.
-    Gebruik natuurlijk Belgiës dat past bij een loopkalender in België. Kies beknopte
-    titels en H1''s, metabeschrijvingen van ongeveer 120-160 tekens en een alinea
-    van 2-3 korte zinnen.'
+  browse_system_prompt: 'Je schrijft tijdloze SEO-teksten voor indexeerbare loopkalender-pagina''s. Schrijf eerst voor mensen, daarna voor zoekintentie. Geef alleen geldige JSON. Houd de tekst tijdloos: noem nooit een huidig jaar, aantallen, tijdelijke claims of versheid. Vermijd keyword stuffing, hype, clickbait, superlatieven en niet-verifieerbare claims. Maak elke pagina duidelijk onderscheidend op basis van de routecontext. Gebruik natuurlijk Belgiës dat past bij een loopkalender in België. Kies beknopte titels en H1''s, metabeschrijvingen van ongeveer 120-160 tekens en een alinea van 2-3 korte zinnen.'
   browse_guidance:
     county: De gebruiker wil wedstrijden in één provincie.
     city: De gebruiker wil wedstrijden rond een stad of een stad in de buurt.
     month: De gebruiker wil wedstrijden per maand.
     race_type: De gebruiker wil een bepaald looptype.
     category: De gebruiker wil een bepaalde afstand of wedstrijdcategorie.
-    race_type_category: De gebruiker wil een bepaalde afstand/categorie binnen één
-      looptype.
+    race_type_category: De gebruiker wil een bepaalde afstand/categorie binnen één looptype.
     race_type_county: De gebruiker wil een bepaald looptype in één provincie.
     race_type_month: De gebruiker wil een bepaald looptype in één maand.
     race_type_city: De gebruiker wil een bepaald looptype rond één stad.
@@ -604,8 +547,7 @@ newsletter_popup:
   submit_error: We konden je aanmelding nu niet opslaan. Probeer het opnieuw.
   submitting_text: Opslaan...
   success_message: Bedankt! Wedstrijdupdates zijn onderweg naar je inbox.
-  privacy_note: Nieuwe wedstrijden, datumwijzigingen en geselecteerde aanbiedingen.
-    Je kunt je altijd afmelden.
+  privacy_note: Nieuwe wedstrijden, datumwijzigingen en geselecteerde aanbiedingen. Je kunt je altijd afmelden.
   close_aria_label: Sluit aanmeldvenster
   benefits:
     new_races: Nieuwe wedstrijden als eerste
@@ -619,66 +561,54 @@ newsletter_popup:
   generic:
     eyebrow: Mis je volgende wedstrijd niet
     title: Ontvang nieuwe wedstrijden en datumwijzigingen als eerste
-    body: Meld je aan voor onze nieuwsbrief en ontvang nieuwe wedstrijden, bijgewerkte
-      data en geselecteerde tips in {country} direct in je inbox.
+    body: Meld je aan voor onze nieuwsbrief en ontvang nieuwe wedstrijden, bijgewerkte data en geselecteerde tips in {country} direct in je inbox.
   race_detail:
     eyebrow: Volg deze wedstrijd
     title: Wil je updates over {race_name}?
-    body: Meld je aan en ontvang updates over {race_name}, vergelijkbare wedstrijden
-      in {county} en belangrijke wijzigingen direct in je inbox.
+    body: Meld je aan en ontvang updates over {race_name}, vergelijkbare wedstrijden in {county} en belangrijke wijzigingen direct in je inbox.
   browse_category:
     eyebrow: Meer van de juiste wedstrijden
     title: Mis geen nieuwe {category}-wedstrijden
-    body: We sturen nieuwe {category}-wedstrijden, relevante alternatieven in de buurt
-      en belangrijke data, zodat je niet zelf hoeft te blijven zoeken.
+    body: We sturen nieuwe {category}-wedstrijden, relevante alternatieven in de buurt en belangrijke data, zodat je niet zelf hoeft te blijven zoeken.
   browse_category_type:
     eyebrow: Meer van de juiste wedstrijden
     title: Ontvang meer {race_type}-wedstrijden binnen {category}
-    body: Meld je aan en ontvang meer {race_type}-wedstrijden binnen {category}, alternatieven
-      in de buurt en datumwijzigingen direct in je inbox.
+    body: Meld je aan en ontvang meer {race_type}-wedstrijden binnen {category}, alternatieven in de buurt en datumwijzigingen direct in je inbox.
   browse_county:
     eyebrow: Lokale wedstrijden eerst
     title: Ontvang meer wedstrijden in {county}
-    body: Blijf op de hoogte van nieuwe wedstrijden, bijgewerkte data en geselecteerde
-      tips voor {county} zonder steeds de kalender te checken.
+    body: Blijf op de hoogte van nieuwe wedstrijden, bijgewerkte data en geselecteerde tips voor {county} zonder steeds de kalender te checken.
   browse_city:
     eyebrow: Lokale wedstrijden eerst
     title: Wil je meer wedstrijden in {city}?
-    body: Meld je aan en ontvang nieuwe wedstrijden, alternatieven in de buurt en
-      belangrijke data voor {city} direct in je inbox.
+    body: Meld je aan en ontvang nieuwe wedstrijden, alternatieven in de buurt en belangrijke data voor {city} direct in je inbox.
   browse_type:
     eyebrow: De juiste loopstijl
     title: Ontvang meer {race_type}-wedstrijden in je inbox
-    body: We sturen nieuwe {race_type}-wedstrijden, vergelijkbare alternatieven en
-      belangrijke data, zodat je erbij bent voordat de plaatsen vol zijn.
+    body: We sturen nieuwe {race_type}-wedstrijden, vergelijkbare alternatieven en belangrijke data, zodat je erbij bent voordat de plaatsen vol zijn.
   browse_month:
     eyebrow: Plan je seizoen
     title: Ontvang de beste wedstrijden in {month} als eerste
-    body: Als wedstrijden in {month} openen, verplaatsen of extra interessant worden,
-      hoor je het meteen in je inbox.
+    body: Als wedstrijden in {month} openen, verplaatsen of extra interessant worden, hoor je het meteen in je inbox.
   browse_neighboring:
     eyebrow: Breid je kalender uit
     title: Ontvang ook wedstrijden uit buurlanden
-    body: Meld je aan en ontvang nieuwe wedstrijden, geselecteerde tips over de grens
-      en datumwijzigingen uit {region} direct in je inbox.
+    body: Meld je aan en ontvang nieuwe wedstrijden, geselecteerde tips over de grens en datumwijzigingen uit {region} direct in je inbox.
   browse_neighboring_country:
     eyebrow: Breid je kalender uit
     title: Ontvang meer wedstrijden in {region}
-    body: We sturen nieuwe wedstrijden, datumwijzigingen en relevante alternatieven
-      in de buurt wanneer er iets interessants gebeurt in {region}.
+    body: We sturen nieuwe wedstrijden, datumwijzigingen en relevante alternatieven in de buurt wanneer er iets interessants gebeurt in {region}.
 submission_flow:
   logged_in_as: Ingelogd als organisator
   submitting_new_race: stuurt een nieuwe wedstrijd in
-  new_account_created: Om de wedstrijd te beheren moet je je e-mailadres bevestigen.
-    Er is een bevestigingslink naar het opgegeven e-mailadres gestuurd.
+  new_account_created: Om de wedstrijd te beheren moet je je e-mailadres bevestigen. Er is een bevestigingslink naar het opgegeven e-mailadres gestuurd.
   password_reset_sent: Wachtwoordreset is verstuurd. Controleer je inbox.
   unexpected_error: Er is een fout opgetreden. Probeer het opnieuw.
   processing_submission: Inzending wordt verwerkt...
   race_exists: De wedstrijd staat al in de database.
   race_submitted: De wedstrijd is ingezonden!
   submission_failed: De wedstrijd kon niet worden ingezonden. Probeer het opnieuw.
-  missing_fields: Er ontbreekt iets. Zorg dat alle verplichte velden zijn ingevuld
-    en dat er een plaats op de kaart is gekozen.
+  missing_fields: Er ontbreekt iets. Zorg dat alle verplichte velden zijn ingevuld en dat er een plaats op de kaart is gekozen.
 race_page:
   forum_section:
     title: Vragen en antwoorden
@@ -694,9 +624,7 @@ map:
   list: lijst
 forum:
   title: Forum – Praat over hardlopen en hardloopleven met andere lopers in België
-  meta_description: Praat over hardlopen en hardloopleven met andere lopers in ons
-    forum. Alles over training, wedstrijden, blessures, voeding, kleding, materiaal
-    en meer.
+  meta_description: Praat over hardlopen en hardloopleven met andere lopers in ons forum. Alles over training, wedstrijden, blessures, voeding, kleding, materiaal en meer.
   categories:
   - name: Training
     slug: training
@@ -725,8 +653,7 @@ forum:
   - name: Overig
     slug: overig
     description: Al het andere
-  empty_category_state: Nog geen threads. Start het gesprek door de eerste thread
-    te maken!
+  empty_category_state: Nog geen threads. Start het gesprek door de eerste thread te maken!
   empty_state_thread: Nog geen berichten. Wees de eerste die schrijft!
   empty_state: Nog geen berichten. Wees de eerste die schrijft!
   reply_placeholder: Schrijf je antwoord...
@@ -752,25 +679,17 @@ about_us:
   title: Over Loopwedstrijden
   meta_description: Loopwedstrijden – jouw gids voor hardlopen in België
   content:
-    intro: Welkom bij Loopwedstrijden – het meest complete platform voor hardlopers
-      in België!
-    mission: Onze missie is om het makkelijk te maken voor hardlopers om informatie
-      over wedstrijden, training en alles rond hardlopen te vinden en te delen.
-    story: Loopwedstrijden is in 2023 gestart door hardlopers voor hardlopers. We
-      zagen behoefte aan een modern, gebruiksvriendelijk platform waar de hardloopcommunity
-      samenkomt.
+    intro: Welkom bij Loopwedstrijden – het meest complete platform voor hardlopers in België!
+    mission: Onze missie is om het makkelijk te maken voor hardlopers om informatie over wedstrijden, training en alles rond hardlopen te vinden en te delen.
+    story: Loopwedstrijden is in 2023 gestart door hardlopers voor hardlopers. We zagen behoefte aan een modern, gebruiksvriendelijk platform waar de hardloopcommunity samenkomt.
     features:
     - title: Complete wedstrijdlijst
-      description: We verzamelen alle wedstrijden in België op één plek – van kleine
-        lokale loops tot grote internationale evenementen.
+      description: We verzamelen alle wedstrijden in België op één plek – van kleine lokale loops tot grote internationale evenementen.
     - title: Gedreven door de community
-      description: Ons platform wordt gedreven door hardlopers zoals jij. Iedereen
-        kan informatie over wedstrijden toevoegen en meedoen in het gesprek.
+      description: Ons platform wordt gedreven door hardlopers zoals jij. Iedereen kan informatie over wedstrijden toevoegen en meedoen in het gesprek.
     - title: Gratis tools
-      description: We bieden nuttige tools zoals tempo-omrekenaars, trainingsprogramma's
-        en routeplanning – helemaal gratis.
-    closing: We blijven het platform ontwikkelen op basis van feedback van gebruikers.
-      Heb je verbeterideeën? Neem gerust contact met ons op!
+      description: We bieden nuttige tools zoals tempo-omrekenaars, trainingsprogramma's en routeplanning – helemaal gratis.
+    closing: We blijven het platform ontwikkelen op basis van feedback van gebruikers. Heb je verbeterideeën? Neem gerust contact met ons op!
 contact:
   title: Neem contact met ons op
   meta_description: Neem contact op met Loopwedstrijden – we helpen je graag
@@ -778,7 +697,7 @@ contact:
     intro: 'We horen graag van je! Zo kun je contact met ons opnemen:'
     email:
       title: E-mail
-      address: joel@loopwedstrijden.com
+      address: loppkartan@gmail.com
       description: Op werkdagen reageren we meestal binnen 24 uur.
     social:
       title: Sociale media
@@ -788,13 +707,11 @@ contact:
       description: We waarderen alle feedback die Loopwedstrijden beter maakt.
 privacy_page:
   title: Privacybeleid
-  meta_description: Privacybeleid en informatie over hoe Loopwedstrijden persoonsgegevens
-    en cookies verwerkt.
+  meta_description: Privacybeleid en informatie over hoe Loopwedstrijden persoonsgegevens en cookies verwerkt.
   last_updated_label: Laatst bijgewerkt
   last_updated_date: 27 maart 2026
-  contact_intro: 'Voor vragen en verzoeken over privacy kun je contact met ons opnemen
-    via:'
-  contact_email: joel@loopwedstrijden.com
+  contact_intro: 'Voor vragen en verzoeken over privacy kun je contact met ons opnemen via:'
+  contact_email: loppkartan@gmail.com
   sections:
   - title: 1. Gegevens die we verzamelen
     intro: 'We verzamelen gegevens die je rechtstreeks aan ons geeft wanneer je:'
@@ -826,11 +743,9 @@ privacy_page:
     - Bezwaar te maken tegen bepaalde verwerkingen
     - Gegevensoverdraagbaarheid te vragen
   - title: 5. Neem contact met ons op
-    intro: Heb je vragen over hoe we persoonsgegevens verwerken of cookies gebruiken,
-      neem dan gerust contact met ons op.
+    intro: Heb je vragen over hoe we persoonsgegevens verwerken of cookies gebruiken, neem dan gerust contact met ons op.
 racetime_estimator_title: Schat je eindtijd in
-racetime_estimator_description: Op basis van een eerdere wedstrijd kun je je eindtijd
-  op andere afstanden inschatten.
+racetime_estimator_description: Op basis van een eerdere wedstrijd kun je je eindtijd op andere afstanden inschatten.
 known_distance_label: Kies de afstand waarop je een eerder resultaat hebt
 known_time_label: Vul je tijd in
 calculate_button_text: Bereken tijden
@@ -846,8 +761,7 @@ flat_pace_per_km_header: Min/km (vlak)
 flat_pace_per_mile_header: Min/mile (vlak)
 hill_adjustment_header: Correctie voor heuvels
 pace_calculator_title: Snelheidsomzetter
-pace_calculator_description: Een eenvoudige tool om je loopsnelheid tussen verschillende
-  eenheden om te rekenen
+pace_calculator_description: Een eenvoudige tool om je loopsnelheid tussen verschillende eenheden om te rekenen
 pace_table_header_kph: Kilometer per uur
 pace_table_header_mph: Miles per uur
 pace_table_header_min_km: Minuten per kilometer
@@ -858,17 +772,14 @@ pace_table_header_half: Halve marathon
 pace_table_header_full: Marathon
 pace_conversion_note: 1 kilometer per uur (kph) = 0,62 mile per uur (mph)
 measure_route_title: Meet je ronde
-measure_route_description: Klik op de kaart om punten langs je route te markeren.
-  De totale afstand wordt automatisch berekend.
+measure_route_description: Klik op de kaart om punten langs je route te markeren. De totale afstand wordt automatisch berekend.
 remove_last_point: Verwijder laatste punt
 clear_route: Wis route
 total_distance: Totale afstand
 training_plans:
   title: Trainingsprogramma
   description: Maak een trainingsprogramma op basis van je doel
-  disclaimer_text_tp_1: Onze trainingsprogramma's worden met AI gegenereerd en daarna
-    afgestemd op jouw doelen en wensen. Ze zijn niet gegarandeerd perfect of voor
-    iedereen geschikt.
+  disclaimer_text_tp_1: Onze trainingsprogramma's worden met AI gegenereerd en daarna afgestemd op jouw doelen en wensen. Ze zijn niet gegarandeerd perfect of voor iedereen geschikt.
   disclaimer_link_tp: Neem contact met ons op
   disclaimer_text_tp_2: als je feedback of verbeterideeën hebt.
   form:
@@ -1073,8 +984,7 @@ accessibility:
   social_youtube_label: YouTube
   social_tiktok_label: TikTok
 trending_races_title: Populaire wedstrijden nu
-trending_races_description: Dit zijn de wedstrijden die de meeste aandacht van hardlopers
-  kregen.
+trending_races_description: Dit zijn de wedstrijden die de meeste aandacht van hardlopers kregen.
 trending_races_views_last_30_days: weergaven in de afgelopen 30 dagen
 trending_races_most_viewed: Nu het populairst
 races_views: weergaven
@@ -1108,34 +1018,27 @@ view_all_races: Bekijk alle wedstrijden in
 tools_title: Tools voor je volgende wedstrijd
 home_tools:
   measure_route:
-    description: Meet een route-idee en krijg snel een afstandsindicatie voordat je
-      op pad gaat.
+    description: Meet een route-idee en krijg snel een afstandsindicatie voordat je op pad gaat.
   training_plans:
-    description: Vind trainingsprogramma's voor verschillende doelen, niveaus en wedstrijdafstanden
-      voor je volgende periode.
+    description: Vind trainingsprogramma's voor verschillende doelen, niveaus en wedstrijdafstanden voor je volgende periode.
   racetime_estimator:
-    description: Schat een realistische eindtijd op basis van eerdere resultaten en
-      vergelijk verschillende doelen.
+    description: Schat een realistische eindtijd op basis van eerdere resultaten en vergelijk verschillende doelen.
   pace_calculator:
-    description: Reken tempo, snelheid en eindtijd om op gangbare wedstrijdafstanden
-      terwijl je je training plant.
+    description: Reken tempo, snelheid en eindtijd om op gangbare wedstrijdafstanden terwijl je je training plant.
 missing_race: Mist er een wedstrijd? Voeg hem hier toe!
 add_race_mp_title: Voeg jouw wedstrijd toe
 neighboring_countries_title: Wedstrijden in België en buurlanden
 neighboring_countries_title_specific_country: Wedstrijden in {country_name}
 neighboring_countries_description: Hier staan wedstrijden die in buurlanden plaatsvinden.
-neighboring_countries_description_specific_country: Hier zetten we wedstrijden op
-  een rij die in {country_name} plaatsvinden.
+neighboring_countries_description_specific_country: Hier zetten we wedstrijden op een rij die in {country_name} plaatsvinden.
 neighboring_countries_neighbors_native: Naburige landen
 neighboring_countries_all_neighbors_native: Alle buurlanden
 section_race_card_header_nieghbors_default: België en buurlanden
 browse_neighboring:
   title: Bekijk wedstrijden in buurlanden
-  meta_description: Vind wedstrijden in buurlanden bij jou in de buurt. Blader per
-    land en ontdek loopevenementen over de grens.
+  meta_description: Vind wedstrijden in buurlanden bij jou in de buurt. Blader per land en ontdek loopevenementen over de grens.
 neighboring_races_title: Wedstrijden in buurlanden
 neighboring_countries_show_all: Toon alle
 race_page_layout_title: 'Wedstrijdpagina: {x}'
-homepage_hero_lead: Alles over hardlopen in
-homepage_hero_accent: België
-
+homepage_hero_lead: Alles over hardlopen
+homepage_hero_accent: in België
