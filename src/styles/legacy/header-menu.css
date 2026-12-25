@@ -72,6 +72,8 @@
   height: 4rem;
 }
 .home-link {
+  min-width: 0;
+  max-width: calc(100% - 14rem);
   padding-top: 0.5rem;
   color: var(--color-primary-shade);
   text-decoration: none;
@@ -82,10 +84,32 @@
   text-align: center;
   /* Center the title text */
   font-weight: 600;
-  font-size: 3.5rem;
-  /* Adjust the title size as needed */
+  font-size: clamp(2rem, 4.5vw, 3.5rem);
+  line-height: 1.05;
+  overflow-wrap: break-word;
   margin: 0;
   /* Remove default margins */
+}
+@media (max-width: 34em) {
+  .logo-container {
+    height: 4.8rem;
+    width: 4.8rem;
+    left: 0.3rem;
+  }
+  .home-link {
+    max-width: calc(100% - 11.5rem);
+  }
+  .page-name {
+    font-size: clamp(1.8rem, 5.5vw, 2.8rem);
+  }
+  .login-container {
+    width: 6rem;
+  }
+  .login-icon {
+    font-size: 3.2rem;
+    width: 3.2rem;
+    height: 3.2rem;
+  }
 }
 .main-nav-container {
   justify-content: flex-start;

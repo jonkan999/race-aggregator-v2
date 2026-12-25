@@ -106,6 +106,7 @@
   display: flex;
   flex-direction: column;
   justify-content: center;
+  min-width: 0;
   min-height: 100%;
   padding-right: 1rem;
 }
@@ -141,6 +142,7 @@
   line-height: 0.96;
   color: var(--color-primary-shade);
   text-wrap: balance;
+  overflow-wrap: break-word;
 }
 
 .home-hero__accent {
@@ -149,6 +151,7 @@
   font-size: clamp(4rem, 5.2vw, 6.6rem);
   line-height: 0.9;
   margin-top: 0.6rem;
+  overflow-wrap: break-word;
 }
 
 .home-hero__description {
