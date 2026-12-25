@@ -21,15 +21,15 @@ const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..'
 
 test('home document title keeps the full brand within the hard max', () => {
   const lead = 'Calendario de carreras en España 2027 – Ruta, trail y ultra';
-  const brand = 'CalendarioCorredores';
+  const brand = 'Calendario Carreras';
   const title = composeHomeDocumentTitle(lead, brand);
-  assert.match(title, /\| CalendarioCorredores$/);
+  assert.match(title, /\| Calendario Carreras$/);
   assert.ok(title.length <= 70, title);
-  assert.doesNotMatch(title, /CalendarioCorredor$/);
+  assert.doesNotMatch(title, /Calendario Correr$/);
 
   const pt = loadIndexYaml('pt', 'native');
   const ptTitle = homeTitle(pt, 'native');
-  assert.match(ptTitle, /\| CalendarioCorridas$/);
+  assert.match(ptTitle, /\| Calendário Corridas$/);
 });
 
 test('homepage titles do not append a second country name', () => {
