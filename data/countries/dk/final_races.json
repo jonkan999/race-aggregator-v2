@@ -4484,10 +4484,14 @@
     "nearby_cities": [
       "Hjørring"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Blandet distance",
+    "distances": "[\"21.098\"]",
+    "distance_m": [
+      21098
+    ],
+    "distance_keywords": [
+      "Halvmarathon"
+    ],
+    "distance_verbose": "Halvmarathon",
     "organizer": null,
     "contact": null,
     "website": null,
@@ -26529,6 +26533,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "race_dates_changed"
+      },
+      {
+        "at": "2026-12-25T09:35:44.539707+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
       }
     ],
     "origin_country": null,
@@ -26801,9 +26811,9 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": null,
-    "location": "P-pladsen, Overdrevsvejen, Store Dyrehave, Hillerød",
-    "latitude": 55.9127866,
-    "longitude": 12.358244,
+    "location": "Carlsbergvej 13, 3400 Hillerød",
+    "latitude": 55.928819,
+    "longitude": 12.3146394,
     "county": "Hovedstaden",
     "nearest_city": "København",
     "nearby_cities": [
@@ -26837,7 +26847,7 @@
     "race_info_url": "https://langgarverne.dk/julestjerneloebet",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Julestjerneløbet er Langgarvernes traditionsrige juleløb, som er afholdt den første søndag i december siden 1980. Der løbes i Store Dyrehave ved Hillerød ad stierne, som Christian 5. anlagde som en stjerne til sin parforcejagt. Ruterne er DAF-opmålte, og distancerne går fra gangrute og børneløb til halvmaraton. Start og mål er på den store P-plads på Overdrevsvejen.",
+    "description": "Langgarverne byder hele familien velkommen til Julestjerneløbet, som siden 1980 traditionen tro afholdes den 1. søndag i december. Løbet fin",
     "course_highlights": [
       "Stjerneformede stier i Store Dyrehave",
       "DAF-opmålte ruter op til halvmaraton",
@@ -26875,6 +26885,12 @@
     "pipeline_log": [
       {
         "at": "2026-12-18T12:50:55.344634+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      },
+      {
+        "at": "2026-12-25T09:35:44.539911+00:00",
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "race_dates_changed"
