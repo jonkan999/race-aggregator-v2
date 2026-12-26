@@ -1,7 +1,7 @@
 {
   "id": "it-unpublished",
   "market": "it",
-  "note": "Unpublished IT races and neighbour-market copies kept in Supabase (published=false, never deleted). 308 the retired page to a city page if one exists, otherwise the calendar. Hand-maintained; do not fold into merged-duplicate-races.json (that file is regenerated). tr_adventure_montecarlo_trekking: group walk, not a race, unpublished 2026-12-26 (bot session 20261226-2113).",
+  "note": "Unpublished IT races and neighbour-market copies kept in Supabase (published=false, never deleted). 308 the retired page to a city page if one exists, otherwise the calendar. Hand-maintained; do not fold into merged-duplicate-races.json (that file is regenerated). tr_adventure_montecarlo_trekking: group walk, not a race, unpublished 2026-12-26 (bot session 20261226-2113). passeggiando_con_la_befana and 44deg_stradesio: walking-only camminate a passo libero, unpublished 2026-12-26 (recheck of bot session 20261226-2113).",
   "redirects": [
     {
       "source": "/pagine-gara/tr_adventure_montecarlo_trekking",
@@ -35,6 +35,78 @@
     },
     {
       "source": "/en/race-pages/tr_adventure_montecarlo_trekking/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/passeggiando_con_la_befana",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/passeggiando_con_la_befana/",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/passeggiando_con_la_befana/:path*",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/passeggiando_con_la_befana",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/passeggiando_con_la_befana/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/passeggiando_con_la_befana/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/44deg_stradesio",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/44deg_stradesio/",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/44deg_stradesio/:path*",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/44deg_stradesio",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/44deg_stradesio/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/44deg_stradesio/:path*",
       "destination": "/en/race-calendar/",
       "permanent": true,
       "market": "it"
