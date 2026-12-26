@@ -9819,14 +9819,26 @@
       "market": "se"
     },
     {
+      "source": "/loppsidor/skarholmsloppet/:path*",
+      "destination": "/loppsidor/skarholmsloppet_stockholm/:path*",
+      "permanent": true,
+      "market": "se"
+    },
+    {
+      "source": "/en/race-pages/skarholmsloppet/:path*",
+      "destination": "/en/race-pages/skarholmsloppet_stockholm/:path*",
+      "permanent": true,
+      "market": "se"
+    },
+    {
       "source": "/loppsidor/skarholmsloppet_stockholm_stockholm/:path*",
-      "destination": "/loppsidor/skarholmsloppet/:path*",
+      "destination": "/loppsidor/skarholmsloppet_stockholm/:path*",
       "permanent": true,
       "market": "se"
     },
     {
       "source": "/en/race-pages/skarholmsloppet_stockholm_stockholm/:path*",
-      "destination": "/en/race-pages/skarholmsloppet/:path*",
+      "destination": "/en/race-pages/skarholmsloppet_stockholm/:path*",
       "permanent": true,
       "market": "se"
     },

@@ -4464,8 +4464,8 @@
   {
     "domain_name": "metropol_halvmarathon_2027",
     "name": "Metropol Halvmarathon 2027",
-    "type": "road",
-    "type_local": "Landevej",
+    "type": "other",
+    "type_local": "Andet",
     "race_dates": [
       [
         "20270309",
@@ -4475,44 +4475,52 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Hjørring, Danmark",
-    "latitude": 57.4567788,
-    "longitude": 9.995763499999999,
+    "start_time": "18:00",
+    "location": "Metropol Shoppingcenter, Østergade 30, Hjørring",
+    "latitude": 57.4574793,
+    "longitude": 9.990670099999999,
     "county": "Nordjylland",
     "nearest_city": "Hjørring",
     "nearby_cities": [
       "Hjørring"
     ],
-    "distances": "[\"21.098\"]",
+    "distances": "[\"21.1\", \"10\", \"5\"]",
     "distance_m": [
-      21098
+      21100,
+      10000,
+      5000
     ],
     "distance_keywords": [
-      "Halvmarathon"
+      "Halvmarathon",
+      "10 km",
+      "5 km"
     ],
-    "distance_verbose": "Halvmarathon",
+    "distance_verbose": "Halvmarathon, 10 km, 5 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.sportstiming.dk/event/20177",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/20177",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Metropol Halvmarathon er et indendørs løb i Metropol Shoppingcenter i Hjørring. Der løbes halvmarathon, 5 eller 10 km mellem butikkerne, og halvmarathon er 20 omgange på cirka 1050 meter. Du kan løbe alene eller som stafet med en, to eller tre venner. Ruten er tydeligt afmærket, og der er chiptidtagning.",
+    "course_highlights": [
+      "Halvmarathon, 5 eller 10 km indendørs i shoppingcentret",
+      "Omgang på cirka 1050 meter",
+      "Solo eller stafet med op til fire løbere"
+    ],
+    "additional": "Startnummerudleveringen åbner kl. 17:00 på torvet ved Kvickly. Halvmarathon og halvmarathon-stafet starter kl. 18:00, og sidste omgang skal være påbegyndt senest kl. 21:15.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/20177"
     ],
@@ -4526,7 +4534,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261225"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "mudrace_dark_edition_aalborg_2027",
@@ -7267,71 +7275,6 @@
     "content_changed_at": "20261225"
   },
   {
-    "domain_name": "martinsen_midtjysk_mini_major_2027",
-    "name": "Martinsen Midtjysk Mini Major 2027",
-    "type": "road",
-    "type_local": "Landevej",
-    "race_dates": [
-      [
-        "20270418",
-        "20270418"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Midtjysk, Danmark",
-    "latitude": 56.26392,
-    "longitude": 9.501785,
-    "county": "Midtjylland",
-    "nearest_city": "Silkeborg",
-    "nearby_cities": [
-      "Silkeborg",
-      "Herning",
-      "Randers"
-    ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Blandet distance",
-    "organizer": null,
-    "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://www.sportstiming.dk/event/19930"
-    ],
-    "consolidated_ids": [
-      "f1ae9270-4076-4be6-90e1-16c449f0d024"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261114",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
-  },
-  {
     "domain_name": "trails_boserup_skov_2027",
     "name": "TRAILS - Boserup Skov 2027",
     "type": "trail",
@@ -7795,48 +7738,49 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Thisted, Danmark",
-    "latitude": 56.959168,
-    "longitude": 8.703491999999999,
+    "start_time": "05:00",
+    "location": "Løkken",
+    "latitude": 57.37067729999999,
+    "longitude": 9.717484599999999,
     "county": "Nordjylland",
-    "nearest_city": "Aalborg",
-    "nearby_cities": [],
-    "distances": "[\"580\", \"462\", \"440\", \"220\", \"130\", \"100\"]",
+    "nearest_city": "Hjørring",
+    "nearby_cities": [
+      "Hjørring",
+      "Aalborg"
+    ],
+    "distances": "[\"100\"]",
     "distance_m": [
-      580000,
-      462000,
-      440000,
-      220000,
-      130000,
       100000
     ],
     "distance_keywords": [
-      "200 miles",
       "50 miles"
     ],
-    "distance_verbose": "580 km, 462 km, 440 km, 220 km, 130 km, 100 km",
+    "distance_verbose": "100 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.sportstiming.dk/event/18432",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "850 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/18432",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Dirty Jutland er en gravel- og motionsoplevelse på den jyske vestkyst med alle ruter i mål i Skagen. I 2027 får eventet premiere på THE DIRT100, et trailløb på 100 km fra Løkken til Skagen. Over 75 procent af ruterne går på grusveje og stier gennem noget af Danmarks flotteste natur. Ruten følges med GPS.",
+    "course_highlights": [
+      "THE DIRT100: 100 km trailløb fra Løkken til Skagen",
+      "Over 75 procent grusveje og stier",
+      "Mål i Skagen"
+    ],
+    "additional": "THE DIRT100 starter kl. 05:00 i Løkken og koster 850 kr. Der er 100 billetter. Målzonen lukker kl. 23:59, men arrangøren venter altid på de sidste. De øvrige ruter er for cykler.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/18432"
     ],
@@ -7850,7 +7794,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261225"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "egeskov_slotslob_2027",
@@ -8748,74 +8692,6 @@
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261225"
-  },
-  {
-    "domain_name": "baltic_x_coast_run_2027",
-    "name": "BALTIC X COAST RUN 2027",
-    "type": "road",
-    "type_local": "Landevej",
-    "race_dates": [
-      [
-        "20270508",
-        "20270508"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Ostseebad Binz, Binz, Germany",
-    "latitude": 54.401934,
-    "longitude": 13.611146,
-    "county": null,
-    "nearest_city": "Næstved",
-    "nearby_cities": [],
-    "distances": "[\"23\", \"11\", \"5\"]",
-    "distance_m": [
-      23000,
-      11000,
-      5000
-    ],
-    "distance_keywords": [
-      "10 km",
-      "5 km"
-    ],
-    "distance_verbose": "23 km, 11 km, 5 km",
-    "organizer": null,
-    "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://www.sportstiming.dk/event/18495"
-    ],
-    "consolidated_ids": [
-      "f790e1da-30bc-4ac4-93b7-4015cb3f7be0"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20260914",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null,
-    "content_changed_at": "20260914"
   },
   {
     "domain_name": "lillebaelt_halvmarathon_2027",
@@ -9768,8 +9644,8 @@
   {
     "domain_name": "ikea_runden_kobenhavn_2027",
     "name": "IKEA Runden København 2027",
-    "type": "road",
-    "type_local": "Landevej",
+    "type": "other",
+    "type_local": "Andet",
     "race_dates": [
       [
         "20270521",
@@ -9779,51 +9655,53 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "København V, Copenhagen, Danmark",
-    "latitude": 55.6742667,
-    "longitude": 12.564137,
+    "start_time": "21:30",
+    "location": "IKEA København",
+    "latitude": 55.6637469,
+    "longitude": 12.5613038,
     "county": "Hovedstaden",
     "nearest_city": "København",
     "nearby_cities": [
       "København",
       "Roskilde"
     ],
-    "distances": "[\"21.1\", \"16\", \"10.2\", \"5.8\", \"1.4\"]",
+    "distances": "[\"21.1\", \"16\", \"10.2\", \"1.46\"]",
     "distance_m": [
       21100,
       16000,
       10200,
-      5800,
-      1400
+      1460
     ],
     "distance_keywords": [
       "Halvmarathon",
-      "10 km",
-      "5 km"
+      "10 km"
     ],
-    "distance_verbose": "Halvmarathon, 16 km, 10.2 km, 5.8 km, 1.4 km",
-    "organizer": null,
+    "distance_verbose": "Halvmarathon, 16 km, 10.2 km, 1.46 km",
+    "organizer": "Bridgerunner",
     "contact": null,
-    "website": null,
+    "website": "https://www.sportstiming.dk/event/18914",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "125-195 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/18914",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "IKEA Runden København er et aftenløb gennem IKEA Københavns udstillinger og lagerområder. Ruten er en omgang på 1,46 km, og du vælger mellem halvmarathon, 16 km, 10,2 km eller SmåLand Runden for børn op til 12 år med voksne. Der er musik, lyseffekter og et festområde foran varehuset. Det er et rent løbe-event uden gang.",
+    "course_highlights": [
+      "Omgange på 1,46 km gennem varehus og lager",
+      "Halvmarathon, 16 km og 10,2 km",
+      "SmåLand Runden for børn med voksne"
+    ],
+    "additional": "Familiestarten går kl. 21:00 for 250 børn op til 12 år og deres voksne, og de voksne løbere starter kl. 21:30 i mindre grupper (500 pladser). Pris fra 195 kr for voksne og 125 kr for børn. Eventet lukker efter 3 timer, og du indtaster selv din tid på Sportstiming bagefter.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/18914"
     ],
@@ -9837,7 +9715,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20260914"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "nordthy_lobet_2027",
@@ -9908,8 +9786,8 @@
   {
     "domain_name": "purepower_backyard_viborg_15_timer",
     "name": "PurePower Backyard Viborg - 15 timer",
-    "type": "road",
-    "type_local": "Landevej",
+    "type": "backyard",
+    "type_local": "Backyard Ultra",
     "race_dates": [
       [
         "20270522",
@@ -9919,41 +9797,50 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Viborg, Danmark",
-    "latitude": 56.45202699999999,
-    "longitude": 9.396347,
+    "start_time": "08:00",
+    "location": "Viborg Idrætshøjskole, Viborg",
+    "latitude": 56.4411225,
+    "longitude": 9.4227774,
     "county": "Midtjylland",
     "nearest_city": "Silkeborg",
     "nearby_cities": [
       "Silkeborg",
       "Randers"
     ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Blandet distance",
-    "organizer": null,
+    "distances": "[\"100\", \"6.7\"]",
+    "distance_m": [
+      100000,
+      6700
+    ],
+    "distance_keywords": [
+      "50 miles"
+    ],
+    "distance_verbose": "100 km, 6.7 km",
+    "organizer": "Viborg Backyard",
     "contact": null,
-    "website": null,
+    "website": "https://www.sportstiming.dk/event/19505",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/19505",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "PurePower Backyard Viborg er et backyard-løb arrangeret af Viborg Backyard med PurePower som hovedsponsor. Hver time starter en ny omgang på 6,7 km, og du har 59 minutter og 59 sekunder til at gennemføre den. Løbet har maksimalt 15 omgange, og gennemfører du alle, har du løbet over 100 km. Start og mål ligger ved Viborg Idrætshøjskole ud mod Søndersø og Nordisk Park.",
+    "course_highlights": [
+      "6,7 km omgang med ca. 50 højdemeter",
+      "Maksimalt 15 omgange, første start kl. 8.00",
+      "Start og mål ved Søndersø og Nordisk Park"
+    ],
+    "additional": "Der er campområde til familie, venner og hjælpere, og alle løbere får en speciallavet medalje.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/19505"
     ],
@@ -9967,7 +9854,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "au_run_2027",
@@ -10043,8 +9930,8 @@
   {
     "domain_name": "ballerupbiatlon_skiskydning_i_lobesko_2027",
     "name": "BallerupBiatlon - Skiskydning i løbesko 2027",
-    "type": "road",
-    "type_local": "Landevej",
+    "type": "other",
+    "type_local": "Andet",
     "race_dates": [
       [
         "20270522",
@@ -10059,7 +9946,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Ballerup, Danmark",
+    "location": "Ballerup",
     "latitude": 55.724508,
     "longitude": 12.354765,
     "county": "Hovedstaden",
@@ -10076,25 +9963,29 @@
     "distance_verbose": "7.5 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.sportstiming.dk/event/20561",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "150-330 kr",
     "price_tiers": [],
-    "registration_close_date": null,
+    "registration_close_date": "20270514",
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/20561",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "BallerupBiatlon er skiskydning i løbesko, hvor skiene er skiftet ud med løb, mens skydningen er som i rigtig skiskydning. Lørdag den 22. maj 2027 er der DM for øvede biatleter fra kl. 12.00, og søndag den 23. maj er der åben enkeltstart med introklasser fra kl. 8.40. Alle løber 5 x 1,5 km med skydning og strafrunder på 70 m. Introklasserne er for nye deltagere og inkluderer instruktion, lån af våben og ammunition.",
+    "course_highlights": [
+      "5 x 1,5 km løb med fire skydninger",
+      "Strafrunder på 70 m",
+      "Introklasser for nybegyndere og DM for øvede"
+    ],
+    "additional": "Intro koster 330 kr inklusive ammunition, øvede 150 kr. Online tilmelding senest fredag den 14. maj 2027 kl. 19.00, maks. 200 deltagere i intro.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/20561"
     ],
@@ -10108,7 +9999,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "damhuslobet_2027",
@@ -10124,10 +10015,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Rødovre, Danmark",
-    "latitude": 55.673514,
-    "longitude": 12.465726,
+    "start_time": "10:00",
+    "location": "Damhussøen, Rødovre",
+    "latitude": 55.67702,
+    "longitude": 12.476133,
     "county": "Hovedstaden",
     "nearest_city": "København",
     "nearby_cities": [
@@ -10145,27 +10036,31 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km, 3.5 km",
-    "organizer": null,
+    "organizer": "Scleroseforeningen",
     "contact": null,
-    "website": null,
+    "website": "https://www.scleroseforeningen.dk/yougo/damhusloebet/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.scleroseforeningen.dk/yougo/damhusloebet/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Damhusløbet er et motionsløb rundt om Damhussøen, arrangeret af Scleroseforeningen, og en del af deltagergebyret går til forskning i sclerose. Du kan løbe 5 km eller 10 km rundt om Damhussøen og Damhusengen, og der er også et børneløb og en gårute på 3,5 km. Start og mål er ved hjørnet tættest på Damhuskroen, og stævnepladsen ligger på Damhustorvet med aktiviteter, musik og mad.",
+    "course_highlights": [
+      "10 km er to omgange rundt om Damhussøen og -engen",
+      "Børneløb og gårute på 3,5 km kl. 10, 5 km kl. 11 og 10 km kl. 12",
+      "Stævneplads på Damhustorvet"
+    ],
+    "additional": "Som deltager får du en personlig indsamlingsside, som du frivilligt kan dele med dit netværk.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/20372"
     ],
@@ -10179,7 +10074,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "starpace_2027_powered_by_state",
@@ -10196,9 +10091,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Østerbro, Copenhagen, Danmark",
-    "latitude": 55.70912939999999,
-    "longitude": 12.5774444,
+    "location": "Kastellet, København",
+    "latitude": 55.6914326,
+    "longitude": 12.5949737,
     "county": "Hovedstaden",
     "nearest_city": "København",
     "nearby_cities": [
@@ -10215,25 +10110,29 @@
     "distance_verbose": "Halvmarathon",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.sportstiming.dk/event/18531",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/18531",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "StarPace er et halvmaraton i og omkring Kastellet i København med fokus på den fælles løbeoplevelse. Ruten består af 5 ydre og derefter 5 indre omgange, rundt på volden, uden om voldgraven og gennem havnemiljøet ved Langelinie, som er afspærret for trafik. Start og mål er på Kirkepladsen i Kastellet, og du vælger startgruppe efter dit eget tempo. Der er max. 2.000 startnumre.",
+    "course_highlights": [
+      "Rundstrækning med ydre og indre omgange i Kastellet",
+      "Langelinie afspærret for trafik",
+      "Rutelængde verificeret af Dansk Atletik"
+    ],
+    "additional": "Startnummer og CRAFT T-shirt sendes til dig, og alle får medalje, online diplom og gratis fotopakke. Der er energi- og sportsdrik fra STATE på ruten.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/18531"
     ],
@@ -10247,7 +10146,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20260914"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "guf_kugler_lobet_nibe",
@@ -10264,9 +10163,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Nibe, Aalborg Municipality, Danmark",
-    "latitude": 56.982526,
-    "longitude": 9.63994,
+    "location": "Guf & Kugler, Nibe",
+    "latitude": 56.9878966,
+    "longitude": 9.635377199999999,
     "county": "Nordjylland",
     "nearest_city": "Aalborg",
     "nearby_cities": [
@@ -10285,27 +10184,31 @@
       "5 km"
     ],
     "distance_verbose": "Halvmarathon, 10 km, 5 km, 2.5 km",
-    "organizer": null,
+    "organizer": "Guf & Kugler",
     "contact": null,
-    "website": null,
+    "website": "https://www.sportstiming.dk/event/20041",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/20041",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Guf & Kugler Løbet er et løb med is ved Limfjorden i Nibe, hvor start og mål ligger ved Guf & Kugler. Du kan vælge halvmaraton eller 10, 5 eller 2,5 km som løb eller gang. Ruten er en 1,25 km lang omgang, så du passerer det festlige målområde flere gange. Løbet lukker efter 3 timer for alle distancer.",
+    "course_highlights": [
+      "Omgange på 1,25 km med tydelig afmærkning",
+      "Halvmaraton, 10 km, 5 km og 2,5 km",
+      "Start og mål ved Guf & Kugler i Nibe"
+    ],
+    "additional": "Alle deltagere får medalje og en særlig event-is, og 25 % rabat på is hos Guf & Kugler på løbsdagen.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/20041"
     ],
@@ -10319,7 +10222,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261127"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "ditur_gadelob_2027",
@@ -10336,9 +10239,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Aarhus C, Aarhus, Danmark",
-    "latitude": 56.14666570000001,
-    "longitude": 10.203769,
+    "location": "Ingerslevs Boulevard, Frederiksbjerg, Aarhus",
+    "latitude": 56.1443965,
+    "longitude": 10.1949635,
     "county": "Midtjylland",
     "nearest_city": "Aarhus",
     "nearby_cities": [
@@ -10354,27 +10257,31 @@
       "5 km"
     ],
     "distance_verbose": "5 km",
-    "organizer": null,
+    "organizer": "Aarhus 1900 Atletik og Løb og Ditur",
     "contact": null,
-    "website": null,
+    "website": "https://www.ditur.dk/ditur-gadelob",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.ditur.dk/ditur-gadelob",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Ditur Gadeløb er et 5 km gadeløb på Frederiksbjerg i Aarhus, arrangeret af Aarhus 1900 Atletik og Løb og Ditur. Løbet afvikles over fem timer i flere heats, og ruten er 4 omgange rundt om Ingerslevs Boulevard. Ruten er flad, officielt opmålt og indgår i Global Calendar, og i 2026 blev der sat dansk rekord på 5 km landevej. Inden løbet er der foreningsdag og skoleløb for børn i lokalområdet.",
+    "course_highlights": [
+      "Flad 5 km rute på 4 omgange",
+      "Officielt opmålt rute",
+      "Eventplads på Ingerslevs Torv fra kl. 16"
+    ],
+    "additional": "Der er pacere på ruten og en samlet præmiesum på 100.000 kr, hvor alle deltagere er med i lodtrækningen.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/19059"
     ],
@@ -10388,7 +10295,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20260914"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "peder_skram_lobet_2027",
@@ -10405,7 +10312,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Østbirk, Danmark",
+    "location": "Østbirk",
     "latitude": 55.968146,
     "longitude": 9.751776,
     "county": "Midtjylland",
@@ -10431,25 +10338,29 @@
     "distance_verbose": "Halvmarathon, 10 km, 5 km, 2.5 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.sportstiming.dk/event/18383",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/18383",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Peder Skram Løbet er Østbirks årlige løbeevent med ruter i og omkring byen. Du kan vælge mellem 2,5 km, 5 km, 10 km og halvmaraton på 21,1 km. De korte distancer passer til børn, familier og begyndere, og her må man deltage med barnevogn eller løbevogn. De længere ruter går ud i landskabet omkring Østbirk på en blanding af asfalt, grus og naturstier, og halvmaratonruten kommer forbi den genfundne bro.",
+    "course_highlights": [
+      "Halvmaraton forbi den genfundne bro",
+      "Blanding af asfalt, grus og naturstier",
+      "Ruter opkaldt efter Peder Skrams liv"
+    ],
+    "additional": "Ruterne er tydeligt afmærket, og der er depoter med væske og energi på udvalgte distancer.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/18383"
     ],
@@ -10463,7 +10374,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "hjoggen_i_love_running",
@@ -10972,45 +10883,49 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Odense C, Odense, Danmark",
-    "latitude": 55.394761,
-    "longitude": 10.3834039,
+    "location": "Munke Mose, Odense",
+    "latitude": 55.3912014,
+    "longitude": 10.386915,
     "county": "Syddanmark",
     "nearest_city": "Odense",
     "nearby_cities": [
       "Odense",
       "Svendborg"
     ],
-    "distances": "[\"21.1\", \"2.4\"]",
+    "distances": "[\"21.1\", \"2.5\"]",
     "distance_m": [
       21100,
-      2400
+      2500
     ],
     "distance_keywords": [
       "Halvmarathon"
     ],
-    "distance_verbose": "Halvmarathon, 2.4 km",
-    "organizer": null,
+    "distance_verbose": "Halvmarathon, 2.5 km",
+    "organizer": "Den selvejende institution H. C. Andersen Marathon",
     "contact": null,
-    "website": null,
+    "website": "https://hcamarathon.dk/odensecityhalf/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "300-475 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://hcamarathon.dk/odensecityhalf/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Odense City Half er et forårsløb i Odense med halvmaraton på 21,1 km og et børneløb på 2,5 km. Halvmaratonruten er flad og hurtig og løbes på en 5 km rundstrækning gennem Odenses centrum. Løberne passerer flere gange gennem Munke Mose, hvor der er musik og stemning før, under og efter løbet. Løbet arrangeres af den selvejende institution H. C. Andersen Marathon.",
+    "course_highlights": [
+      "Flad og hurtig halvmaratonrute",
+      "5 km rundstrækning gennem centrum",
+      "Flere passager af Munke Mose"
+    ],
+    "additional": "Halvmaraton koster 475 kr fra 4. januar 2027 (375 kr indtil 3. januar), børneløbet 125 kr. Alle der gennemfører får medalje.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/18624"
     ],
@@ -11024,82 +10939,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20260914"
-  },
-  {
-    "domain_name": "tranbjerg_lobet_2027",
-    "name": "Tranbjerg Løbet 2027",
-    "type": "road",
-    "type_local": "Landevej",
-    "race_dates": [
-      [
-        "20270601",
-        "20270601"
-      ],
-      [
-        "20270608",
-        "20270608"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Tranbjerg J, Aarhus Municipality, Danmark",
-    "latitude": 56.0928739,
-    "longitude": 10.1347332,
-    "county": "Midtjylland",
-    "nearest_city": "Aarhus",
-    "nearby_cities": [
-      "Aarhus",
-      "Horsens",
-      "Silkeborg"
-    ],
-    "distances": "[\"10\", \"5\"]",
-    "distance_m": [
-      10000,
-      5000
-    ],
-    "distance_keywords": [
-      "10 km",
-      "5 km"
-    ],
-    "distance_verbose": "10 km, 5 km",
-    "organizer": null,
-    "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://www.sportstiming.dk/event/20014"
-    ],
-    "consolidated_ids": [
-      "f9adee26-ff25-4e7c-b478-eb4f8891ef0a"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261024",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null,
-    "content_changed_at": "20261225"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "red_horse_midsommerstafetten_2027",
@@ -11254,54 +11094,59 @@
       [
         "20270606",
         "20270606"
-      ],
-      [
-        "20270612",
-        "20270612"
       ]
     ],
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Allerød, Danmark",
-    "latitude": 55.8684723,
-    "longitude": 12.3429773,
+    "location": "Hillerød",
+    "latitude": 55.927909,
+    "longitude": 12.300806,
     "county": "Hovedstaden",
     "nearest_city": "København",
     "nearby_cities": [
       "København",
       "Roskilde"
     ],
-    "distances": "[\"21.098\"]",
+    "distances": "[\"21.1\", \"10\", \"4\", \"2\"]",
     "distance_m": [
-      21098
+      21100,
+      10000,
+      4000,
+      2000
     ],
     "distance_keywords": [
-      "Halvmarathon"
+      "Halvmarathon",
+      "10 km",
+      "5 km"
     ],
-    "distance_verbose": "Halvmarathon",
-    "organizer": null,
+    "distance_verbose": "Halvmarathon, 10 km, 4 km, 2 km",
+    "organizer": "HVRunners",
     "contact": null,
-    "website": null,
+    "website": "https://www.hvrunners.dk/klub/hvrunners/sider/tilmeld-dig-hillerod-halvmaraton",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.hvrunners.dk/klub/hvrunners/sider/tilmeld-dig-hillerod-halvmaraton",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Hillerød Halvmaraton arrangeres af HVRunners og løbes for tredje gang i 2027. Ruten går gennem Frederiksborg Slots gårdsplads og forbi Hillerød Rådhus, Frederiksbro, Slotsgade, Torvet, Slotsparken og Strødam Naturreservat. Ud over halvmaraton er der en 10 km rute og børneløb på 2 km og 4 km. Både 21,1 km og 10 km er AIMS-opmålt og løbes på asfalt på en let kuperet rute.",
+    "course_highlights": [
+      "Gennem Frederiksborg Slots ydre slotsgård og forbi Neptunspringvandet",
+      "AIMS-opmålte ruter på 21,1 km og 10 km",
+      "Pacere fra 1:30 til 2:20 på halvmaraton"
+    ],
+    "additional": "Tidsgrænsen er 3 timer på halvmaraton og 1,5 time på 10 km. Der er pengepræmier til de tre hurtigste kvinder og mænd på halvmaraton. Børneløbene på 2 km og 4 km for 6-16 årige starter kl. 9.30 på en 1 km rundstrækning uden trafik.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/18775",
       "https://www.sportstiming.dk/event/18484"
@@ -11316,7 +11161,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20260914"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "kolding_half_2027",
@@ -11333,7 +11178,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Kolding, Danmark",
+    "location": "Kolding",
     "latitude": 55.495973,
     "longitude": 9.4730519,
     "county": "Syddanmark",
@@ -11342,39 +11187,44 @@
       "Kolding",
       "Vejle"
     ],
-    "distances": "[\"21.1\", \"10\", \"5\"]",
+    "distances": "[\"21.098\", \"10\", \"5\", \"1.609\"]",
     "distance_m": [
-      21100,
+      21098,
       10000,
-      5000
+      5000,
+      1609
     ],
     "distance_keywords": [
       "Halvmarathon",
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "Halvmarathon, 10 km, 5 km",
-    "organizer": null,
+    "distance_verbose": "Halvmarathon, 10 km, 5 km, 1.61 km",
+    "organizer": "KriXrun, Kolding KFUM Atletik & Motion og SDU",
     "contact": null,
-    "website": null,
+    "website": "https://koldinghalf.dk/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://koldinghalf.dk/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Kolding Half er et halvmaraton gennem hjertet af Kolding, arrangeret af KriXrun, Kolding KFUM Atletik & Motion og SDU. Ruten starter ved Campus Kolding og fører mod Slotssøen med udsigt til Koldinghus, inden opløbet med udsigt over Kolding Fjord. Ruten er let kuperet og byder på stor opbakning fra publikum. Ud over halvmaraton kan du løbe 10 km, 5 km eller 1 mil, og 5 km og 1 mil kan også gås.",
+    "course_highlights": [
+      "Start ved Campus Kolding og udsigt til Koldinghus ved Slotssøen",
+      "Opløb med udsigt over Kolding Fjord",
+      "Distancer fra 1 mil til halvmaraton"
+    ],
+    "additional": "Der er børneløb for børn mellem 0 og 8 år med plads til maksimalt 400 deltagere. Købte startnumre refunderes ikke, men de kan overdrages til en anden løber.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/18415"
     ],
@@ -11388,7 +11238,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20260914"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "alt_for_damernes_kvindelob_27_kobenhavn",
@@ -11403,23 +11253,15 @@
       [
         "20270607",
         "20270607"
-      ],
-      [
-        "20270613",
-        "20270613"
-      ],
-      [
-        "20270614",
-        "20270614"
       ]
     ],
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "København S, Copenhagen, Danmark",
-    "latitude": 55.6508754,
-    "longitude": 12.5991891,
+    "location": "København S",
+    "latitude": 55.6760968,
+    "longitude": 12.5683371,
     "county": "Hovedstaden",
     "nearest_city": "København",
     "nearby_cities": [
@@ -11436,27 +11278,31 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "ALT for damernes",
     "contact": null,
-    "website": null,
+    "website": "https://www.sportstiming.dk/event/20087",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "249-429 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/20087",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "ALT for damernes Kvindeløb i København er et løb for kvinder i alle aldre, hvor man kan løbe eller gå. Fokus er på fællesskab frem for præstation, og du vælger selv dit tempo og din distance. I start- og målområdet er der musik, aktiviteter og forkælelse. Du kan tilbringe dagen sammen med veninder, kolleger, søstre eller mor.",
+    "course_highlights": [
+      "Løb eller gå i dit eget tempo",
+      "Start- og målområde med musik og aktiviteter",
+      "Billet med eller uden løbe-T-shirt og goodiebag"
+    ],
+    "additional": "Du kan vælge en billet med kun startnummer eller Hele Pakken med T-shirt og goodiebag. Der kan også købes en pilatestime som tilkøb.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/20305",
       "https://www.sportstiming.dk/event/20304",
@@ -11472,7 +11318,84 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261120"
+    "content_changed_at": "20261226"
+  },
+  {
+    "domain_name": "tranbjerg_lobet_2027",
+    "name": "Tranbjerg Løbet 2027",
+    "type": "road",
+    "type_local": "Landevej",
+    "race_dates": [
+      [
+        "20270608",
+        "20270608"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": null,
+    "location": "Tranbjerg",
+    "latitude": 56.0928739,
+    "longitude": 10.1347332,
+    "county": "Midtjylland",
+    "nearest_city": "Aarhus",
+    "nearby_cities": [
+      "Aarhus",
+      "Horsens",
+      "Silkeborg"
+    ],
+    "distances": "[\"10\", \"7.5\", \"5\", \"2.5\"]",
+    "distance_m": [
+      10000,
+      7500,
+      5000,
+      2500
+    ],
+    "distance_keywords": [
+      "10 km",
+      "5 km"
+    ],
+    "distance_verbose": "10 km, 7.5 km, 5 km, 2.5 km",
+    "organizer": "Tranbjerg Løber",
+    "contact": null,
+    "website": "https://www.sportstiming.dk/event/20014",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": "100-125 kr",
+    "price_tiers": [],
+    "registration_close_date": "20270606",
+    "registration_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/20014",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Tranbjerg Løbet er et hyggeligt motionsløb arrangeret af løbeklubben Tranbjerg Løber. Du kan løbe 2,5 km, 5 km, 7,5 km eller 10 km på en ottetalsrute, eller gå 5 eller 10 km. Ruten går på både grus- og asfaltstier, og du passerer målområdet for hver runde, hvor du selv bestemmer, om du vil fortsætte. Der er børneløb på 2,5 og 5 km for børn under 13 år.",
+    "course_highlights": [
+      "Ottetalsrute på grus og asfalt",
+      "Vælg selv antal runder op til 10 km",
+      "Klassekonkurrence i børneløbet"
+    ],
+    "additional": "Tilmelding koster 100 kr for voksne og 50 kr for børn frem til søndag den 6. juni 2027 kl. 23.59. Eftertilmelding på dagen fra kl. 17 koster 125 kr og 75 kr. Maks. 400 voksne og 200 børn.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": false,
+    "supplied_fields": [],
+    "is_series": false,
+    "max_description_relevance": 0.9,
+    "sources": [
+      "https://www.sportstiming.dk/event/20014"
+    ],
+    "consolidated_ids": [
+      "f9adee26-ff25-4e7c-b478-eb4f8891ef0a"
+    ],
+    "supplied_ids": [],
+    "supplied_at": null,
+    "created_date": "20261024",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null,
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "jellinglobet_2027",
@@ -11489,7 +11412,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Jelling, Vejle Municipality, Danmark",
+    "location": "Jelling",
     "latitude": 55.753119,
     "longitude": 9.4168679,
     "county": "Syddanmark",
@@ -11512,25 +11435,28 @@
     "distance_verbose": "Halvmarathon, 10 km, 7.7 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.sportstiming.dk/event/20407",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.sportstiming.dk/event/20407",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "Jellingløbet er et motionsløb i Jelling for alle aldre og ambitioner. Der er mange ruter at vælge imellem, så du kan både gå og løbe. Løbet er også en hyggelig aften på pladsen, hvor familien er velkommen som heppekor. Efter løbet kan du forudbestille sandwich og sodavand ved tilmeldingen.",
+    "course_highlights": [
+      "Mange ruter for både gående og løbere",
+      "Hyggelig aften på pladsen med familien som heppekor"
+    ],
+    "additional": "Ønsker I en agentadgang til samlet tilmelding, kan I skrive til arrangøren, som sender en kode.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sportstiming.dk/event/20407"
     ],
@@ -11544,7 +11470,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20261226"
   },
   {
     "domain_name": "gladsaxe_lobet_2027",
