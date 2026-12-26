@@ -1,0 +1,43 @@
+{
+  "id": "it-unpublished",
+  "market": "it",
+  "note": "Unpublished IT races and neighbour-market copies kept in Supabase (published=false, never deleted). 308 the retired page to a city page if one exists, otherwise the calendar. Hand-maintained; do not fold into merged-duplicate-races.json (that file is regenerated). tr_adventure_montecarlo_trekking: group walk, not a race, unpublished 2026-12-26 (bot session 20261226-2113).",
+  "redirects": [
+    {
+      "source": "/pagine-gara/tr_adventure_montecarlo_trekking",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/tr_adventure_montecarlo_trekking/",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/tr_adventure_montecarlo_trekking/:path*",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/tr_adventure_montecarlo_trekking",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/tr_adventure_montecarlo_trekking/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/tr_adventure_montecarlo_trekking/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    }
+  ]
+}
