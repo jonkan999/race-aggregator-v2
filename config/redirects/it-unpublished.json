@@ -1,7 +1,7 @@
 {
   "id": "it-unpublished",
   "market": "it",
-  "note": "Unpublished IT races and neighbour-market copies kept in Supabase (published=false, never deleted). 308 the retired page to a city page if one exists, otherwise the calendar. Hand-maintained; do not fold into merged-duplicate-races.json (that file is regenerated). tr_adventure_montecarlo_trekking: group walk, not a race, unpublished 2026-12-26 (bot session 20261226-2113). passeggiando_con_la_befana and 44deg_stradesio: walking-only camminate a passo libero, unpublished 2026-12-26 (recheck of bot session 20261226-2113).",
+  "note": "Unpublished IT races and neighbour-market copies kept in Supabase (published=false, never deleted). 308 the retired page to a city page if one exists, otherwise the calendar. Hand-maintained; do not fold into merged-duplicate-races.json (that file is regenerated). tr_adventure_montecarlo_trekking: group walk, not a race, unpublished 2026-12-26 (bot session 20261226-2113). passeggiando_con_la_befana and 44deg_stradesio: walking-only camminate a passo libero, unpublished 2026-12-26 (recheck of bot session 20261226-2113). la_lucciolata, 4deg_befana_family_run, 38deg_caminada_de_baco and warm_up_to_montefortiana: walking-only, unpublished 2026-12-26 (bot session 20261226-2135).",
   "redirects": [
     {
       "source": "/pagine-gara/tr_adventure_montecarlo_trekking",
@@ -107,6 +107,150 @@
     },
     {
       "source": "/en/race-pages/44deg_stradesio/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/la_lucciolata",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/la_lucciolata/",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/la_lucciolata/:path*",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/la_lucciolata",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/la_lucciolata/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/la_lucciolata/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/4deg_befana_family_run",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/4deg_befana_family_run/",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/4deg_befana_family_run/:path*",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/4deg_befana_family_run",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/4deg_befana_family_run/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/4deg_befana_family_run/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/38deg_caminada_de_baco",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/38deg_caminada_de_baco/",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/38deg_caminada_de_baco/:path*",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/38deg_caminada_de_baco",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/38deg_caminada_de_baco/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/38deg_caminada_de_baco/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/warm_up_to_montefortiana",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/warm_up_to_montefortiana/",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/pagine-gara/warm_up_to_montefortiana/:path*",
+      "destination": "/calendario-gare/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/warm_up_to_montefortiana",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/warm_up_to_montefortiana/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "it"
+    },
+    {
+      "source": "/en/race-pages/warm_up_to_montefortiana/:path*",
       "destination": "/en/race-calendar/",
       "permanent": true,
       "market": "it"
