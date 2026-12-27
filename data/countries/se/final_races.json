@@ -7271,7 +7271,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261226"
+    "content_changed_at": "20261227"
   },
   {
     "domain_name": "ellandaloppet",
@@ -11799,7 +11799,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261226"
+    "content_changed_at": "20261227"
   },
   {
     "domain_name": "brakneans_dalgang_25_k",
@@ -11956,7 +11956,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261226"
+    "content_changed_at": "20261227"
   },
   {
     "domain_name": "vildmarksleden_100_miles",
@@ -19474,7 +19474,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261226"
+    "content_changed_at": "20261227"
   },
   {
     "domain_name": "skatas_ryggar",
@@ -20524,7 +20524,9 @@
       "additional",
       "description",
       "distances",
+      "latitude",
       "location",
+      "longitude",
       "name",
       "organizer",
       "race_dates",
@@ -20566,19 +20568,21 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": "09:00",
-    "location": "Torup, parkeringen vid Kejsarvägen",
-    "latitude": 56.9574499,
-    "longitude": 13.0807404,
-    "county": "Halland",
-    "nearest_city": "Halmstad",
-    "nearby_cities": [],
+    "location": "Torup, P-platsen Kejsarvägen, Malmö",
+    "latitude": 55.5577754,
+    "longitude": 13.2083588,
+    "county": "Skåne",
+    "nearest_city": "Malmö",
+    "nearby_cities": [
+      "Malmö"
+    ],
     "distances": "[\"1\"]",
     "distance_m": [
       1000
     ],
     "distance_keywords": [],
     "distance_verbose": "1 km",
-    "organizer": null,
+    "organizer": "RUNTGS",
     "contact": null,
     "website": "https://runtgs.se/sprit-frontyard-torup-malmo/",
     "fb_link": null,
@@ -20590,13 +20594,13 @@
     "race_info_url": "https://runtgs.se/sprit-frontyard-torup-malmo/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "SpriT Frontyard Torup är en frontyardtävling i bokskogen vid Torup utanför Malmö som går den 30 maj 2027. Varvet är 1 km lätt trail och springs så många gånger du orkar, tills klockan stoppar dig. Första varvet har du 10 minuter på dig, det andra 9.40, och tiden kortas sedan för varje varv. Banan har en lagom teknisk stig i början och en 250 meter lång backe efter 600 meter.",
+    "description": "SpriT Frontyard Torup är en snabb frontyardtävling i bokskogen vid Torup utanför Malmö. Varvet är 1 km Light Trail, med en lagom teknisk stig i början och en 250 meter lång backe efter 600 meter. Det första varvet har du 10 minuter på dig, det andra 9.40 och det tredje 9.20, och du springer så många varv du orkar eller tills klockan stoppar dig.",
     "course_highlights": [
-      "Varv på 1 km lätt trail i bokskog",
-      "Tidsgränsen kortas för varje varv",
-      "Start kl. 9.00 vid parkeringen vid Kejsarvägen"
+      "1 km varv i bokskogen vid Torup",
+      "Kortare tid för varje nytt varv",
+      "Vatten, cola och annat att äta vid varvningen"
     ],
-    "additional": "Anmälningsavgiften är 245 kr och antalet platser är begränsat. Vatten, cola och lite att äta finns vid varvningen. Anmälan är bindande efter betalning.",
+    "additional": "Start kl. 9.00 vid P-platsen Kejsarvägen. Anmälningsavgiften är 245 kr och antalet platser är begränsat. Anmälan är bindande efter betalning.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -20621,7 +20625,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261012"
+    "content_changed_at": "20261227"
   },
   {
     "domain_name": "blodomloppet",
@@ -21078,7 +21082,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261226"
+    "content_changed_at": "20261227"
   },
   {
     "domain_name": "nattmilen_2026_sundsvall",
@@ -27232,7 +27236,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261226"
+    "content_changed_at": "20261227"
   },
   {
     "domain_name": "semesterhalvmaran",
@@ -33675,7 +33679,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261226"
+    "content_changed_at": "20261227"
   },
   {
     "domain_name": "sandviken_halvmaraton",
@@ -40919,6 +40923,86 @@
     "content_changed_at": "20261012"
   },
   {
+    "domain_name": "orust_tvars_terranglopp",
+    "name": "Orust Tvärs Terränglopp",
+    "type": "trail",
+    "type_local": "Trail",
+    "race_dates": [
+      [
+        "20270911",
+        "20270911"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": "12:00",
+    "location": "Svanhallen, Svanesund, Orust",
+    "latitude": 58.1439258,
+    "longitude": 11.8094193,
+    "county": "Västra Götalands",
+    "nearest_city": "Trollhättan",
+    "nearby_cities": [],
+    "distances": "[\"27\"]",
+    "distance_m": [
+      27000
+    ],
+    "distance_keywords": [],
+    "distance_verbose": "27 km",
+    "organizer": "Svanesunds GIF",
+    "contact": "orusttvars@svanesundsgif.se",
+    "website": "https://orusttvars.se/",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": "450",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Orust Tvärs Terränglopp är ett 27 km långt terränglopp tvärs över Orust, från Morlanda brygga på öns västra sida till Svanhallen i Svanesund i öster. Banan följer Kuststigen Bohuslän och går främst på smala stigar i starkt kuperad och varierad terräng, med ett mjukt och stundtals mycket ojämnt underlag. Loppet börjar med en brant backe upp till Svens Altare, där det finns ett bergspris för första dam och herre. Samma dag går Orust Tvärs Vandring på samma sträcka.",
+    "course_highlights": [],
+    "additional": "Nummerlappar hämtas vid Svanhallen, Fridängsvägen 5, kl. 09.00-11.00 och bussen till starten i Morlanda går kl. 11.00. Starten går kl. 12.00. Det finns tre vätskestationer, vid 7,5 km, 17 km och 23 km, och tävlingstiden avslutas kl. 14.30 vid väg 160. Startavgiften är 450 kr och inkluderar buss till starten samt mat och dryck i mål. Loppet arrangeras av Svanesunds GIF.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": true,
+    "supplied_fields": [
+      "additional",
+      "contact",
+      "description",
+      "distances",
+      "latitude",
+      "location",
+      "longitude",
+      "name",
+      "organizer",
+      "price_range",
+      "race_dates",
+      "start_time",
+      "type",
+      "website"
+    ],
+    "is_series": false,
+    "max_description_relevance": 0.0,
+    "sources": [
+      "supplied"
+    ],
+    "consolidated_ids": [
+      "1559529c-b576-4d62-8bbc-7d08b301541c"
+    ],
+    "supplied_ids": [
+      "1908c9b5-8b0f-4024-a3e1-465867a89742"
+    ],
+    "supplied_at": "20261226",
+    "created_date": "20261226",
+    "editors_uid": [],
+    "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null,
+    "content_changed_at": "20261226"
+  },
+  {
     "domain_name": "malaromilen",
     "name": "Mälarömilen",
     "type": "road",
@@ -43746,7 +43830,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261226"
+    "content_changed_at": "20261227"
   },
   {
     "domain_name": "tcs_lilla_lidingoloppet_rosa_bandet_loppet",
@@ -48500,7 +48584,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261226"
+    "content_changed_at": "20261227"
   },
   {
     "domain_name": "hindas_trail",
