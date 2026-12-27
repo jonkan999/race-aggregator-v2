@@ -336,6 +336,21 @@ body.race-detail-page {
   white-space: pre-line;
 }
 
+.race-detail-richtext-list {
+  display: grid;
+  gap: 0.6rem;
+  margin: 0;
+  padding-left: 1.8rem;
+}
+
+.race-detail-richtext-list li {
+  list-style: disc;
+}
+
+.race-detail-richtext-list--ordered li {
+  list-style: decimal;
+}
+
 .race-detail-list,
 .race-detail-detail-list,
 .race-detail-social {

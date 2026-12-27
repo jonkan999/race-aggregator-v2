@@ -19,6 +19,7 @@ Race Aggregator v2 replaces the legacy static Jinja site with an SEO-first Astro
 - Newsletter popup copy: `newsletter_popup` in the same per-country YAML files
 - Canonical race data: Supabase
 - Translated race-detail content such as `description`, `additional`, and `course_highlights`: `public.race_translations`
+- Race pages render `additional` as paragraphs plus unordered and ordered lists in both the native locale and English. Blank lines separate paragraphs, list markers become real `<ul>` / `<ol>` items, and single newlines inside a paragraph stay visible. The text is interpolated, not injected as HTML.
 - Anonymous race submissions: `public.race_submissions` + Storage bucket `race-submissions`
 - Newsletter popup events and subscriptions: `crm` schema in Supabase via RPC writes
 - Race-detail page views for homepage trending: `crm.race_detail_page_views` via RPC writes

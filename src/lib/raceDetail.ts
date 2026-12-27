@@ -242,6 +242,82 @@ function cleanMultilineParagraphs(value: string): string[] {
     .filter(Boolean);
 }
 
+export type RaceDetailRichBlock =
+  | { type: 'paragraph'; text: string }
+  | { type: 'list'; ordered: boolean; start?: number; items: string[] };
+
+const UNORDERED_LIST_ITEM = /^\s*[-*•·]\s+(.+)$/;
+const ORDERED_LIST_ITEM = /^\s*(\d+)[.)]\s+(.+)$/;
+
+function normalizeRaceDetailText(value: string): string {
+  return value.replace(/\r\n/g, '\n').replace(/\r/g, '\n').trim();
+}
+
+/**
+ * Split race-detail additional copy into paragraphs and lists.
+ * Blank lines separate blocks. Lines that start with a bullet or number
+ * become list items, including lists whose items are separated by blank lines.
+ * Single newlines inside a paragraph are kept so existing plain-text
+ * additional information still wraps as written.
+ */
+export function raceDetailRichBlocks(value: string): RaceDetailRichBlock[] {
+  const text = normalizeRaceDetailText(value);
+  if (!text) return [];
+
+  const blocks: RaceDetailRichBlock[] = [];
+  let paragraphLines: string[] = [];
+  let list: { ordered: boolean; start?: number; items: string[] } | null = null;
+
+  const flushParagraph = () => {
+    const paragraph = paragraphLines.join('\n').trim();
+    paragraphLines = [];
+    if (paragraph) blocks.push({ type: 'paragraph', text: paragraph });
+  };
+
+  const flushList = () => {
+    if (list?.items.length) {
+      blocks.push(
+        list.ordered
+          ? { type: 'list', ordered: true, start: list.start ?? 1, items: list.items }
+          : { type: 'list', ordered: false, items: list.items },
+      );
+    }
+    list = null;
+  };
+
+  for (const rawLine of text.split('\n')) {
+    const line = rawLine.trimEnd();
+    if (!line.trim()) {
+      flushParagraph();
+      continue;
+    }
+
+    const unordered = line.match(UNORDERED_LIST_ITEM);
+    const ordered = unordered ? null : line.match(ORDERED_LIST_ITEM);
+    if (unordered || ordered) {
+      flushParagraph();
+      const orderedFlag = Boolean(ordered);
+      const item = (unordered ? unordered[1] : ordered?.[2] ?? '').trim();
+      if (!item) continue;
+      if (!list || list.ordered !== orderedFlag) {
+        flushList();
+        list = orderedFlag
+          ? { ordered: true, start: Number.parseInt(ordered?.[1] ?? '1', 10) || 1, items: [] }
+          : { ordered: false, items: [] };
+      }
+      list.items.push(item);
+      continue;
+    }
+
+    flushList();
+    paragraphLines.push(line.trim());
+  }
+
+  flushParagraph();
+  flushList();
+  return blocks;
+}
+
 function interpolateTemplate(template: string, values: Record<string, string>): string {
   return template.replace(/\{(\w+)\}/g, (_match, key: string) => values[key] ?? '');
 }

@@ -8,6 +8,7 @@ import {
   getRaceDetailFields,
   getRaceDetailRelatedContent,
   raceDetailParagraphs,
+  raceDetailRichBlocks,
 } from '../lib/raceDetail';
 import type { IndexYaml, Locale } from '../lib/content';
 import type { RaceListRow } from '../lib/raceListRow';
@@ -58,7 +59,7 @@ const countyLabel = detail.county
   : String(content.country_native ?? '');
 const rawDescription = detail.description || detail.additionalInfo || '';
 const descriptionParagraphs = raceDetailParagraphs(detail.description);
-const additionalParagraphs = raceDetailParagraphs(detail.additionalInfo);
+const additionalBlocks = raceDetailRichBlocks(detail.additionalInfo);
 const baseUrl = String(content.base_url ?? '').replace(/\/$/, '');
 const accessibility = (content.accessibility ?? {}) as Record<string, string>;
 const hasEstimatedDates = detail.dateEntries.some((entry) => entry.isEstimated);
@@ -513,11 +514,27 @@ const newsletterContext = {
         }
 
         {
-          additionalParagraphs.length ? (
+          additionalBlocks.length ? (
             <article class="race-detail-panel">
               <h2>{String(content.race_page_additional_label ?? '')}</h2>
               <div class="race-detail-richtext">
-                {additionalParagraphs.map((paragraph) => <p>{paragraph}</p>)}
+                {additionalBlocks.map((block) =>
+                  block.type === 'paragraph' ? (
+                    <p>{block.text}</p>
+                  ) : block.ordered ? (
+                    <ol class="race-detail-richtext-list race-detail-richtext-list--ordered" start={block.start}>
+                      {block.items.map((item) => (
+                        <li>{item}</li>
+                      ))}
+                    </ol>
+                  ) : (
+                    <ul class="race-detail-richtext-list">
+                      {block.items.map((item) => (
+                        <li>{item}</li>
+                      ))}
+                    </ul>
+                  ),
+                )}
               </div>
             </article>
           ) : null
