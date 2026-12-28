@@ -1,0 +1,43 @@
+{
+  "id": "gb-unpublished",
+  "market": "gb",
+  "note": "Unpublished GB races kept in Supabase (published=false, never deleted). 308 the retired page to the calendar. Hand-maintained; do not fold into merged-duplicate-races.json (that file is regenerated). south_shields_landmark_challenge: self-navigated team landmark/navigation challenge, unpublished 2026-12-28 per Joel's 26 Dec 2026 rule on orienteering and navigation events (bot session 20261228-1311).",
+  "redirects": [
+    {
+      "source": "/races/south_shields_landmark_challenge",
+      "destination": "/running-calendar/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/races/south_shields_landmark_challenge/",
+      "destination": "/running-calendar/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/races/south_shields_landmark_challenge/:path*",
+      "destination": "/running-calendar/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/en/race-pages/south_shields_landmark_challenge",
+      "destination": "/running-calendar/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/en/race-pages/south_shields_landmark_challenge/",
+      "destination": "/running-calendar/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/en/race-pages/south_shields_landmark_challenge/:path*",
+      "destination": "/running-calendar/",
+      "permanent": true,
+      "market": "gb"
+    }
+  ]
+}
