@@ -1,7 +1,7 @@
 {
   "id": "gb-unpublished",
   "market": "gb",
-  "note": "Unpublished GB races kept in Supabase (published=false, never deleted). 308 the retired page to the calendar. Hand-maintained; do not fold into merged-duplicate-races.json (that file is regenerated). south_shields_landmark_challenge: self-navigated team landmark/navigation challenge, unpublished 2026-12-28 per Joel's 26 Dec 2026 rule on orienteering and navigation events (bot session 20261228-1311).",
+  "note": "Unpublished GB races kept in Supabase (published=false, never deleted). 308 the retired page to the calendar. Hand-maintained; do not fold into merged-duplicate-races.json (that file is regenerated). south_shields_landmark_challenge: self-navigated team landmark/navigation challenge, unpublished 2026-12-28 per Joel's 26 Dec 2026 rule on orienteering and navigation events (bot session 20261228-1311). high_lodge_10k_guided_trail_run_december: recurring guided group trail run on alternate Sundays, not a race, unpublished 2026-12-28 (bot session 20261228-1716).",
   "redirects": [
     {
       "source": "/races/south_shields_landmark_challenge",
@@ -35,6 +35,42 @@
     },
     {
       "source": "/en/race-pages/south_shields_landmark_challenge/:path*",
+      "destination": "/running-calendar/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/races/high_lodge_10k_guided_trail_run_december",
+      "destination": "/running-calendar/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/races/high_lodge_10k_guided_trail_run_december/",
+      "destination": "/running-calendar/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/races/high_lodge_10k_guided_trail_run_december/:path*",
+      "destination": "/running-calendar/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/en/race-pages/high_lodge_10k_guided_trail_run_december",
+      "destination": "/running-calendar/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/en/race-pages/high_lodge_10k_guided_trail_run_december/",
+      "destination": "/running-calendar/",
+      "permanent": true,
+      "market": "gb"
+    },
+    {
+      "source": "/en/race-pages/high_lodge_10k_guided_trail_run_december/:path*",
       "destination": "/running-calendar/",
       "permanent": true,
       "market": "gb"
