@@ -1,0 +1,43 @@
+{
+  "id": "pt-unpublished",
+  "market": "pt",
+  "note": "Unpublished PT races kept in Supabase (published=false, never deleted). 308 the retired page to the city or calendar listing. Hand-maintained; do not fold into merged-duplicate-races.json.",
+  "redirects": [
+    {
+      "source": "/provas/vi_circuito_brinksport",
+      "destination": "/calendario-de-corridas/",
+      "permanent": true,
+      "market": "pt"
+    },
+    {
+      "source": "/provas/vi_circuito_brinksport/",
+      "destination": "/calendario-de-corridas/",
+      "permanent": true,
+      "market": "pt"
+    },
+    {
+      "source": "/provas/vi_circuito_brinksport/:path*",
+      "destination": "/calendario-de-corridas/",
+      "permanent": true,
+      "market": "pt"
+    },
+    {
+      "source": "/en/race-pages/vi_circuito_brinksport",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "pt"
+    },
+    {
+      "source": "/en/race-pages/vi_circuito_brinksport/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "pt"
+    },
+    {
+      "source": "/en/race-pages/vi_circuito_brinksport/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "pt"
+    }
+  ]
+}
