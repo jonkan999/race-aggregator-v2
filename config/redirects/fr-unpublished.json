@@ -74,6 +74,42 @@
       "destination": "/en/race-calendar/",
       "permanent": true,
       "market": "fr"
+    },
+    {
+      "source": "/fiches-courses/aditest3",
+      "destination": "/calendrier-des-courses/",
+      "permanent": true,
+      "market": "fr"
+    },
+    {
+      "source": "/fiches-courses/aditest3/",
+      "destination": "/calendrier-des-courses/",
+      "permanent": true,
+      "market": "fr"
+    },
+    {
+      "source": "/fiches-courses/aditest3/:path*",
+      "destination": "/calendrier-des-courses/",
+      "permanent": true,
+      "market": "fr"
+    },
+    {
+      "source": "/en/race-pages/aditest3",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "fr"
+    },
+    {
+      "source": "/en/race-pages/aditest3/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "fr"
+    },
+    {
+      "source": "/en/race-pages/aditest3/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "fr"
     }
   ]
 }
