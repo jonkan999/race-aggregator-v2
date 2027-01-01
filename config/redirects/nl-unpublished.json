@@ -2018,6 +2018,42 @@
       "destination": "/en/race-calendar/",
       "permanent": true,
       "market": "nl"
+    },
+    {
+      "source": "/looppaginas/hyggehalv_ekstranummer",
+      "destination": "/hardloopkalender/",
+      "permanent": true,
+      "market": "nl"
+    },
+    {
+      "source": "/looppaginas/hyggehalv_ekstranummer/",
+      "destination": "/hardloopkalender/",
+      "permanent": true,
+      "market": "nl"
+    },
+    {
+      "source": "/looppaginas/hyggehalv_ekstranummer/:path*",
+      "destination": "/hardloopkalender/",
+      "permanent": true,
+      "market": "nl"
+    },
+    {
+      "source": "/en/race-pages/hyggehalv_ekstranummer",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "nl"
+    },
+    {
+      "source": "/en/race-pages/hyggehalv_ekstranummer/",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "nl"
+    },
+    {
+      "source": "/en/race-pages/hyggehalv_ekstranummer/:path*",
+      "destination": "/en/race-calendar/",
+      "permanent": true,
+      "market": "nl"
     }
   ]
 }
