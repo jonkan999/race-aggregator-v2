@@ -2391,7 +2391,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "10:30",
+    "start_time": null,
     "location": "Gythio Town Hall, Gythio, Greece",
     "latitude": 36.7596852,
     "longitude": 22.5653515,
@@ -2417,25 +2417,23 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://gytheiohalfmarathon.gr/%ce%b5%cf%80%ce%b9%ce%ba%ce%bf%ce%b9%ce%bd%cf%89%ce%bd%ce%af%ce%b1/",
-    "race_info_url": "https://gytheiohalfmarathon.gr/21%ce%ba/",
-    "presumed_organizer_email": "info@gytheiohalfmarathon.gr",
-    "website_emails_found": [
-      "info@gytheiohalfmarathon.gr"
-    ],
-    "description": "The 1st Gythio Half Marathon “Dimitris Theodorakakos” offers a beautiful 21.1 km coastal route that starts and finishes at Gythio Town Hall. The route combines seaside sections, traditional settlements, and natural scenery, with some uphill and downhill slopes in the first part and flat terrain in the second. A 5 km race and a 1 km children’s race are also held, offering opportunities for runners of all levels and ages. The organizers arrange bus transportation for athletes from Athens and offer discounts at partner hotels.",
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Gythio “Dimitris Theodorakakos” Half Marathon includes a 21.1 km race starting and finishing in front of Gythio Town Hall. The program also includes a 5 km race and a 1 km children’s race. The event is dedicated to the Maniot champion Dimitris Theodorakakos.",
     "course_highlights": [
-      "Coastal route with views of the Laconian Gulf",
-      "Uphill and downhill sections in the first part of the route",
-      "Flat and fast section in the second part of the route"
+      "The 21.1 km course passes through coastal and flat sections, with an uphill and downhill stretch of approximately 1 km and short, manageable dirt sections.",
+      "The 5 km race is flat and takes place on asphalt.",
+      "The races start and finish in front of Gythio Town Hall."
     ],
-    "additional": "Secure storage for personal belongings is provided, and participants are offered traditional Maniot cheese pie. A special bus service from Athens to Gythio is available for €15, and a seat must be reserved through the registration form. Participants and their companions receive a 20% discount at partner hotels. The organizers offer a special Athens–Gythio bus for €15 per person and partner hotels with a 20% discount.",
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.77,
+    "max_description_relevance": 0.86,
     "sources": [
       "https://irunmag.gr/races/road/2os-imimarathonios-gytheiou/",
       "https://irunmag.gr/races/road/1os-imimarathonios-gytheiou/"
@@ -2470,23 +2468,23 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Πλοκαμιανά Ιναχωρίου Χανίων",
+    "location": "Plokamiana, Kissamos, Chania, Crete, Greece",
     "latitude": 35.3503503,
     "longitude": 23.5863511,
     "county": "Crete",
     "nearest_city": "Chaniá",
     "nearby_cities": [],
-    "distances": "[\"24.7\", \"6.8\"]",
+    "distances": "[\"24.5\", \"6.8\"]",
     "distance_m": [
-      24700,
+      24500,
       6800
     ],
     "distance_keywords": [],
-    "distance_verbose": "24.7 km, 6.8 km",
-    "organizer": "Μορφωτικός Πολιτιστικός Αθλητικός Σύλλογος Πλοκαμιανών Κισάμου",
+    "distance_verbose": "24.5 km, 6.8 km",
+    "organizer": null,
     "contact": null,
     "website": "https://retzakas.gr/",
-    "fb_link": null,
+    "fb_link": "https://www.facebook.com/retzakas/?locale=el_GR",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
@@ -2495,15 +2493,19 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "The Retzaka Trail Run is a distinctive mountain-running event held within the Municipality of Kissamos, in the Plokamiana area of Inachorio, Chania. The race offers two routes: the longer Retzaka Challenge, 24.7 km with significant elevation gain, and the shorter Retzaka Entry, 6.8 km, ideal for those who want to enjoy the beauty of nature and Retzaka Waterfall. The event stands out for its route through villages and natural landscapes, offering a unique mountain-running experience. The races start in the morning, with the Challenge starting at 10:00 and the shorter route at 10:30.",
-    "course_highlights": [],
+    "description": "The Retzikas Trail Run is a mountain running race in Plokamiana, Inachori, on the boundaries of the Municipality of Kissamos. Runners can choose between the 24.5 km Retzikas Challenge route and the 6.8 km Retzikas Entry route. The longer route passes through six villages of Inachori, while both routes offer the opportunity to discover the Retzikas waterfall and the natural beauty of the area.",
+    "course_highlights": [
+      "Retzikas Challenge: 24.5 km with a total elevation gain and loss of 1,250 m.",
+      "Retzikas Entry: 6.8 km with a total elevation gain and loss of 420 m.",
+      "The longer route passes through six villages of Inachori."
+    ],
     "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://irunmag.gr/races/trail/retzakas-trail-run-2027/",
       "https://irunmag.gr/races/trail/retzakas-trail-run-2026/",
@@ -2793,8 +2795,8 @@
   {
     "domain_name": "5o_sparta_city_ultra",
     "name": "5ο Sparta City Ultra",
-    "type": "trail",
-    "type_local": "Trail",
+    "type": "road",
+    "type_local": "Δρόμος",
     "race_dates": [
       [
         "20270206",
@@ -2808,8 +2810,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "10:00",
-    "location": "Σπάρτη, Λακωνία, Greece",
+    "start_time": null,
+    "location": "Municipal Stadium of Sparta, Sparta, Greece",
     "latitude": 37.074461,
     "longitude": 22.430264,
     "county": "Peloponisos-W. Greece & Ionian",
@@ -2828,33 +2830,31 @@
       "50 miles"
     ],
     "distance_verbose": "100 miles, 100 km, 0.8 km",
-    "organizer": "Σπάρτες Δρομείς",
+    "organizer": "Σπαρτιάτες Δρομείς",
     "contact": null,
     "website": "https://spartanrunners.gr/",
-    "fb_link": null,
+    "fb_link": "https://www.facebook.com/SpartansRunnersClub/posts/sparta-city-ultra-2026-%CE%B5%CE%B3%CE%B3%CF%81%CE%B1%CF%86%CE%B5%CF%83-%CE%B1%CE%BD%CE%BF%CE%B9%CE%BE%CE%B1%CE%BD-78-%CF%86%CE%B5%CE%B2%CF%81%CE%BF%CF%85%CE%B1%CF%81%CE%AF%CE%BF%CF%85-2026-%CF%83%CF%80%CE%AC%CF%81%CF%84%CE%B7-%CE%BF%CE%B9-%CE%B5%CE%B3%CE%B3%CF%81%CE%B1%CF%86%CE%AD%CF%82-%CE%B3/1443877347738556/",
     "ig_link": null,
-    "price_range": "€40 - €100",
+    "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.athletin.gr/events/9",
-    "race_info_url": "https://spartanrunners.gr/agones-sparta-city/sparta-city-ultra/2025-2/",
-    "presumed_organizer_email": "spartanrunners@yahoo.gr",
-    "website_emails_found": [
-      "spartanrunners@yahoo.gr"
-    ],
-    "description": "The Spartans Runners Club organizes the 5th Sparta City Ultra in Sparta, Laconia. The event features three races lasting 6, 12, and 24 hours, with an intermediate time point at 100 miles. The course is an 822-meter loop that starts and finishes near the statue of King Leonidas and the Sparta Municipal Stadium. Winners are those who cover the greatest distance within their race’s time limit.",
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The running club “Spartans Runners” organizes the Sparta City Ultra in Sparta. The events are 6, 12 and 24 hours long, with an intermediate timing point at 100 miles (160.935 km).",
     "course_highlights": [
-      "An 822-meter loop along Konstantinou Palaiologou Avenue",
-      "Start and finish near the statue of King Leonidas and the Sparta Municipal Stadium",
-      "6-, 12-, and 24-hour races, with an intermediate time point at 100 miles"
+      "The course is a loop, 822 meters long, on Konstantinou Palaiologou Street.",
+      "The start is near the statue of King Leonidas, in front of the Sparta Municipal Stadium.",
+      "The winners are those who cover the greatest distance within their event’s time limit."
     ],
-    "additional": "A central aid station provides water, electrolytes, coffee/tea, soft drinks, fruit, nuts, and snacks. Hot food (pasta and soup) is provided depending on the race duration. Organized bus transportation is available from Athens (Karaiskaki Square, Metaxourgeio), with specific departure and return times for each race. Race-pack pickup takes place on Saturday and Sunday before the race. Awards are given to the top six men and women in each race, and all finishers receive a medal and T-shirt. The event includes multiple race categories, aid stations with food and drinks, transportation options from Athens, and registration through the Athletin platform.",
+    "additional": "The events take place on a paved out-and-back course. Participation is open to people aged 18 and over.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.65,
     "sources": [
       "https://irunmag.gr/races/ultra/sparta-city-ultra-2027/",
       "https://irunmag.gr/races/ultra/5o-sparta-city-ultra/"
@@ -3487,9 +3487,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Γεντίκι Λάρισας",
-    "latitude": 39.7021067,
-    "longitude": 22.513233,
+    "location": "Gendiki, Larissa, Greece",
+    "latitude": 39.63902239999999,
+    "longitude": 22.4191254,
     "county": "Thessalia-Central Greece",
     "nearest_city": "Lárisa",
     "nearby_cities": [
@@ -3505,7 +3505,7 @@
       "5 km"
     ],
     "distance_verbose": "Ημιμαραθώνιος, 5 km",
-    "organizer": "Σύλλογος Μαραθωνοδρόμων Νομού Λάρισας",
+    "organizer": null,
     "contact": null,
     "website": "http://www.larisamarathon.gr/",
     "fb_link": null,
@@ -3618,33 +3618,31 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Μυτιλήνη",
-    "latitude": 39.1082652,
-    "longitude": 26.5642753,
+    "location": "Mytilene, Lesbos, Greece",
+    "latitude": 39.1039362,
+    "longitude": 26.5545168,
     "county": "Egean",
     "nearest_city": "Mytilene",
     "nearby_cities": [
       "Mytilene"
     ],
-    "distances": "[\"21\", \"10\", \"5\", \"2.5\", \"1\"]",
+    "distances": "[\"21.5\", \"10\", \"5\"]",
     "distance_m": [
-      21000,
+      21500,
       10000,
-      5000,
-      2500,
-      1000
+      5000
     ],
     "distance_keywords": [
       "Ημιμαραθώνιος",
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "Ημιμαραθώνιος, 10 km, 5 km, 2.5 km, 1 km",
-    "organizer": "Βαρβάρα Γκιγκιλίνη",
+    "distance_verbose": "21.5 km, 10 km, 5 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.politikalesvos.gr/",
-    "fb_link": null,
-    "ig_link": null,
+    "fb_link": "https://www.facebook.com/Halfmarathonmjt/",
+    "ig_link": "https://www.instagram.com/halfmarathonmytilene/",
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
@@ -3652,7 +3650,7 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "The 5th Love Half Marathon in Mytilene will take place over the weekend, offering a rich program of sporting and cultural events. On Saturday, races begin in the Tsamakia area, with distances of 1,000 m, 2,500 m, Family Running 2,500 m, and 5,000 m for various age categories. On Sunday, athletes gather in the city center for the 10-kilometer race and the 21-kilometer half marathon. This event has become an important occasion for the city of Mytilene.",
+    "description": "The Half Marathon of Love in Mytilene includes road races over different distances and for different age categories. The program combines children’s and family races with 5, 10, and 21.5-kilometer routes.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -3660,7 +3658,7 @@
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.38,
     "sources": [
       "https://irunmag.gr/races/road/5os-imimarathonios-agapis/"
     ],
@@ -3722,14 +3720,14 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "http://www.faneromenitrail.gr/",
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "The Faneromeni Chiliomodiu Trail Race is a mountain running event starting and finishing at FREELAND ADVENTURE CAMP. Runners can choose from three distances: 23, 10.5, and 6 kilometers. The routes combine trails, forest roads, and paved roads, offering a varied trail-running experience in the area’s natural landscape.",
+    "description": "The Faneromeni Chiliomodi Trail Race is a mountain running event starting and finishing at FREELAND ADVENTURE CAMP. Runners can choose from three distances: 23, 10.5, and 6 kilometers. The routes combine trails, forest roads, and asphalt, offering a varied trail experience in the area’s natural landscape.",
     "course_highlights": [
       "Three distance options: 23, 10.5, and 6 kilometers.",
-      "Routes combining trails, forest roads, and paved roads.",
-      "Shared start and finish at FREELAND ADVENTURE CAMP."
+      "A combination of trails, forest roads, and asphalt.",
+      "Start and finish at FREELAND ADVENTURE CAMP."
     ],
     "additional": null,
     "images": [],
@@ -3737,7 +3735,7 @@
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.71,
+    "max_description_relevance": 0.42,
     "sources": [],
     "consolidated_ids": [
       "1719022b-c8c5-4436-9709-834a4cbb20a6"
@@ -3769,26 +3767,26 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Ορχομενός Βοιωτίας",
+    "location": "Orchomenos, Boeotia, Greece",
     "latitude": 38.4934334,
     "longitude": 22.9806977,
     "county": "Thessalia-Central Greece",
     "nearest_city": "Chalkída",
     "nearby_cities": [],
-    "distances": "[\"5\", \"3\"]",
+    "distances": "[\"3\", \"1.5\"]",
     "distance_m": [
-      5000,
-      3000
+      3000,
+      1500
     ],
     "distance_keywords": [
-      "5 km",
-      "3000 μέτρα"
+      "3000 μέτρα",
+      "1500 μέτρα"
     ],
-    "distance_verbose": "5 km, 3000 μέτρα",
-    "organizer": "Δήμος Ορχομενού Βοιωτίας",
+    "distance_verbose": "3000 μέτρα, 1500 μέτρα",
+    "organizer": "Δήμος Ορχομενού",
     "contact": null,
-    "website": "https://www.orchomenos.gr/%CE%B1%CE%B8%CE%BB%CE%B7%CF%84%CE%B9%CE%BA%CE%AE-%CF%80%CE%B1%CE%BD%CE%B4%CE%B1%CE%B9%CF%83%CE%AF%CE%B1-%CF%83%CF%84%CE%BF%CE%BD-%CE%BF%CF%81%CF%87%CE%BF%CE%BC%CE%B5%CE%BD%CF%8C-%CF%84%CE%B7%CE%BD/",
-    "fb_link": null,
+    "website": "https://maskarun.gr/",
+    "fb_link": "https://www.facebook.com/TheMaskaRun/",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
@@ -3797,7 +3795,7 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "The sporting extravaganza in Orchomenos, Boeotia, brings together the 10th-anniversary MaskaRun, the 1st “Asopichos” 5 km Road Race, and events celebrating Panhellenic Sports Fans Day. The event is a major celebration of sport, remembrance, and humanity, with free participation for everyone. Orchomenos Central Square will be the hub of the events, which also include a handball demonstration and prize draws for children. MaskaRun has become an established event with mass participation, and this year a certified “Asopichos” 5 km race course with official timing is being added.",
+    "description": "MaskaRun is a carnival road event in Orchomenos, Boeotia, with participation from runners in costume. The event combines exercise and entertainment with the involvement of the local community. The 11th edition takes place on Sunday, March 7, 2027.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -3805,7 +3803,7 @@
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.79,
     "sources": [
       "https://irunmag.gr/races/road/10o-maskarun-epeteiaki-diorganosi-ston-orchomeno-stis-15-feb/",
       "https://irunmag.gr/races/road/maskarun-2027/"
@@ -3840,7 +3838,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Λυκαβηττός",
+    "location": "Mount Lycabettus, Athens, Greece",
     "latitude": 37.9817858,
     "longitude": 23.7430565,
     "county": "Attica",
@@ -3860,7 +3858,7 @@
       "5 km"
     ],
     "distance_verbose": "11 km, 9 km, 5.5 km, 4 km",
-    "organizer": "My Sportevent",
+    "organizer": null,
     "contact": null,
     "website": "https://lycabettusrun.gr/index.php/el/",
     "fb_link": null,
@@ -4744,8 +4742,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "16:30",
-    "location": "Νέα Μάκρη, Μαραθώνας, Ελλάδα",
+    "start_time": null,
+    "location": "Central harbor, Nea Makri, Marathon, Greece",
     "latitude": 38.0878845,
     "longitude": 23.9761139,
     "county": "Attica",
@@ -4753,41 +4751,36 @@
     "nearby_cities": [
       "Athens"
     ],
-    "distances": "[\"8.2\"]",
+    "distances": "[\"6.8\"]",
     "distance_m": [
-      8200
+      6800
     ],
     "distance_keywords": [],
-    "distance_verbose": "8.2 km",
-    "organizer": "Σύλλογος Μαραθωνοδρόμων ΤΕΛΜΗΣΣΟΣ Ν. Μάκρης",
+    "distance_verbose": "6.8 km",
+    "organizer": "Σύλλογος Μαραθωνοδρόμων ΤΕΛΜΗΣΣΟΣ Ν. Μάκρης–Μαραθώνος",
     "contact": null,
-    "website": "https://www.welovemarathon.gr/post/marathon-trexo-marathona-martios",
+    "website": "https://www.runningnews.gr/item.php?id=67395",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.athletin.gr/events/22",
-    "race_info_url": "https://www.welovemarathon.gr/post/marathon-trexo-marathona-martios",
-    "presumed_organizer_email": "agapamemarathona@gmail.com",
-    "website_emails_found": [
-      "agapamemarathona@gmail.com",
-      "info@telmissos.gr",
-      "pubrel@eydap.gr"
-    ],
-    "description": "The “MARATHON - I Run in Marathon” road race is a flat 6.8-kilometer race held in Nea Makri, by the sea, along the Nea Makri–Marathon Beach coastal promenade. It is aimed at experienced runners and athletes over the age of 15, offering an enjoyable route without difficulties. The start and finish are at the central small harbor of Nea Makri, with the race starting at 16:30. The event provides hydration and snack stations along the route and at the finish, ensuring a complete experience for participants.",
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The TELMISSOS Marathon Runners Club of Nea Makri–Marathon organizes the “I Run in Marathon” race. The flat 6.8 km course follows the coastal promenade between Nea Makri and Marathon Beach. The start and finish are at the central harbor of Nea Makri.",
     "course_highlights": [
-      "Flat 6.8 km route by the sea",
-      "Nea Makri–Marathon Beach coastal promenade",
-      "Start and finish at the central small harbor of Nea Makri"
+      "Flat 6.8 km course",
+      "Coastal promenade between Nea Makri and Marathon Beach"
     ],
-    "additional": "The entry package includes hydration and snacks along the route and at the finish. Stations provide bottled water, soft drinks, juices, bananas, sweet snacks, and savory snacks. Participation is open to people over the age of 15, with parental consent required for minors under 18. Runners participate at their own risk and must have recent medical examinations. Routes of approximately 8.2 km, participation open to all ages, online registration, finish at the port of Nea Makri, with water and snacks provided during and after the race.",
+    "additional": "Participation is open to people over 15. Parental consent is required to register minors under 18.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.66,
     "sources": [
       "https://irunmag.gr/races/road/2os-agonas-dromou-marathon-trecho-ston-marathona-1-martiou-2026/"
     ],
@@ -5547,27 +5540,26 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "08:00",
-    "location": "Athens city center, Athens, Greece",
-    "latitude": 37.969451,
-    "longitude": 23.7436258,
+    "start_time": null,
+    "location": "Athens, Greece",
+    "latitude": 37.9838096,
+    "longitude": 23.7275388,
     "county": "Attica",
     "nearest_city": "Athens",
     "nearby_cities": [
       "Athens"
     ],
-    "distances": "[\"21.1\", \"5\", \"0.7\"]",
+    "distances": "[\"21\", \"5\"]",
     "distance_m": [
-      21100,
-      5000,
-      700
+      21000,
+      5000
     ],
     "distance_keywords": [
       "Ημιμαραθώνιος",
       "5 km"
     ],
-    "distance_verbose": "Ημιμαραθώνιος, 5 km, 0.7 km",
-    "organizer": "Δήμος Αθηναίων",
+    "distance_verbose": "Ημιμαραθώνιος, 5 km",
+    "organizer": "ΣΕΓΑΣ και Δήμος Αθηναίων",
     "contact": null,
     "website": "https://www.athinahalfmarathon.gr/",
     "fb_link": null,
@@ -5575,25 +5567,21 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.athinahalfmarathon.gr/registrations/1-atomikes-eggrapes",
-    "race_info_url": "https://www.athinahalfmarathon.gr/c/agones-1/half-marathon-2/emimaratonios-dromos-5",
-    "presumed_organizer_email": "cancellations@athinahalfmarathon.gr",
-    "website_emails_found": [
-      "cancellations@athinahalfmarathon.gr"
-    ],
-    "description": "The 14th Athens Half Marathon is one of the most popular road races in Greece, held in the historic center of Athens. The 21-kilometer course offers a unique experience through the city, with support stations and full event organization. The race is open to runners aged 18 and over and is a celebration of sport and participation. Races over 5 kilometers, a Family Run, and special categories for people with disabilities are also organized. The event prioritizes participants’ safety and comfort, with support along the course and an expo area before the race.",
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Athens Half Marathon is a road race held in the historic center of the capital. The event program includes the half marathon and shorter-distance races.",
     "course_highlights": [
-      "A 21-kilometer course through the historic center of Athens",
-      "Support stations with water, energy gels, isotonic drinks, and sponges",
-      "Start at 08:00, with the finish open until 11:30"
+      "The course passes through the historic center of Athens."
     ],
-    "additional": "Race materials can be collected at the Runner Service Center & ERGO Half Marathon Expo at the Palaio Faliro Indoor Arena - Taekwondo Venue. Full hydration and energy support is provided along the course. Participants compete at their own exclusive responsibility, with no medical certificates required. Races over 5 km, a Family Run, and special categories for people with disabilities are also organized. The event includes the Family Run, the Special Olympics Hellas race, and activities such as the ERGO HALF MARATHON EXPO, with notable courses and activities for everyone.",
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.57,
     "sources": [
       "https://www.athinahalfmarathon.gr/",
       "https://irunmag.gr/races/road/14os-imimarathonios-athinas/"
@@ -6630,8 +6618,8 @@
   {
     "domain_name": "4os_kalligonios_emimarathonios",
     "name": "4ος Καλλιγώνιος Ημιμαραθώνιος",
-    "type": "road",
-    "type_local": "Δρόμος",
+    "type": "trail",
+    "type_local": "Trail",
     "race_dates": [
       [
         "20270321",
@@ -6646,7 +6634,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Λευκάδα, Ionian Islands, Greece",
+    "location": "Lefkada, Greece",
     "latitude": 38.7066464,
     "longitude": 20.64073,
     "county": "Peloponisos-W. Greece & Ionian",
@@ -6663,70 +6651,31 @@
       "10 km"
     ],
     "distance_verbose": "Ημιμαραθώνιος, 9 km, 1 km",
-    "organizer": "Μορφωτικός Σύλλογος Καλλιγωνίου",
+    "organizer": "Μορφωτικός Σύλλογος Καλλιγονίου",
     "contact": null,
     "website": "https://www.kalligoni.gr/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [
-      {
-        "distance": "Παιδικός Αγώνας",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "3€",
-            "deadline": null,
-            "description": "3€"
-          }
-        ],
-        "late_fee": null
-      },
-      {
-        "distance": "Αγώνας 9klm",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "15€",
-            "deadline": null,
-            "description": "15€"
-          }
-        ],
-        "late_fee": null
-      },
-      {
-        "distance": "Ημιμαραθώνιος 21klm",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "20€",
-            "deadline": null,
-            "description": "20€"
-          }
-        ],
-        "late_fee": null
-      }
-    ],
+    "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.kalligoni.gr/%ce%b5%cf%80%ce%b9%ce%ba%ce%bf%ce%b9%ce%bd%cf%89%ce%bd%ce%af%ce%b1/",
-    "race_info_url": "https://www.kalligoni.gr/",
-    "presumed_organizer_email": "info@kalligoni.gr",
-    "website_emails_found": [
-      "info@kalligoni.gr"
-    ],
-    "description": "The Kalligonios Half Marathon in Lefkada is an annual road race offering events for everyone, from a children’s race to a half marathon. The race combines an athletic challenge with the beauty of Lefkada’s scenery, attracting runners of all ages and abilities. The event is friendly and offers all participants an enjoyable experience.",
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Kalligonios Half Marathon in Lefkada includes two mixed-terrain City Trail courses, 21.1 and 9 km, as well as 1,000 m races for children and Special Olympics athletes. The courses, with varied terrain and elevation, pass historical monuments and the natural landscape of Lefkada.",
     "course_highlights": [
-      "21.1 km and 9 km routes featuring natural scenery and historical monuments",
-      "1,000 m race for Special Olympics participants and children",
-      "Discounts on accommodation and transport for participants"
+      "Mixed-terrain City Trail courses of 21.1 and 9 km.",
+      "Varied terrain and elevation.",
+      "Passing historical monuments and natural landscapes of Lefkada."
     ],
-    "additional": "An event focused on cultural and athletic experiences, with entries in various categories and preparation for other races. Registration for 2027 appears to be opening soon.",
+    "additional": "Also included are a 1,000 m race for children and a 1,000 m race for Special Olympics athletes.\n\nThe event is held under the auspices of and co-organized by the Region of the Ionian Islands / Regional Unit of Lefkada, in cooperation with the Municipality of Lefkada.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.83,
     "sources": [
       "https://irunmag.gr/news/4os-kalligonios-imimarathonios-open/"
     ],
@@ -6755,25 +6704,25 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "08:00",
-    "location": "Παραλία Παχιάς Άμμου, Ιεράπετρα, Λασίθι, Κρήτη, Ελλάδα",
-    "latitude": 35.0103309,
-    "longitude": 25.7404068,
+    "start_time": null,
+    "location": "Minos Park, Ierapetra, Crete, Greece",
+    "latitude": 35.0110643,
+    "longitude": 25.7452037,
     "county": "Crete",
     "nearest_city": "Irákleion",
     "nearby_cities": [],
-    "distances": "[\"21.1\", \"5\", \"1\", \"0.2\"]",
+    "distances": "[\"21.1\", \"5\", \"1\", \"0.5\"]",
     "distance_m": [
       21100,
       5000,
       1000,
-      200
+      500
     ],
     "distance_keywords": [
       "Ημιμαραθώνιος",
       "5 km"
     ],
-    "distance_verbose": "Ημιμαραθώνιος, 5 km, 1 km, 0.2 km",
+    "distance_verbose": "Ημιμαραθώνιος, 5 km, 1 km, 0.5 km",
     "organizer": "Σύλλογος Δρομέων Υγείας Ιεράπετρας",
     "contact": null,
     "website": "https://coast-to-coast.gr/",
@@ -6783,24 +6732,22 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://coast-to-coast.gr",
-    "presumed_organizer_email": "sdyi.ierapetra@gmail.com",
-    "website_emails_found": [
-      "sdyi.ierapetra@gmail.com"
-    ],
-    "description": "The Coast to Coast Race in Ierapetra, Crete, is a 21,100-meter half marathon that starts at Pachia Ammos Beach and finishes at Minos Square in Ierapetra. The route crosses the narrowest part of Crete, passing through picturesque villages and the Ha Gorge, while the final kilometers offer an introduction to the city’s most important sights. A 5,000-meter race and a 1,000-meter children’s race are also held, offering a complete sporting experience for everyone. The race has a cultural and tourism focus and is organized by the Ierapetra Runners’ Club.",
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Coast to Coast Race connects the Cretan Sea with the Libyan Sea, with the half marathon starting in Pachia Ammos and finishing at Minos Park in Ierapetra. The route crosses the narrowest point of Crete. The program also includes a 5-kilometer race, a Family Run and power walking, as well as children’s races.",
     "course_highlights": [
-      "Route from Pachia Ammos Beach to Minos Square in Ierapetra",
-      "Passes through Ha Gorge and the villages of Episkopi, Pano Chorio, Kato Chorio, and Kentri",
-      "Finish with views of the South Cretan Sea (Libyan Sea) and an introduction to Ierapetra’s sights"
+      "The half marathon route starts in Pachia Ammos, on the Cretan Sea, and finishes at Minos Park, on the Libyan Sea.",
+      "The 5-kilometer race has a certified city route, starting and finishing at Minos Park.",
+      "The program includes children’s races of 1,000 and 500 meters."
     ],
-    "additional": "Half-marathon participants are transported by buses organized by the event from Minos Square until 8:00 a.m. The 5,000-meter race and the 5,000-meter Health Run and Power Walking event start and finish at Minos Square in Ierapetra. There is also a 1,000-meter children’s race. The event includes running races and walking, with routes through a scenic area and preparatory events. Participants can enjoy Crete’s beautiful nature and welcoming atmosphere.",
+    "additional": "Co-organizers are the Region of Crete and the Municipality of Ierapetra.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.88,
     "sources": [
       "https://irunmag.gr/races/road/5o-coast-to-coast-race/",
       "https://irunmag.gr/races/road/coast-to-coast-race-2027/"
@@ -7991,8 +7938,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "10:00",
-    "location": "Ελευθερούπολη, Καβάλα, Greece",
+    "start_time": null,
+    "location": "Eleftheroupoli, Pangaio, Kavala, Greece",
     "latitude": 40.9156544,
     "longitude": 24.2547455,
     "county": "Macedonia-Thrace",
@@ -8011,58 +7958,31 @@
       "5 km"
     ],
     "distance_verbose": "21.5 km, 12 km, 5 km",
-    "organizer": "Eleftheroupoli Runners",
+    "organizer": "Αθλητικός Πολιτιστικός Σύλλογος Δήμου Παγγαίου «Eleftheroupoli Runners»",
     "contact": null,
-    "website": "https://www.eleftheroupoli-runners.gr/pravi-trail-run-21km/",
+    "website": "https://www.eleftheroupoli-runners.gr/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "7 € - 18 €",
-    "price_tiers": [
-      {
-        "distance": "Pravi Trail Run 21.5",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "18 €",
-            "deadline": null,
-            "description": "18 €"
-          }
-        ],
-        "late_fee": null
-      },
-      {
-        "distance": "Pravi Trail Run 12",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "13 €",
-            "deadline": null,
-            "description": "13 €"
-          }
-        ],
-        "late_fee": null
-      }
-    ],
+    "price_range": null,
+    "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.eleftheroupoli-runners.gr/shop/",
-    "race_info_url": "https://www.eleftheroupoli-runners.gr/pravi-trail-run-21km/",
-    "presumed_organizer_email": "info@eleftheroupoli-runners.gr",
-    "website_emails_found": [
-      "info@eleftheroupoli-runners.gr"
-    ],
-    "description": "The EleftheroupoliRunners Sports and Cultural Association of the Municipality of Pangaio organizes the 5th Pravi Trail Run mountain race in Eleftheroupoli. The event includes three distances—21.5 km, 12 km, and 5 km—all starting and finishing in Eleftheroupoli. The 21.5 km course is of moderate difficulty and includes trails, forest roads, and asphalt, while the 12 km course is also of moderate difficulty. The 5 km course is easy and suitable for beginners, offering a first introduction to mountain running.",
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Athletic Cultural Association of the Municipality of Pangaio “Eleftheroupoli Runners” organizes the Pravi Trail Run in Eleftheroupoli. The three routes, 21.5, 12 and 5 km, start and finish in the city. The long and middle routes pass along trails, forest roads and asphalt, while the 5 km route is an easy loop for a first taste of mountain running.",
     "course_highlights": [
-      "21.5 km course with 16 km of trails, 2.5 km of forest roads, and 2.5 km of asphalt",
-      "12 km course with 8 km of trails, 1.5 km of forest roads, and 2.5 km of asphalt",
-      "Easy 5 km circular course for beginners in mountain running"
+      "Three distance options: 21.5, 12 and 5 km.",
+      "The 21.5 and 12 km routes include trails, forest roads and asphalt.",
+      "The 5 km route is easy and circular."
     ],
-    "additional": "Maximum entries: 300 for 21.5 km, 200 for 12 km, and 200 for 5 km. Finish time limit: 5 hours. Minimum age: 15, with parental consent for participants aged 15–18. Start and finish at the Eleftheroupoli farmers’ market venue. Registration includes a commemorative gift. Terrain includes trails, forest roads, and asphalt; maximum participants: 300 (21.5 km), 200 (12 km), 200 (5 km); age 15+; time limit 5 hours",
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.67,
     "sources": [],
     "consolidated_ids": [
       "f69c7ab7-4737-4168-8557-863b13bd6272"
@@ -8312,10 +8232,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "09:00",
-    "location": "Δημοτικό Κολυμβητήριο Ραφήνας, Ραφήνα, Ανατολική Αττική, Ελλάδα",
-    "latitude": 38.0030769,
-    "longitude": 24.0177836,
+    "start_time": null,
+    "location": "Municipal Swimming Pool of Rafina, Rafina, Greece",
+    "latitude": 38.0234457,
+    "longitude": 24.0059241,
     "county": "Attica",
     "nearest_city": "Athens",
     "nearby_cities": [
@@ -8332,34 +8252,31 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km, 1 km",
-    "organizer": "Δήμος Ραφήνας – Πικερμίου",
+    "organizer": "Δήμος Ραφήνας – Πικερμίου και Δ.Α.Σ. ΑΡΑΦΗΝ",
     "contact": null,
-    "website": "https://rafina-pikermi.gr/nea-anakoinoseis/10os-arafineios-dromos-i-megali-giorti-toy-athlitismoy-ston-dimo-rafinas-pikermioy/",
-    "fb_link": "https://www.instagram.com/p/DTaN4t7iM4i/?hl=el",
-    "ig_link": "https://www.instagram.com/p/DTaN4t7iM4i/?hl=el",
+    "website": "https://rafina-pikermi.gr/",
+    "fb_link": "https://www.facebook.com/ArafineiosRun/",
+    "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://rafina-pikermi.gr/nea-anakoinoseis/10os-arafineios-dromos-i-megali-giorti-toy-athlitismoy-ston-dimo-rafinas-pikermioy/",
-    "presumed_organizer_email": "info@kapaconsulting.gr",
-    "website_emails_found": [
-      "info@0164.syzefxis.gov.gr",
-      "info@kapaconsulting.gr"
-    ],
-    "description": "The 10th Araphineios Road Race is a major celebration of sport in the Municipality of Rafina-Pikermi, which has become an established event with strong community and athletic participation. The event brings people and organizations together, showcasing the city as a vibrant center of sport and culture. Rafina’s central square is transformed into a hub of activity and entertainment, with sports activities, music, and events for all ages.",
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Araphineios Run is an athletic event organized by the Municipality of Rafina-Pikermi and D.A.S. ARAFIN. The program includes 10 km and 5 km road races, as well as a 1 km children’s race. The 5 km and 10 km courses are certified loops, starting and finishing at the Rafina Municipal Swimming Pool.",
     "course_highlights": [
-      "Event held in Rafina’s central square",
-      "Sports activities and fitness activities by PROTYPO FITNESS CLUB",
-      "Cheerleading performance and music by the Rafina-Pikermi Municipal Philharmonic"
+      "Certified 5 km and 10 km loop courses.",
+      "Start and finish at the Rafina Municipal Swimming Pool.",
+      "Includes a 1 km children’s race."
     ],
-    "additional": "Race bibs and athlete kits can be collected from 09:00 to 19:00. Activities, refreshments, and event sponsors are present throughout the day. The event includes music and sports demonstrations. The event features races on certified courses, with participants aged 6 and over, and is held with the support of the police and volunteers. Participation is free or requires a small fee, and the event is accompanied by cultural and community activities.",
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.72,
     "sources": [
       "https://irunmag.gr/races/road/10os-epeteiakos-arafineios-dromos-stis-29-martiou-2026-prokiryxi/",
       "https://irunmag.gr/races/road/11os-arafineios-dromos/"
@@ -9883,8 +9800,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "08:00",
-    "location": "Emilianou Square, Grevena, Greece",
+    "start_time": null,
+    "location": "Grevena, Greece",
     "latitude": 40.0837626,
     "longitude": 21.4273299,
     "county": "Epirus-Western Macedonia",
@@ -9904,31 +9821,27 @@
     "organizer": "Δρομείς Υγείας Γρεβενών",
     "contact": null,
     "website": "https://grevena.pdm.gov.gr/event/3o-grevena-city-run/",
-    "fb_link": "https://www.facebook.com/events/1167607751437737/",
+    "fb_link": "https://www.facebook.com/events/1167607751437737/?acontext=%7B%22event_action_history%22%3A[]%7D",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://bit.ly/grevenacityrun26",
-    "race_info_url": "https://grevena.pdm.gov.gr/event/3o-grevena-city-run/",
-    "presumed_organizer_email": "info.grevena@pdm.gov.gr",
-    "website_emails_found": [
-      "info.grevena@pdm.gov.gr",
-      "info@grevena.pdm.gov.gr"
-    ],
-    "description": "The 3rd Grevena City Run is a road race held in the city of Grevena with the central message “Sport for All.” The route passes through the city’s main streets, climbs steps, and winds through picturesque alleys, offering beautiful views of the Grevenitis River and showcasing the city’s distinctive corners. The event includes 10 km and 5 km races, a 1,000-meter race for children, and a 1,000-meter walk for people with disabilities and parents with strollers. The race is dedicated to BPAN Heroes, aiming to inform and raise awareness about the disease and promote scientific research.",
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Grevena Health Runners are organizing the 3rd Grevena City Run, a race introducing participants to the city of Grevena, with the central message “Sports for Everyone.” The event includes 10 km and 5 km races, a 1,000 m children’s race, and a 1,000 m walk for people with disabilities and parents with strollers. It is dedicated to the BPAN Heroes, with the aim of raising awareness about the disease and promoting scientific research.",
     "course_highlights": [
-      "Route through the city’s main streets and picturesque alleys",
-      "Climb up steps with views of the Grevenitis River",
-      "Showcases Grevena’s hospitality and the city’s distinctive corners"
+      "The route passes along the city’s main streets, stairways, and alleyways.",
+      "The course offers views of the Grevenitis River and passes through special corners of Grevena."
     ],
-    "additional": "Race-day registration is not available for the children’s race. A 1,000-meter walk is included for people with disabilities and parents with strollers. Children must register in advance; registration for the children’s race is not available on the day of the event.",
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.58,
+    "max_description_relevance": 0.46,
     "sources": [
       "https://irunmag.gr/races/road/3o-grevena-city-run/"
     ],
@@ -10111,10 +10024,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "08:45",
-    "location": "Pedion tou Areos, near the Statue of Athena, Athens, Greece",
-    "latitude": 37.99178879999999,
-    "longitude": 23.7357954,
+    "start_time": null,
+    "location": "Pedion tou Areos Park, Athens, Greece",
+    "latitude": 37.9929871,
+    "longitude": 23.7366358,
     "county": "Attica",
     "nearest_city": "Athens",
     "nearby_cities": [
@@ -10131,7 +10044,7 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km, 1.3 km",
-    "organizer": "Αθλητικός Πολιτιστικός Σύλλογος «Αθηναίοι Δρομείς»",
+    "organizer": null,
     "contact": null,
     "website": "https://www.athenianrunnersclub.gr/agonas-pediou-areos-stis-geitonies-tis-athinas/",
     "fb_link": null,
@@ -10140,7 +10053,7 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.athenianrunnersclub.gr/agonas-pediou-areos-stis-geitonies-tis-athinas/",
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
     "description": "The 9th Pedion Areos Race “In the Neighborhoods of Athens” is organized by the “Athenians Runners” Athletic and Cultural Association to promote Pedion Areos Park and raise awareness of environmental issues. It includes 5- and 10-kilometer races and a 1.3-kilometer children’s race, starting and finishing inside the park and passing through Athens’s neighborhoods. The event promotes fair play, culture, and ecological awareness, with an emphasis on sustainability and waste reduction. It is held under the auspices of prominent sports and social organizations.",
@@ -10484,8 +10397,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "06:30",
-    "location": "Central Square, Messini, Greece",
+    "start_time": null,
+    "location": "Messini, Messenia, Greece",
     "latitude": 37.0507794,
     "longitude": 22.0083727,
     "county": "Peloponisos-W. Greece & Ionian",
@@ -10493,77 +10406,46 @@
     "nearby_cities": [
       "Kalamata"
     ],
-    "distances": "[\"42.195\", \"10\", \"3\", \"1\"]",
+    "distances": "[\"42.2\", \"21.1\", \"10\", \"3\", \"1\"]",
     "distance_m": [
-      42195,
+      42200,
+      21100,
       10000,
       3000,
       1000
     ],
     "distance_keywords": [
       "Μαραθώνιος",
+      "Ημιμαραθώνιος",
       "10 km",
       "3000 μέτρα"
     ],
-    "distance_verbose": "Μαραθώνιος, 10 km, 3000 μέτρα, 1 km",
-    "organizer": "Δήμος Μεσσήνης, Περιφέρεια Πελοποννήσου και Σύλλογος Αθλουμένων Μεσσήνης (Σ.Α.Μ.)",
+    "distance_verbose": "Μαραθώνιος, Ημιμαραθώνιος, 10 km, 3000 μέτρα, 1 km",
+    "organizer": "Δήμος Μεσσήνης και Περιφέρεια Πελοποννήσου, σε συνεργασία με τον Σύλλογο Αθλουμένων Μεσσήνης και τον Σύλλογο Δρομέων Υγείας Μεσσηνίας",
     "contact": null,
     "website": "https://marathon.messini.gr/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [
-      {
-        "distance": "Μαραθώνιος 42,195 χλμ.",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "30 €",
-            "deadline": null,
-            "description": "Έως την προθεσμία της προκήρυξης · 30 € για καθυστερημένες εγγραφές."
-          }
-        ],
-        "late_fee": {
-          "price": "30 €",
-          "deadline": null
-        }
-      },
-      {
-        "distance": "Αγώνας 10 χλμ.",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "15 €",
-            "deadline": null,
-            "description": "Έως την προθεσμία της προκήρυξης · 15 € για καθυστερημένες εγγραφές."
-          }
-        ],
-        "late_fee": {
-          "price": "15 €",
-          "deadline": null
-        }
-      }
-    ],
+    "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://marathon.messini.gr/cherestimi/",
-    "race_info_url": "https://marathon.messini.gr/diadromes/",
-    "presumed_organizer_email": "elzacharo@gmail.com",
-    "website_emails_found": [
-      "elzacharo@gmail.com"
-    ],
-    "description": "The Messini Marathon is an annual sporting event offering four race distances: a 42.195 km marathon, a 10 km race, a 3 km community race, and a 1,000 m children’s race. The course is flat and AIMS-certified, starting and finishing in Messini’s central square, with beautiful views of the Messinian plain and Ithome. The event promotes athletics and welcomes runners of all ages and abilities, with an emphasis on family participation and community. A 2×21.1 km relay for teams and pairs is also available. The event is supported by the Municipality of Messini and the Messinia Runners’ Club.",
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Municipality of Messini and the Peloponnese Region, in collaboration with the Messini Sports Club and the Messinia Health Runners Club, are organizing the Anniversary Messini Marathon. The program includes a 42.195 km marathon, a 2×21.1 km marathon relay, and accompanying races of 10 km, 3 km, and 1,000 m. The flat marathon course passes through the Messinian plain, with views of Ithome.",
     "course_highlights": [
-      "A flat, AIMS-certified course through the Messinian plain",
-      "Start and finish in Messini’s central square",
-      "Views of Ithome and minimal elevation changes"
+      "The marathon course is flat and passes through the Messinian plain.",
+      "The course offers views of Ithome.",
+      "The 10 km and 3 km races take place in and around the city."
     ],
-    "additional": "All races start and finish in Messini’s central square. Refreshment stations are available after the 5th km and every 2.5 km thereafter. Electronic timing uses an RFID chip, and live results are provided. Medical coverage is provided by Kalamata General Hospital, Messini Health Center, and Diaplasis Rehabilitation Center. A post-race meal is offered to marathon and 10 km runners. Participation in the children’s race is free, and all participants receive a commemorative medal and technical T-shirt. The program includes a 42.195 km marathon, a 2×21 km relay, 10 km and 3 km races, and a 1,000 m children’s race. Registration is online.",
+    "additional": "The program also includes a 1,000 m children’s race.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.71,
+    "max_description_relevance": 0.88,
     "sources": [],
     "consolidated_ids": [
       "78c4756b-ddf7-43de-b9d8-bef886fb4d34"
@@ -10723,7 +10605,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Tsaritsani, Larissa, Greece",
+    "location": "Tsaritsani, Larissa, Thessaly, Greece",
     "latitude": 39.881138,
     "longitude": 22.2266198,
     "county": "Thessalia-Central Greece",
@@ -10740,30 +10622,18 @@
       "10 km"
     ],
     "distance_verbose": "32 km, 17 km, 9 km, 1 km",
-    "organizer": "Σύλλογος Δρομέων και Πεζοπόρων Τσαριτσάνης",
+    "organizer": null,
     "contact": null,
     "website": "https://www.tsaritsanitrail.gr/",
-    "fb_link": "https://www.facebook.com/p/Tsaritsani-Trails-61571774770872/",
+    "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.tsaritsanitrail.gr/engrafes/",
-    "race_info_url": "https://www.tsaritsanitrail.gr/prokiryxi-agona/",
-    "presumed_organizer_email": "syllogosdromeontsaritsanis@gmail.com",
-    "website_emails_found": [
-      "syllogosdromeontsaritsanis@gmail.com",
-      "zivisgeorge@hotmail.com",
-      "info@dessinboutique.gr",
-      "info@elin.gr",
-      "info@georgiadis-store.gr",
-      "info@ethicsport.gr",
-      "info@riversiderooms.gr",
-      "smart.tsaritsani@gmail.com",
-      "jimigo@gmail.com",
-      "michvit71@gmail.com",
-      "tsaritsanitrail@gmail.com"
-    ],
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
     "description": "Tsaritsani Trails is a distinctive mountain running event organized by the Tsaritsani Runners and Hikers Association every first Sunday in April. It offers three different routes, tailored to runners of varying abilities, from beginners to experienced athletes. The event combines an athletic challenge with the beauty of nature and local hospitality, creating an unforgettable experience for all participants.",
     "course_highlights": [
       "Koukouli Trail: 32 km with 1,650 meters of elevation gain, a demanding route for experienced runners",
@@ -11607,9 +11477,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Κουτσελιό Ιωαννίνων",
-    "latitude": 39.5884359,
-    "longitude": 20.9133588,
+    "location": "Χάνι, Κουτσελιό, Ioannina, Greece",
+    "latitude": 39.5885727,
+    "longitude": 20.9170396,
     "county": "Epirus-Western Macedonia",
     "nearest_city": "Ioánnina",
     "nearby_cities": [
@@ -11628,8 +11498,8 @@
     "distance_verbose": "10 km, 5 km, 1 km",
     "organizer": "Μορφωτικός Πολιτιστικός Αιμοδοτικός Σύλλογος Κουτσελιού",
     "contact": null,
-    "website": "https://www.myadventure.gr/eggrafes-kotylaion-run/",
-    "fb_link": null,
+    "website": "https://www.myadventure.gr/main-events/kotylaion-run/",
+    "fb_link": "https://www.facebook.com/groups/593062982615244/posts/1301509975103871/",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
@@ -11638,15 +11508,19 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "The 1st Kotylaion Run will take place in the village of Koutselio, Ioannina. The event is held under the auspices of the Municipality of Ioannina and with the support of the Ioannina Runners’ Club, offering a unique mountain-running experience in the area. My Adventure, with many years of experience organizing sporting events in Epirus, supports the event, bringing together the region’s natural environment and mountainous terrain. The race is for runners who want to enjoy nature and an athletic challenge amid beautiful mountain scenery.",
-    "course_highlights": [],
-    "additional": null,
+    "description": "The Koutselio Educational, Cultural and Blood Donation Association organizes the Kotylaion Run in Koutselio, Ioannina, aiming to promote running and exercise, encourage the active participation of the local community, and highlight the area’s historical and cultural identity. The program includes 10-kilometer and 5-kilometer road races, as well as a 1,000-meter children’s race.",
+    "course_highlights": [
+      "The 10-kilometer and 5-kilometer routes are paved and have no elevation change.",
+      "The start and finish are in the “Hani” area, at the central point of the village.",
+      "Electronic timing is provided for the 10-kilometer and 5-kilometer races."
+    ],
+    "additional": "The event is held under the auspices of the Municipality of Ioannina and with the support of the Ioannina Runners’ Association.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.52,
     "sources": [],
     "consolidated_ids": [
       "41cf4f14-0560-42c4-b343-8cf2dcbf85dd"
@@ -12347,10 +12221,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "08:30",
-    "location": "Παλλήνη, Αττική, Ελλάδα",
-    "latitude": 38.0162742,
-    "longitude": 23.8602753,
+    "start_time": null,
+    "location": "Πλατεία Ελευθερίας, Παλλήνη, Greece",
+    "latitude": 38.00205030000001,
+    "longitude": 23.8809674,
     "county": "Attica",
     "nearest_city": "Athens",
     "nearby_cities": [
@@ -12367,34 +12241,31 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km, 1 km",
-    "organizer": "Δήμος Παλλήνης, Παλλήνιοι Δρομείς",
+    "organizer": "Δήμος Παλλήνης και Αθλητικός Πολιτιστικός Σύλλογος «Παλλήνιοι Δρομείς»",
     "contact": null,
     "website": "https://pallinirun.gr/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "8€ για 5χλμ., 10€ για 10χλμ., δωρεάν για το παιδικό 1χλμ.",
+    "price_range": "10 χλμ.: 10€ / συμμετοχή· 5 χλμ.: 8€ / συμμετοχή· παιδικός αγώνας 1.000 μ.: δωρεάν",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://pallinirun.gr/#plirofories",
-    "presumed_organizer_email": "pallinioidromeis@gmail.com",
-    "website_emails_found": [
-      "pallinioidromeis@gmail.com",
-      "pallinioidromeis@yahoo.com"
-    ],
-    "description": "The 3rd Pallini Road Race is an athletic and cultural gathering held in Pallini, Attica, offering 5 km and 10 km road races, as well as a 1,000-meter children’s race. The race takes place on a World Athletics-certified course, mainly through beautiful Mediterranean countryside with vineyards and olive groves, on paved roads with gentle elevation changes. The start is at Eleftherias Square in Pallini, at 8:30 a.m. The event is supported by local associations and has a charitable character. Participants receive a commemorative medal and hydration during the race.",
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Pallini Run includes 5- and 10-kilometer races, as well as a 1,000-meter children’s race. For most of its length, the course passes through Mediterranean nature, among the area’s vineyards and olive groves. The races take place on paved routes with relatively little elevation change.",
     "course_highlights": [
-      "World Athletics-certified course",
-      "Routes through Mediterranean countryside with vineyards and olive groves",
-      "Paved routes with gentle elevation changes"
+      "The routes pass among the area’s vineyards and olive groves.",
+      "Paved routes with relatively little elevation change.",
+      "Start and finish at Eleftherias Square, at the old Pallini Town Hall."
     ],
-    "additional": "Registration is online only, using a debit or credit card. No registrations are accepted on race day. Group registration is available, along with special rates for families with many children. A commemorative medal and hydration are provided to all participants.",
+    "additional": "Registration includes electronic timing, a technical T-shirt, a commemorative medal, and hydration.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.58,
     "sources": [
       "https://raceid.com/el/races/15545/about",
       "https://irunmag.gr/races/road/3os-pallinios-dromos/"
@@ -13262,17 +13133,18 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "17:00",
-    "location": "Antiparos, Cyclades, Greece",
-    "latitude": 36.9884302,
-    "longitude": 25.0406679,
+    "start_time": null,
+    "location": "Antiparos, Greece",
+    "latitude": 37.04029730000001,
+    "longitude": 25.0795056,
     "county": "Egean",
     "nearest_city": "Athens",
     "nearby_cities": [],
-    "distances": "[\"24.4\", \"10\", \"5\", \"1\"]",
+    "distances": "[\"24.4\", \"10\", \"5.5\", \"5\", \"1\"]",
     "distance_m": [
       24400,
       10000,
+      5500,
       5000,
       1000
     ],
@@ -13280,34 +13152,28 @@
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "24.4 km, 10 km, 5 km, 1 km",
+    "distance_verbose": "24.4 km, 10 km, 5.5 km, 5 km, 1 km",
     "organizer": "Πολιτιστικός Σύλλογος «Αντίπαρος Εν Πλω»",
     "contact": null,
     "website": "https://run.antiparosenplo.gr/",
-    "fb_link": "https://www.facebook.com/events/%CE%B1%CE%BD%CF%84%CE%AF%CF%80%CE%B1%CF%81%CE%BF%CF%82/8%CE%BF%CF%82-%CE%B1%CE%B3%CF%8E%CE%BD%CE%B1-%CE%B4%CF%81%CF%8C%CE%BC%CE%BF%CF%85-%CF%85%CE%B3%CE%95%CE%AF%CE%B1%CF%82-%CE%B1%CE%BD%CF%84%CE%B9%CF%80%CE%AC%CF%81%CE%BF%CF%85/",
+    "fb_link": "https://www.facebook.com/events/%CE%B1%CE%BD%CF%84%CE%AF%CF%80%CE%B1%CF%81%CE%BF%CF%82/8%CE%BF%CF%82-%CE%B1%CE%B3%CF%8E%CE%BD%CE%B1-%CE%B4%CF%81%CF%8C%CE%BC%CE%BF%CF%85-%CF%85%CE%B3%CE%B5%CE%AF%CE%B1%CF%82-%CE%B1%CE%BD%CF%84%CE%B9%CF%80%CE%AC%CF%81%CE%BF%CF%85/1293316159514938/",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://run.antiparosenplo.gr/news/programma-8oy-agwna-ygeias-antiparou/",
-    "presumed_organizer_email": "antiparosenplo@gmail.com",
-    "website_emails_found": [
-      "antiparosenplo@gmail.com"
-    ],
-    "description": "The 8th Antiparos Health Run is a celebration of sport and health, inviting runners of all ages to take part in the 5 km, 10 km and 24.4 km races, as well as hiking routes and children’s races. The routes are safe, run alongside the sea and through the picturesque village of Antiparos, offering unique views and an unforgettable experience. The organizers take care of safety and cleanliness on the island, with support from volunteers and local organizations. The race is an opportunity to come together through sport and enjoy Antiparos’s natural surroundings.",
-    "course_highlights": [
-      "24.4 km road route with 280 m of elevation gain, alongside the sea",
-      "10 km circular coastal route with 3 refreshment stations",
-      "5 km and 5.5 km hiking routes, and a 1 km children’s Fun Race"
-    ],
-    "additional": "The route is monitored by police and volunteers wearing reflective vests. Water and refreshment stations are located along the routes. Measures are in place to keep the island clean, including special bins for empty water bottles. Information is available about travel from Paros to Antiparos. Routes are offered for all ages and running abilities, along with a children’s Fun Race. The event includes road races and hikes, with an emphasis on safety and enjoying the island. Entries are confirmed upon completion of payment, and the finish line is at the port of Antiparos.",
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Cultural Association “Antiparos En Plo” organizes the Antiparos Health Run, with routes of 24.4, 10 and 5 km, a 1 km children’s Fun Race, and a 5.5 km walk. The event invites runners and walkers to take part in a sporting gathering on Antiparos.",
+    "course_highlights": [],
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.65,
     "sources": [
       "https://irunmag.gr/races/road/antiparos/"
     ],
@@ -13411,10 +13277,10 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "05:00",
-    "location": "Δασικό Χωριό Ερυμάνθου, Αχαΐα, Greece",
-    "latitude": 41.3344478,
-    "longitude": 24.7078921,
+    "start_time": null,
+    "location": "Forest Village of Erymanthos, Haidou, Xanthi, Greece",
+    "latitude": 41.3320203,
+    "longitude": 24.7121708,
     "county": "Macedonia-Thrace",
     "nearest_city": "Xánthi",
     "nearby_cities": [
@@ -13436,26 +13302,23 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://new.rout.gr/el/roc-50-miles/application-form-roc/",
-    "race_info_url": "https://new.rout.gr/el/roc-50-miles/about-roc/",
-    "presumed_organizer_email": "elias@rout.gr",
-    "website_emails_found": [
-      "elias@rout.gr",
-      "katsanos@rout.gr"
-    ],
-    "description": "The Rodopi Challenge 50 Miles (ROC) is an introductory 89-kilometre mountain ultra trail race with 4,800 metres of positive elevation gain, held every spring in the Rhodope mountain range by the non-profit company Rodopi Ultra Trail AMKE. The loop course starts and finishes at the Erymanthos Forest Village and passes through villages, primeval forests and mountain trails. The race is aimed at experienced athletes who want to be introduced to the spirit of ultra trail racing, offering a demanding and unique mountain-running experience. The race starts early in the morning, and participants have a time limit of 19.5 hours to finish.",
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The ROC 50 Miles (Rodopi Challenge) is an 89-kilometer mountain running race in the Rhodope mountain range, starting and finishing at the Erymanthos Forest Village, in the Haidou area. The route has 4,900 meters of both elevation gain and loss and combines mountain trails, dirt roads, and asphalt.",
     "course_highlights": [
-      "89-kilometre course: 72% trails, 25% dirt roads and 3% paved roads",
-      "Total positive elevation gain of 4,800 metres",
-      "Passes through primeval forests, villages and mountain trails of outstanding natural beauty"
+      "The route is 72% trail, 25% dirt road, and 3% asphalt.",
+      "The start and finish are at the Erymanthos Forest Village.",
+      "The route includes three aid stations."
     ],
-    "additional": "Maximum of 300 participants. The race closes at 00:30 on the same day, allowing a time limit of 19.5 hours. To participate, runners must have finished or withdrawn from a mountain-running race of at least 40 kilometres after 1/1/2024. The course is part of the ROUT Classic 100 miles and is a loop. The race includes routes on natural trails and offers accommodation options at campsites and hotels, with access mainly by road and rail. Family events and other shorter-distance routes are also available.",
+    "additional": "Camping with personal equipment and use of the Erymanthos Forest Village facilities are available.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.86,
     "sources": [],
     "consolidated_ids": [
       "875fab2b-bb05-4bdf-ba26-a8f1a5e37310"
@@ -16754,53 +16617,51 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "08:30",
-    "location": "Κουφάλια, Θεσσαλονίκη, Greece",
+    "start_time": null,
+    "location": "Koufalia Town Hall, Koufalia, Greece",
     "latitude": 40.7822677,
     "longitude": 22.5735489,
     "county": "Macedonia-Thrace",
     "nearest_city": "Thessaloníki",
     "nearby_cities": [],
-    "distances": "[\"21\", \"10\", \"5\", \"1.6\"]",
+    "distances": "[\"21\", \"10\", \"5\", \"1.609\"]",
     "distance_m": [
       21000,
       10000,
       5000,
-      1600
+      1609
     ],
     "distance_keywords": [
       "Ημιμαραθώνιος",
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "Ημιμαραθώνιος, 10 km, 5 km, 1.6 km",
+    "distance_verbose": "Ημιμαραθώνιος, 10 km, 5 km, 1.61 km",
     "organizer": "Axios Running Festival",
     "contact": null,
     "website": "https://axiosrunningfestival.org/",
-    "fb_link": "https://www.facebook.com/AxiosRunningFestival/?locale=el_GR",
+    "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://axiosrunningfestival.org/race-program/",
-    "presumed_organizer_email": "info@axiosrunningfestival.org",
-    "website_emails_found": [
-      "info@axiosrunningfestival.org"
-    ],
-    "description": "The Axios Running Festival is a multi-day sporting and cultural celebration held in the Axios Valley, offering a unique experience for runners of all ages and abilities. The event includes 21 km, 10 km, 5 km, and 1-mile road races, with certified courses and accompanying social, cultural, and environmental events. The race combines sport, tourism, and history, showcasing the region and supporting the local community. The event is held under the auspices of the Region of Central Macedonia and follows World Athletics regulations.",
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Axios Running Festival is a sporting and cultural event in the Axios Valley, featuring road races and accompanying activities. The program includes races of 21 km, 10 km, 5 km, and one mile. The half marathon crosses the Axios region, starting in Koufalia and finishing at the Balkan Wars Military Museum in Topsin.",
     "course_highlights": [
-      "Half marathon starting at the Koufalia Town Hall and finishing at the Balkan Wars Military Museum",
-      "Courses that cross the Axios Valley, the Axios Dam, and the old Thessaloniki–Evzoni National Road",
-      "Courses certified in accordance with World Athletics regulations"
+      "The half marathon starts at the Koufalia Town Hall and passes through Prochoma and the Axios dam.",
+      "The route crosses the Axios bridge and continues along rural roads toward Gefyra.",
+      "The half marathon finishes at the Balkan Wars Military Museum in Topsin."
     ],
-    "additional": "The race is held on the first Sunday of April each year (in this case, May 23, 2027) and forms part of a two-day, wide-ranging experience featuring environmental, cultural, and social events. Participation certificates can be printed for all distances. The event provides high-quality safety and support services for runners of all ages and abilities. It includes road races, health activities, and a walk, with an emphasis on environmental awareness.",
+    "additional": "The event combines road races with environmental activities, cultural events, and social gatherings.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.66,
     "sources": [],
     "consolidated_ids": [
       "634c40be-21c2-4fc7-8e73-9e1ceb7f1f70"
@@ -16974,7 +16835,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Φαλάνη, Λάρισα, Greece",
+    "location": "Central Square of Falani, Falani, Larissa, Greece",
     "latitude": 39.7219085,
     "longitude": 22.3956933,
     "county": "Thessalia-Central Greece",
@@ -16995,32 +16856,28 @@
     "distance_verbose": "Ημιμαραθώνιος, 5 km, 1 km",
     "organizer": "Σύλλογος Δρομέων Φαλάνης",
     "contact": null,
-    "website": "https://sdyth.gr/6%CE%BF%CF%82-%CE%B1%CE%B3%CF%89%CE%BD%CE%B1%CF%83%CE%B4%CF%81%CE%BF%CE%BC%CE%BF%CF%85-%CF%86%CE%B1%CE%BB%CE%B1%CE%BD%CE%BD%CE%B1%CE%B9%CF%89%CE%BD/",
+    "website": "https://sdyth.gr/6%CE%BF%CF%82-%CE%B1%CE%B3%CF%89%CE%BD%CE%B1%CF%83-%CE%B4%CF%81%CE%BF%CE%BC%CE%BF%CF%85-%CF%86%CE%B1%CE%BB%CE%B1%CE%BD%CE%BD%CE%B1%CE%B9%CF%89%CE%BD/",
     "fb_link": null,
-    "ig_link": "https://www.instagram.com/runnermagazine/",
+    "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://sdyth.gr/sign-up/",
-    "race_info_url": "https://sdyth.gr/6%CE%BF%CF%82-%CE%B1%CE%B3%CF%89%CE%BD%CE%B1%CF%83%CE%B4%CF%81%CE%BF%CE%BC%CE%BF%CF%85-%CF%86%CE%B1%CE%BB%CE%B1%CE%BD%CE%BD%CE%B1%CE%B9%CF%89%CE%BD/",
-    "presumed_organizer_email": "info@sdyth.gr",
-    "website_emails_found": [
-      "info@sdyth.gr",
-      "tamio@sdyth.gr"
-    ],
-    "description": "The 6th Falannai Road Race is a sporting event held in Falani, Larissa, offering an opportunity to take part in a road race that promotes mass participation in sports and a healthy lifestyle. The race is organized by the Thessaloniki Health Runners’ Association, an organization with a long tradition of supporting runners, mountaineers, and cyclists. The event emphasizes social responsibility, solidarity, and a love of nature, fostering sportsmanship and a community of sports enthusiasts. The race is a celebration for runners and sports enthusiasts in the area.",
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Falanneans Road Race takes place in Falani, Larissa, and includes a 21.1 km half marathon, a 5 km Falani Run, and a 1,000 m Fun Run for children and people with disabilities. The start and finish are at Falani Central Square.",
     "course_highlights": [
-      "21.1 km, 5 km, and 1 km routes for children and people with disabilities",
-      "In collaboration with the Municipality of Larissa and local organizations",
-      "Focus on social cohesion and volunteerism"
+      "The half-marathon course passes alongside the Pinios River.",
+      "The program includes a 5 km race and a 1,000 m Fun Run."
     ],
-    "additional": "An event featuring 21.1 km and 5 km routes, as well as a 1 km route for children and people with disabilities, in collaboration with the Municipality of Larissa and local organizations",
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.75,
     "sources": [],
     "consolidated_ids": [
       "345b3608-9b9e-4223-8ec6-294519ac2a65"
@@ -17935,134 +17792,54 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "08:00",
-    "location": "Μέτσοβο, Ioannina, Greece",
-    "latitude": 39.6654694,
-    "longitude": 20.8579796,
+    "start_time": null,
+    "location": "Metsovo, Ioannina, Greece",
+    "latitude": 39.7702467,
+    "longitude": 21.1828612,
     "county": "Epirus-Western Macedonia",
     "nearest_city": "Ioánnina",
-    "nearby_cities": [
-      "Ioánnina"
-    ],
-    "distances": "[\"65.6\", \"40\", \"21\", \"11\", \"4.6\"]",
+    "nearby_cities": [],
+    "distances": "[\"100\", \"40\", \"21\", \"11\", \"4.6\"]",
     "distance_m": [
-      65600,
+      100000,
       40000,
       21000,
       11000,
       4600
     ],
     "distance_keywords": [
+      "50 miles",
       "Μαραθώνιος",
       "Ημιμαραθώνιος",
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "65.6 km, 40 km, Ημιμαραθώνιος, 11 km, 4.6 km",
-    "organizer": "Δήμος Μετσόβου",
+    "distance_verbose": "100 km, 40 km, Ημιμαραθώνιος, 11 km, 4.6 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.ursatrail.gr/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [
-      {
-        "distance": "Ultra Ursa Trail 100k",
-        "tiers": [
-          {
-            "label": "tier_2",
-            "price": "130 €",
-            "deadline": "20270331",
-            "description": "Κανονική εγγραφή έως 31/03/2027"
-          }
-        ],
-        "late_fee": {
-          "price": "150 €",
-          "deadline": "20270520"
-        }
-      },
-      {
-        "distance": "Ursa Trail 40km",
-        "tiers": [
-          {
-            "label": "tier_2",
-            "price": "70 €",
-            "deadline": "20270331",
-            "description": "Κανονική εγγραφή έως 31/03/2027"
-          }
-        ],
-        "late_fee": {
-          "price": "90 €",
-          "deadline": "20270520"
-        }
-      },
-      {
-        "distance": "Ursa Trail 21km",
-        "tiers": [
-          {
-            "label": "tier_2",
-            "price": "40 €",
-            "deadline": "20270331",
-            "description": "Κανονική εγγραφή έως 31/03/2027"
-          }
-        ],
-        "late_fee": {
-          "price": "50 €",
-          "deadline": "20270520"
-        }
-      },
-      {
-        "distance": "Ursa Trail 11km",
-        "tiers": [
-          {
-            "label": "tier_2",
-            "price": "30 €",
-            "deadline": "20270331",
-            "description": "Κανονική εγγραφή έως 31/03/2027"
-          }
-        ],
-        "late_fee": {
-          "price": "40 €",
-          "deadline": "20270520"
-        }
-      },
-      {
-        "distance": "Katara Vertical 4,6km",
-        "tiers": [
-          {
-            "label": "tier_2",
-            "price": "20 €",
-            "deadline": "20270331",
-            "description": "Κανονική εγγραφή έως 31/03/2027"
-          }
-        ],
-        "late_fee": {
-          "price": "25 €",
-          "deadline": "20270520"
-        }
-      }
-    ],
-    "registration_close_date": "20270520",
-    "registration_url": "https://www.ursatrail.gr/i-agones/egrafes/",
-    "race_info_url": "https://www.ursatrail.gr/i-agones/ultra-ursa-trail/programma-100/",
-    "presumed_organizer_email": "info@ursatrail.gr",
-    "website_emails_found": [
-      "kalofiris.nikos@gmail.com",
-      "info@ursatrail.gr"
-    ],
-    "description": "The Ursa Trail in Metsovo is a challenging mountain race offering distances for all runners, from the 100 km ultramarathon with 5,700 m of elevation gain to shorter distances of 40 km, 21 km, and 11 km, as well as the 4.6 km Katara Vertical race. The course crosses beautiful trails and mountains in the area, offering unique natural scenery and technical challenges. The race is ITRA-certified and is an important event for mountain-running enthusiasts in Greece. The organizers provide for athletes’ safety and support, with aid stations and technical assistance along the course.",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Ursa Trail is a mountain running race in Metsovo, with routes in the Pindus region. The program includes distances of 100, 40, 21 and 11 km, as well as the 4.6 km Katara Vertical race. The routes combine different distances and elevation gains, from 664 m on the 11 km route to 5,500 m on the 100 km route.",
     "course_highlights": [
-      "100 km ultramarathon with 5,700 m of elevation gain",
-      "40 km, 21 km, and 11 km races, plus a 4.6 km vertical race",
-      "Beautiful mountain trails in Metsovo with technical challenges"
+      "Ursa Trail 100 km: +5,500 m elevation gain.",
+      "Ursa Trail 40 km: +2,800 m elevation gain.",
+      "Katara Vertical 4.6 km: +860 m elevation gain."
     ],
-    "additional": "Races start at different times depending on the distance. Aid stations and technical support are available along the courses. The race is ITRA-certified and awards UTMB points for the 100 km ultramarathon. Information about accommodation and transport in the area is also provided. Ursa Trail also includes children’s races and special challenges, such as the 65.6 km URSA CHALLENGE with 4,810 m of elevation gain. The event combines racing and hiking, with an overnight stay in Metsovo and the involvement of volunteers and local organizations.",
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.79,
     "sources": [
       "https://www.ursatrail.gr/",
       "https://irunmag.gr/races/trail/ursa-trail-2026/"
@@ -18081,8 +17858,8 @@
   {
     "domain_name": "upselanteios_agonas_dromou_nea_trapezounta_pierias",
     "name": "Υψηλάντειος Αγώνας Δρόμου",
-    "type": "road",
-    "type_local": "Δρόμος",
+    "type": "other",
+    "type_local": "Άλλο",
     "race_dates": [
       [
         "20270522",
@@ -18093,7 +17870,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Nea Trapezounta, Pieria, Greece",
+    "location": "Κεντρική πλατεία, Νέα Τραπεζούντα, Πιερία, Greece",
     "latitude": 40.3342632,
     "longitude": 22.524046,
     "county": "Macedonia-Thrace",
@@ -18112,10 +17889,10 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5.3 km, 1.1 km",
-    "organizer": null,
+    "organizer": "Μορφωτικός Ποντιακός Σύλλογος Νέας Τραπεζούντας Πιερίας «Αλέξανδρος Υψηλάντης»",
     "contact": null,
-    "website": null,
-    "fb_link": null,
+    "website": "https://www.facebook.com/ipsilantios/?locale=el_GR",
+    "fb_link": "https://www.facebook.com/ipsilantios/?locale=el_GR",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
@@ -18124,15 +17901,19 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
+    "description": "The Ypsilanteios Road Race in Nea Trapezounta, Pieria, includes a 10-kilometer race, a 1,100-meter children’s race, and a 5.3-kilometer walking route. The start and finish are in the village’s central square.",
+    "course_highlights": [
+      "The 10-kilometer route runs mainly on asphalt and gravel and has a total elevation gain of 155 meters.",
+      "The children’s race takes place within the settlement.",
+      "The walking route is 5.3 kilometers long and is non-competitive."
+    ],
     "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.82,
     "sources": [],
     "consolidated_ids": [
       "4a95e7e4-1856-4968-82ee-789227ffa279"
@@ -18432,8 +18213,8 @@
   {
     "domain_name": "9os_agonas_dromou_limne_marathona",
     "name": "9ος Αγώνας Δρόμου Λίμνη Μαραθώνα",
-    "type": "road",
-    "type_local": "Δρόμος",
+    "type": "other",
+    "type_local": "Άλλο",
     "race_dates": [
       [
         "20270523",
@@ -18443,15 +18224,13 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "10:00",
-    "location": "Lake Marathon, Marathon, Greece",
-    "latitude": 38.1666667,
-    "longitude": 23.8833333,
-    "county": "Attica",
-    "nearest_city": "Athens",
-    "nearby_cities": [
-      "Athens"
-    ],
+    "start_time": null,
+    "location": "Marathon Lake Stone Dam, Marathon, Greece",
+    "latitude": 39.074208,
+    "longitude": 21.824312,
+    "county": "Thessalia-Central Greece",
+    "nearest_city": "Tríkala",
+    "nearby_cities": [],
     "distances": "[\"10\"]",
     "distance_m": [
       10000
@@ -18462,44 +18241,29 @@
     "distance_verbose": "10 km",
     "organizer": "Σύλλογος Μαραθωνοδρόμων ΤΕΛΜΗΣΣΟΣ Ν. Μάκρης - Μαραθώνος",
     "contact": null,
-    "website": "https://www.athletin.gr/events/41",
+    "website": "https://www.telmissos.gr/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [
-      {
-        "distance": "10 χλμ",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "10,00 €",
-            "deadline": null,
-            "description": "Regular: 10,00 €"
-          }
-        ],
-        "late_fee": null
-      }
-    ],
+    "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.athletin.gr/events/41",
-    "presumed_organizer_email": "info@telmissos.gr",
-    "website_emails_found": [
-      "info@telmissos.gr"
-    ],
-    "description": "The Marathon Lake Road Race is a 10-kilometer race organized by the TELMESSOS N. Makris–Marathon Runners’ Club. The race starts at the unique stone dam of Marathon Lake, which is made of Pentelic marble—the same material as the Parthenon. The route circles the lake and its facilities, offering a distinctive natural setting with a mix of paved and dirt roads. The finish is within the lake facilities, where athletes receive a commemorative medal, a bag with offers, hydration, and refreshments.",
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Marathon Lake Road Race is a 10-kilometer race organized by the TELMISSOS N. Makris - Marathon Runners Club. The race starts at the stone dam of Marathon Lake, built from Pentelic marble, the same material as the Parthenon. The route runs around the lake and its facilities on paved and dirt roads. The finish is inside the lake facilities.",
     "course_highlights": [
-      "10 km route around Marathon Lake",
-      "Unique stone dam made of Pentelic marble",
-      "Paved and dirt roads with gentle inclines"
+      "10-kilometer route around Marathon Lake.",
+      "Start at the stone dam, built from Pentelic marble.",
+      "A mix of paved and dirt roads."
     ],
-    "additional": "The race starts at the lake’s stone dam and finishes within the EYDAP facilities. Electronic timing, a commemorative medal, a bag with sponsor offers, hydration and snacks during the race, and a buffet at the finish are provided.",
+    "additional": "At the finish, runners receive a commemorative medal, a bag with offers, hydration, and refreshments.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.58,
+    "max_description_relevance": 0.65,
     "sources": [
       "https://irunmag.gr/races/road/agonas-dromou-limnis-marathona/"
     ],
@@ -21731,29 +21495,25 @@
     "distance_verbose": "Ημιμαραθώνιος, 10 km, 5 km",
     "organizer": null,
     "contact": null,
-    "website": "https://runntrail.gr/agones/1st-chios-night-run/",
+    "website": "https://www.chiosrunning.gr/",
     "fb_link": "https://www.facebook.com/events/%CE%BA%CF%8E%CE%BC%CE%B7-%CF%87%CE%AF%CE%BF%CF%82/1st-chios-night-run-half-marathon-10km-5km/1275487828061590/?locale=el_GR",
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://runntrail.gr/agones/1st-chios-night-run/",
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "The 1st Chios Night Run invites runners to enjoy a unique nighttime experience in the heart of Chios. The route combines the sea breeze with the magic of the night, offering an unforgettable running atmosphere beneath the stars of the Aegean. The event promises a major nighttime celebration for the island, with an official technical T-shirt for participants. Registration officially opens on Sunday, April 19.",
-    "course_highlights": [
-      "Nighttime route in the heart of Chios",
-      "Running with views of the sea and the Aegean breeze",
-      "Magical atmosphere beneath the stars"
-    ],
-    "additional": "Participants will receive an official technical T-shirt from the event.",
+    "description": "The 1st Chios Night Run invites runners to a nighttime route in Chios, with the sea breeze and the magic of the night. The event includes half-marathon, 10 km and 5 km races. Participants will receive an official technical T-shirt.",
+    "course_highlights": [],
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.63,
+    "max_description_relevance": 0.56,
     "sources": [
       "https://irunmag.gr/races/road/1o-chios-night-run/",
       "https://irunmag.gr/races/road/night-half-chios/"
@@ -23613,7 +23373,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Τσεπέλοβο Ιωαννίνων",
+    "location": "Tsepelovo, Ioannina, Greece",
     "latitude": 39.9050285,
     "longitude": 20.8208752,
     "county": "Epirus-Western Macedonia",
@@ -23621,9 +23381,8 @@
     "nearby_cities": [
       "Ioánnina"
     ],
-    "distances": "[\"93\", \"60\", \"33\", \"21\", \"10\", \"5\", \"1\"]",
+    "distances": "[\"60\", \"33\", \"21\", \"10\", \"5\", \"1\"]",
     "distance_m": [
-      93000,
       60000,
       33000,
       21000,
@@ -23632,13 +23391,12 @@
       1000
     ],
     "distance_keywords": [
-      "50 miles",
       "Ημιμαραθώνιος",
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "93 km, 60 km, 33 km, Ημιμαραθώνιος, 10 km, 5 km, 1 km",
-    "organizer": "Zagori Race",
+    "distance_verbose": "60 km, 33 km, Ημιμαραθώνιος, 10 km, 5 km, 1 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.zagorirace.gr/en/",
     "fb_link": null,
@@ -26682,18 +26440,18 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Κάμπος Χίου",
-    "latitude": 38.3242086,
-    "longitude": 26.1369636,
+    "location": "Chios, Greece",
+    "latitude": 38.36818239999999,
+    "longitude": 26.1310056,
     "county": "Egean",
     "nearest_city": "Chios",
     "nearby_cities": [
       "Chios"
     ],
-    "distances": "[\"21\", \"10.5\", \"5\", \"1.5\"]",
+    "distances": "[\"21\", \"10\", \"5\", \"1.5\"]",
     "distance_m": [
       21000,
-      10500,
+      10000,
       5000,
       1500
     ],
@@ -26703,12 +26461,12 @@
       "5 km",
       "1500 μέτρα"
     ],
-    "distance_verbose": "Ημιμαραθώνιος, 10.5 km, 5 km, 1500 μέτρα",
-    "organizer": "Σύλλογος Αθλητών Υγείας Χίου",
+    "distance_verbose": "Ημιμαραθώνιος, 10 km, 5 km, 1500 μέτρα",
+    "organizer": "Σύλλογος Αθλητών Υγείας Χίου – Chiosrunning",
     "contact": null,
     "website": "https://www.chiosrunning.gr/imimarathonios-hiou/",
-    "fb_link": null,
-    "ig_link": null,
+    "fb_link": "https://www.facebook.com/Chiosrunning",
+    "ig_link": "https://www.instagram.com/chiosrunning/",
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
@@ -26716,7 +26474,7 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "The 14th Chios Half Marathon is organized by the Chios Health Athletes Association in cooperation with the Municipality and the Chios Regional Unit. The race and accompanying sports and cultural events will take place in the traditional settlement of Kampos on Chios. Alongside the half marathon, there will also be 1.5 km (children’s), 5 km, and 10.5 km races, as well as races for people with disabilities. This celebration of sport and culture invites runners of all ages and abilities to take part.",
+    "description": "The 14th Chios Half Marathon is a road race held on Chios by the Chios Health Athletes Association. The program includes a half marathon and accompanying road races.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -26724,7 +26482,7 @@
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.57,
     "sources": [
       "https://irunmag.gr/races/road/14th-chios-half-marathon/"
     ],
@@ -27137,8 +26895,8 @@
       ]
     ],
     "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
+    "date_status": "confirmed",
+    "estimated_dates": false,
     "start_time": null,
     "location": "Βερδικούσια Λάρισας",
     "latitude": 39.7813727,
@@ -27176,81 +26934,11 @@
     "max_description_relevance": 0.0,
     "sources": [
       "https://irunmag.gr/races/trail/mamali-black-yard-ultra/",
+      "https://itra.run/Races/RaceDetails/MAMALI.BLACKYARD.ULTRA.Mamali.Black.Yard.Ultra.Loop.18/2026/118958",
       "https://trainerday.com/el/events/gr/black-yard-ultra-by-mamali-festival-2026"
     ],
     "consolidated_ids": [
       "42937fab-b2f2-4e14-aae1-37077c7f2aae"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261012",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
-    "domain_name": "mamali_blackyard_ultra",
-    "name": "MAMALI BLACKYARD ULTRA",
-    "type": "other",
-    "type_local": "Άλλο",
-    "race_dates": [
-      [
-        "20270828",
-        "20270828"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Verdikoussa",
-    "latitude": 38.6043984,
-    "longitude": 22.7152131,
-    "county": "Thessalia-Central Greece",
-    "nearest_city": "Lamía",
-    "nearby_cities": [],
-    "distances": "[\"211\", \"176\", \"141\", \"105\", \"70\", \"35\", \"11\"]",
-    "distance_m": [
-      211000,
-      176000,
-      141000,
-      105000,
-      70000,
-      35000,
-      11000
-    ],
-    "distance_keywords": [
-      "100 km",
-      "10 km"
-    ],
-    "distance_verbose": "211 km, 176 km, 141 km, 105 km, 70 km, 35 km, 11 km",
-    "organizer": "Mountain Enduro Camp / Mamali Festival",
-    "contact": null,
-    "website": "https://mountainendurocamp.net/",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Runners are invited to complete consecutive laps of the same course. A 12-kilometer trail race is also held for those looking for a quick mountain experience. There is also an untimed 1-kilometer children’s race, ideal for families. The event offers a fully organized Base Camp with free camping, coffee, refreshments, and a festival atmosphere throughout the race.",
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://itra.run/Races/RaceDetails/MAMALI.BLACKYARD.ULTRA.Mamali.Black.Yard.Ultra.Loop.18/2026/118958"
-    ],
-    "consolidated_ids": [
-      "9a55b458-55ce-4bd8-abd9-0a8c6de447ce"
     ],
     "supplied_ids": [],
     "supplied_at": null,
@@ -28580,21 +28268,21 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Μαραθώνας",
-    "latitude": 38.1598376,
-    "longitude": 23.9774369,
+    "location": "Marathon, Greece",
+    "latitude": 38.1532814,
+    "longitude": 23.9619908,
     "county": "Attica",
     "nearest_city": "Athens",
     "nearby_cities": [
       "Athens"
     ],
-    "distances": "[\"35\"]",
+    "distances": "[\"30\"]",
     "distance_m": [
-      35000
+      30000
     ],
     "distance_keywords": [],
-    "distance_verbose": "35 km",
-    "organizer": "ΑΠΣ Τελμησσός Μαραθώνος",
+    "distance_verbose": "30 km",
+    "organizer": null,
     "contact": null,
     "website": "http://www.telmissos.gr",
     "fb_link": null,
@@ -30352,23 +30040,23 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "εκκίνηση: Άνω Δολιανά –  τερματισμός: Τρίπολη Αρκαδίας",
-    "latitude": 37.3866086,
-    "longitude": 22.4983422,
+    "location": "Tripoli, Arcadia, Greece",
+    "latitude": 37.5101357,
+    "longitude": 22.372644,
     "county": "Peloponisos-W. Greece & Ionian",
     "nearest_city": "Trípoli",
     "nearby_cities": [
       "Trípoli"
     ],
-    "distances": "[\"21.098\"]",
+    "distances": "[\"21\"]",
     "distance_m": [
-      21098
+      21000
     ],
     "distance_keywords": [
       "Ημιμαραθώνιος"
     ],
     "distance_verbose": "Ημιμαραθώνιος",
-    "organizer": "Γιάννης Κούρος",
+    "organizer": null,
     "contact": null,
     "website": "https://www.yianniskouros.com/copy-of-1%CE%BF%CF%82-%CE%B4%CE%B9%CE%B5%CE%B8%CE%BD%CE%AE%CF%82-%CE%B4%CE%B9%CF%80%CE%BB%CF%8C%CF%82-%CE%BC%CE%B1%CF%81%CE%B1%CE%B8%CF%8E%CE%BD%CE%B9%CE%BF%CF%82",
     "fb_link": null,
@@ -30638,15 +30326,15 @@
     "nearby_cities": [
       "Trípoli"
     ],
-    "distances": "[\"85\"]",
+    "distances": "[\"84\"]",
     "distance_m": [
-      85000
+      84000
     ],
     "distance_keywords": [
       "50 miles"
     ],
-    "distance_verbose": "85 km",
-    "organizer": "Γιάννης Κούρος – Πέρα από τα όρια",
+    "distance_verbose": "84 km",
+    "organizer": null,
     "contact": null,
     "website": "https://www.yianniskouros.com/",
     "fb_link": null,
@@ -31550,7 +31238,7 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "246 km",
-    "organizer": "Διεθνής Σύνδεσμος «ΣΠΑΡΤΑΘΛΟΝ»",
+    "organizer": null,
     "contact": null,
     "website": "https://www.spartathlon.gr/",
     "fb_link": null,
@@ -34150,9 +33838,9 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Αρκαλοχώρι Ηρακλείου",
-    "latitude": 35.1479034,
-    "longitude": 25.2645052,
+    "location": "Arkalochori, Heraklion, Crete, Greece",
+    "latitude": 35.3386746,
+    "longitude": 25.1421291,
     "county": "Crete",
     "nearest_city": "Irákleion",
     "nearby_cities": [
@@ -34171,7 +33859,7 @@
       "5 km"
     ],
     "distance_verbose": "Ημιμαραθώνιος, 10 km, 5 km, 1 km",
-    "organizer": "ΑΘΛΗ.Σ.Υ. (ΑΘΛΗΤΙΚΟΣ ΣΥΛΛΟΓΟΣ ΥΓΕΙΑΣ ΑΡΚΑΛΟΧΩΡΙ ΗΡΑΚΛΕΙΟΥ)",
+    "organizer": null,
     "contact": null,
     "website": "http://www.athlisy.gr",
     "fb_link": null,
@@ -34295,25 +33983,29 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Σπέτσες",
+    "location": "Spetses, Greece",
     "latitude": 37.2625973,
     "longitude": 23.1322437,
     "county": "Attica",
     "nearest_city": "Trípoli",
     "nearby_cities": [],
-    "distances": "[\"25\", \"10\", \"5\", \"1\"]",
+    "distances": "[\"25\", \"10\", \"5\", \"3\", \"1.5\", \"1\"]",
     "distance_m": [
       25000,
       10000,
       5000,
+      3000,
+      1500,
       1000
     ],
     "distance_keywords": [
       "10 km",
-      "5 km"
+      "5 km",
+      "3000 μέτρα",
+      "1500 μέτρα"
     ],
-    "distance_verbose": "25 km, 10 km, 5 km, 1 km",
-    "organizer": "Spetses Marathon",
+    "distance_verbose": "25 km, 10 km, 5 km, 3000 μέτρα, 1500 μέτρα, 1 km",
+    "organizer": null,
     "contact": null,
     "website": "https://spetsesmarathon.com/",
     "fb_link": null,
@@ -34857,8 +34549,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "10:00",
-    "location": "Μίχα-Τσαπουρνιά, Achaea, Greece",
+    "start_time": null,
+    "location": "Μίχα–Τσαπουρνιά, Erymanthos, Achaea, Greece",
     "latitude": 38.0201704,
     "longitude": 21.8907361,
     "county": "Peloponisos-W. Greece & Ionian",
@@ -34866,21 +34558,21 @@
     "nearby_cities": [
       "Pátra"
     ],
-    "distances": "[\"21\", \"20\", \"9\", \"5\", \"2\"]",
+    "distances": "[\"21\", \"9\", \"5\", \"2\", \"1\"]",
     "distance_m": [
       21000,
-      20000,
       9000,
       5000,
-      2000
+      2000,
+      1000
     ],
     "distance_keywords": [
       "Ημιμαραθώνιος",
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "Ημιμαραθώνιος, 20 km, 9 km, 5 km, 2 km",
-    "organizer": "Γυμναστικό Αθλητικό Σωματείο Αχαΐας «ΗΡΑΚΛΕΙΟΣ ΑΘΛΟΣ»",
+    "distance_verbose": "Ημιμαραθώνιος, 9 km, 5 km, 2 km, 1 km",
+    "organizer": "Γυμναστικό Αθλητικό Σωματείο Αχαΐας «Ηράκλειος Άθλος»",
     "contact": null,
     "website": "https://www.irakleiosathlos.gr/",
     "fb_link": "https://www.facebook.com/irakleiosathlos/",
@@ -34889,22 +34581,22 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.irakleiosathlos.gr/?page_id=202",
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "The Heraclean Challenge is a mountain running race held on Mount Erymanthos in Achaia, starting and finishing in the settlement of Micha-Tsapournia. The race routes cross beautiful fir forests and alpine zones, offering runners unique natural scenery and elevation challenges. The event has an environmental focus and promotes the protection of the area, while including routes for adults, children, and athletes with disabilities. The race combines athletic effort with connecting with nature and environmental awareness.",
+    "description": "The Herakleios Athlos is a mountain running race on Mount Erymanthos in Achaea, based in the settlement of Micha - Tsapournia. The loop courses run through fir forest and alpine terrain. The event includes races for adults and children, as well as a course for athletes with disabilities, with the aim of connecting with nature and raising environmental awareness.",
     "course_highlights": [
-      "Routes through fir forest and alpine zones at elevations from 700m to 1830m",
-      "Beautiful panoramic views of the Olenos, Moungila, Panachaiko, and Chelmos peaks",
-      "Sections along traditional trails, ravines, stone steps, and a secured scree slope"
+      "The loop courses pass through fir forest and alpine terrain.",
+      "The mountain running races include distances of 21, 9 and 5 km.",
+      "There is a 2 km children’s race and a 1 km walk for athletes with disabilities."
     ],
-    "additional": "There is a special 1 km course for athletes with disabilities using a handcycle, with no participation fee. The children’s routes are safe and supervised in the fir forest. The race includes refreshment stations on all the longer routes. A course for people with disabilities is also included.",
+    "additional": "All courses start and finish in Micha - Tsapournia.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.84,
+    "max_description_relevance": 0.76,
     "sources": [],
     "consolidated_ids": [
       "705de1ec-9fd3-497f-bea4-11c2eef6fe1d"
@@ -40119,8 +39811,8 @@
   {
     "domain_name": "7os_agonas_o_dromos_tes_nikes",
     "name": "7ος Αγώνας «Ο Δρόμος της Νίκης»",
-    "type": "trail",
-    "type_local": "Trail",
+    "type": "road",
+    "type_local": "Δρόμος",
     "race_dates": [
       [
         "20271024",
@@ -40159,24 +39851,22 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.myadventure.gr/main-events/kalpakia-o-dromos-tis-nikis/",
-    "presumed_organizer_email": "info@myadventure.gr",
-    "website_emails_found": [
-      "info@myadventure.gr"
-    ],
-    "description": "The 7th “The Road of Victory” Race is organized by the Municipality of Pogoni and My Adventure in the historic area of Kalpaki, marking the official opening of the commemorative “KALPAKIA” events. The race honors the nation’s victorious struggles during the epic of 1940 and offers an athletic challenge on routes that combine natural scenery and historical significance. The event includes races of different distances, encouraging participants and visitors to discover the area and enjoy a unique running experience in nature.",
+    "race_info_url": null,
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Municipality of Pogoni organizes the 7th “Road of Victory” Race in historic Kalpaki, as part of the celebration of the historic “NO.” The race marks the start of the anniversary events “KALPAKIA” and honors the battles of the 1940 epic.",
     "course_highlights": [
-      "The historic area of Kalpaki, connected with the epic of 1940",
-      "Routes through natural and mountainous surroundings",
-      "Opening event of the commemorative “KALPAKIA” events"
+      "21 km road race",
+      "9 km road race",
+      "4.2 km vertical race and 1,000 m children’s race"
     ],
-    "additional": "The event is supported by My Adventure, a company with experience in sporting events in Epirus. It also includes a 1,000 m children’s race. The event has long-standing partnerships and is supported by the Ministry of Tourism and the Recovery Fund.",
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.82,
+    "max_description_relevance": 0.84,
     "sources": [
       "https://irunmag.gr/races/road/7os-agonas-o-dromos-tis-nikis/"
     ],
@@ -42043,7 +41733,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "08:30",
+    "start_time": null,
     "location": "Panathenaic Stadium, Athens, Greece",
     "latitude": 37.9683342,
     "longitude": 23.7411118,
@@ -42052,16 +41742,19 @@
     "nearby_cities": [
       "Athens"
     ],
-    "distances": "[\"42\", \"10\"]",
+    "distances": "[\"42\", \"10\", \"5\", \"1\"]",
     "distance_m": [
       42000,
-      10000
+      10000,
+      5000,
+      1000
     ],
     "distance_keywords": [
       "Μαραθώνιος",
-      "10 km"
+      "10 km",
+      "5 km"
     ],
-    "distance_verbose": "Μαραθώνιος, 10 km",
+    "distance_verbose": "Μαραθώνιος, 10 km, 5 km, 1 km",
     "organizer": null,
     "contact": null,
     "website": "https://www.athensauthenticmarathon.gr/",
@@ -42070,8 +41763,8 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.athensauthenticmarathon.gr/registrations/23-atomikes-eggrapes",
-    "race_info_url": "https://www.athensauthenticmarathon.gr/c/agones-26",
+    "registration_url": null,
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
     "description": "The 43rd Authentic Athens Marathon is a historic and iconic road race that follows the classic route from Marathon to the Panathenaic Stadium. It offers a unique experience for runners of all levels, with accompanying 10 km and 5 km races, a 5 km night race, and a 1,200 m children’s race. The event includes parallel activities such as the allwyn Marathon EXPO and Authentic Talks, which promote the values of sport and social responsibility. The Athens Marathon is a landmark event for runners worldwide, combining history, culture, and sport.",
@@ -49632,7 +49325,7 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": null,
-    "location": "Central Square of Thebes, Thebes, Greece",
+    "location": "Θήβα (Thebes), Greece",
     "latitude": 38.322579,
     "longitude": 23.3204309,
     "county": "Thessalia-Central Greece",
@@ -49640,21 +49333,20 @@
     "nearby_cities": [
       "Chalkída"
     ],
-    "distances": "[\"6\", \"1\"]",
+    "distances": "[\"6\"]",
     "distance_m": [
-      6000,
-      1000
+      6000
     ],
     "distance_keywords": [
       "5 km"
     ],
-    "distance_verbose": "6 km, 1 km",
-    "organizer": "Δήμος Θηβαίων",
+    "distance_verbose": "6 km",
+    "organizer": null,
     "contact": null,
-    "website": "https://www.athletin.gr/event/2026/gyros-kadmeias-2026",
-    "fb_link": "https://www.facebook.com/GyrosKadmeias/",
+    "website": "https://www.athletin.gr/",
+    "fb_link": null,
     "ig_link": null,
-    "price_range": "Παιδικός αγώνας 1.000 μ.: δωρεάν· αγώνας 6 χλμ.: 5 €",
+    "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,

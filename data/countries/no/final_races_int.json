@@ -121,10 +121,10 @@
     "upcoming_dates": [],
     "date_status": "estimated",
     "estimated_dates": true,
-    "start_time": "14:30",
-    "location": "Jessheim, Ullensaker",
-    "latitude": 60.14758189999999,
-    "longitude": 11.169393,
+    "start_time": null,
+    "location": "Jessheim Friidrettsstadion, Jessheim, Norway",
+    "latitude": 60.1500982,
+    "longitude": 11.1928887,
     "county": "Akershus",
     "nearest_city": "Oslo",
     "nearby_cities": [
@@ -137,31 +137,29 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "7 km",
-    "organizer": "Lørenskog Friidrettslag (løp 4: Ull/Kisa IL)",
+    "organizer": "Lørenskog Friidrettslag",
     "contact": null,
     "website": "https://www.lorenskogfil.no/vinterkarusellen/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "200 kr (enkeltløp)",
+    "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.lorenskogfil.no/vinterkarusellen/",
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "This is the 4th race in the Winter Series in Romerike 2026–2027, the 54th winter series organized by Lørenskog Friidrettslag. The race starts at 14:30 at Jessheim Athletics Stadium, with Ull/Kisa IL as the organizer. The course is 7.0 km. The series consists of nine races from October to March at various locations in Romerike.",
+    "description": "The Winter Series on Romerike is a series of nine races from October to March at various locations in Romerike. The fourth race is held at Jessheim Athletics Stadium and covers a distance of 7 km.",
     "course_highlights": [
-      "7.0 km starting from Jessheim Athletics Stadium",
-      "Part of a nine-race series in Romerike",
-      "Chip timing using the chip in the race bib"
+      "7 km in Jessheim"
     ],
-    "additional": "Single-race entry costs 200 NOK. Competitive age categories start at age 12 and follow NFIF’s age-group classification for long-distance events. Participants aged 13 to 80 must have an athletics license. Everyone who completes five races in the series receives a prize.",
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.45,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/vinterkarusellen-romerike-4-loep-jessheim-4",
       "https://live.eqtiming.com/85496#dashboard"
@@ -173,7 +171,14 @@
     "supplied_at": null,
     "created_date": "20261220",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T10:49:00.943574+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -854,7 +859,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Bislett Stadion, Oslo, Norway",
+    "location": "Bislett, Oslo",
     "latitude": 59.92555209999999,
     "longitude": 10.7342752,
     "county": "Oslo",
@@ -873,17 +878,17 @@
     "distance_verbose": "3000 meter",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://signup.eqtiming.com/bislettkarusellen-3km/g295.62516?Event=Sankthanshaugen_lopeklubb",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "300 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://signup.eqtiming.com/bislettkarusellen-3km/g295.62516?Event=Sankthanshaugen_lopeklubb",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
+    "description": "Bislettkarusellen 3km takes place at Bislett in Oslo on Sunday 10 January 2027. The race has a single distance of 3 km. The entry fee is 300 kr.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -891,7 +896,7 @@
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/85561#dashboard"
     ],
@@ -1190,131 +1195,6 @@
     "pipeline_log": [
       {
         "at": "2026-12-29T08:59:19.939851+00:00",
-        "source": "bot_enrichment",
-        "kind": "bot_enrichment_released",
-        "reason": "official_content_changed"
-      }
-    ],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
-    "domain_name": "bergen_vintermaraton",
-    "name": "Bergen Vintermaraton",
-    "type": "road",
-    "type_local": "Landevei",
-    "race_dates": [
-      [
-        "20270116",
-        "20270116"
-      ],
-      [
-        "20270123",
-        "20270123"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Bergen",
-    "latitude": 60.39126279999999,
-    "longitude": 5.3220544,
-    "county": "Vestland",
-    "nearest_city": "Bergen",
-    "nearby_cities": [
-      "Bergen"
-    ],
-    "distances": "[\"42.2\", \"21.1\"]",
-    "distance_m": [
-      42200,
-      21100
-    ],
-    "distance_keywords": [
-      "Maraton",
-      "Halvmaraton"
-    ],
-    "distance_verbose": "Maraton, Halvmaraton",
-    "organizer": "Maratonkarusellen",
-    "contact": null,
-    "website": "https://www.maratonkarusellen.no/lop-1-bergen-vintermaraton",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": "499 kr",
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "https://www.maratonkarusellen.no/lop/lop-1-bergen-vintermaraton-0",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Bergen Vintermaraton is the first of six races in Maratonkarusellen 2027 and is held for the sixth time on Saturday 23 January. The race offers both a half marathon and a full marathon. Maratonkarusellen organizes long-distance races in Bergen together with BFG Bergen Løpeklubb.",
-    "course_highlights": [
-      "Half marathon and full marathon",
-      "First race of Maratonkarusellen 2027"
-    ],
-    "additional": "The minimum age for the marathon is 18. The price rises by NOK 50 two weeks before race day and by another NOK 50 four days before, and on race day it costs NOK 650. Kondis membership gives a NOK 50 discount.",
-    "images": [
-      {
-        "number": 1,
-        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fbergen_vintermaraton%2Fbergen_vintermaraton_1.webp?alt=media",
-        "alt_text": "Bryggen i Bergen, fargerike hus ved vannet."
-      },
-      {
-        "number": 2,
-        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fbergen_vintermaraton%2Fbergen_vintermaraton_2.webp?alt=media",
-        "alt_text": "Luftfoto av Bergen by, fjorder og bygninger."
-      },
-      {
-        "number": 3,
-        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fbergen_vintermaraton%2Fbergen_vintermaraton_3.webp?alt=media",
-        "alt_text": "Utsikt over Bergen by, Norge. Lys reflekteres i vannet."
-      },
-      {
-        "number": 4,
-        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fbergen_vintermaraton%2Fbergen_vintermaraton_4.webp?alt=media",
-        "alt_text": "Løpere i et bymaraton, krysser et fotgjengerfelt."
-      }
-    ],
-    "supplied_images": false,
-    "organizer_submitted": true,
-    "supplied_fields": [
-      "county",
-      "description",
-      "distances",
-      "latitude",
-      "location",
-      "longitude",
-      "name",
-      "race_dates",
-      "type",
-      "website"
-    ],
-    "is_series": false,
-    "max_description_relevance": 0.9,
-    "sources": [
-      "https://live.eqtiming.com/84333#dashboard",
-      "ranking_bridge",
-      "https://terminlista.kondis.no/arrangementer/bergen-vintermaraton-maratonkarusellen-2",
-      "https://live.eqtiming.com/85528#dashboard"
-    ],
-    "consolidated_ids": [
-      "69681dde-a520-5860-81bf-6a33325188df"
-    ],
-    "supplied_ids": [
-      "59c91f45-4487-514a-b3ed-490139c77515"
-    ],
-    "supplied_at": "20261104",
-    "created_date": "20261104",
-    "editors_uid": [],
-    "pipeline_log": [
-      {
-        "at": "2026-12-16T08:54:15.654994+00:00",
-        "source": "bot_enrichment",
-        "kind": "bot_enrichment_released",
-        "reason": "official_content_changed"
-      },
-      {
-        "at": "2026-12-31T09:00:25.804634+00:00",
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
@@ -2064,13 +1944,14 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Glexe, Bø i Telemark",
-    "latitude": 59.41146879999999,
-    "longitude": 9.0709296,
-    "county": "Telemark",
-    "nearest_city": "Skien",
+    "location": "MSG bilvask",
+    "latitude": 59.5773684,
+    "longitude": 11.1838825,
+    "county": "Østfold",
+    "nearest_city": "Fredrikstad",
     "nearby_cities": [
-      "Skien"
+      "Fredrikstad",
+      "Oslo"
     ],
     "distances": "[\"10\"]",
     "distance_m": [
@@ -2092,10 +1973,10 @@
     "race_info_url": "https://www.facebook.com/sport1karusellen/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "5 km Sport 1 Glexe is a 5 km road race at Glexe in Bø i Telemark. It is part of Sport 1 Karusellen, a local race series organised by Skarphedin Friidrett. The series is open to everyone, whatever their level.",
+    "description": "Sport 1 Glexe is organizing a 10 km race on October 12 at 11:00! The race starts at MSG car wash, heading towards Gvarv from Bø. The course has been officially measured and is a fast route on new footpaths and cycle paths. The course is easy to run, with an unstaffed water station after approximately 3.4 km, 6.6 km, and at the finish. Toilets are available at Circle K, but there are no shower facilities.",
     "course_highlights": [
-      "5 km road race in Bø i Telemark",
-      "Part of the Sport 1 Karusellen series",
+      "5 km road race in Bø in Telemark",
+      "Part of the Sport 1 Karusellen",
       "Open to runners of all levels"
     ],
     "additional": null,
@@ -2130,7 +2011,14 @@
     "supplied_at": "20261104",
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T10:48:50.370135+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -2233,6 +2121,133 @@
     "created_date": "20261104",
     "editors_uid": [],
     "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null
+  },
+  {
+    "domain_name": "bergen_vintermaraton",
+    "name": "Bergen Vintermaraton",
+    "type": "road",
+    "type_local": "Landevei",
+    "race_dates": [
+      [
+        "20270123",
+        "20270123"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": null,
+    "location": "Fana Stadion",
+    "latitude": 60.29047600000001,
+    "longitude": 5.3178483,
+    "county": "Vestland",
+    "nearest_city": "Bergen",
+    "nearby_cities": [
+      "Bergen"
+    ],
+    "distances": "[\"42.2\", \"21.1\"]",
+    "distance_m": [
+      42200,
+      21100
+    ],
+    "distance_keywords": [
+      "Maraton",
+      "Halvmaraton"
+    ],
+    "distance_verbose": "Maraton, Halvmaraton",
+    "organizer": "Maratonkarusellen",
+    "contact": null,
+    "website": "https://www.maratonkarusellen.no/lop-1-bergen-vintermaraton",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": "499 kr",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://www.maratonkarusellen.no/lop/lop-1-bergen-vintermaraton-0",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "The Bergen Winter Marathon will be held for the 5th time on Saturday, January 18, 2025. The start and finish area will be at Fana Stadium. The course is an out-and-back route on asphalt roads that are either completely car-free or have very little traffic, and a large part of the route follows a disused railway line in idyllic rural surroundings. Exactly one half marathon is run per loop, and the same loop is run twice for the full marathon. The half marathon is one lap, while the marathon is two laps.",
+    "course_highlights": [
+      "Half marathon and full marathon",
+      "First race in the Marathon Carousel 2027"
+    ],
+    "additional": "The minimum age for the marathon is 18. The price increases by NOK 50 two weeks before race day and by a further NOK 50 four days before; on race day, it costs NOK 650. Kondis membership gives a NOK 50 discount.",
+    "images": [
+      {
+        "number": 1,
+        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fbergen_vintermaraton%2Fbergen_vintermaraton_1.webp?alt=media",
+        "alt_text": "Bryggen i Bergen, fargerike hus ved vannet."
+      },
+      {
+        "number": 2,
+        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fbergen_vintermaraton%2Fbergen_vintermaraton_2.webp?alt=media",
+        "alt_text": "Luftfoto av Bergen by, fjorder og bygninger."
+      },
+      {
+        "number": 3,
+        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fbergen_vintermaraton%2Fbergen_vintermaraton_3.webp?alt=media",
+        "alt_text": "Utsikt over Bergen by, Norge. Lys reflekteres i vannet."
+      },
+      {
+        "number": 4,
+        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fbergen_vintermaraton%2Fbergen_vintermaraton_4.webp?alt=media",
+        "alt_text": "Løpere i et bymaraton, krysser et fotgjengerfelt."
+      }
+    ],
+    "supplied_images": false,
+    "organizer_submitted": true,
+    "supplied_fields": [
+      "county",
+      "description",
+      "distances",
+      "latitude",
+      "location",
+      "longitude",
+      "name",
+      "race_dates",
+      "type",
+      "website"
+    ],
+    "is_series": false,
+    "max_description_relevance": 0.9,
+    "sources": [
+      "https://live.eqtiming.com/84333#dashboard",
+      "ranking_bridge",
+      "https://terminlista.kondis.no/arrangementer/bergen-vintermaraton-maratonkarusellen-2",
+      "https://live.eqtiming.com/85528#dashboard"
+    ],
+    "consolidated_ids": [
+      "69681dde-a520-5860-81bf-6a33325188df"
+    ],
+    "supplied_ids": [
+      "59c91f45-4487-514a-b3ed-490139c77515"
+    ],
+    "supplied_at": "20261104",
+    "created_date": "20261104",
+    "editors_uid": [],
+    "pipeline_log": [
+      {
+        "at": "2026-12-16T08:54:15.654994+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      },
+      {
+        "at": "2026-12-31T09:00:25.804634+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-01T10:48:50.371695+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -2449,6 +2464,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-01T10:48:50.594604+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
       }
     ],
     "origin_country": null,
@@ -2539,7 +2560,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Bislett Stadium, Oslo, Norway",
+    "location": "Bislett",
     "latitude": 59.92555209999999,
     "longitude": 10.7342752,
     "county": "Oslo",
@@ -2548,27 +2569,31 @@
       "Oslo",
       "Drammen"
     ],
-    "distances": "[\"10\"]",
+    "distances": "[\"10\", \"5\", \"3\"]",
     "distance_m": [
-      10000
+      10000,
+      5000,
+      3000
     ],
     "distance_keywords": [
-      "10 km"
+      "10 km",
+      "5 km",
+      "3000 meter"
     ],
-    "distance_verbose": "10 km",
+    "distance_verbose": "10 km, 5 km, 3000 meter",
     "organizer": null,
     "contact": null,
     "website": null,
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "300 NOK",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://live.eqtiming.com/85562#dashboard",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
+    "description": "Bunkersen 5 & 10k takes place on Sunday 31 January 2027 at Bislett. The event has distances of 10 km, 5 km and 3 km. The entry fee for 5 km and 10 km is 300 NOK.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -2576,7 +2601,7 @@
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/85562#dashboard"
     ],
@@ -2822,6 +2847,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-01T10:48:50.876614+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
       }
     ],
     "origin_country": null,
@@ -2985,6 +3016,12 @@
     "pipeline_log": [
       {
         "at": "2026-12-17T08:47:40.581935+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-01T10:48:52.011544+00:00",
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
@@ -3460,6 +3497,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-01T10:48:52.902450+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
       }
     ],
     "origin_country": null,
@@ -5145,7 +5188,14 @@
     "supplied_at": "20261125",
     "created_date": "20261125",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T10:48:54.190392+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_url_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -7843,6 +7893,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-01T10:48:54.198329+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_url_changed"
       }
     ],
     "origin_country": null,
@@ -7916,7 +7972,14 @@
     "supplied_at": null,
     "created_date": "20261218",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T10:48:59.078931+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -8244,6 +8307,12 @@
       },
       {
         "at": "2026-12-18T12:45:27.128818+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      },
+      {
+        "at": "2027-01-01T10:48:54.190642+00:00",
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "race_dates_changed"
@@ -20717,7 +20786,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T10:48:52.047789+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -23652,7 +23728,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T10:48:52.055564+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -28969,7 +29052,14 @@
     "supplied_at": null,
     "created_date": "20261218",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T10:49:00.411362+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -33450,7 +33540,14 @@
     "supplied_at": null,
     "created_date": "20261218",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T10:49:00.648639+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -45559,7 +45656,14 @@
     "supplied_at": "20261125",
     "created_date": "20261125",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T10:48:54.192880+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_url_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -66871,6 +66975,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-01T10:48:54.223137+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
       }
     ],
     "origin_country": null,
@@ -68872,6 +68982,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-01T10:48:55.067394+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
       }
     ],
     "origin_country": null,
@@ -69355,7 +69471,7 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": "18:00",
-    "location": "Prestrudhallen, Hamar",
+    "location": "Prestrudhallen",
     "latitude": 60.8075318,
     "longitude": 11.0334166,
     "county": "Innlandet",
@@ -69384,13 +69500,13 @@
     "race_info_url": "https://innlandet.bedriftsidretten.no/events/p/1000180889/hamarkarusellen-vinter---loep-3-av-6-(-juleloepet)",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Hamarkarusellen Vinter is a race series for everyone with six races from October to March, organized by Bedriftsidretten Innlandet. Race 3 is the Christmas race, and participants are encouraged to wear a Santa hat. All races use the same 5 km course with start and finish at Prestrudhallen in Hamar. You can run the whole way, jog, walk or mix.",
+    "description": "Hamarkarusellen Winter is the winter edition of Hamarkarusellen, where all races follow the same 5-kilometer route on lit walking and cycling paths in the Prestrud area of Hamar. Everyone is welcome, whatever their ambitions, whether you walk or run, with or without a time, and it’s an excellent opportunity to use as a test race. There are six races in total during the winter, so bring your running shoes and join in the fun!",
     "course_highlights": [
-      "Christmas race with gingerbread and squash at the finish",
-      "Same 5 km course every time",
+      "The Christmas race includes gingerbread cookies and cordial at the finish",
+      "The same 5 km route every time",
       "Start and finish at Prestrudhallen"
     ],
-    "additional": "One race costs NOK 110 for members and NOK 140 for non-members. The whole series costs NOK 500 for members and NOK 800 for non-members. Everyone who takes part in at least four of six races gets a participation prize.",
+    "additional": "One race costs NOK 110 for members and NOK 140 for non-members. The full series costs NOK 500 for members and NOK 800 for non-members. All participants who take part in at least four of the six races receive a participation prize.",
     "images": [
       {
         "number": 1,
@@ -69446,6 +69562,12 @@
     "pipeline_log": [
       {
         "at": "2026-12-13T09:15:01.665041+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-01T10:48:57.651968+00:00",
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
@@ -69618,7 +69740,14 @@
     "supplied_at": null,
     "created_date": "20261217",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T10:48:58.455313+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -70086,8 +70215,8 @@
     "estimated_dates": false,
     "start_time": null,
     "location": "Mandal",
-    "latitude": 58.0267977,
-    "longitude": 7.453492199999999,
+    "latitude": 58.0276808,
+    "longitude": 7.4533303,
     "county": "Agder",
     "nearest_city": "Kristiansand",
     "nearby_cities": [
@@ -70115,7 +70244,7 @@
     "race_info_url": "https://www.mhifriidrett.no/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Mandals 3. juledagsløp is a race in Mandal between Christmas and New Year. It is held on the third day of Christmas, 27 December. Participants can choose between 10 km and 3 km.",
+    "description": "Mandal’s Boxing Day Run takes place on December 26 and offers distances of 3 km and 10 km. This race is part of the running calendar in Agder and gives participants the opportunity to experience a festive atmosphere during the Christmas holidays. It attracts both experienced and new runners and has a traditional celebration that makes it a popular activity after Christmas.",
     "course_highlights": [
       "10 km and 3 km",
       "Held on the third day of Christmas in Mandal"
@@ -70180,7 +70309,14 @@
     "supplied_at": "20261104",
     "created_date": "20261228",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T10:49:00.945412+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -70731,6 +70867,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-01T10:48:50.372465+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
       }
     ],
     "origin_country": null,
@@ -70751,7 +70893,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": "12:00",
-    "location": "Messeområdet, Messehall B, Stenmalveien 30, Tønsberg",
+    "location": "Messeområdet, utenfor Messehall B (Stenmalveien 30, 3011 Tønsberg)",
     "latitude": 59.2806253,
     "longitude": 10.4127281,
     "county": "Vestfold",
@@ -70782,13 +70924,13 @@
     "race_info_url": "https://nyttarslop.no/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Nyttårsløpet Tønsberg is a relaxed fun run for everyone on the last day of the year. The start is at the exhibition area outside Messehall B, Stenmalveien 30. Choose 5 or 10 km, both out and back along Hortensveien with a turn at a marshal. The first 500 m are flat gravel before the course continues on an asphalt cycle path.",
+    "description": "Nyttårsløpet Tønsberg has been held for many years and is a fun run for absolutely everyone. Here, there’s no pressure, and the race is a great way to start a new year. Whether you’re in peak shape or would like a relaxed run on the last day of the year, you are very welcome.",
     "course_highlights": [
-      "5 or 10 km out and back along Hortensveien",
-      "Flat, mostly asphalt cycle path",
-      "Free children's race of about 400 m"
+      "5 or 10 km out-and-back along Hortensveien",
+      "Flat route, mostly on an asphalt bike path",
+      "Free children’s race of approx. 400 metres"
     ],
-    "additional": "Start at 12:00 on New Year's Eve, children's race at 12:15 with registration on the day. Fee 400 kr until 15 December, 500 kr from 16 to 30 December, 550 kr on race day. Changing rooms in Messehall B. Results on Facebook and EQ Timing.",
+    "additional": "The race starts at 12:00 on New Year’s Eve, and the children’s race starts at 12:15, with registration on the day at the race office. The price is 400 kr through 15 December, 500 kr from 16 to 30 December, and 550 kr for late registration on race day. Changing facilities are available in Messehall B. Results will be posted on the Facebook page and at EQ Timing.",
     "images": [
       {
         "number": 1,
@@ -70844,7 +70986,14 @@
     "supplied_at": "20261104",
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T10:48:52.119767+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "race_dates_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
