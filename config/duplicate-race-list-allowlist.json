@@ -2484,6 +2484,87 @@
         "/en/race-calendar/regiao-autonoma-da-madeira/road/"
       ],
       "reason": "Distinct browse filter intent (county/city/month/type) with overlapping race sets on launch snapshot."
+    },
+    {
+      "market": "at",
+      "locale": "native",
+      "paths": [
+        "/laufkalender/burgenland/",
+        "/laufkalender/burgenland/strasse/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "at",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/burgenland/",
+        "/en/race-calendar/burgenland/road/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "gb",
+      "locale": "native",
+      "paths": [
+        "/running-calendar/all-regions/100-km/",
+        "/running-calendar/all-regions/trail/100-km/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "gb",
+      "locale": "native",
+      "paths": [
+        "/running-calendar/all-regions/100-miles/",
+        "/running-calendar/all-regions/trail/100-miles/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "gb",
+      "locale": "native",
+      "paths": [
+        "/running-calendar/all-regions/50-miles/",
+        "/running-calendar/all-regions/trail/50-miles/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "fr",
+      "locale": "native",
+      "paths": [
+        "/calendrier-des-courses/septembre/",
+        "/calendrier-des-courses/septembre/course-sur-route/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "fr",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/september/",
+        "/en/race-calendar/september/road/"
+      ],
+      "reason": "Indexed combination page whose race set currently covers at least 90% of its parent calendar. The narrower page stays; it is not a second slug for the same category."
+    },
+    {
+      "market": "es",
+      "locale": "native",
+      "paths": [
+        "/calendario-de-carreras/ciudades/madrid/",
+        "/calendario-de-carreras/comunidad-de-madrid/asfalto/"
+      ],
+      "reason": "County/region calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
+    },
+    {
+      "market": "es",
+      "locale": "en",
+      "paths": [
+        "/en/race-calendar/cities/madrid/",
+        "/en/race-calendar/community-of-madrid/road/"
+      ],
+      "reason": "County/region calendar and the city calendar that holds almost the same races. Different intents; region-versus-city overlap is issue #21."
     }
   ]
 }
