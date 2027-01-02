@@ -104,9 +104,10 @@ At **`npm run build`**, the repo now uses a snapshot-first flow:
 
 1. Export all race rows once per country into a temporary local directory under `.cache/race-list-build-snapshots/`
 2. Merge the latest 30-day race-detail page-view rankings into that same local snapshot
-3. Regenerate missing browse SEO cache entries from that same local snapshot before Astro renders pages
-4. Reuse the snapshot for every static list/browse page during the build
-5. Remove the temporary snapshot directory after the build finishes
+3. Regenerate calendar redirects from that same snapshot, then merge them into `vercel.json`, so newly indexable city/county collisions get their 308s before the duplicate-list check
+4. Regenerate missing browse SEO cache entries from that same local snapshot before Astro renders pages
+5. Reuse the snapshot for every static list/browse page during the build
+6. Remove the temporary snapshot directory after the build finishes
 
 This keeps build-time Supabase egress roughly proportional to the number of countries being built, rather than the number of generated routes.
 
