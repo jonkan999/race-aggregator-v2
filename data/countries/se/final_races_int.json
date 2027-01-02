@@ -803,7 +803,7 @@
     "upcoming_dates": [],
     "date_status": "estimated",
     "estimated_dates": true,
-    "start_time": "12:00:59",
+    "start_time": "12:00",
     "location": "Edsviken, Sollentuna",
     "latitude": 59.44013691192934,
     "longitude": 17.95738219865598,
@@ -865,16 +865,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type"
     ],
     "is_series": false,
@@ -2214,7 +2209,14 @@
     "supplied_at": null,
     "created_date": "20260331",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-02T09:06:44.644376+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -2259,13 +2261,13 @@
     "race_info_url": "https://www.aktivoresjo.se/etr/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Edsvidsleden Trailrun is a 14 km trail race along the classic Edsvidsleden trail in Trollhättan. Start and finish are at Forngården. The course follows a marked hiking trail and is partly flagged, with a reroute at the ski hut in Strömslund where the artificial snow track runs. There is a drink station at about 9 km and in the start and finish area.",
+    "description": "Edsvidsleden Trailrun is a 14 km race along the classic Edsvidsleden trail in Trollhättan. Aktiv Öresjö organizes the race on 21 March 2027. The start and finish are at Forngården in Trollhättan, and the race starts at 10:00.",
     "course_highlights": [
-      "14 km on Edsvidsleden in Trollhättan",
-      "Start and finish at Forngården",
-      "Marked hiking trail, partly flagged"
+      "The 14 km course is marked as a hiking trail and partly marked with course markings.",
+      "At Skidstugan in Strömslund, the route is diverted where the artificial snow track runs.",
+      "Drinks are available at around 9 km and in the start and finish area."
     ],
-    "additional": "There is no parking at the start; park on the streets of Strömslund or at Torsbovallen. Bring your own drinks, energy and cup. T-shirts from earlier years are sold on race day for 50 SEK.",
+    "additional": "Participants are advised to print and bring the new map and to follow the course markings.\n\nBring your own fluids, energy and cup. The entry fee is 150 kr.\n\nThere is no parking at the start. Park on the streets in Strömslund or at Torsbovallen.\n\nT-shirts from previous years are sold on race day for 50 SEK each.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -2937,7 +2939,7 @@
   },
   {
     "domain_name": "paskrundan_2026",
-    "name": "Påskrundan 2026",
+    "name": "Påskrundan",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -4185,7 +4187,7 @@
     "race_info_url": "https://osthammarfriidrott.se/tavlingar",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Östhammar City Race is a local city race in Östhammar, organised by Östhammars Friidrott. For 2026, Frösåkersvallen is listed as the start location. Welcome to take part in a race with strong local roots in Östhammar.",
+    "description": "Östhammar City Race is a local city race in Östhammar organized by Östhammar Athletics. Welcome to take part in a race with local roots in Östhammar.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -4294,13 +4296,13 @@
       "stefan.loparrangoren@gmail.com",
       "calle@mollerssverige.se"
     ],
-    "description": "Östgötatidningen Mjölby Stadslopp is a popular running event featuring a scenic six-kilometre course through Mjölby, starting and finishing in Stadsparken. The course follows the Svartån and includes both challenging uphill sections and enjoyable downhills, with an almost entirely asphalt surface. In addition to the main race, there is also Kyrkundan, approximately 3 km, and a free children’s race, Bostadsbolaget Lilla Stadsparksloppet. All participants who cross the finish line receive a medal as proof of their effort. The race is organised by Norrköpings Löparklubb in cooperation with IK Akele and Mjölby Cykelklubb.",
+    "description": "Östgötatidningen Mjölby City Race is a popular running event offering a lovely six-kilometer course through Mjölby, starting and finishing in Stadsparken. The course follows the Svartån and includes both challenging uphill sections and pleasant downhill stretches, with an almost entirely asphalt surface. In addition to the main race, there is also Kyrkundan, approximately 3 km, as well as a free children’s race, Bostadsbolaget Lilla Stadsparksloppet. All participants who cross the finish line receive a medal as proof of their achievement. The race is organized by Norrköpings Löparklubb in cooperation with IK Akele and Mjölby Cykelklubb.",
     "course_highlights": [
       "6 km course starting and finishing in Stadsparken, Mjölby",
-      "Runs along the Svartån for most of the route; 99% asphalt",
-      "Includes challenging uphill sections and enjoyable downhills"
+      "Runs along the Svartån for most of the route, 99% asphalt",
+      "Includes challenging uphill sections and pleasant downhill stretches"
     ],
-    "additional": "Race bibs can be collected at Intersport Mjölby on Friday 8 May, 12:00–18:00, with a 25% discount coupon. Fitness4You will lead the warm-up before the start. The children’s race has four starts between 11:00 and 11:45, with age groups up to 12 years. The main race starts at 13:00 and Kyrkundan at 13:10. Late registration is possible until 8 May for an additional fee of SEK 50. Massage is available in the start and finish area. The race takes place in Stadsparken, with the option of a company tent; registration is via the website, race bibs are collected at Intersport Mjölby, and sponsorship is possible.",
+    "additional": "Warm-up led by Fitness4You before the start. The children’s race has four start times between 11:00 and 11:45, with age groups up to 12 years. The main race starts at 13:00 and Kyrkundan at 13:10. Late registration is available until May 8 for an additional fee of 50 SEK. Massage is offered in the start and finish area. The race takes place in Stadsparken, with the option of a company tent, registration via the website, race bib pickup at Intersport Mjölby, and sponsorship opportunities.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -4455,7 +4457,7 @@
   },
   {
     "domain_name": "springtime_2026",
-    "name": "Springtime 2026",
+    "name": "Springtime",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -6142,14 +6144,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "race_dates",
       "type",
       "website"
     ],
@@ -6663,7 +6662,7 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "A warm welcome to the second edition of STHLM TRAIL MARATHON\nAll races take place on a very scenic course, approximately 15 km long. Each lap will offer you nearly 500 metres of elevation gain. Expect beautiful views and challenging running, mostly over hilly terrain and mostly on trails, sometimes off-trail, but also on a couple of gentler sections where you can stretch out and run for a few hundred metres.\n\nNew for 2026\n• Be on the start line as early as April! This time we’re holding the event in early spring, so mark 18 April in your calendar now.\n• Kids Trail, a free race for our younger runners (born in 2014 or later).\n• Hjärnloppet, a virtual race lasting 18 days, where the entire entry fee goes directly to Hjärnfonden and vital research into epilepsy.\n• Course preview runs. On two occasions, we’ll run through the first and second parts of the course.\n• Virtual running sessions in the Heyey app to help you stay in shape all the way to the start line in April.\n\nWhat’s not new for 2026\n• The course, a challenging and very scenic route in the area around Lake Flaten.\n• Sprint and Ultra, two trail races that challenge you a little extra.\n• Grit, the ultimate test, which we don’t think anyone can complete. If you prove us wrong, you’ll win both honour and fame, as well as some prize money.",
+    "description": "A warm welcome to the second edition of STHLM TRAIL MARATHON\nAll races take place on a very beautiful course, approximately 15 km long. Each lap will offer you close to 500 metres of elevation gain. Expect beautiful views and tough running, mostly on hilly terrain, mostly on trails, sometimes off-trail, but also on a couple of gentler stretches where you can open up your stride and run for a few hundred metres.\n\n•\tGet on the starting line as early as April! This time we’re racing in early spring, so mark 18 April in your calendar now.\n•\tKids Trail, a free race for our younger runners (born in 2014 or later).\n•\tHjärnloppet, a virtual race that runs for 18 days, with the entire entry fee going directly to Hjärnfonden and vital research into epilepsy.\n•\tCourse preview runs. On two occasions, we’ll run through the first and second parts of the course.\n•\tVirtual running sessions in the Heyey app to help you stay in shape all the way to the starting line in April.\n\n•\tThe course, a tough and very beautiful route in the surroundings of Lake Flaten.\n•\tSprint and Ultra, two trail races that challenge you a little extra.\n•\tGrit, the ultimate test that we don’t think anyone can complete. Prove us wrong and you’ll win both honour and fame, as well as some prize money.",
     "course_highlights": [],
     "additional": "All information on the organiser’s website",
     "images": [
@@ -6676,18 +6675,12 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -7051,7 +7044,7 @@
       }
     ],
     "registration_close_date": "20270417",
-    "registration_url": "https://norrkopingsstafetten.se/nu-oppnar-anmalan-till-sandbackens-norrkopingsstafetten-20-maj-2026/",
+    "registration_url": null,
     "race_info_url": "https://norrkopingsstafetten.se/om-loppet/",
     "presumed_organizer_email": "mikael.grip@lopparrangoren.se",
     "website_emails_found": [
@@ -7491,7 +7484,14 @@
     "supplied_at": null,
     "created_date": "20260509",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-02T09:06:54.700505+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -7745,8 +7745,8 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.svenskalag.se/laxaok/sida/125852/2026",
-    "race_info_url": "https://www.svenskalag.se/laxaok/sida/125852/2026",
+    "registration_url": null,
+    "race_info_url": null,
     "presumed_organizer_email": "munkastigentrailrun@outlook.com",
     "website_emails_found": [
       "hakan.persson@esab.se",
@@ -7780,7 +7780,7 @@
   },
   {
     "domain_name": "retrovarvet_2026",
-    "name": "Retrovarvet 2026",
+    "name": "Retrovarvet",
     "type": "other",
     "type_local": "Övrigt",
     "race_dates": [
@@ -7823,13 +7823,13 @@
     "website_emails_found": [
       "premiarbanan1980@gmail.com"
     ],
-    "description": "Retrovarvet is an annual run following the original 1980 Göteborgsvarvet course: a 21.1 km training run that has been held since 2008. It is not a race, but a social training session run as one group, focused on enjoyment, experience and charity. The event is volunteer-run and aims to support children in need. This year’s fundraiser is for Ågrenska and its work with families and children with rare diagnoses. The start and finish are at Heden in Gothenburg, and the run takes approximately 2 hours and 15 minutes at a pace of around 6:30 min/km.",
+    "description": "Retrovarvet is an annual run that follows the Göteborgsvarvet’s inaugural course from 1980, a 21.1 km training run that has been held since 2008. It is not a race but a social training session in a group, focused on enjoyment, the experience and charity. The event is run on a non-profit basis and aims to support children in need, with this year’s fundraising going to Ågrenska and its work for families and children with rare diagnoses. The start and finish are at Heden in Gothenburg, and the run takes approximately 2 hours and 15 minutes at a pace of around 6:30 min/km.",
     "course_highlights": [
-      "A 21.1 km course following the original 1980 Göteborgsvarvet route",
+      "21.1 km course following Göteborgsvarvet’s inaugural course from 1980",
       "Start and finish at Heden, Gothenburg",
-      "A group training run focused on social connection and the experience"
+      "Training session in a group focused on social connection and the experience"
     ],
-    "additional": "Maximum 750 participants. The event is a training session, not a race, and participation is at your own risk. Runners are asked to follow laws and regulations, never run ahead of the pacer, and stay on pedestrian paths. Register by emailing premiarbanan1980@gmail.com with your name and email address. For 2026, the meeting time at Heden is listed as 07:45, with registration via premiarbanan1980@gmail.com. The website states that participation is limited to 750; the registration information applies to the 2026 event.",
+    "additional": "Maximum 750 participants. The event is a training session, not a race, and participation is at your own risk. Runners are asked to obey laws and regulations, never run ahead of the pacer, and stay on pedestrian paths. Registration is by email to premiarbanan1980@gmail.com with your name and email address.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -7902,28 +7902,19 @@
       "press@mikkeller.dk",
       "mrc@mikkeller.dk"
     ],
-    "description": "A tough and challenging low-key trail ultra on a 10 km loop with 400 m of elevation gain. After five loops, you’ll have covered the ultra distance of 50 km and 2,000 m of elevation gain. Technical trail running on singletrack and animal trails through dramatic forest! Welcome!",
-    "course_highlights": [
-      "Very technical terrain on animal trails and narrow single tracks",
-      "Five loops of 10 km with ~400 m climb per loop (50 km / ~2000 m total)",
-      "Possible thin morning snow that thaws as the sun rises (seasonal conditions)"
-    ],
-    "additional": "More information is available on Instagram",
+    "description": null,
+    "course_highlights": [],
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
       "type",
       "website"
     ],
@@ -7945,7 +7936,7 @@
   },
   {
     "domain_name": "isaberg_500",
-    "name": "Isaberg500",
+    "name": "Isaberg 500",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -7988,13 +7979,13 @@
     "website_emails_found": [
       "gimulti@gmail.com"
     ],
-    "description": "Isaberg 500 is the race we love running ourselves and the foundation of the entire trail weekend. It’s a perfect mix of trails, hills, sweat and tears that brings to mind spectacular races in both the Swedish mountains and the Alps. Isaberg 500 also features switchbacks, long, enjoyable downhill stretches and fantastic views. In between, you can enjoy winding trails through enchanting forests. Isaberg 500 includes at least 500 metres of elevation gain and is perfect for anyone training for a mountain marathon or similar race.\n\nNEW FOR 2025!\nWhen Isaberg500 started, Jättestigen was a big talking point. A few years later, it was closed due to the risk of landslides. In 2025, Jättestigen returns as part of Isaberg500, but under a new name — Jättetrappan...\n\nIsaberg500 is a race in the Outnorth Trail Tour 2025.",
+    "description": "Isaberg Trail organizes competitions and guided tours in and around the Isaberg Nature Reserve, focusing on natural challenges in the forest and on trails. The trail race is described as a perfect mix of trails, hills and technical sections that evoke both the Swedish mountains and alpine races. The events also include multisport (paddling, MTB and trail running), with Solo and Duo classes, as well as gravel races starting in Åsenhöga. All events are presented by GI Folkestad and Martin Jepson, who want to create challenging yet enjoyable experiences in nature.",
     "course_highlights": [
-      "Trail race with varied trails and hills, with a technical character reminiscent of races in the mountains and the Alps",
-      "Multisport around the Isaberg summit: kayaking, mountain biking and trail running — Solo and Duo categories",
-      "Isaberg Gravel: a circuit of approximately 45 km, starting and finishing in Åsenhöga; Elite/up to age 50: 3 laps, older riders/sport recreation: 2 laps, recreational: 1 lap"
+      "Trail race with varied trails and hills, with a technical character reminiscent of mountain and alpine races",
+      "Multisport around Isaberg summit: paddling, MTB and trail running — Solo and Duo classes",
+      "Isaberg Gravel: approximately 45 km loop course starting/finishing in Åsenhöga; Elite/up to age 50: 3 laps, older/sport and recreational: 2 laps, recreational: 1 lap"
     ],
-    "additional": "Contact GI by mobile at +46 703 815 118 or email at gimulti@gmail.com. Organisers: GI Folkestad and Martin Jepson. Guided rides for cycling groups can be booked; the organisers have ready-made routes that can be adapted to the group’s needs. Main distance: approximately 10.5 km (Distans Trailtour); Kids Trail: approximately 2 km with approximately 150 metres of elevation gain; start time: Sunday at 12:00; location: Isaberg/Anderstorp; contact: niklas@isabergtrail.se.",
+    "additional": "Contact GI by mobile +46 703 815 118 and email gimulti@gmail.com. Organizers: GI Folkestad and Martin Jepson. Guided tours for cycling groups can be booked; the organizers have ready-made routes that can be adapted to the group's needs. Main distance approximately 10.5 km (Distans Trailtour); Kids Trail approximately 2 km with approximately 150 metres of elevation gain; start time Sunday 12:00; location Isaberg/Anderstorp; contact niklas@isabergtrail.se.",
     "images": [
       {
         "number": 1,
@@ -8021,16 +8012,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -8096,13 +8082,13 @@
     "website_emails_found": [
       "vxo24h@vaxjoloparklubb.nu"
     ],
-    "description": "VXO Ultrafest is an ultrarunning festival and Swedish Championship organized by Växjö Running Club in collaboration with the Swedish Athletics Federation. The competition takes place on the southern shore of Lake Trummen in Växjö and offers several Championship-status distances, including 24-hour running and 100 km. The course is flat and consists mainly of asphalt with some gravel sections, making it fast and spectator-friendly. The event welcomes both runners and walkers for a weekend full of challenges and camaraderie.",
+    "description": "VXO Ultrafest is an ultrarunning festival and Swedish Championship organized by Växjö Running Club in collaboration with the Swedish Athletics Association. The competition takes place on the southern shore of Lake Trummen in Växjö and offers several distances with Swedish Championship status, including 24-hour running and 100 km. The course is flat and consists mainly of asphalt with some gravel sections, making it fast and spectator-friendly. The event welcomes both runners and walkers for a weekend filled with challenge and community.",
     "course_highlights": [
-      "Flat loop course of approximately 820 metres with asphalt and gravel",
-      "Approximately 3.2 km loop around Lake Trummen on asphalt and gravel",
-      "Event area on open grassy grounds on the southern shore of Lake Trummen"
+      "Flat lap course of approximately 820 meters with asphalt and gravel",
+      "Race around Lake Trummen, approximately 3.2 km, with asphalt and gravel",
+      "Event area on open grassy spaces on the southern shore of Lake Trummen"
     ],
-    "additional": "The pre-race dinner is held on Friday, April 24. Lap counting takes place at the arena, where there is space for the organizer’s tents and participants’ own tents. The Women’s SM Half Marathon Walk starts at 10:00. The VXO24h course is approximately 820 m, while the VXO100k and the SM 42 km and 21 km walking courses are approximately 3.2 km around Lake Trummen. The organizer’s website states that VXO Ultrafest is taking a break after five years.",
+    "additional": "Laps take place at the arena, where there is space for the organizer’s tents and participants’ own tents. The women’s Swedish Championship half-marathon walk starts at 10:00. The VXO24h competition course is approximately 820 m, and the courses for VXO100k and the Swedish Championship walks of 42 km and 21 km are approximately 3.2 km around Lake Trummen. The organizer’s website states that VXO Ultrafest is taking a break after five years.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -9113,7 +9099,7 @@
   },
   {
     "domain_name": "kau_slappet_2026",
-    "name": "KAU släppet 2026",
+    "name": "KAU släppet",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -9151,7 +9137,7 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.kau.se/kalenderhandelser/kau-slappet-2026",
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
     "description": "KAU-släppet is a 5 km race around the Karlstad University campus. It is organised by the university's student support unit together with the Sport and Health Coach programme, and 2026 was its third year. The start is at building 21 and the finish at the square by building 1. You choose whether to run or walk.",
@@ -9183,7 +9169,7 @@
   },
   {
     "domain_name": "bjornlunken_2026",
-    "name": "Björnlunken 2026",
+    "name": "Björnlunken",
     "type": "terrain",
     "type_local": "Terräng",
     "race_dates": [
@@ -9803,13 +9789,13 @@
     "website_emails_found": [
       "bokning@nordensark.se"
     ],
-    "description": "Nordens Ark TrailRun is a scenic trail race that winds through the Eco Park at Nordens Ark in Hunnebostrand. The race offers a unique opportunity to enjoy the arrival of spring in a beautiful setting rich in wildlife. The event welcomes both families with children and adults who want to combine running with nature experiences. Nordens Ark is a non-profit foundation that works to protect endangered animals and their habitats, giving the race an especially meaningful purpose.",
+    "description": "Nordens Ark TrailRun is a scenic trail race winding through the Eco Park at Nordens Ark in Hunnebostrand. The race offers a unique opportunity to enjoy the arrival of spring in a beautiful environment rich in wildlife. The event welcomes both families with children and adults who want to combine running with nature experiences. Nordens Ark is a non-profit foundation that works to conserve endangered animals and their habitats, giving the race an extra meaningful backdrop.",
     "course_highlights": [
-      "The courses run through the Eco Park and its scenic surroundings",
-      "Run in a beautiful, wildlife-rich setting by Åbyfjorden",
-      "Trail running suitable for families with children and adults"
+      "The courses run through the Eco Park in scenic surroundings",
+      "Running in a beautiful, wildlife-rich setting by Åbyfjorden",
+      "Trail running suitable for both families with children and adults"
     ],
-    "additional": "The 2026 edition of Nordens Ark TrailRun has been cancelled. The park is cashless; payment is by card or Swish. The park has a café and food outlets during the peak season. The park is open daily, with opening hours varying by season.",
+    "additional": "The park is cash-free; payment is by card or Swish. There is a café and food outlets in the park during peak season. The park is open daily, with opening hours varying depending on the season.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -11206,7 +11192,7 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Join us for an epic day.\nAltorp 6.7 km loop – “Långa gula”.\n~120m of elevation per loop.\nMay 10 2025, between 10:00 and 18:00.\nRun as many laps as you can in 8 hours.\nGo further than you think.\nChallenge yourself, your friends and family.",
+    "description": "Join us for an epic day.\nAltorp 6.7 km loop - ‘Långa gula‘.\n~120m of elevation per loop.\nAs many laps as you can in 8 hours.\nGo further than you think.\nChallenge yourself, friends and family.",
     "course_highlights": [],
     "additional": "",
     "images": [
@@ -11230,14 +11216,9 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -11440,7 +11421,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "09:00:00",
+    "start_time": "09:00",
     "location": "Ekebacksvägen 1, 37261 Bräkne-hoby",
     "latitude": 56.2263864451954,
     "longitude": 15.1119089126587,
@@ -11474,17 +11455,11 @@
     "supplied_images": false,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type"
     ],
     "is_series": false,
@@ -11519,7 +11494,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "10:00:00",
+    "start_time": "10:00",
     "location": "Ekebacksvägen 1, 37261 Bräkne-hoby",
     "latitude": 56.2261144723884,
     "longitude": 15.1115334033966,
@@ -11553,18 +11528,12 @@
     "supplied_images": false,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type"
     ],
     "is_series": false,
@@ -11599,7 +11568,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "08:00:00",
+    "start_time": "08:00",
     "location": "Ekebacksvägen 1, 37261 Bräkne-hoby",
     "latitude": 56.2261240155501,
     "longitude": 15.1116728782654,
@@ -11635,18 +11604,12 @@
     "supplied_images": false,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type"
     ],
     "is_series": false,
@@ -12237,8 +12200,8 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.raceid.com/se/events/almhult-fights-cancer-2026",
-    "race_info_url": "https://aktivitetshusetalmhult.se/sv/almhult-fights-cancer-2026/",
+    "registration_url": null,
+    "race_info_url": null,
     "presumed_organizer_email": "almhultfightscancer@inter.ikea.com",
     "website_emails_found": [
       "almhultfightscancer@inter.ikea.com",
@@ -12506,6 +12469,12 @@
         "previous_estimated_date": "2026-05-09",
         "confirmed_date": "2026-05-09",
         "model_confidence": 0.85
+      },
+      {
+        "at": "2027-01-02T09:07:05.283689+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
       }
     ],
     "origin_country": null,
@@ -12648,7 +12617,7 @@
   },
   {
     "domain_name": "familjeloppet_i_karlskrona_2026",
-    "name": "Familjeloppet i Karlskrona 2026",
+    "name": "Familjeloppet i Karlskrona",
     "type": "other",
     "type_local": "Övrigt",
     "race_dates": [
@@ -13196,16 +13165,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -13845,7 +13809,7 @@
   },
   {
     "domain_name": "tif_terrangen_2026",
-    "name": "TIF Terrängen 2026",
+    "name": "TIF Terrängen",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -14982,6 +14946,10 @@
       [
         "20270518",
         "20270518"
+      ],
+      [
+        "20270520",
+        "20270520"
       ]
     ],
     "upcoming_dates": [],
@@ -15031,7 +14999,8 @@
     "is_series": true,
     "max_description_relevance": 0.9,
     "sources": [
-      "http://www.varruset.se/vanersborg/"
+      "http://www.varruset.se/vanersborg/",
+      "https://varruset.se/"
     ],
     "consolidated_ids": [
       "ee1cf290-74d1-4632-ba3b-8ba38ff23060"
@@ -15197,79 +15166,8 @@
     "nearby_foreign_cities": null
   },
   {
-    "domain_name": "varruset_vasteras",
-    "name": "Vårruset (Västerås)",
-    "type": "other",
-    "type_local": "Övrigt",
-    "race_dates": [
-      [
-        "20270518",
-        "20270518"
-      ],
-      [
-        "20270520",
-        "20270520"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Västerås",
-    "latitude": 59.59926429999999,
-    "longitude": 16.5387026,
-    "county": "Västmanlands",
-    "nearest_city": "Västerås",
-    "nearby_cities": [
-      "Västerås"
-    ],
-    "distances": "[\"5\", \"2.5\"]",
-    "distance_m": [
-      5000,
-      2500
-    ],
-    "distance_keywords": [
-      "5 km"
-    ],
-    "distance_verbose": "5 km, 2.5 km",
-    "organizer": "Marathongruppen",
-    "contact": null,
-    "website": "https://varruset.se/vasteras/",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Vårruset in Västerås is part of Sweden’s largest recreational running tour for women and starts at 19:00 at Lögastrand. The race offers distances of 2.5 km and 5 km (the 5 km course is officially measured) and is suitable both for experienced runners and for those who want to jog or walk. Everyone who registers individually receives a medal, a finish-line bag and a race number; teams of five are treated to a picnic after finishing. Timing is available for the 5 km, but can be opted out of during registration if you do not want your result published.",
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": true,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://varruset.se/"
-    ],
-    "consolidated_ids": [
-      "f53cb6e5-7f53-469c-99da-c54d068319fd"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261030",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
     "domain_name": "familjeloppet_i_helsingborg_2026",
-    "name": "Familjeloppet i Helsingborg 2026",
+    "name": "Familjeloppet i Helsingborg",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -15918,7 +15816,7 @@
   },
   {
     "domain_name": "stigtomtaloppet_2026",
-    "name": "Stigtomtaloppet 2026",
+    "name": "Stigtomtaloppet",
     "type": "other",
     "type_local": "Övrigt",
     "race_dates": [
@@ -19143,7 +19041,7 @@
   },
   {
     "domain_name": "seskaro_trailrun_2026",
-    "name": "Seskarö Trailrun 2026",
+    "name": "Seskarö Trailrun",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -19183,20 +19081,20 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://seskarotrails.se/lopp/seskaro-trailrun-2026/",
-    "race_info_url": "https://seskarotrails.se/lopp/seskaro-trailrun-2026/",
+    "registration_url": null,
+    "race_info_url": null,
     "presumed_organizer_email": "info@seskarotrails.se",
     "website_emails_found": [
       "info@haparandastadshotell.se",
       "info@seskarotrails.se"
     ],
-    "description": "Seskarö Trailrun 2026 is northern Sweden’s most fun race, offering courses for everyone, regardless of experience or age. It’s a competition and an experience for the whole family, with a focus on the joy of running. The courses wind through Seskarö’s fantastic trails and the beautiful natural surroundings of the Haparanda Archipelago, across varied terrain including forest, gravel, cobblestones and sand. There are several distances, from 500 metres for the youngest participants to 12 km for those looking for a bigger challenge on technical terrain.",
+    "description": "The race is a competition and experience for the whole family, with a focus on the joy of running. The courses take you along Seskarö’s fantastic trails and through the beautiful natural surroundings of the Haparanda Archipelago, with varied terrain including forest, gravel, cobblestones and sand. There are several distances, from 500 metres for the youngest participants to 12 km for those looking for a greater challenge on technical terrain.",
     "course_highlights": [
-      "The course follows existing trails and combinations of trails, with varied surfaces including forest, gravel, cobblestones and sand",
-      "Technically challenging sections include jumping over logs and rocks, as well as sandy and cobblestone sections",
+      "The course follows existing trails and combinations of trails, with varied surfaces: forest, gravel, cobblestones and sand",
+      "Technically challenging sections with jumps over logs and rocks, as well as sand and cobblestone sections",
       "Detailed course maps for 12 km (clockwise), 7 km (clockwise) and 3 km (counterclockwise) are available on site"
     ],
-    "additional": "Race bibs can be collected on Friday 29/5 from 17:00 to 20:00 and Saturday 30/5 from 08:00 at Seskarö Havsbad & Camping. Bibs must be collected at least 30 minutes before the start. All participants receive a Seskarö Trailrun finisher’s medal. Showers and toilets are available. Proceeds from the entry fee go towards maintaining and developing the Seskarö Trails recreation area. The race takes place at Seskarö Havsbad & Camping.",
+    "additional": "Race bibs can be collected on Friday 29/5 from 17:00 to 20:00 and on Saturday 30/5 from 08:00 at Seskarö Havsbad & Camping. Race numbers must be collected no later than 30 minutes before the start. All participants receive a Seskarö Trailrun participation medal. Showers and toilets are available. Any surplus from the entry fee goes towards the maintenance and development of the Seskarö Trails outdoor recreation area. The race is held at Seskarö Havsbad & Camping.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -19262,13 +19160,13 @@
       "Highlandtrailclub2024@gmail.com",
       "info@trailrunningsweden.se"
     ],
-    "description": "Highland Charity Backyard Ultra is a welcoming race in the deepest forests of Småland, featuring a scenic, hilly 6.7 km backyard loop and a 3.7 km loop suitable for children and recreational runners. The event is organised by Highland Trail Club and Höglandskyrkan in Sävsjö, with a focus on community and charity; all proceeds go to charitable causes. The number of laps is limited to 15, creating a challenging but fun experience for all participants.",
+    "description": "Highland Charity Backyard Ultra is a welcoming race in the deepest forests of Småland, featuring a beautiful, hilly 6.7 km backyard loop and a 3.7 km loop suitable for children and recreational runners. The competition is organised by Highland Trail Club and Höglandskyrkan in Sävsjö, with a focus on community and charity, and all proceeds go to charitable causes. The number of laps is limited to 15, creating a challenging but fun experience for all participants.",
     "course_highlights": [
-      "Hilly 6.7 km backyard loop through the forests of Småland",
+      "Hilly 6.7 km backyard loop in the forests of Småland",
       "3.7 km loop suitable for children and recreational runners",
-      "Nature-focused race with a charitable purpose"
+      "Nature-close, charity-focused competition"
     ],
-    "additional": "The race runs from Saturday at 09:00 to Sunday at 00:00. The number of laps is limited to 15. All proceeds from the race go to charitable causes. Backyard laps start on the hour. 09:00; information about the 2027 start time is unavailable.",
+    "additional": "The competition runs from Saturday 09:00 to Sunday 00:00. The number of laps is limited to 15. All proceeds from the competition go to charitable causes. Backyard laps start on the hour. Information about the 2027 start time is unavailable.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -19673,7 +19571,7 @@
   },
   {
     "domain_name": "saffle_stadslopp_2026",
-    "name": "Säffle Stadslopp 2026",
+    "name": "Säffle Stadslopp",
     "type": "other",
     "type_local": "Övrigt",
     "race_dates": [
@@ -19714,7 +19612,7 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.raceid.com/events/saeffle-stadslopp-2026",
+    "registration_url": null,
     "race_info_url": "https://safflestadslopp.se/information",
     "presumed_organizer_email": "stadslopp@boxensaffle.se",
     "website_emails_found": [
@@ -19825,18 +19723,12 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -19860,7 +19752,7 @@
   },
   {
     "domain_name": "familjeloppet_i_goteborg_2026",
-    "name": "Familjeloppet i Göteborg 2026",
+    "name": "Familjeloppet i Göteborg",
     "type": "other",
     "type_local": "Övrigt",
     "race_dates": [
@@ -19928,7 +19820,7 @@
   },
   {
     "domain_name": "familjeloppet_i_sollentuna_2026",
-    "name": "Familjeloppet i Sollentuna 2026",
+    "name": "Familjeloppet i Sollentuna",
     "type": "other",
     "type_local": "Övrigt",
     "race_dates": [
@@ -20083,7 +19975,7 @@
   },
   {
     "domain_name": "sprit_frontyard_torup_malmo_2026",
-    "name": "SPRIT FRONTYARD - TORUP (MALMÖ) 2026",
+    "name": "SPRIT FRONTYARD - TORUP (MALMÖ)",
     "type": "frontyard",
     "type_local": "Frontyard Ultra",
     "race_dates": [
@@ -20497,18 +20389,12 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -20577,15 +20463,10 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type"
     ],
     "is_series": false,
@@ -20608,7 +20489,7 @@
   },
   {
     "domain_name": "nattmilen_2026_sundsvall",
-    "name": "NATTMILEN 2026 - Sundsvall",
+    "name": "NATTMILEN Sundsvall",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -20677,89 +20558,6 @@
     ],
     "supplied_ids": [],
     "supplied_at": null,
-    "created_date": "20261012",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null
-  },
-  {
-    "domain_name": "eketanga_trail_halmstad",
-    "name": "Eketånga trail Halmstad",
-    "type": "trail",
-    "type_local": "Trail",
-    "race_dates": [
-      [
-        "20270605",
-        "20270605"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
-    "start_time": "10:00:00",
-    "location": "Grötviks hamn, Halmstad",
-    "latitude": 56.64314122957248,
-    "longitude": 12.773065567016603,
-    "county": "Halland",
-    "nearest_city": "Halmstad",
-    "nearby_cities": [
-      "Halmstad"
-    ],
-    "distances": "[\"21\", \"10\"]",
-    "distance_m": [
-      21000,
-      10000
-    ],
-    "distance_keywords": [
-      "Halvmarathon",
-      "10 km"
-    ],
-    "distance_verbose": "Halvmarathon, 10 km",
-    "organizer": "Spring Halmstad",
-    "contact": "eketangatrail@outlook.com",
-    "website": "https://eketangatrail.se",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": "",
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "Come and experience the fantastic, fun trails in Eketångaskogen and between the golf courses in Tylösand/Frösakull! Run along flowing trails, over roots and rocks, on a varied course in a wonderful setting that won’t disappoint! In 2026, you can choose to run 10 km or 21 km. The start and finish are right by the sea at Wakeparken in Grötviks hamn. Around 400 excited runners usually line up at the start—join the running festival by the sea and in the forest! It’ll be fun! Registration is open.",
-    "course_highlights": [],
-    "additional": "",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": true,
-    "supplied_fields": [
-      "contact",
-      "description",
-      "distances",
-      "latitude",
-      "location",
-      "longitude",
-      "name",
-      "organizer",
-      "race_dates",
-      "start_time",
-      "type",
-      "website"
-    ],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "trailrunning_sweden_se"
-    ],
-    "consolidated_ids": [
-      "96d33320-5754-4d94-8df6-8ca46e6a1aa7"
-    ],
-    "supplied_ids": [
-      "fyCRAOE9rVLlU00TCKAr"
-    ],
-    "supplied_at": "20251220",
     "created_date": "20261012",
     "editors_uid": [],
     "pipeline_log": [],
@@ -21024,7 +20822,7 @@
   },
   {
     "domain_name": "fiskebacksloppet",
-    "name": "Fiskebäcksloppet - tre hamnar",
+    "name": "Fiskebäcksloppet",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -21102,16 +20900,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -21228,7 +21021,7 @@
   },
   {
     "domain_name": "victorialoppet_2026",
-    "name": "Victorialoppet 2026",
+    "name": "Victorialoppet",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -21629,7 +21422,7 @@
     "website": "https://www.vasterasstadslopp.se/",
     "fb_link": "https://www.facebook.com/vasterasstadslopp/?locale=sv_SE",
     "ig_link": null,
-    "price_range": "2026: 120–400 kr beroende på lopp och anmälningstid",
+    "price_range": null,
     "price_tiers": [
       {
         "distance": "10 km",
@@ -21705,13 +21498,13 @@
     "website_emails_found": [
       "henrik@vasterasfriidrott.se"
     ],
-    "description": "Västerås Stadslopp is a community festival in Vasaparken, inviting runners of all ages to take part in different races, including children’s races and team races. The event is organised by Västerås Friidrottsklubb and offers a great atmosphere, activities for children, mascots, and opportunities to participate regardless of disability. Race bibs are collected at the venue, and services include bag drop and water stations. Teams that register receive a food hamper after crossing the finish line, making it a fun and sociable running experience.",
+    "description": "Västerås City Race is a festival in Vasaparken that invites runners of all ages to take part in various races, including children’s races and team races. The event is organized by Västerås Friidrottsklubb and offers a great atmosphere with activities for children, mascots, and opportunities to participate regardless of disability. Race bibs are collected on site, and services include bag drop and water stations. Teams that register receive a food hamper after the finish, making it a fun and social running experience.",
     "course_highlights": [
       "Children’s races with three different distances to choose from",
-      "Children’s activity area with an obstacle course, high jump and shot put",
-      "Start and finish in Vasaparken, with toilets and water refill points"
+      "Activity area for children with an obstacle course, high jump, and shot put",
+      "Start and finish in Vasaparken, with access to toilets and water refills"
     ],
-    "additional": "Race bibs are collected at Vasaparken on 7 June from 09:00, with a separate collection time for the 2.5 km race and longer distances after 11:00. Teams of four receive a food hamper after crossing the finish line. Toilets and water refill points are available at Rådhuset near the start. Bag drop is available, but there is no cover. The children’s races are limited to 400 participants and are fully booked for 2026. Mascots and a children’s activity area will be on site. The date for 2027 will be announced later. Teams of four can receive a food hamper/picnic after the race.",
+    "additional": "Race bibs are collected on site in Vasaparken on June 7 from 09:00, with a separate time for the 2.5 km and longer races after 11:00. Teams of four receive a food hamper after the finish. Toilets and water refills are available by the Town Hall near the start. Bag drop is available, but it is not covered. Mascots and an activity area for children will be on site. The date for 2027 will be announced later. Teams of four can receive a food hamper/picnic after the race.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -21729,6 +21522,96 @@
     "created_date": "20261012",
     "editors_uid": [],
     "pipeline_log": [],
+    "origin_country": null,
+    "nearby_foreign_cities": null
+  },
+  {
+    "domain_name": "eketanga_trail_halmstad",
+    "name": "Eketånga trail Halmstad",
+    "type": "trail",
+    "type_local": "Trail",
+    "race_dates": [
+      [
+        "20270606",
+        "20270606"
+      ]
+    ],
+    "upcoming_dates": [],
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": "10:00:00",
+    "location": "Grötviks hamn, Halmstad",
+    "latitude": 56.64314122957248,
+    "longitude": 12.773065567016603,
+    "county": "Halland",
+    "nearest_city": "Halmstad",
+    "nearby_cities": [
+      "Halmstad"
+    ],
+    "distances": "[\"21\", \"10\"]",
+    "distance_m": [
+      21000,
+      10000
+    ],
+    "distance_keywords": [
+      "Halvmarathon",
+      "10 km"
+    ],
+    "distance_verbose": "Halvmarathon, 10 km",
+    "organizer": "Spring Halmstad",
+    "contact": "eketangatrail@outlook.com",
+    "website": "https://eketangatrail.se",
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": "",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://eketangatrail.se",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Come and experience the fantastic, fun trails in Eketångaskogen and between the golf courses in Tylösand/Frösakull! Run along flowing trails, over roots and rocks, on a varied course in a wonderful setting that won’t disappoint! In 2027, you can choose to run 10 km or 21 km. The start and finish are right by the sea at Wakeparken in Grötviks hamn. Around 400 excited runners usually line up at the start, join the running festival by the sea and in the forest!",
+    "course_highlights": [],
+    "additional": "It’ll be fun! Registration is open.",
+    "images": [],
+    "supplied_images": false,
+    "organizer_submitted": true,
+    "supplied_fields": [
+      "contact",
+      "description",
+      "distances",
+      "latitude",
+      "location",
+      "longitude",
+      "name",
+      "organizer",
+      "race_dates",
+      "start_time",
+      "type",
+      "website"
+    ],
+    "is_series": false,
+    "max_description_relevance": 0.0,
+    "sources": [
+      "trailrunning_sweden_se"
+    ],
+    "consolidated_ids": [
+      "96d33320-5754-4d94-8df6-8ca46e6a1aa7"
+    ],
+    "supplied_ids": [
+      "fyCRAOE9rVLlU00TCKAr"
+    ],
+    "supplied_at": "20251220",
+    "created_date": "20261012",
+    "editors_uid": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T20:57:33.863631+00:00",
+        "source": "bot_session",
+        "kind": "manual_date_correction",
+        "reason": "Corrected underlying date from 2027-06-05 to 2027-06-06; see docs/AUTONOMOUS_DECISIONS.md"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -22133,13 +22016,13 @@
       "emma.nilsson@gmail.com",
       "vretstorpsif@live.se"
     ],
-    "description": "Gallaberget Trailrun is a trail race organized by Vretstorps IF Löpning. The race features a more challenging course with plenty of trails and forest terrain, offering a demanding and scenic running experience. After the race, participants can enjoy some social time with hot dogs in buns and a swim in the evening sunshine. The event attracts runners of different ages and abilities and is appreciated for its great atmosphere and well-organized arrangements.",
+    "description": "Gallaberget Trailrun is a trail race organised by Vretstorps IF Löpning. The race features a tougher course with plenty of trails and woodland, making for a challenging and scenic running experience. After the race, participants can enjoy a get-together with sausages in bread and a swim in the evening sun. The event attracts runners of different ages and abilities and is appreciated for its great atmosphere and well-organised event.",
     "course_highlights": [
-      "A more challenging course with plenty of trails",
-      "Forest terrain and scenic surroundings",
-      "Hot dogs in buns and a swim in the evening sunshine after the race"
+      "Tougher course with plenty of trails",
+      "Woodland and scenic surroundings",
+      "Sausages in bread and a swim in the evening sun after the race"
     ],
-    "additional": "After the race, hot dogs in buns are served, and participants can swim in the evening sunshine. Previous races have had around 65 registered runners and included great prizes from sponsors such as Vitamin Well and Nocco. The 2026 edition had a 10 km race category. After the race, hot dogs in buns were served, and participants could go for a swim.",
+    "additional": "After the race, sausages in bread and the chance to swim in the evening sun are offered. Previous races have had around 65 registered runners and included great prizes from sponsors such as Vitamin Well and Nocco. After the race, sausages in bread and the chance to swim were provided.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -22719,7 +22602,7 @@
   },
   {
     "domain_name": "ollsjo_lopfest_2026",
-    "name": "Öllsjö Löpfest 2026",
+    "name": "Öllsjö Löpfest",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -22931,18 +22814,12 @@
     "supplied_images": false,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -23114,7 +22991,7 @@
   },
   {
     "domain_name": "midsommarjoggen_2026",
-    "name": "Midsommarjoggen 2026",
+    "name": "Midsommarjoggen",
     "type": "other",
     "type_local": "Övrigt",
     "race_dates": [
@@ -23150,7 +23027,7 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://anmalmig.nu/event/midsommarjoggen-2026",
+    "registration_url": null,
     "race_info_url": "https://www.midsommarjoggen.se/information",
     "presumed_organizer_email": "info@epictrail.se",
     "website_emails_found": [
@@ -23764,40 +23641,43 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Granan, Sweden",
-    "latitude": 64.2309629,
-    "longitude": 20.9510377,
-    "county": "Västerbottens",
-    "nearest_city": "Umeå",
+    "start_time": "10:00",
+    "location": "SK Granan, Kroppefjäll, Brålanda",
+    "latitude": 58.6666667,
+    "longitude": 12.2166667,
+    "county": "Västra Götalands",
+    "nearest_city": "Trollhättan",
     "nearby_cities": [],
-    "distances": "[\"6.7\"]",
+    "distances": "[\"6.706\"]",
     "distance_m": [
-      6700
+      6706
     ],
     "distance_keywords": [],
-    "distance_verbose": "6.7 km",
+    "distance_verbose": "6.71 km",
     "organizer": null,
     "contact": null,
-    "website": null,
+    "website": "https://www.grananbackyardultra.se/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "450-650 kr",
     "price_tiers": [],
-    "registration_close_date": null,
+    "registration_close_date": "20270616",
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://www.grananbackyardultra.se/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
+    "description": "The seventh edition of Granan Backyard Ultra takes place on 19 June 2027 at Granan on Kroppefjäll, outside Brålanda. The course measures 6706 metres, and the race starts at 10:00 and then every hour on the hour until only one runner remains. Participants must complete the course within one hour to start the next lap. The entry fee is 450 kr until the end of February and 650 kr from 7 June to 16 June, and a maximum of 150 participants can enter.",
+    "course_highlights": [
+      "The varied course around SK Granan's facilities includes lit trails, gravel roads and paths.",
+      "Start and finish at Skidans Hus."
+    ],
+    "additional": "Those who do not return across the finish line before the next start are out of the race. Running with a pacer and using poles are not allowed. From 22:00, a reflective vest and headlamp are mandatory.\n\nRace bibs can be collected on the starting day in the start and finish area between 08:15 and 09:30. Registration closes from 17 June.\n\nParticipants can enter individually or in teams. A team consists of no more than 6 people, and the three best results count.\n\nEveryone receives a medal, and prizes are awarded to first, second and third place in the women's and men's categories. The facility has changing rooms with showers. It is possible to camp at the race venue and, subject to space, to park a motorhome or caravan.\n\nGranan is about 14 km from Brålanda. Drive towards Kroppefjäll on Färgelandavägen or via Stenhammarsvägen.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [],
     "consolidated_ids": [
       "03e29492-10a7-4305-b093-54fee4de27d1"
@@ -25805,7 +25685,7 @@
   },
   {
     "domain_name": "mora_trail",
-    "name": "MoraTrail",
+    "name": "Mora Trail",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -25870,16 +25750,11 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
       "type",
       "website"
     ],
@@ -25901,7 +25776,7 @@
   },
   {
     "domain_name": "sprit_frontyard_sovde_2026",
-    "name": "SPRIT FRONTYARD - SÖVDE 2026",
+    "name": "SPRIT FRONTYARD - SÖVDE",
     "type": "frontyard",
     "type_local": "Frontyard Ultra",
     "race_dates": [
@@ -26511,7 +26386,7 @@
   },
   {
     "domain_name": "klaverod_backyard_2026",
-    "name": "Klåveröd Backyard 2026",
+    "name": "Klåveröd Backyard",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -26550,13 +26425,13 @@
     "race_info_url": "https://www.facebook.com/events/1496584765165217/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Klåveröd Backyard is a trail and backyard race in Klåveröd on Söderåsen, with running through beautiful beech forest. The race is described as a combination of trail and backyard and welcomes participants to a nature-focused running experience in Skåne. The 2026 event is scheduled for Saturday, July 11.",
+    "description": "Klåveröd Backyard is a trail and backyard race in Klåveröd on Söderåsen, with running through beautiful beech forest. The race is described as a combination of trail and backyard and welcomes participants to a nature-filled running experience in Skåne.",
     "course_highlights": [
       "Trail through beech forest",
-      "Nature-focused setting in Klåveröd on Söderåsen",
+      "Nature-filled setting in Klåveröd on Söderåsen",
       "Combines trail with the backyard format"
     ],
-    "additional": "The Facebook event for 2026 lists Saturday, July 11. At the 2024 race, the winner ran 14 laps, covering more than 90 km.",
+    "additional": "At the 2024 race, the winner ran 14 laps, covering more than 90 km.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -26716,16 +26591,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -27506,16 +27376,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -28016,7 +27881,7 @@
   },
   {
     "domain_name": "hamra_trail_run_2026",
-    "name": "Hamra Trail Run 2026",
+    "name": "Hamra Trail Run",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -28172,7 +28037,7 @@
   },
   {
     "domain_name": "ulvoruset_2026",
-    "name": "Ulvöruset 2026",
+    "name": "Ulvöruset",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -28370,17 +28235,11 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -28937,7 +28796,7 @@
   },
   {
     "domain_name": "blidoloppen_2026",
-    "name": "Blidöloppen 2026",
+    "name": "Blidöloppen",
     "type": "terrain",
     "type_local": "Terräng",
     "race_dates": [
@@ -29043,7 +28902,7 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://stromstadloparklubb.com/2026/07/25/bohuslans-hogsta-krokstrand-mountain-trail-2026/",
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
     "description": "Bohusläns Högsta - Krokstrand Mountain Trail is an uphill race from sea level in Krokstrand to Björnerödspiggen, the highest point in Bohuslän at 222 metres above sea level. It is organised by Idefjordens SK and Strömstad Löparklubb, and 2026 was the third edition. The course is 3.1 km long with 236 m of total climb and mixes asphalt, gravel road, path and hiking trail over rock and forest. The start is on the gravel road by Folkets Hus in Krokstrand and the finish is on the summit.",
@@ -30571,7 +30430,7 @@
   },
   {
     "domain_name": "istrun",
-    "name": "IstRun",
+    "name": "Istrun",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -30646,16 +30505,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -30993,14 +30847,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "race_dates",
       "type",
       "website"
     ],
@@ -31281,15 +31132,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -31475,7 +31322,7 @@
   },
   {
     "domain_name": "park_till_park_loppet_2026",
-    "name": "Park Till Park Loppet 2026",
+    "name": "Park Till Park Loppet",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -32391,13 +32238,13 @@
     "website_emails_found": [
       "friidrott@hogbyif.se"
     ],
-    "description": "Hagbloms Nattloppet in Kalmar is a unique running experience, inviting you to walk, jog or run 5 km in a wonderful atmosphere with music, lighting and surprises along the course. The start and finish are at Stortorget, where runners also pass through on each lap. All participants receive a special medal and, if they register in advance, a unique T-shirt, as well as a drink, fruit and a piece of chocolate. The race is open to both men and women, and there is also a walking class without timing. The event is organised by Högby IF with support from Hagbloms and other sponsors.",
+    "description": "Hagbloms Night Run in Kalmar is a unique running experience that invites you to walk, jog or run 5 km in a wonderful atmosphere with music, lighting and surprises along the course. The start and finish are at Stortorget, where the lap is also completed. All participants receive a special medal and a unique shirt when they pre-register, as well as a drink, fruit and a piece of chocolate. The race is open to both men and women, and there is also a walking class without timing. The event is organized by Högby IF with support from Hagbloms and other sponsors.",
     "course_highlights": [
-      "5 km course with the start, lap point and finish at Stortorget in Kalmar",
+      "5 km course with the start, lap and finish at Stortorget in Kalmar",
       "Run at your own pace with music and lighting along the way",
       "Special medal for everyone who finishes"
     ],
-    "additional": "Race bib collection and late registration take place at the Högby tent at Stortorget on Thursday 20 August from 15:00 to 17:00 and on Friday 21 August from 18:00. Payment can be made by card, cash or Swish. Everyone registered by 16 August receives the Nattloppet’s unique T-shirt. Prizes are raffled, including gift cards from Kallskänken. Open to walkers, joggers and competitive runners. Everyone who finishes receives a medal; participants who register in advance also receive the race’s unique T-shirt.",
+    "additional": "Everyone registered by 16 August receives the Night Run’s unique shirt. Prizes are drawn, including gift cards from Kallskänken. Open to walkers, joggers and competitive runners. Everyone who finishes receives a medal; pre-registered participants also receive the race’s unique shirt.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -32820,18 +32667,12 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -33070,7 +32911,7 @@
   },
   {
     "domain_name": "backyard_ultra_solvesborg",
-    "name": "Backyard Ulötra Sölvesborg",
+    "name": "Backyard Ultra Sölvesborg",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -33139,16 +32980,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -33399,14 +33235,10 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -33498,7 +33330,7 @@
   },
   {
     "domain_name": "kardaloppet_22_augusti_2026",
-    "name": "Kärdaloppet 22 Augusti 2026",
+    "name": "Kärdaloppet 22 Augusti",
     "type": "terrain",
     "type_local": "Terräng",
     "race_dates": [
@@ -33713,7 +33545,7 @@
   },
   {
     "domain_name": "rinkebyloppet_2026",
-    "name": "Rinkebyloppet 2026",
+    "name": "Rinkebyloppet",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -34720,7 +34552,7 @@
   },
   {
     "domain_name": "gkn_stafetten_2026_del_av_trollhattan_action_week",
-    "name": "GKN-stafetten 2026 (del av Trollhättan Action Week)",
+    "name": "GKN-stafetten (del av Trollhättan Action Week)",
     "type": "relay",
     "type_local": "Stafett",
     "race_dates": [
@@ -34759,7 +34591,7 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.alliansloppet.se/event-27-augusti/2026/gkn-stafetten/",
+    "race_info_url": null,
     "presumed_organizer_email": "fredrik@alliansloppet.se",
     "website_emails_found": [
       "info@alliansloppet.se",
@@ -35354,15 +35186,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -35645,7 +35473,7 @@
   },
   {
     "domain_name": "rynningeviken_langre_2026",
-    "name": "Rynningeviken Längre 2026",
+    "name": "Rynningeviken Längre",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -35824,16 +35652,12 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "race_dates",
       "type",
       "website"
     ],
@@ -35857,7 +35681,7 @@
   },
   {
     "domain_name": "kraftloppet_skelleftea_lopning_2026",
-    "name": "Kraftloppet Skellefteå Löpning 2026",
+    "name": "Kraftloppet Skellefteå Löpning",
     "type": "other",
     "type_local": "Övrigt",
     "race_dates": [
@@ -36041,7 +35865,7 @@
   },
   {
     "domain_name": "godisjoggen_2026",
-    "name": "Godisjoggen 2026",
+    "name": "Godisjoggen",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -36465,13 +36289,13 @@
       "kontakt@smartcoop.se",
       "rnamn.efternamn@smartcoop.se"
     ],
-    "description": "Spring for Culture is a cultural run through central Stockholm, bringing together artists, cultural workers and everyone interested to highlight the value of culture. The event is non-competitive and open to all; participants can run, walk, roll or dance along the route. It starts at Hakberget on Gärdet and finishes at the Swedish Parliament, covering approximately 3 km and passing central cultural institutions and places where decisions are made. During the run, the streets fill with music, dance, circus and other forms of cultural expression, creating a lively movement to make culture’s importance in everyday life visible.",
+    "description": "Spring for Culture is a cultural race through central Stockholm, where artists, cultural workers and everyone interested come together to highlight the value of culture. The race is non-competitive and open to everyone, and participants can run, walk, roll or dance along the route. The start is at Hakberget on Gärdet and the finish is at the Swedish Parliament, a distance of approximately 3 km that passes central cultural institutions and places where decisions are made. During the race, the streets fill with music, dance, circus and other cultural expressions, creating a lively movement to highlight the importance of culture in everyday life.",
     "course_highlights": [
       "Approximately 3 km from Hakberget, Gärdet, to the Swedish Parliament",
       "Passes central cultural institutions and places where decisions are made",
-      "The streets fill with music, dance, circus and other forms of cultural expression"
+      "The streets fill with music, dance, circus and other cultural expressions"
     ],
-    "additional": "The start is by the Protest sculpture at Hakberget, Gärdet. The event is politically independent and aims to build a sense of community and highlight the value of culture in society. Information for 2026 states that the event starts on Gärdet and finishes at Gustav Adolfs torg.",
+    "additional": "The start is by the Protest sculpture on Hakberget, Gärdet. The event is non-partisan and aims to create a sense of community and highlight the value of culture in society.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -37221,7 +37045,7 @@
   },
   {
     "domain_name": "vastgotaloppet_trail_2026",
-    "name": "Västgötaloppet Trail 2026",
+    "name": "Västgötaloppet Trail",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -37291,7 +37115,7 @@
   },
   {
     "domain_name": "mullsjo_backyard_ultra",
-    "name": "Mullsjö backyard ultra ",
+    "name": "Mullsjö backyard ultra",
     "type": "backyard",
     "type_local": "Backyard Ultra",
     "race_dates": [
@@ -37338,16 +37162,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -37439,7 +37258,7 @@
   },
   {
     "domain_name": "enskede_backyard_kvarterslopp_2026",
-    "name": "Enskede Backyard Kvarterslopp 2026",
+    "name": "Enskede Backyard Kvarterslopp",
     "type": "backyard",
     "type_local": "Backyard Ultra",
     "race_dates": [
@@ -37930,15 +37749,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
       "type",
       "website"
     ],
@@ -38277,17 +38092,13 @@
       [
         "20270905",
         "20270905"
-      ],
-      [
-        "20270919",
-        "20270919"
       ]
     ],
     "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
+    "date_status": "confirmed",
+    "estimated_dates": false,
     "start_time": "09:15",
-    "location": "Sickla Köpkvarter, Nacka, Sweden",
+    "location": "Sickla Köpkvarter, Nacka, Sverige",
     "latitude": 59.30583969999999,
     "longitude": 18.1230571,
     "county": "Stockholms",
@@ -38373,27 +38184,24 @@
         "late_fee": null
       }
     ],
-    "registration_close_date": "20270918",
+    "registration_close_date": null,
     "registration_url": "https://www.sicklaloppet.se/anmalan/",
     "race_info_url": "https://www.sicklaloppet.se/tavlingsinfo/",
     "presumed_organizer_email": "info@sicklaloppet.se",
-    "website_emails_found": [
-      "info@sicklaloppet.se",
-      "info@jarla.com"
-    ],
+    "website_emails_found": [],
     "description": "Sicklaloppet is Nacka’s big autumn running festival, with races for all ages and abilities. The main event is a 10 km recreational race along the beautiful lakeshores of Sickla and Hammarby Sjöstad, starting and finishing at Sickla Köpkvarter. There is also a 5 km Energiloppet, Lilla Sicklaloppet for children up to 12 years old, and Mini Sickla for the youngest runners. The races offer a scenic, fast course, a great atmosphere, and plenty of crowd support. Sicklaloppet is organised by Järla IF Orientering and is a public health event for Nacka and Stockholm.",
     "course_highlights": [
       "The course runs along the lakeshores of Sickla and Hammarby Sjöstad",
       "The surface consists of asphalt, gravel, and a wooden boardwalk",
       "Start and finish at Sickla Köpkvarter, with spectators and musical entertainment"
     ],
-    "additional": "The race venue opens at 08:00 at Marcusplatsen in Sickla Köpkvarter, with race-number pickup and on-site registration. Food trucks and partners will be on site. Lilla Sicklaloppet starts at times between 09:15 and 10:15 for different age groups. Sicklaloppet 5 km starts at 11:45, and the 10 km starts at 13:00. The time limit for the 10 km is 1 hour and 15 minutes, with a cut-off at Kyrkviken after approximately 7.5 km. The course has been officially measured by the Swedish Athletics Federation. All races start and finish at Sickla Köpkvarter. The race website describes the 2026 edition.",
+    "additional": "The race venue opens at 08:00 at Marcusplatsen in Sickla Köpkvarter, with race-number pickup and on-site registration. Food trucks and partners will be on site. Lilla Sicklaloppet starts at times between 09:15 and 10:15 for different age groups. Sicklaloppet 5 km starts at 11:45, and the 10 km starts at 13:00. The time limit for the 10 km is 1 hour and 15 minutes, with a cut-off at Kyrkviken after approximately 7.5 km. The course has been officially measured by the Swedish Athletics Federation. All races start and finish at Sickla Köpkvarter.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.88,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://www.sicklaloppet.se/"
     ],
@@ -38404,7 +38212,14 @@
     "supplied_at": null,
     "created_date": "20261023",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T20:57:33.939445+00:00",
+        "source": "bot_session",
+        "kind": "manual_date_correction",
+        "reason": "Corrected underlying date from 2027-09-05 to 2027-09-05; see docs/AUTONOMOUS_DECISIONS.md"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -38463,15 +38278,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -38750,18 +38561,12 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -38785,7 +38590,7 @@
   },
   {
     "domain_name": "skarblackaloppet_2026",
-    "name": "Skärblackaloppet 2026",
+    "name": "Skärblackaloppet",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -38825,7 +38630,7 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://raceid.com/se/events/skarblackaloppet-2026",
+    "registration_url": null,
     "race_info_url": "https://skarblackaloppet.se/deltagarinformation/",
     "presumed_organizer_email": "frida.sodermark@loparaventyret.se",
     "website_emails_found": [
@@ -40096,7 +39901,7 @@
   },
   {
     "domain_name": "hogialoppet_2026",
-    "name": "Hogialoppet 2026",
+    "name": "Hogialoppet",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -40106,10 +39911,10 @@
       ]
     ],
     "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
+    "date_status": "confirmed",
+    "estimated_dates": false,
     "start_time": "11:30",
-    "location": "Hogias parkering, Stenungsund, Sweden",
+    "location": "Hogias parkering, Stenungsund, Sverige",
     "latitude": 58.0678388,
     "longitude": 11.8294346,
     "county": "Västra Götalands",
@@ -40125,7 +39930,7 @@
     "organizer": "Hogia",
     "contact": null,
     "website": "https://www.hogia.se/om-hogia/hogialoppet",
-    "fb_link": "https://www.facebook.com/events/hogia/hogialoppet-2026/2087714521812673/",
+    "fb_link": null,
     "ig_link": null,
     "price_range": "100 kr för vuxna",
     "price_tiers": [
@@ -40146,55 +39951,20 @@
     "registration_url": "https://www.arenatime.se/evenemang/hogialoppet",
     "race_info_url": "https://www.hogia.se/om-hogia/hogialoppet",
     "presumed_organizer_email": "info@hogia.se",
-    "website_emails_found": [
-      "info@arenatime.se",
-      "info@hogia.se",
-      "hogiaab@digitalaunderlag.se",
-      "hogiabp@digitalaunderlag.se",
-      "faktura.connect@hogia.se",
-      "finance.hfm@hogia.se",
-      "hogiafr@digitalaunderlag.se",
-      "invoices@hogia.fi",
-      "faktura.hrs@hogia.se",
-      "hogiaissab@digitalaunderlag.se",
-      "faktura.hls@hogia.se",
-      "ekonomi.perf@hogia.se",
-      "efaktura.prof@hogia.se",
-      "finance.comm@hogia.se",
-      "ekonomi.ror@hogia.se",
-      "hogiaservice@digitalaunderlag.se",
-      "efaktura.hss@hogia.se",
-      "hogia@dnbregnskap.dnb.no",
-      "hogiabrandcom@digitalaunderlag.se",
-      "efaktura.bygg@hogia.se",
-      "ekonomi.hcs@hogia.se",
-      "faktura.hfd@hogia.se",
-      "faktura.fastighet@hogia.se",
-      "ekonomi.hrconsulting@hogia.se",
-      "invoice.hogiaisp@hogia.se",
-      "ekonomi.openoffice@hogia.se",
-      "ekonomi.prof@hogia.se",
-      "efaktura.publicsystems@hogia.se",
-      "finance.public@hogia.se",
-      "efaktura.hrhs@hogia.se",
-      "hogiasignit@digitalaunderlag.se",
-      "hogiaterminalsystemsab@digitalaunderlag.se",
-      "hogia-loppet@hogia.se",
-      "gdpr@hogia.se"
-    ],
+    "website_emails_found": [],
     "description": "Hogialoppet is a fun run in Stenungsund that focuses on the joy of movement and community. Participants can choose to run, jog or walk one of two distances, approximately 3.1 km or 6.5 km. Everyone is welcome, including children, dogs, and participants with strollers or walking poles. The event area offers activities and entertainment for the whole family on race day.",
     "course_highlights": [
       "The course is approximately 6.5 km long and runs from Hogia, over Hallerna to Kyrkenorum, and back along Ucklumsvägen",
       "A water station is available after approximately 3 km",
       "The finish is in the event area, where participants are offered water and fruit"
     ],
-    "additional": "The starting field is arranged so that participants with walking poles, dogs or strollers line up farther back to avoid congestion. Race bibs can be collected from 09:00. The event area is open 09:30–13:30 and offers a quiz walk with questions for both adults and children. Participants may bring a stroller, dog or walking poles. For the 2026 race, the adult entry fee is stated to go entirely to BRIS. Dogs, strollers and walking poles are allowed. The race has also included a shorter children's race.",
+    "additional": "The starting field is arranged so that participants with walking poles, dogs or strollers line up farther back to avoid congestion. Race bibs can be collected from 09:00. The event area is open 09:30–13:30 and offers a quiz walk with questions for both adults and children. Participants may bring a stroller, dog or walking poles. In 2027, the entire entry fee goes to Sjöräddningssällskapet Stenungsund. Dogs, strollers and walking poles are allowed. The race has also included a shorter children's race.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.71,
+    "max_description_relevance": 0.9,
     "sources": [],
     "consolidated_ids": [
       "117faa2d-d00d-4280-8a62-9c9695eddfd0"
@@ -40645,7 +40415,7 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.raceid.com/se/events/brotorp-trailrun-2026",
+    "registration_url": null,
     "race_info_url": "https://www.skogsluffarna.se/arrangemang/brotorp-trailrun/",
     "presumed_organizer_email": "info@skogsluffarna.se",
     "website_emails_found": [
@@ -40724,13 +40494,13 @@
     "website_emails_found": [
       "sekreterare@hemlingbylk.se"
     ],
-    "description": "Vildmarksmilen is a fun trail race through the beautiful natural surroundings of the Hemlingby outdoor recreation area in Gävle. The course is varied, with terrain that changes depending on the weather, making the race challenging but accessible to runners used to narrow trails and off-trail terrain. The start and finish are at Spårcentralen, and the race ends with a steep climb up the Hemlingbyberget ski slope. Vildmark15 is recommended for those looking for a greater challenge, but it is not being held in 2026 due to construction work.",
+    "description": "Vildmarksmilen is a fun trail race held in beautiful natural surroundings in the Hemlingby outdoor recreation area in Gävle. The course is varied, with changing terrain affected by weather conditions, making the race challenging but accessible to runners accustomed to narrow trails and off-trail terrain. The start and finish are at Spårcentralen, and the race ends with a substantial climb up the Hemlingbyberget ski slope.",
     "course_highlights": [
       "Varied terrain with trails, roots, rocks and marshland",
       "Water station at 5 km and at the finish",
-      "A final climb up the Hemlingbyberget ski slope before the finish"
+      "Final climb up the Hemlingbyberget ski slope before the finish"
     ],
-    "additional": "Late registration is available on-site until 15 minutes before the start. Bib pickup, late registration, the start and the finish are at Hemlingby Spårcentral. Hemlingbystugan is currently closed, and no food or refreshments are available there. Everyone who completes the race receives a medal, and there are performance and raffle prizes. In 2026, an alternative course route was used due to construction work in the Hemlingby outdoor recreation area, and Vildmark 15 was not held.",
+    "additional": "Late registration is available on site until 15 minutes before the start. Bib pickup, late registration, the start and the finish are at Hemlingby Spårcentral. Hemlingbystugan is currently closed, and no food or café services are available there. Everyone who completes the race receives a medal, and there are performance prizes and raffle prizes.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -40976,17 +40746,12 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
       "type",
       "website"
     ],
@@ -41654,18 +41419,12 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -41747,18 +41506,12 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -43037,7 +42790,7 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "On Saturday, September 26, 2026, the Mattila Trail Run will take place, following its successful debut in 2025. The race runs through the beautiful Finnskogen forest in Värmland, across marshes, over boardwalks, and through a mix of old-growth and managed forest. Some sections take you past cultural sites, as much of the route passes through the historic cultural heritage of Finnskogen. Enjoy a memorable trail-running experience with plenty of challenging climbs and, in some places, technical trails. Welcome to a true adventure!",
+    "description": "A new trail race where you get to run on small paths that people have walked for centuries. The race takes you through beautiful surroundings, over marshes, along boardwalks, through old-growth forest mixed with managed forest. You will encounter some substantial climbs, but get a fantastic challenge and experience in Finnskogen!\n",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -43045,15 +42798,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -43207,16 +42956,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -43660,7 +43404,7 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://johnbauertrailrun.se/2026/02/17/anmalan-till-john-bauer-trail-run-2026-nu-oppen/",
+    "registration_url": null,
     "race_info_url": "https://johnbauertrailrun.se/information-inbjudan/",
     "presumed_organizer_email": "friidrott@ikhp.se",
     "website_emails_found": [
@@ -43994,7 +43738,7 @@
   },
   {
     "domain_name": "hiit_out_trailrun_2026",
-    "name": "Hiit Out - Trailrun 2026",
+    "name": "Hiit Out - Trailrun",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -44055,16 +43799,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -44198,15 +43937,10 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -44844,13 +44578,13 @@
     "website_emails_found": [
       "arrangemang@uiffriidrott.se"
     ],
-    "description": "For many years, Ultunamilen was organized by Upsala IF, but in 2026 it will be replaced by Gränbyloppet, held in Gränbyparken in Uppsala. Gränbyloppet focuses on the joy of running and safety in the area, with the start and finish near IFU Arena. The race is part of Terrängserien and offers several categories and distances for young people and adults, on a course that runs through the park and its surroundings.",
+    "description": "Gränbyloppet focuses on the joy of running and safety in the area, with the start and finish near IFU Arena. The race is part of the Cross Country Series and offers several categories and distances for young people and adults, on a course that runs through the park and its surroundings.",
     "course_highlights": [
       "Start and finish at the intersection northeast of the pergola in Gränbyparken",
-      "Course in Gränbyparken with 2.5 km laps (blue course)",
-      "The race is held alongside the final event of Terrängserien"
+      "Course in Gränbyparken with a 2.5 km lap (blue course)",
+      "The race is held in conjunction with the Cross Country Series finale"
     ],
-    "additional": "All participants must wear a visible race number. The nearest parking is at Gränbystaden. The final day of Terrängserien is held alongside Gränbyloppet for young people aged 14 and under. Results are published around the time of the race.",
+    "additional": "All participants must wear their race bib visibly. The nearest parking is at Gränbystaden. The final day of the Cross Country Series is held in conjunction with Gränbyloppet for young people aged 14 and under. Results are published in connection with the race.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -45019,15 +44753,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -45480,7 +45210,7 @@
   },
   {
     "domain_name": "running_lights_alingsas_2026",
-    "name": "Running Lights Alingsås 2026",
+    "name": "Running Lights Alingsås",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -45733,7 +45463,7 @@
     "website": "https://www.uiffriidrott.se/sida/?ID=133051",
     "fb_link": "https://www.facebook.com/upsalafriidrott/posts/missa-inte-gr%C3%A4nbyloppet%EF%B8%8F%E2%9D%A4%EF%B8%8Fi-%C3%A5r-ers%C3%A4tts-ultunamilen-med-gr%C3%A4nbyloppet-i-gr%C3%A4nbyparke/1834718251414254/",
     "ig_link": null,
-    "price_range": "100–200 kr för icke-medlemmar (2026 års priser); gratis för medlemmar i Upsala IF Friidrott",
+    "price_range": null,
     "price_tiers": [
       {
         "distance": "2,5 km",
@@ -45780,13 +45510,13 @@
       "arrangemang@uiffriidrott.se",
       "ethan@uiffriidrott.se"
     ],
-    "description": "Gränbyloppet is organized by Upsala IF Friidrott and takes over from Ultunamilen, with a focus on the joy of running in Gränbyparken in Uppsala. The race takes place in conjunction with Terrängserien and offers several categories and distances for youth and adults. The start and finish are at the intersection just northeast of the pergola in the middle of Gränbyparken, near IFU Arena. The race is open to both members and non-members, with a simple and clear online registration process.",
+    "description": "Gränbyloppet is organized by Upsala IF Friidrott and takes over from Ultunamilen, with a focus on the joy of running in Gränbyparken in Uppsala. The race takes place in conjunction with the Cross-Country Series and offers several categories and distances for young people and adults. The start and finish are located at the intersection just northeast of the pergola in the middle of Gränbyparken, near IFU Arena. The race is open to both members and non-members, with a simple and clear online registration process.",
     "course_highlights": [
       "Start and finish at the intersection northeast of the pergola in Gränbyparken",
-      "Course in Gränbyparken with a blue 2.5 km loop",
-      "The race is held in conjunction with the final event of Terrängserien"
+      "Course in Gränbyparken with a blue 2.5 km loop per lap",
+      "The race is held in conjunction with the final event of the Cross-Country Series"
     ],
-    "additional": "All participants must wear a clearly visible race bib. The start and finish are approximately 800 metres from IFU Arena. The nearest parking is at Gränbystaden. The final day of Terrängserien is held in conjunction with Gränbyloppet for youth aged 14 and under. The race takes place in conjunction with Terrängserien, whose final day is aimed at youth aged 14 and under. Information about distances and fees applies to the 2026 edition.",
+    "additional": "All participants must wear a visible bib number. The start and finish are approximately 800 meters from IFU Arena. The nearest parking is at Gränbystaden. The final day of the Cross-Country Series is held in conjunction with Gränbyloppet for young people aged 14 and under. The race takes place in conjunction with the Cross-Country Series, whose final day is aimed at young people aged 14 and under.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -46274,9 +46004,7 @@
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "race_dates",
       "type",
       "website"
     ],
@@ -46349,7 +46077,7 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Skövdeloppet makes a comeback in 2026 with a new, city-adjacent course that mainly follows walking and cycling paths through several of Skövde’s residential areas. Race day is October 18, and the races are designed as easy-to-run urban courses suitable for both recreational and competitive runners. Three distances are offered (21.1 km, 10 km and 5 km), with a shared start and finish at Lillegårdens Fritidsområde.",
+    "description": "Race day is 18 October, and the races are designed as easy-to-run urban courses suitable for both recreational and competitive runners. Three distances are offered (21.1 km, 10 km and 5 km), with a shared start and finish at Lillegårdens Fritidsområde.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -46490,7 +46218,7 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Vistakulle Backyard is a running event in the Vistakulle area near Gränna, organised by Rudu Friskvård in collaboration with Bauer Activities. The race is for those who are a little adventurous and interested in fitness, and places as much emphasis on experiencing nature as on performance. The event is held and offers a memorable course in hilly terrain close to nature.",
+    "description": "Vistakulle Backyard is a running event in the Vistakulle area near Gränna, organised by Rudu Friskvård in collaboration with Bauer Activities. The race is aimed at people who are a little adventurous and interested in fitness, and places just as much emphasis on the experience of nature as on performance.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -47076,7 +46804,7 @@
     "website": "https://www.stockholmsbrantaste.se/",
     "fb_link": "https://www.facebook.com/stockholmsbrantaste/?locale=sv_SE",
     "ig_link": "https://www.instagram.com/sthlmsbrantaste/",
-    "price_range": "295–495 kr (2026 års prisstege)",
+    "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": "https://www.stockholmsbrantaste.se/cart",
@@ -47112,7 +46840,7 @@
   },
   {
     "domain_name": "ronninge_backyard_run_2026",
-    "name": "Rönninge Backyard Run 2026",
+    "name": "Rönninge Backyard Run",
     "type": "road",
     "type_local": "Landsväg",
     "race_dates": [
@@ -47164,13 +46892,13 @@
     "website_emails_found": [
       "info@lopklubb.se"
     ],
-    "description": "Rönninge Backyard Run 2026 is a unique running event celebrating its 5th anniversary. The race consists of a 6,706-metre loop starting at Bubblan in Toredal and running on asphalt and gravel. Participants run as many loops as they can manage over twelve hours, with a start every hour on the hour from 09:00 to 20:00. To continue, runners must complete each loop in under an hour, and the most enduring runner who is fastest on the final loop wins. There are women’s and men’s categories, as well as a MiniBackyard for children and young people who want to run shorter distances.",
+    "description": "The race consists of a 6,706-meter loop that starts at Bubblan in Toredal and runs on asphalt and gravel. Participants run as many loops as they can over twelve hours, with a start every hour on the hour from 09:00 to 20:00. Each loop must be completed in under an hour to continue, and the most enduring and fastest runner on the final loop wins. There are women’s and men’s divisions, as well as a MiniBackyard for children and young people who want to run shorter distances.",
     "course_highlights": [
-      "The loop is 6,706 metres long, with approximately 80% asphalt and 20% gravel",
-      "The course includes several longer climbs, including towards Sandbäcksvägen and the promenade",
-      "Start and finish at Bubblan in Toredal, with a final flat asphalt stretch leading to the grass field"
+      "The loop is 6,706 meters long, with approximately 80% asphalt and 20% gravel",
+      "The course includes several longer climbs, including toward Sandbäcksvägen and the waterfront promenade",
+      "Start and finish at Bubblan in Toredal, with a final flat asphalt stretch toward the grass field"
     ],
-    "additional": "The race starts every hour on the hour from 09:00 to 20:00, with up to 12 loops over twelve hours. Runners must complete each loop in under an hour to continue. MiniBackyard starts at 14:00 and lasts for a maximum of 45 minutes. Registration for MiniBackyard takes place on site. Coffee and refreshments are served at 20:00 after the final loop. The first start is at 09:00 and the last start is at 20:00. There is also a MiniBackyard with a loop of at least 670 metres; on-site registration costs 75 kr.",
+    "additional": "The race starts every hour on the hour from 09:00 to 20:00, with up to 12 loops over twelve hours. Runners must complete each loop in under an hour to continue. MiniBackyard starts at 14:00 and lasts for a maximum of 45 minutes. Registration for MiniBackyard is on site. Refreshments are served at 20:00 after the final loop. The first start is at 09:00 and the last start is at 20:00. There is also a MiniBackyard with a loop of at least 670 meters; on-site registration costs 75 kr.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -47316,13 +47044,13 @@
       "name@email.com",
       "info@alvsjoloppet.se"
     ],
-    "description": "Älvsjöloppet Night Trail is an exciting 5 km evening race over hilly terrain in Älvsjöskogen, with 150 metres of elevation gain. The start and finish are at Gamla Älvsjö IP, about a 15-minute walk from Älvsjö station. The course is marked with reflective markers and requires a bright headlamp, preferably at least 1000 lumens, as well as good trail shoes to handle the terrain. After finishing, all runners are treated to sausages and drinks in a friendly atmosphere. The race is organised by OK Älvsjö Örby and is open to everyone, with free entry for club members.",
+    "description": "Älvsjöloppet Night Trail is an exciting 5 km evening race through hilly terrain in Älvsjöskogen, with 150 metres of elevation gain. The start and finish are at Gamla Älvsjö IP, about a 15-minute walk from Älvsjö station. The course is marked with reflectors and requires a bright headlamp, preferably with at least 1,000 lumens, as well as good trail shoes to handle the terrain. After the finish, all runners are treated to sausages and drinks in a friendly atmosphere. The race is organised by OK Älvsjö Örby and is open to everyone, with free entry for club members.",
     "course_highlights": [
-      "5 km reflective-marked course over hilly terrain with 150 m of elevation gain",
+      "5 km reflector-marked course through hilly terrain with 150 m of elevation gain",
       "Start and finish at Gamla Älvsjö IP, near Älvsjö station",
       "Requires a bright headlamp and trail shoes with good grip"
     ],
-    "additional": "Race bibs and timing chips are handed out from 18.15 to 18.45. The chip must be returned at the finish. Toilets and changing rooms are available on site. Parking is available in the area and at Herr Stens väg 2, but walking, cycling or running to the start is recommended. Live results and the results list are available at alvsjoloppet.se. After finishing, all runners are treated to sausages and drinks; no other refreshments are available. For 2026, a headlamp of at least 1000 lumens and trail shoes, preferably with metal studs, are recommended.",
+    "additional": "Race bibs and timing chips are handed out from 18.15 to 18.45. The chip must be returned at the finish. Toilets and changing rooms are available at the venue. Parking is available in the area and at Herr Stens väg 2, but walking, cycling or running to the start is recommended. Live results and the results list are available at alvsjoloppet.se. Sausages and drinks are served to all runners after the finish; no other food or drink is available.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -47459,13 +47187,13 @@
       "support@anmalmig.nu",
       "ingen@epost.se"
     ],
-    "description": "The Swedish Cross Country Championships are organised by Västerås FK and the Swedish Athletics Federation at Rocklunda IP in Västerås. The course is 2 km long and consists mostly of grass, with some other surfaces, including fast-running grass and gravel paths. The competition includes several categories, including seniors, youth, masters and para-athletes, with individual races and team competitions. The event also offers the option of pre-booked lunch and good accommodation options close to the venue.",
+    "description": "The Swedish Cross Country Championships are organized by Västerås FK and the Swedish Athletics Federation at Rocklunda IP in Västerås. The course is 2 km long and consists mostly of grass, with some other surfaces, including fast-running grass and gravel road. The competition includes several categories, including seniors, youth, masters and para athletes, with individual races and team competitions. The event also offers the option of pre-booked lunch and good accommodation options near the venue.",
     "course_highlights": [
-      "2 km course consisting mostly of grass, with some other surfaces",
-      "Fast-running grass and a 2–3-metre-wide gravel path, crossed four times per lap",
-      "Hay-bale obstacles on parts of the course"
+      "A 2 km course, mostly grass with some other surfaces",
+      "Fast-running grass and a 2–3-metre-wide gravel road, crossed four times per lap",
+      "Hay bale obstacles on parts of the course"
     ],
-    "additional": "Race numbers must be collected at the start/finish area at least 60 minutes before the start. Access to the start area opens 10 minutes before the start and closes 2 minutes before. Water is available at the lap point and finish, with Dextrosol at the finish. Changing rooms and showers are available at Expandia Arena. Free parking and local buses are available. Clubs may set up their own tents in the designated area. Pre-booked lunch is served at Good Morning Hotels near the venue. Doping tests may be conducted during the competition weekend. The 2026 event took place at Rocklunda IP in Västerås. The organiser’s website states that Västerås FK handed over hosting duties for the 2027 Swedish Cross Country Championships to Mora.",
+    "additional": "Race bibs are collected at the start and finish area no later than 60 minutes before the start. Access to the start area opens 10 minutes before the start and closes 2 minutes before the start. Water is available at the lap point and finish, and Dextrosol at the finish. Changing rooms and showers are available at Expandia Arena. Free parking and local buses are available. Club tents may be set up in the designated area. Pre-booked lunch is served at Good Morning Hotels near the venue. Doping tests may be conducted during the competition weekend. The organizer’s website states that Västerås FK handed over hosting duties for the 2027 Swedish Cross Country Championships to Mora.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -47751,7 +47479,7 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Are you among those who prefer trails to asphalt? Whether you’re a curious beginner, a recreational runner, or an elite runner, Kilterrängen is for you. Starting and finishing at Frykstahöjden in Kil, this 16 km trail race ends with a few tough kilometres full of hills, including the notorious ski slope. The course is just as suitable for running at full speed as for jogging, walking with poles, or hiking. You can also choose to run 6 km, with the same tough finish as the longer course.",
+    "description": "Are you one of those who prefer trails to asphalt? Whether you’re a curious beginner, a happy recreational runner, or an elite runner, Kilterrängen is for you. The 16- or 6-kilometre trail race takes place in autumnal Kil, with a few tough final kilometres full of hills, including the notorious ski slope.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -47759,14 +47487,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "race_dates",
       "type",
       "website"
     ],
@@ -47790,7 +47515,7 @@
   },
   {
     "domain_name": "sjogarpslunken_2026",
-    "name": "Sjögarpslunken 2026",
+    "name": "Sjögarpslunken",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -47829,13 +47554,13 @@
     "website_emails_found": [
       "boxholmekebyskidklubb@outlook.com"
     ],
-    "description": "Sjögarpslunken is a longstanding running race celebrating its 50th anniversary in 2026. The race is organized by Boxholm-Ekeby Ski Club and takes place at Boxholm’s ski stadium. It is a popular event for runners of all ages and abilities, with a beautiful and challenging course. More information and registration will be available closer to race day.",
+    "description": "The race is organized by Boxholm-Ekeby Ski Club and takes place at Boxholm ski stadium. It is a popular event for runners of all ages and abilities, with a beautiful and challenging course. More information and registration will be available closer to race day.",
     "course_highlights": [
-      "Scenic route around the Sjögarp area",
-      "Challenging 14 km course, with a course profile available",
-      "The race takes place at Boxholm’s ski stadium"
+      "Beautiful course around the Sjögarp area",
+      "Challenging 14 km course with a course profile available",
+      "The race takes place at Boxholm ski stadium"
     ],
-    "additional": "The race celebrates its 50th anniversary in 2026. Links are available to the invitation, race information, start list, and preliminary results from previous years. The course profile and a course map are available to runners. Gathering is scheduled for 09:30.",
+    "additional": "Links to the invitation, race information, start list, and preliminary results from previous years are available. A course profile and map are available for runners. The gathering time is listed as 09:30.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -47858,7 +47583,7 @@
   },
   {
     "domain_name": "oskarshamn_backyard_6h",
-    "name": "Oskarshamn backyard 6h 2026",
+    "name": "Oskarshamn Backyard 6h",
     "type": "backyard",
     "type_local": "Backyard Ultra",
     "race_dates": [
@@ -47895,7 +47620,7 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "A Backyard race lasting under 6 hours.\n\nOne 6.7 km lap every hour for 5 hours. In the 6th hour, one 8.7 km lap. 42.195 km in total. If you complete the race, you will have covered a marathon! The first to finish the final lap wins.\n\n\nRegistration: https://raceid.com/sv/races/15069/about",
+    "description": "Run a marathon distance in backyard format! \n\nA backyard race lasting 6 hours. One 6.7 km lap every hour for 5 hours. In the 6th hour, one 8.7 km lap. Total: 42.195 km. If you complete the race, you will have run a marathon! The first to finish the final lap wins. \n\nThe course runs mostly along the exercise trail and is generally easily accessible, though it has moderate elevation changes.\n\nRegistration is via https://raceid.com/sv/races/13769",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -47903,16 +47628,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -48310,15 +48030,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -48898,7 +48614,7 @@
   },
   {
     "domain_name": "landehof_4_arstider_hostloppet_2026",
-    "name": "Landehof 4-Årstider Höstloppet 2026",
+    "name": "Landehof 4-Årstider Höstloppet",
     "type": "trail",
     "type_local": "Trail",
     "race_dates": [
@@ -48938,20 +48654,20 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": "https://www.oklandehof.se/anmalningar/",
-    "race_info_url": "https://www.oklandehof.se/4-arstider/landehof-4-arstider-hostloppet-2026/",
+    "race_info_url": null,
     "presumed_organizer_email": "info@oklandehof.se",
     "website_emails_found": [
       "info@oklandehof.se",
       "support@weunite.club",
       "medlemsansvarig@oklandehof.se"
     ],
-    "description": "Landehof 4-Årstider Autumn Race is an autumn orienteering competition organised by OK Landehof. The race offers challenging terrain with darkness, rain, stormy weather and slippery roots, creating a true autumn atmosphere in the forest. It is a traditional competition that attracts orienteers keen to test their skills in difficult conditions. Participants can enjoy an exciting experience close to nature in the Landehof area during autumn.",
+    "description": "Landehof 4 Seasons Autumn Race is an autumn orienteering competition organized by OK Landehof. The race offers challenging terrain with darkness, rain, rough weather, and slippery roots, creating an authentic autumn feeling in the forest. It is a traditional competition that attracts orienteers looking to test their skills in difficult conditions. Participants can enjoy an exciting, nature-close experience in the Landehof area during autumn.",
     "course_highlights": [
       "Challenging autumn terrain with slippery roots",
-      "Running in darkness and stormy weather",
-      "Orienteering close to nature in the Landehof area"
+      "Running in darkness and rough weather",
+      "Nature-close orienteering in the Landehof area"
     ],
-    "additional": "The start list will be published from Friday 30 October and updated until the final registration day. Live results and a results list will be available. QR codes are available to easily share the invitation and registration details with work or training companions.",
+    "additional": "Live results and a results list are available. QR codes are provided to easily share the invitation and registration with work or training companions.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -49411,18 +49127,12 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -50353,18 +50063,12 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -50426,28 +50130,22 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://marathonsallskapet.se/vintermarathon-14-november-2026/",
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "The Swedish Marathon Association’s Winter Marathon is held annually at different locations in Sweden. In 2026, Apladalens LK is organizing the race in Värnamo on behalf of the Swedish Marathon Association.",
+    "description": "The Swedish Marathon Association’s Winter Marathon is held annually at different locations in Sweden.",
     "course_highlights": [],
     "additional": "Registration link: https://my.raceresult.com/396640/info",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type"
     ],
     "is_series": false,
@@ -50542,18 +50240,12 @@
     "supplied_images": true,
     "organizer_submitted": true,
     "supplied_fields": [
-      "additional",
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "price_range",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],
@@ -50709,7 +50401,14 @@
     "supplied_at": null,
     "created_date": "20261203",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-02T09:07:15.271435+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null
   },
@@ -50950,7 +50649,7 @@
     "upcoming_dates": [],
     "date_status": "estimated",
     "estimated_dates": true,
-    "start_time": "11:30:00",
+    "start_time": "11:30",
     "location": "Stora Hjortstorps gård, Rynningeviken",
     "latitude": 59.3022500565809,
     "longitude": 15.2673429250717,
@@ -51008,15 +50707,11 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "contact",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
       "organizer",
-      "race_dates",
-      "start_time",
       "type",
       "website"
     ],

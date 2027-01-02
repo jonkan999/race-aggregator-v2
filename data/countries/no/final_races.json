@@ -113,16 +113,12 @@
       [
         "20270102",
         "20270102"
-      ],
-      [
-        "20271218",
-        "20271218"
       ]
     ],
     "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
-    "start_time": null,
+    "date_status": "confirmed",
+    "estimated_dates": false,
+    "start_time": "14:30",
     "location": "Jessheim Friidrettsstadion, Jessheim, Norge",
     "latitude": 60.1500982,
     "longitude": 11.1928887,
@@ -143,24 +139,24 @@
     "website": "https://www.lorenskogfil.no/vinterkarusellen/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "kr 200",
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
+    "registration_url": "https://signup.eqtiming.com/?Event=VinterkarusellenLFIL&lang=norwegian",
+    "race_info_url": "https://www.lorenskogfil.no/vinterkarusellen/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Vinterkarusellen på Romerike er en serie med ni løp fra oktober til mars på ulike steder på Romerike. Det fjerde løpet arrangeres på Jessheim friidrettsstadion og har en distanse på 7 km.",
+    "description": "Vinterkarusellen på Romerike er en serie med ni løp fra oktober til mars arrangert av Lørenskog Friidrettslag. Det fjerde løpet går 2. januar 2027 på Jessheim friidrettsstadion, med Ull/Kisa IL som lokal arrangør. Løpet starter klokken 14.30 og er 7 km langt. Serien har konkurranseklasser fra 12 år, og deltakere med tidtaking bruker brikke i startnummeret. Alle som fullfører minst fem løp i serien, får premie.",
     "course_highlights": [
-      "7 km på Jessheim"
+      "7 km løp på Jessheim friidrettsstadion"
     ],
-    "additional": null,
+    "additional": "Enkeltløp koster kr 200.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.45,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/vinterkarusellen-romerike-4-loep-jessheim-4",
       "https://live.eqtiming.com/85496#dashboard"
@@ -178,11 +174,17 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "race_dates_changed"
+      },
+      {
+        "at": "2027-01-01T13:09:37.246164+00:00",
+        "source": "bot_session",
+        "kind": "manual_date_correction",
+        "reason": "Official organizer source confirms 2027-01-02; see docs/AUTONOMOUS_DECISIONS.md"
       }
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "lierlopet_16",
@@ -410,7 +412,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "samnanger_vinterkarusell_3_lop",
@@ -699,7 +701,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "asklopet",
@@ -1982,7 +1984,7 @@
       "10 km"
     ],
     "distance_verbose": "10 km",
-    "organizer": "Skarphedin Friidrett",
+    "organizer": null,
     "contact": "info@visitbo.no",
     "website": "https://www.facebook.com/sport1karusellen/posts/sport-1-karusellen-2025-har-oppstart-tirsdag-22-april-velkommen-til-gamle-og-nye/1115913880333301/",
     "fb_link": null,
@@ -1991,15 +1993,11 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.facebook.com/sport1karusellen/",
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
     "description": "Sport 1 Glexe arrangerer 10 KM, 12. oktober, klokken 11:00! Løpet starter ved MSG bilvask, retning Gvarv fra Bø. Løpet har blitt kontrollmålt og er en kjapp trase på nye gang- og sykkelveier. Løypa er lettløpt, og det er ubetjent drikkestasjon etter cirka 3,4 km, 6,6 km og ved mål. Toalett kan man bruke på Circle K, men det er ingen dusjmuligheter.",
-    "course_highlights": [
-      "5 km landevei i Bø i Telemark",
-      "Del av Sport 1 Karusellen",
-      "Åpent for løpere på alle nivåer"
-    ],
+    "course_highlights": [],
     "additional": null,
     "images": [],
     "supplied_images": false,
@@ -2018,7 +2016,7 @@
       "website"
     ],
     "is_series": false,
-    "max_description_relevance": 0.9,
+    "max_description_relevance": 0.0,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/5-km-sport-1-glexe-2027-01-23",
       "ranking_bridge"
@@ -2042,7 +2040,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "vinterkarusellen_sorlandet",
@@ -2161,8 +2159,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Fana Stadion",
+    "start_time": "10:00",
+    "location": "Fana Stadion, Bergen",
     "latitude": 60.29047600000001,
     "longitude": 5.3178483,
     "county": "Vestland",
@@ -2192,12 +2190,13 @@
     "race_info_url": "https://www.maratonkarusellen.no/lop/lop-1-bergen-vintermaraton-0",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Bergen Vintermaraton arrangeres for 5. gang lørdag 18. januar 2025. Start og målområdet vil være ved Fana Stadion. Løypa består av en tur/retur-løype på asfaltveier som enten er helt bilfrie eller har svært lite trafikk, og en stor del av strekningen går på et nedlagt togspor i idylliske, landlige omgivelser. Det løpes nøyaktig en halv maraton pr sløyfe, og samme sløyfen løpes 2 ganger for hel maraton. Halvmaraton løpes 1 runde, mens maraton løpes 2 runder.",
+    "description": "Bergen Vintermaraton er det første av seks løp i Maratonkarusellen 2027 og arrangeres for sjette gang lørdag 23. januar 2027. Løpet har både halvmaraton og helmaraton, og Maratonkarusellen arrangerer lange løp i Bergen i samarbeid med BFG Bergen Løpeklubb. Maraton starter kl. 10:00 og halvmaraton kl. 11:00 på Fana Stadion. Startavgiften er 499 kr for begge distanser.",
     "course_highlights": [
-      "Halvmaraton og helmaraton",
-      "Første løp i Maratonkarusellen 2027"
+      "Løypa går tur/retur på asfaltveier som enten er helt bilfrie eller har svært lite trafikk.",
+      "En stor del av strekningen er på et nedlagt togspor og går gjennom landlige omgivelser.",
+      "Halvmaraton løpes én runde og maraton to runder; løypa er småkupert og lettløpt, bortsett fra en bakketopp ved Fana Stadion som løpes opp og ned begge veier."
     ],
-    "additional": "Nedre aldersgrense for maraton er 18 år. Prisen øker med 50 kr to uker før løpsdagen og med ytterligere 50 kr fire dager før, og på løpsdagen koster det 650 kr. Medlemskap i Kondis gir 50 kr rabatt.",
+    "additional": "Prisene øker med 50 kr to uker før løpsdagen og med ytterligere 50 kr fire dager før. På løpsdagen er prisen 650 kr. Medlemskap i Kondis gir 50 kr rabatt. Løpere med helårslisens fra Friidrettsforbundet oppgir lisensnummeret, mens de uten lisens må løse ut engangslisens til Norges Friidrettsforbund. Påmeldingen er bindende, og innbetalt startavgift refunderes ikke.\n\nNedre aldersgrense for maraton er 18 år, og den yngste klassen på halvmaraton er 16-17 år. Det er mulig å etteranmelde seg helt frem til start så lenge det er ledige plasser på distansen.\n\nStartnummer kan hentes ved Intersport Laguneparken fredagen før løpet mellom klokken 16:00 og 19:00 eller i sekretariatet på løpsdagen fra kl. 09:00. Premieutdelingen er kl. 13:30.\n\nStart og mål er på Fana Stadion, Grimseidveien 60, 5239 Rådal. I kort gangavstand er det gratis parkering. Buss 54, 60 og 65 stopper rett ved startområdet.\n\nArrangøren tar imot bager og verdisaker til gratis oppbevaring. Det er garderober med dusj og toalett på Fana Stadion. Omtrent hver 3,3 km serveres cola, vann og bananer.\n\nAlle som fullfører får en medalje. På begge distanser får de tre beste kvinnene og mennene pokaler med inskripsjon. Det trekkes også premier blant startnumrene på begge distanser.",
     "images": [
       {
         "number": 1,
@@ -2273,7 +2272,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "5_km_sport_1_glexe",
@@ -2449,25 +2448,24 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "Springtime Event AS",
     "contact": null,
     "website": "https://www.winterrun.no/oslo/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "490-700 kr",
+    "price_range": "560-700 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
     "race_info_url": "https://www.winterrun.no/oslo/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Winterrun Oslo er et vinterløp gjennom Oslo sentrum med start og mål på Rådhusplassen lørdag 30. januar 2027. Du velger mellom 5 og 10 km. Løypa går over Kontraskjæret, inn på Akershus festning, rundt Kvadraturen og langs kaikanten tilbake til Rådhusplassen. Ildkurver, fakler og musikk skaper stemning, og alle får drikke og medalje i mål. I 2026 stilte 2000 deltakere på startstreken.",
+    "description": "Lørdag 30. januar 2027 er det på nytt klart for Winterrun Oslo på Rådhusplassen. Du kan velge mellom 5 km med start kl. 17.30 og 10 km med start kl. 19.00. Langs løypa gjennom Oslo er det ildkurver, fakler og musikk. Alle som deltar får Vitamin Well og årets medalje når de passerer målstrekken.",
     "course_highlights": [
-      "Start og mål på Rådhusplassen",
-      "Runde over Kontraskjæret, Akershus festning og Kvadraturen",
-      "10 km er to runder på 5 km-løypa"
+      "Fra Rådhusplassen går løypa over Kontraskjæret og inn på Akershus festning, en runde rundt Kvadraturen og deretter langs kaikanten tilbake til Rådhusplassen.",
+      "5 km er én runde, og 10 km er to runder."
     ],
-    "additional": "5 km starter kl. 17.30 og 10 km kl. 19.00. Earlybird-pris er 490 kr til og med 31. desember, deretter 700 kr, pluss administrasjonsgebyr. Etter løpet er det After Run.",
+    "additional": "Etter løpet trekkes det ut premier fra samarbeidspartnere, og det deles ut premier til deltakerne med de mest iøynefallende kostymene.\n\nStartavgiften for både 5 km og 10 km er 560 kr ved påmelding til og med 12. januar 2027. Ordinær pris fra 13. januar er 700 kr. I tillegg kommer 25 kr i administrasjonsgebyr per billett og 3 % transaksjonsgebyr, beregnet av ordrebeløpet inkludert administrasjonsgebyret. Totalt for én billett blir dette 602,55 kr til og med 12. januar og 746,75 kr til ordinær pris.\n\nArrangøren anbefaler å ta seg frem til start uten bil hvis mulig, da det er begrenset antall parkeringsplasser. Bagasjen blir oppbevart utendørs på eget ansvar, og på startnummeret er det en bagasjelapp.\n\nDet er et eget telt hvor damer kan varme seg og skifte. Arrangøren oppfordrer alle til å komme ferdig skiftet.\n\nEtter Winterrun Oslo er det After Run på KULLT, snaue 100 meter fra mål, med mat og drikke.\n\nI 2026 stod 2000 deltakere på startstreken.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -2500,7 +2498,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "vintermila_i_sogne_2027",
@@ -2839,23 +2837,22 @@
     "distance_verbose": "5 km, 2 km",
     "organizer": "Samnanger IL Løpegruppe",
     "contact": null,
-    "website": "https://samnangeril.no/nyheiter/fra-sommerkarusell-til-vinterkarusell",
+    "website": "https://samnangeril.no/terminliste/friidrett-2027-02-05-vinterkarusellen",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://samnangeril.no/nyheiter/fra-sommerkarusell-til-vinterkarusell",
+    "race_info_url": "https://samnangeril.no/terminliste/friidrett-2027-02-05-vinterkarusellen",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Samnanger Vinterkarusell er en løpskarusell med fem løp fra november til mars, arrangert av Samnanger IL Løpegruppe. Det fjerde løpet går fredag 5. februar 2027 med start og mål på Nesodden. Du kan velge mellom 2 og 5 km, og løpet passer for alle nivåer, enten du vil sette pers eller bare løpe sosialt sammen med andre.",
+    "description": "Samnanger IL Løpegruppe inviterer til sosiale og trivelige løp gjennom vinteren. Vinterkarusellen består av fem løp fra november til mars, og det fjerde løpet går 5. februar 2027 med start kl. 18.30. Du kan velge mellom 2 km eller 5 km, og løpet passer for alle uansett nivå og tempo. Vinterkarusellen er for deg som vil konkurrere, sette ny pers, holde formen ved like eller bare ta en sosial løpetur sammen med andre.",
     "course_highlights": [
       "Start og mål på Nesodden i Samnanger",
-      "5 km-løypa er kontrollmålt av NFIF",
-      "Valg mellom 2 og 5 km"
+      "5 km-løypa er kontrollmålt av NFIF"
     ],
-    "additional": "Start kl. 18.30. Det er mørkt på denne tiden av året, så husk refleks.",
+    "additional": "Husk at det er mørkt på denne tiden av året, så bruk refleks.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -2888,7 +2885,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "grimstadvatnet_rundt_4_lop",
@@ -3011,25 +3008,24 @@
       "5 km"
     ],
     "distance_verbose": "10 km, 5 km",
-    "organizer": null,
+    "organizer": "Springtime Event AS",
     "contact": null,
     "website": "https://www.winterrun.no/bergen/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "490-700 kr",
+    "price_range": "560-700 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
     "race_info_url": "https://www.winterrun.no/bergen/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Winterrun Bergen er et vinterløp i Bergen sentrum lørdag 6. februar 2027. Du velger mellom 5 og 10 km. Starten går fra Nygårdsparken, og løypa går rundt Store Lungegårdsvann. Ildkurver, fakler og musikk gir stemning langs løypa, og alle deltakere får drikke og medalje i mål.",
+    "description": "Lørdag 6. februar 2027 arrangeres Winterrun Bergen i Bergen sentrum, med start kl. 18.00. Deltakerne velger mellom 5 og 10 km, og langs løypa er det ildkurver, fakler og musikk. Du kan løpe for å teste formen eller for gøy, og gjerne stille til start i et lysende antrekk. Alle som deltar får drikke fra Vitamin Well og en medalje i mål.",
     "course_highlights": [
-      "Start i Nygårdsparken",
-      "Løype rundt Store Lungegårdsvann",
-      "Valg mellom 5 og 10 km"
+      "Starten går fra Nygårdsparken, og løypa går rundt Store Lungegårdsvann.",
+      "5 km er én runde, og 10 km er to runder i samme løype."
     ],
-    "additional": "Start kl. 18.00. Earlybird-pris er 490 kr til og med 31. desember, deretter 700 kr, pluss administrasjonsgebyr. Startnummer hentes hos Løplabbet Bergen på Strandkaien 6 i dagene før løpet, eller i Nygårdsparken fra kl. 16.00 på løpsdagen.",
+    "additional": "Deltakerne blir inndelt i startpuljer med ca. 45 sekunder mellom hver pulje. Fartsholderne løper på 4:00, 4:30, 5:00, 5:30, 6:00 og 6:30 min/km.\n\nStartavgiften er 560 kr til og med 12. januar 2027 og deretter 700 kr, pluss et administrasjonsgebyr på 25 NOK + 3 %.\n\nStartnummer kan hentes hos Løplabbet Bergen, Strandkaien 6, i butikkens åpningstider onsdag 3., torsdag 4. og fredag 5. februar, eller på startarenaen i Nygårdsparken fra kl. 16.00 på løpsdagen.\n\nBagasjen oppbevares utendørs på eget ansvar, og det finnes ikke dusj eller garderober i start- og målområdet. Arrangøren anbefaler å komme seg til start uten bil fordi det er begrenset med parkeringsplasser. Deltakerne må ha fylt 12 år.\n\nDet deles ut premier til deltakere som stiller til start med fantasifulle kostymer, og etter løpet trekkes det ut premier fra samarbeidspartnere.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -3062,7 +3058,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "vintarkarusell_eikanger_lop_5",
@@ -3378,7 +3374,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-02T09:06:20.666148+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261104"
@@ -3493,7 +3496,7 @@
       "3000 meter"
     ],
     "distance_verbose": "50 km, Maraton, Halvmaraton, 10 km, 5 km, 3000 meter",
-    "organizer": null,
+    "organizer": "Bislettalliansen",
     "contact": null,
     "website": "https://bislettindoor.no/",
     "fb_link": null,
@@ -3505,13 +3508,13 @@
     "race_info_url": "https://bislettindoor.no/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Bislett Indoor Marathon arrangeres 12. til 14. februar 2027 på den oppvarmede innendørsbanen under tribunene på Bislett stadion i Oslo. Du velger mellom 3 km, 5 km, 10 km, halvmaraton, maraton og 50 km, med flere starter fordelt over fredag, lørdag og søndag. Runden er 546,5 meter og AIMS-kontrollmålt, og løpet er uavhengig av vind, is og regn. Maraton og 50 km har felles start søndag klokken 09:00.",
+    "description": "Bislett Indoor Marathon arrangeres 12. til 14. februar 2027 av Bislettalliansen på den oppvarmede innendørsbanen under tribunene på Bislett stadion i Oslo. Du velger mellom 3 km, 5 km, 10 km, halvmaraton, maraton og 50 km, med flere starter fordelt over fredag, lørdag og søndag. Løpet er uavhengig av vind, is og regn. De fleste distansene har flere starter med ulik makstid, og alle som fullfører får medalje.",
     "course_highlights": [
       "Innendørs og oppvarmet bane under tribunene på Bislett",
-      "AIMS-kontrollmålt runde på 546,5 meter",
-      "Distanser fra 3 km til 50 km over tre dager"
+      "AIMS-kontrollmålt runde på 546,5 meter med mål ved inngangen til banen",
+      "To løpebaner: løp til venstre i bane 1 og passér til høyre i bane 2"
     ],
-    "additional": "Alle deltakere må ha lisens fra Norges Friidrettsforbund, og engangslisens kan kjøpes i påmeldingen. Inngangen er Treningsinngangen i Sofies gate 38. Det er garderobe med dusj på stadion, og egen drikke og mat settes på bordene i sprinthallen.",
+    "additional": "Starttider og priser:\n\n3 km: fredag kl. 18:45, fra 398 kr\n\n5 km: fredag kl. 17:00, lørdag kl. 16:20 og lørdag kl. 17:00, fra 445 kr\n\n10 km: fredag kl. 17:40, lørdag kl. 14:30, lørdag kl. 15:20 og søndag kl. 17:00, fra 530 kr\n\nHalvmaraton: lørdag kl. 10:00, lørdag kl. 12:30 og søndag kl. 14:15, fra 636 kr\n\nMaraton og 50 km har felles start søndag klokken 09:00, fra 742 kr.\n\nAlle deltakere må ha lisens fra Norges Friidrettsforbund, og engangslisens kan kjøpes i påmeldingen. Inngangen er Treningsinngangen i Sofies gate 38. Stadion og startnummerutdelingen åpner fredag kl. 16:00, lørdag kl. 09:00 og søndag kl. 08:00.\n\nDet er garderobe med dusj på stadion, og egen drikke og mat settes på bordene i sprinthallen. Arrangøren serverer vann og sportsdrikk. Hodetelefoner, ørepropper og piggsko er ikke tillatt.\n\nDet er ingen parkeringsplasser ved stadion. Til Bislett kan du reise både med buss og trikk; nærmeste trikkestopp er Bislett Stadion.\n\nBislett Stadion ble tatt i bruk i 1922, og stadion var åpnings- og avslutningsarena under vinter-OL 1952.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -3546,7 +3549,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261219"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "akva_robust_lopet_2027",
@@ -3694,6 +3697,12 @@
     "pipeline_log": [
       {
         "at": "2026-12-18T12:45:14.473362+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-02T09:06:21.910428+00:00",
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
@@ -5020,7 +5029,14 @@
     "supplied_at": null,
     "created_date": "20261104",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-02T09:06:26.694830+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261104"
@@ -5093,70 +5109,6 @@
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261127"
-  },
-  {
-    "domain_name": "nes_arena_6_timers_lop",
-    "name": "Nes Arena 6 timers løp",
-    "type": "trail",
-    "type_local": "Trail/Fjelløp",
-    "race_dates": [
-      [
-        "20270306",
-        "20270306"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Nes Arena, Neskollen, Hvam, Norge",
-    "latitude": 60.127066,
-    "longitude": 11.3385702,
-    "county": "Akershus",
-    "nearest_city": "Kongsvinger",
-    "nearby_cities": [
-      "Kongsvinger",
-      "Oslo"
-    ],
-    "distances": "[]",
-    "distance_m": [],
-    "distance_keywords": [],
-    "distance_verbose": "Blandet distanse",
-    "organizer": null,
-    "contact": null,
-    "website": null,
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://statistik.d-u-v.org/eventdetail.php?event=139764"
-    ],
-    "consolidated_ids": [
-      "a1a62bfb-3fa3-4435-86bd-691988cd3f2d"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20270101",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
   },
   {
     "domain_name": "lierlopet_7_mars_2027",
@@ -5276,7 +5228,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Bislett Stadion, Oslo, Norge",
+    "location": "Bislett, Oslo",
     "latitude": 59.92555209999999,
     "longitude": 10.7342752,
     "county": "Oslo",
@@ -5293,19 +5245,19 @@
       "3000 meter"
     ],
     "distance_verbose": "3000 meter",
-    "organizer": null,
+    "organizer": "Sankthanshaugen løpeklubb",
     "contact": null,
-    "website": null,
+    "website": "https://signup.eqtiming.com/EventGroup/85564/?Event=Sankthanshaugen_lopeklubb",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "300 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": null,
+    "race_info_url": "https://signup.eqtiming.com/EventGroup/85564/?Event=Sankthanshaugen_lopeklubb",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": null,
+    "description": "Sankthanshaugen løpeklubb arrangerer Bislettkarusellen på Bislett søndag 7. mars 2027. Distansen er 3 km. Startkontingenten er 300 kroner.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -5313,7 +5265,7 @@
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/85564#dashboard"
     ],
@@ -5327,7 +5279,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "snokuten_kaashagarunden_ringsaker",
@@ -8633,6 +8585,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-02T09:06:39.336346+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
       }
     ],
     "origin_country": null,
@@ -9090,6 +9048,12 @@
     "pipeline_log": [
       {
         "at": "2026-12-18T12:45:28.280619+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-02T09:06:39.765957+00:00",
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
@@ -9604,6 +9568,12 @@
     "pipeline_log": [
       {
         "at": "2026-12-18T12:45:28.708609+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-02T09:06:40.229549+00:00",
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
@@ -13393,7 +13363,7 @@
   },
   {
     "domain_name": "sluselopet_2026",
-    "name": "Sluseløpet 2026",
+    "name": "Sluseløpet",
     "type": "frontyard",
     "type_local": "Frontyard Ultra",
     "race_dates": [
@@ -13403,8 +13373,8 @@
       ]
     ],
     "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
+    "date_status": "estimated",
+    "estimated_dates": true,
     "start_time": "14:00",
     "location": "Ulefoss idrettspark, Nome",
     "latitude": 59.28382300000001,
@@ -13459,7 +13429,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261218"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "tveide_rundt",
@@ -18110,7 +18080,7 @@
       "Kupert løype med stigninger og nedoverbakker",
       "Mål for alle klasser på Bislett stadion"
     ],
-    "additional": "Etappene har varierende profil med kuperte partier, bratte stigninger og nedoverbakker. Starttider fordeles og sendes ut i midten av april, og de fleste lag i klasse A1 og A2 starter i tidsrommet 14.00-17.00.\n\nPåmelding koster kr 4700 per lag før 1. januar 2027, kr 4900 fra 1. januar og før 1. mars 2027, og kr 5150 fra 1. mars 2027. Det er ingen påmeldingsfrist så lenge det er kapasitet, og kapasiteten er 5500 lag. For å bli seedet etter resultatet fra 2026 må lag i klasse A1 og A2 meldes på innen 1. april. Ved avmelding fra 1. mars er det ingen refusjon av startkontingenten. Alle lag som deltar er forsikret av Norges Friidrettsforbund.",
+    "additional": "Etappene har varierende profil med kuperte partier, bratte stigninger og nedoverbakker. Starttider fordeles og sendes ut i midten av april, og de fleste lag i klasse A1 og A2 starter i tidsrommet 14.00-17.00.\n\nDet er ingen påmeldingsfrist så lenge det er kapasitet, og kapasiteten er 5500 lag. For å bli seedet etter resultatet fra 2026 må lag i klasse A1 og A2 meldes på innen 1. april. Ved avmelding fra 1. mars er det ingen refusjon av startkontingenten. Alle lag som deltar er forsikret av Norges Friidrettsforbund.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -18131,7 +18101,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261229"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "skogvokteren_ultra",
@@ -19168,6 +19138,12 @@
       },
       {
         "at": "2026-12-18T12:45:27.379536+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      },
+      {
+        "at": "2027-01-02T09:06:33.447645+00:00",
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_content_changed"
@@ -25070,7 +25046,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": "11:00",
-    "location": "Idrettsvegen 50, 5353 Straume, Norge",
+    "location": "Idrettsvegen 50, 5353 Straume",
     "latitude": 60.3512339,
     "longitude": 5.1347271,
     "county": "Vestland",
@@ -25078,102 +25054,42 @@
     "nearby_cities": [
       "Bergen"
     ],
-    "distances": "[\"10\", \"5\"]",
+    "distances": "[\"10\", \"5\", \"2.3\"]",
     "distance_m": [
       10000,
-      5000
+      5000,
+      2300
     ],
     "distance_keywords": [
       "10 km",
       "5 km"
     ],
-    "distance_verbose": "10 km, 5 km",
-    "organizer": "Straumemila",
+    "distance_verbose": "10 km, 5 km, 2.3 km",
+    "organizer": "Sotra Sportsklubb",
     "contact": null,
     "website": "https://straumemila.no/",
-    "fb_link": "https://www.facebook.com/Straumemila/",
-    "ig_link": "https://www.instagram.com/straumemila/",
-    "price_range": null,
-    "price_tiers": [
-      {
-        "distance": "Straumemila 10 km",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "249 kr",
-            "deadline": "20270131",
-            "description": "Early bird priser hele januar"
-          },
-          {
-            "label": "tier_2",
-            "price": "299 kr",
-            "deadline": "20270430",
-            "description": "Påmelding 1.februar til 30.april"
-          }
-        ],
-        "late_fee": {
-          "price": "349 kr",
-          "deadline": "20270530"
-        }
-      },
-      {
-        "distance": "Straumemila 5 km",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "249 kr",
-            "deadline": "20270131",
-            "description": "Early bird priser hele januar"
-          },
-          {
-            "label": "tier_2",
-            "price": "299 kr",
-            "deadline": "20270430",
-            "description": "Påmelding 1.februar til 30.april"
-          }
-        ],
-        "late_fee": {
-          "price": "349 kr",
-          "deadline": "20270530"
-        }
-      },
-      {
-        "distance": "Barnemila",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "0 kr",
-            "deadline": "20270529",
-            "description": "Barnemila er gratis ved påmelding før løpsdagen"
-          }
-        ],
-        "late_fee": {
-          "price": "100 kr + avgifter",
-          "deadline": "20270530"
-        }
-      }
-    ],
+    "fb_link": null,
+    "ig_link": null,
+    "price_range": "0-700 kr",
+    "price_tiers": [],
     "registration_close_date": "20270530",
-    "registration_url": "https://straumemila.no/pamelding/",
+    "registration_url": null,
     "race_info_url": "https://straumemila.no/",
-    "presumed_organizer_email": "post@straumemila.no",
-    "website_emails_found": [
-      "post@straumemila.no",
-      "sponsor@straumemila.no"
-    ],
-    "description": "Straumemila løpfestival er en årlig løpsfestival som tilbyr utfordrende og naturskjønne løypealternativer i vakre omgivelser rundt Straume. Løypene går langs turveier ved Skogavatnet og Ebbesvikvatnet, gjennom Sartorlunden park og Straume sentrum, med en kombinasjon av asfalt og tursti. Festivalen legger vekt på fellesskap, lek og konkurranse, og har et bredt tilbud for både barn og voksne. Arrangementet inkluderer blant annet 10 km, 5 km og Barnemila, med kontrollmålte løyper godkjent av Friidrettsforbundet.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Straumemila startet som en folkefest 1. mai 2007, i regi av Vestnytt, med ildsjelen Oddvin Klubben som primus motor. I 2027 arrangeres løpsfestivalen søndag 30. mai av Sotra Sportsklubb ved Sotra Arena, Idrettsvegen 50, 5353 Straume, der løypene har fast start og mål. Festivalen omfatter blant annet 10 km, 5 km, mixstafett, Turmila, Draumemila og Barnemila.",
     "course_highlights": [
-      "Løypene går langs Skogavatnet og Ebbesvikvatnet",
-      "Varierte underlag med turvei og asfalt",
-      "10 km-løypen går over to runder formet som et åttetall med fem innom publikumsområdet"
+      "Traseen veksler mellom turvei langs Skogavatnet og Ebbesvikvatnet og asfalt forbi Sartorlunden park og Straume sentrum",
+      "10 km går over to runder formet som et åttetall og passerer publikumsområdet fem ganger; 5 km er én runde",
+      "Barnemila går inn turløypen til CCB-broen, over denne og tilbake til Sotra Arena, delvis i samme trasé som 5 og 10 km"
     ],
-    "additional": "Oppvarming starter kl. 10:40. 10 km og 5 km starter samtidig kl. 11:00. Premieutdeling starter kl. 12:15. Stafett starter kl. 12:35. Barnemila starter kl. 13:40 med felles oppvarming fra kl. 13:10. Barnemila er 2,3 km lang og går delvis i samme trase som 5 km og 10 km. Det er krav om lisens for deltakelse, med mulighet for engangslisens. Administrasjonsgebyr på 25 kr per påmelding. Barnemila er gratis ved påmelding før løpsdagen, ellers 100 kr pluss avgifter. Arrangementet foregår ved Idrettsvegen 50, 5353 Straume.",
+    "additional": "Løypen er kontrollmålt og godkjent av Friidrettsforbundet i 2026.\n\nOppvarming før 5 og 10 km starter kl. 10:40, og de to løpene starter samtidig kl. 11:00. Premieutdelingen starter kl. 12:15. De tre første i dame- og herreklassene vinner gavekort: fra Sport 1 på 10 km og fra Sartor Storsenter på 5 km.\n\nMixstafetten begynner kl. 12:35 og består av fem etapper à 900 meter rundt Skogavatnet. Lag som konkurrerer på tid, må la minst to av etappene løpes av jenter eller kvinner.\n\nBarnemila er 2,3 km lang, for barn til og med 7. klasse. Felles oppvarming med Draumemila starter kl. 13:10, og Barnemila starter kl. 13:40. Barn i 5.-7. klasse løper på tid og plassering, mens de yngre løper på tid uten plassering. Foreldre som ønsker å løpe sammen med barnet sitt, melder seg på Turmila.\n\nFor 5 og 10 km koster påmeldingen 250 kr fra 1. til og med 31. januar og 350 kr til ordinær pris. Mixstafetten koster 350 kr i januar og har ordinær pris 700 kr. Turmila uten tidtaking koster 50 kr. Barnemila og Draumemila er gratis ved påmelding før løpsdagen og koster 100 kr pluss avgifter 30. mai.\n\nDet tilkommer et administrasjonsgebyr på 25 kr per påmelding, også for Draumemila og Barnemila. Påmeldingen er bindende.\n\nDet er krav om lisens for å delta. De som ikke har helårslisens fra Norges Friidrettsforbund, kan løse engangslisens.\n\nPå 5 og 10 km samt mixstafetten deles det ut en spesialdesignet medalje for Straumemila. Rundt Sotra Arena vil det også være andre aktiviteter og stands, og kafeen og bollevognen er åpne.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.92,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/83303#dashboard",
       "https://terminlista.kondis.no/arrangementer/straumemila-2027-2027-05-30"
@@ -25188,7 +25104,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "oslo_lopsfestival_grorudlopet",
@@ -25223,61 +25139,28 @@
     "organizer": "Oslo Løpsfestival",
     "contact": null,
     "website": "https://oslolopsfestival.no/grorud-lopet/",
-    "fb_link": "https://www.facebook.com/lopsfestival/",
+    "fb_link": null,
     "ig_link": null,
-    "price_range": "332,50–542,50 kr for dagsbillett, pluss administrasjonsgebyr",
-    "price_tiers": [
-      {
-        "distance": "Dagsbillett",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "332,50 kr",
-            "deadline": "20270101",
-            "description": "Dagsbillett SOLO Deltakere kr 475,00 kr 332,50 + Adm. gebyr (25 NOK + 3%) -30%"
-          }
-        ],
-        "late_fee": {
-          "price": "475 kr",
-          "deadline": "20270530"
-        }
-      },
-      {
-        "distance": "Festivalpass",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "1032,50 kr",
-            "deadline": "20270101",
-            "description": "Festivalpass SOLO Deltakere kr 1475,00 kr 1032,50 + Adm. gebyr (25 NOK + 3%) -30%"
-          }
-        ],
-        "late_fee": {
-          "price": "1475 kr",
-          "deadline": "20270530"
-        }
-      }
-    ],
+    "price_range": "380–775 kr for dagsbillett, pluss administrasjonsgebyr",
+    "price_tiers": [],
     "registration_close_date": "20270530",
-    "registration_url": "https://oslolopsfestival.no/grorud-lopet/",
+    "registration_url": null,
     "race_info_url": "https://oslolopsfestival.no/grorud-lopet/",
-    "presumed_organizer_email": "post@lopsfestival.no",
-    "website_emails_found": [
-      "post@lopsfestival.no"
-    ],
-    "description": "Grorudløpet er en del av Oslo Løpsfestival og byr på en variert 12 km lang løype som starter og slutter i Grorudparken. Løpet går langs Alnaelva og gjennom Lillomarkas eventyrlige stier, og kombinerer tekniske stier med grus og asfalt. I 2027 løpes løypa motsatt vei for en bedre opplevelse med sti-løping i starten og grus nedover mot mål. Dette løpet passer for de som ønsker en naturskjønn og utfordrende løpsopplevelse i Oslo.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Grorudløpet er en del av Oslo Løpsfestival og er en variert løype på 12 km som starter og slutter i Grorudparken. Løypa går langs Alnaelva, gjennom stiene i Lillomarka og tilbake til Grorud, på grus, sti og asfalt. Påmeldte kan løpe på egen hånd fra 21. til 30. mai 2027 eller delta på fellesstarten søndag 30. mai kl. 11:00.",
     "course_highlights": [
-      "12 km variert løype med sti, grus og asfalt",
-      "Løper langs Alnaelva og gjennom Lillomarka",
-      "Løypa snudd i 2027 for bedre sti-løping i starten"
+      "I 2027 løpes løypa motsatt vei, med stiløping de første 6 km og grus nedover tilbake til mål.",
+      "Start og mål ved parkeringsplassen ved fotballbanen på Grorud. Løypa vender rundt flaggstangen på Lilloseter.",
+      "Løypa er kun merket ved fellesstarten. Løypekart og nedlastbar GPX-fil er tilgjengelig for løpet."
     ],
-    "additional": "Startnummer hentes fra Löplabbet Oslo sentrum fra 7. april. Samme startnummer brukes gjennom hele serien. Løypa blir kun merket på fellesstarten. GPX-filer og løypekart er tilgjengelig for nedlasting. Nytt startnummer kan kjøpes for 75 kr ved tap eller skade. Du kan løpe på egen hånd fra 21. til 30. mai. Fellesstarten går søndag 30. mai 2027 kl. 11.00. Oppgitte dagsbillettpriser er tidligpriser.",
+    "additional": "En dagsbillett for bare dette løpet koster 380 kr for SOLO, 500 kr for DUO og 620 kr for TRIO med tidligpris. Ordinære priser fra 1. april er henholdsvis 475 kr, 625 kr og 775 kr. I tillegg kommer et administrasjonsgebyr på 25 kr pluss 3 %. Du kan også løpe Grorudløpet med festivalpass for alle åtte løpene.\n\nSamme startnummer brukes gjennom hele serien og skal bæres godt synlig på brystet. Et nytt startnummer ved tap eller skade koster 75 kr.\n\nEtter løpet gir den lokale kafeen Tatie deltakerne 10 % rabatt ved fremvisning av startnummer. Der kan du også oppbevare bagasje og bruke fasilitetene før og etter løpet.\n\nLøypa er stengt mellom kl. 23:00 og 06:00 hver dag. Alle som deltar på fellesstarten 30. mai, kan vinne et par Merrell MTL Adapt.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.96,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/oslo-loepsfestival-grorudloepet-2027-05-30",
       "https://terminlista.kondis.no/arrangementer/oslo-loepsfestival-grorudloepet-4"
@@ -25292,7 +25175,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "jessheim_halvmaraton",
@@ -25308,7 +25191,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "10:00",
+    "start_time": "09:30",
     "location": "Jessheim Friidrettsstadion, Jessheim, Norge",
     "latitude": 60.1500982,
     "longitude": 11.1928887,
@@ -25334,31 +25217,26 @@
     "website": "https://www.jessheimhalvmaraton.no/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "249-399 kr",
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.jessheimhalvmaraton.no/deltakerinfo",
-    "race_info_url": "https://www.jessheimhalvmaraton.no/deltakerinfo",
-    "presumed_organizer_email": "ukipameldning@gmail.com",
-    "website_emails_found": [
-      "ukipameldning@gmail.com",
-      "sportssjefole@gmail.com",
-      "post@lopebyenjessheim.com",
-      "melding@gmail.com"
-    ],
-    "description": "Jessheim Halvmaraton er et sommerløp som tilbyr både halvmaraton og 5 km distanser, samt et gratis barneløp for de yngste. Løypene er flate og raske, går på asfalt rundt Jessheim med start og mål ved Jessheim Friidrettsstadion, og er godkjent etter World Athletics kriterier. Arrangementet er dugnadsbasert og støtter idrett for barn og ungdom i Ullensaker/Kisa. Det legges til rette for en hyggelig opplevelse for både mosjonister og løpere, med drikkestasjoner og fartholdere for flere sluttider.",
+    "registration_url": null,
+    "race_info_url": "https://www.jessheimhalvmaraton.no/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Jessheim Halvmaraton er et sommerløp som arrangeres søndag 30. mai 2027 av Ull/Kisa friidrett. I tillegg til halvmaraton kan du løpe 5 km, og det er et gratis barneløp på cirka 600 meter. Løpene er dugnadsbaserte, og alt overskudd går til idrett for barn og ungdom i Ullensaker/Kisa. Løypene går på asfalt rundt Jessheim og er tilnærmet helt flate.",
     "course_highlights": [
-      "Flate og raske asfaltløyper rundt Jessheim",
-      "Godkjent iht World Athletics kriterier",
-      "Drikkestasjoner på halvmaraton ved 7 km, 10.5 km, 17 km og i mål"
+      "Løypene er godkjent i henhold til World Athletics-kriteriene og merket for hver kilometer i distansens farge.",
+      "Mål for alle distanser er på Jessheim Friidrettsstadion. Halvmaraton starter inne på stadion, mens 5 km og barneløpet starter rett på utsiden ved Aktivitetsveien 7.",
+      "På halvmaraton er det drikkestasjoner med sportsdrikk og vann etter cirka 7 km, 10,5 km og 17 km samt i mål. På 5 km er det drikke i mål."
     ],
-    "additional": "Barneløp for 0-12 år på ca. 600 meter, gratis deltakelse. Startnummer kan hentes i Jessheim Is- og flerbrukshall lørdag og søndag. Halvmaraton har tidligstart kl. 10:00 for løpere med antatt sluttid over 3 timer. Fartholdere tilbys for flere sluttider på både 5 km og halvmaraton. Mål for alle distanser er på Jessheim Friidrettsstadion. Distanser: halvmaraton, 5 km og et gratis barneløp på omtrent 600 meter for barn fra 0 til 12 år. Løypene er oppgitt å være godkjent etter World Athletics-kriteriene. Overskuddet går til idrett for barn og ungdom i Ullensaker/Kisa.",
+    "additional": "Starttider:\n\n09:30: Barneløp.\n\n10:00: 5 km, samt tidligstart på halvmaraton for løpere med antatt sluttid over 3 timer.\n\n11:00: Halvmaraton.\n\nArrangøren planlegger fartsholdere for sluttidene 20, 22.30, 25, 27.30 og 30 minutter på 5 km, og fra 1.20 til 2.00 i intervaller på fem minutter på halvmaraton.\n\nHalvmaraton koster 399 kr, og 5 km koster fra 249 kr. Barneløpet er gratis og uten tidtaking. Alle som deltar i barneløpet får is og medalje.\n\nStartnummer kan hentes i Jessheim Is- og flerbrukshall lørdag kl. 15:00–17:00 og søndag fra kl. 08:00. På løpsdagen kan bagasje oppbevares med bagasjelappen på startnummeret.\n\nDet er toaletter på friidrettsstadion, fotballbanen, flerbrukshallen og Gystadmarka skole. Garderobene for kvinner er i Is- og flerbrukshallen og for menn på Gystadmarka skole.\n\nArrangøren oppfordrer alle som kan til å ta kollektivtransport. Tog fra Oslo (R13 Dal) stopper på Nordby stasjon, 700 meter fra start. Parkering finnes ved Biltema, REMA 1000, grusplassen ved stadion og Gystadmarka skole.\n\nDet er ikke tillatt å løpe med øretelefoner, av hensyn til egen og andres sikkerhet.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.87,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/83150#dashboard",
       "https://terminlista.kondis.no/arrangementer/jessheim-halvmaraton-2027-05-30"
@@ -25373,7 +25251,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "risorlopet_2027",
@@ -25411,38 +25289,28 @@
     "distance_verbose": "10 km, 5 km, 0.4 km",
     "organizer": "Risør idrettslag",
     "contact": null,
-    "website": "https://risoril.no",
+    "website": "https://risoril.no/next/events/p/1000182263/risoerloepet-2027",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "300–400 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://risoril.no/next/p/69755/aktivitetskalender",
-    "presumed_organizer_email": "jorn.arntzen1962@outlook.com",
-    "website_emails_found": [
-      "jorn.arntzen1962@outlook.com",
-      "trubakk@hotmail.com",
-      "maybritt@saldoregnskap.no",
-      "sbyb46@gmail.com",
-      "mariusellefsen@hotmail.com",
-      "vibeke_martenstangen@hotmail.com",
-      "maria@kildahl.net",
-      "geir-lyn@online.no"
-    ],
-    "description": "Risørløpet 2027 arrangeres av Risør idrettslag og er et terrengløp som finner sted i Kjempesteinsmyra, Risør. Løpet går i variert terreng og byr på en flott naturopplevelse for deltakere i alle aldre. Arrangementet er en tradisjon som samler både lokale og tilreisende løpere til en hyggelig dag med idrett og fellesskap. Starten går søndag 30. mai kl. 11:00.",
+    "race_info_url": "https://risoril.no/next/events/p/1000182263/risoerloepet-2027",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Søndag 30. mai 2027 kl. 11:00 arrangerer Risør idrettslag Risørløpet. Risørløpet er et terrengløp med to distanser, 5 eller 10 kilometer, med start fra Kjempesteinsmyra på idrettsanlegget ved barne- og ungdomsskolen. Nedre aldersgrense er 11 år, det vil si fra året man fyller 11. Det arrangeres også et gratis barneløp på 400 meter bane med start kl. 11:10.",
     "course_highlights": [
-      "Terrengløp i variert natur",
-      "Løpet går i Kjempesteinsmyra-området",
-      "Flott naturopplevelse i Risør"
+      "Terrengløp på 5 og 10 kilometer",
+      "Start fra idrettsanlegget på Kjempesteinsmyra i Risør"
     ],
-    "additional": "Arrangert av Risør idrettslag. Løpet har starttid kl. 11:00. Ingen pris- eller påmeldingsdetaljer funnet på nettstedet. Ingen informasjon om startpuljer, deltakerkapasitet eller etteranmelding. Gratis barneløp på 400 meter bane uten rangering eller tidtaking. Barneløpet starter kl. 11:10, og påmelding skjer ved ankomst.",
+    "additional": "Løpsavgiften er 300 kr for både 5 og 10 km. Registrering på selve løpsdagen koster 400 kr.\n\nDet er premiering i dame- og herreklassen på begge distanser, uten aldersklasser.\n\nBarna melder seg på barneløpet ved ankomst. Barneløpet har ingen rangering eller tidtaking.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.88,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/risoerloepet-2027-2027-05-30"
     ],
@@ -25456,7 +25324,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "vettislopet",
@@ -25470,8 +25338,8 @@
       ]
     ],
     "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
+    "date_status": "estimated",
+    "estimated_dates": true,
     "start_time": "13:00",
     "location": "Utladalen, Øvre Årdal, Norge",
     "latitude": 61.30885619999999,
@@ -25484,7 +25352,7 @@
       9000
     ],
     "distance_keywords": [
-      "10 km"
+      "9 km"
     ],
     "distance_verbose": "9 km",
     "organizer": "Utladalen nasjonalparksenter AS",
@@ -25559,7 +25427,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "skaubygdalopet",
@@ -25603,38 +25471,26 @@
     "website": "https://skaubygda.no/klubben/skaubygdalopet",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
-    "price_tiers": [
-      {
-        "distance": "Familiepåmelding",
-        "tiers": [],
-        "late_fee": {
-          "price": "stengt",
-          "deadline": null
-        }
-      }
-    ],
-    "registration_close_date": null,
-    "registration_url": "https://live.eqtiming.com/79773#dashboard",
+    "price_range": "100–400 kr",
+    "price_tiers": [],
+    "registration_close_date": "20270530",
+    "registration_url": null,
     "race_info_url": "https://skaubygda.no/klubben/skaubygdalopet",
-    "presumed_organizer_email": "post@skaubygda.no",
-    "website_emails_found": [
-      "knut@bjerkeblomst.no",
-      "post@skaubygda.no"
-    ],
-    "description": "Skaubygdaløpet er et skogsløp som arrangeres i Nordre Frogn med start og mål på Dalbanen i Skaubygda Idrettspark. Løpet byr på utfordrende løyper i terreng med distanser på 21,1 km (halvmaraton), 7,1 km, samt en åpen løype uten tidtaking på 3,7 eller 6,4 km. Det arrangeres også barneløp på 200 m og 600 m. Løypene går på turstier med krevende profil, og løpet passer for de som ønsker en teknisk utfordring i skogsterreng. Starten er lagt opp for å spre feltet før smale stier, og løypa er nøye merket med video for vanskelige kryss.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Skaubygdaløpet er et skogsløp som arrangeres av Skaubygda IL søndag 30. mai 2027. Løpet går på turstier i Nordre Frogn, med start og mål på Dalbanen i Skaubygda Idrettspark. Løypene med tidtaking er 21,1 km og 7,1 km, og i klassen Åpen løype kan du løpe 3,7 eller 6,4 km uten tidtaking. For barna arrangeres løp på 200 m og 600 m.",
     "course_highlights": [
-      "Løp i skogsterreng på turstier i Nordre Frogn",
-      "Halvmaraton på 21,1 km med krevende profil",
-      "Start med runder på banen for å spre feltet før smale stier"
+      "Løypene har en utfordrende profil. Starten har noen runder på banen for å spre feltene før de smale stiene i marka; for 21,1 km gjør dette også løypa til nøyaktig en halvmaraton.",
+      "Løypene merkes med fargede piler og maling, og det står vakter på alle kritiske punkter. Skilt for hver kilometer viser hvor mange kilometer som gjenstår.",
+      "21,1 km har 6 drikkestasjoner med vann eller saft; på stasjon 2 og 5 serveres også bananer og sportsdrikk. 7,1 km og Åpen løype på 6,4 km har 1 drikkestasjon."
     ],
-    "additional": "Fellesstart for 21,1 km kvinner og menn kl. 11:00. Barneløp 200 m starter kl. 11:10, 600 m kl. 11:20. 7,1 km starter kl. 11:40. Mulighet for buss fra Nesoddtangen og Sjøskogen med kort gange til start. Etteranmelding mulig lørdag 30. mai og søndag 31. mai med ulik utleveringssted for startnummer. Start, mål og parkering er ved Dalbanen på Skaubygda Idrettspark.",
+    "additional": "Kvinner og menn på 21,1 km har fellesstart kl. 11:00. Barneløpet på 200 m starter kl. 11:10 og 600 m kl. 11:20. 7,1 km starter kl. 11:40. Åpen løype starter fortløpende før kl. 10:50 eller mellom 12:00 og 12:30; deltakerne melder fra til starteren.\n\nBarneløpet er uten rangering for 200 m (0–6 år) og 600 m (7–10 år), og med rangering for 600 m (11–12 år).\n\nStartkontingent ved påmelding senest 31. mars 2027: 21,1 km 250 kr, 7,1 km 200 kr, barneløp 100 kr, Åpen løype 100 kr og familiepåmelding 500 kr for alle fra samme husstand.\n\nStartkontingent ved påmelding senest 28. mai 2027: 21,1 km 300 kr, 7,1 km 250 kr, barneløp 100 kr, Åpen løype 100 kr og familiepåmelding 600 kr.\n\nPåmelding 29. og 30. mai 2027: 21,1 km 400 kr, 7,1 km 300 kr, barneløp 150 kr og Åpen løype 150 kr. Familiepåmelding er da stengt. Enkelte løyper kan bli fulltegnet før fristen.\n\nParkering, etteranmelding og utlevering av startnummer er på Dalbanen, Brevikveien 29, Frogn. De som melder seg på lørdag eller søndag, henter startnummer i klubbhuset. Øvrige henter startnummer ved siden av kiosken.\n\nBuss 570 går fra Nesoddtangen kl. 08:58 til Dal skole kl. 09:33, og fra Sjøskogen ved Vinterbro kl. 09:00 eller 10:00 til Dal skole kl. 09:13 eller 10:13. Det er 1 km å gå, og arrangøren har transport fra Dal skole.\n\nTidtakingen skjer med chip i startnummeret. På 21,1 km registreres mellomtider etter cirka 6,1 og 15,6 km. Klubbhuset har garderober med badstuer.\n\nAlle som fullfører får Skaubygdaløpsmedaljen ved målpassering, og det deles ut tinnpremier til gjentatte fullføringer og til vinnerne. Premieutdelingen starter kl. 13:30. Kiosken selger vafler, is, kaffe, brus og grillmat.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.89,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/skaubygdaloepet-2027-05-30",
       "https://live.eqtiming.com/85302#dashboard"
@@ -25649,7 +25505,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "jentebolgen_alesund",
@@ -25685,65 +25541,28 @@
     "organizer": "Jentebølgen Norge",
     "contact": null,
     "website": "https://www.jentebolgen.com/event-details/jentebolgen-alesund-2027",
-    "fb_link": "https://www.facebook.com/events/sparebanken-m%C3%B8re-arena/jenteb%C3%B8lgen-%C3%A5lesund/2538485436487796/",
+    "fb_link": null,
     "ig_link": null,
     "price_range": "0–499 kr",
-    "price_tiers": [
-      {
-        "distance": "Startnummer voksen",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "499 kr",
-            "deadline": "20270530",
-            "description": "Startnummer voksen"
-          }
-        ],
-        "late_fee": null
-      },
-      {
-        "distance": "Startnummer ungdom (12-17 år)",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "229 kr",
-            "deadline": "20270530",
-            "description": "Startnummer ungdom (12-17 år)"
-          }
-        ],
-        "late_fee": null
-      },
-      {
-        "distance": "Startnummer barn (6-11 år)",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "179 kr",
-            "deadline": "20270530",
-            "description": "Startnummer barn (6-11 år)"
-          }
-        ],
-        "late_fee": null
-      }
-    ],
+    "price_tiers": [],
     "registration_close_date": "20270530",
-    "registration_url": "https://www.jentebolgen.com/event-details/jentebolgen-alesund-2027",
+    "registration_url": null,
     "race_info_url": "https://www.jentebolgen.com/event-details/jentebolgen-alesund-2027",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Jentebølgen Ålesund 2027 er et løp for jenter og kvinner i alle aldre som arrangeres 30. mai i Ålesund. Arrangementet byr på en ettermiddag fylt med mestring, fellesskap og god stemning, hvor deltakerne kan ta med venninner, kollegaer eller familie. Startnummeret gir adgang til løpet, inkludert forsikring og billettavgift, og inviterer til et unikt fellesskap med energi og løpeglede.",
+    "description": "Jentebølgen Ålesund 2027 er et folkehelseløp for jenter og kvinner i alle aldre, arrangert i samarbeid med Mental Helse Ungdom. Løpet starter kl. 13:30 søndag 30. mai 2027 i Ålesund. Deltakerne kan komme alene eller ta med venninner, kollegaer eller familie til en ettermiddag med mestring, fellesskap og god stemning. Alle som deltar får medalje.",
     "course_highlights": [
-      "Omtrent 5 - 6 km",
-      "Handicapvennlig løype",
-      "Ingen tidtaking - gå, jogg eller løp i ditt eget tempo"
+      "Løypen er mellom 5 og 6 km",
+      "Handicapvennlig løype, også for deltakere i rullestol",
+      "Ingen tidtaking: deltakerne kan gå, jogge eller løpe"
     ],
-    "additional": "Startnummeret inkluderer forsikring og billettavgift. Arrangementet er åpent for jenter og kvinner i alle aldre og legger til rette for et inkluderende og energisk fellesskap. Alle deltakere får medalje. Småbarn deltar gratis; studentbevis eller annen dokumentasjon på skolegang må vises ved uthenting av studentstartnummer.",
+    "additional": "Startnummeret gir adgang til løpet og inkluderer forsikring og billettavgift.\n\n- Voksne: 499 kr\n\n- Ungdom (12-17 år): 229 kr\n\n- Barn (6-11 år): 179 kr\n\n- Småbarn (0-5 år): gratis\n\n- Studenter: 249 kr\n\nStudentbilletten gjelder for studenter ved høyskole og universitet samt elever ved videregående skole. Gyldig studentbevis eller annen dokumentasjon på skolegang må fremvises ved uthenting av startnummeret. Ledsagere deltar gratis mot fremvisning av ledsagerbevis.\n\nStartnummer kan hentes på arena på løpsdagen fra to timer før start. Sekker og jakker kan oppbevares i teltet ved sekretariatet på eget ansvar.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": true,
-    "max_description_relevance": 0.91,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/jenteboelgen-aalesund-2027-05-30"
     ],
@@ -25757,7 +25576,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261114"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "lierlopet_30_mai_2027",
@@ -25966,51 +25785,47 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "17:00",
-    "location": "Molde, Møre og Romsdal, Norge",
-    "latitude": 62.7402591,
-    "longitude": 7.1808245,
+    "start_time": null,
+    "location": "Torget, Molde, Møre og Romsdal, Norge",
+    "latitude": 62.7372469,
+    "longitude": 7.1588811,
     "county": "Møre og Romsdal",
     "nearest_city": "Molde",
     "nearby_cities": [
       "Molde"
     ],
-    "distances": "[\"6\", \"5\"]",
+    "distances": "[\"5\"]",
     "distance_m": [
-      6000,
       5000
     ],
     "distance_keywords": [
       "5 km"
     ],
-    "distance_verbose": "6 km, 5 km",
+    "distance_verbose": "5 km",
     "organizer": "Jentebølgen Norge",
     "contact": null,
     "website": "https://www.jentebolgen.com/molde",
-    "fb_link": "https://www.facebook.com/events/torget-i-molde/jenteb%C3%B8lgen-molde/685887860829926/",
+    "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
-    "registration_close_date": "20270531",
-    "registration_url": "https://www.jentebolgen.com/kjøp-startnummer",
+    "registration_close_date": null,
+    "registration_url": null,
     "race_info_url": "https://www.jentebolgen.com/molde",
-    "presumed_organizer_email": "bedrift@mevent.no",
-    "website_emails_found": [
-      "bedrift@mevent.no"
-    ],
-    "description": "Jentebølgen i Molde er et inkluderende folkehelseløp som arrangeres 31. mai 2027 i samarbeid med Mental Helse Ungdom. Løpet er mellom 5 og 6 kilometer langt, og deltakerne kan gå, jogge eller løpe i et handicapvennlig terreng. Arrangementet byr på en fargerik og stemningsfull opplevelse med underholdning, minikonsert før start, og medalje til alle som fullfører. Jentebølgen er mer enn et løp - det er en møteplass for mestring, glede og fellesskap for alle aldre.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Jentebølgen kommer til Molde mandag 31. mai 2027, til Torget i Molde. Det er et folkehelseløp i samarbeid med Mental Helse Ungdom, der deltakerne selv velger om de vil gå, jogge eller løpe. Løpet har ikke tidtaking, og alle som deltar får medalje.",
     "course_highlights": [
-      "Løypen er mellom 5 og 6 km lang, med nøyaktig løypekart tilgjengelig",
-      "Handicapvennlig løype som også tillater deltakelse med rullestol",
-      "Fargerikt Color Run med kostymer, latter og minikonsert før start"
+      "Løypen er mellom 5 og 6 km lang, og løypekart med nøyaktig distanse ligger ute i hver by.",
+      "Løypen er handicapvennlig, og det er mulig å delta i rullestol eller med barnevogn."
     ],
-    "additional": "Startnummer kan hentes ut på arena to timer før start, men det anbefales å hente i forkant for å unngå kø. Det er mulig å henge fra seg jakker og sekker i telt ved sekretariatet på eget ansvar. Ledsagere deltar gratis mot fremvisning av ledsagerbevis. Kr 10 per solgte startnummer går til Mental Helse Ungdom. Det er ikke tidtaking, og alle deltakere får medalje. Standene åpner kl. 17.00, og startnummer kan hentes på arenaen på løpsdagen.",
+    "additional": "Før start holder unge artister en minikonsert. Under løpet blir deltakerne dusjet med farger i et Color Run, og mange bruker kostymer.\n\nStartnummer kan hentes på arena på løpsdagen fra to timer før start, men arrangøren anbefaler å hente det i forkant for å unngå kø. Sekker og jakker kan henges fra seg i teltet ved sekretariatet, på eget ansvar.\n\nLedsagere deltar gratis mot fremvisning av ledsagerbevis ved uthenting av startnummer. Jentebølgen gir 10 kr per deltaker til Mental Helse Ungdom.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.94,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/jenteboelgen-molde-kopi-2027-05-31"
     ],
@@ -26024,84 +25839,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
-  },
-  {
-    "domain_name": "head_energy_sommerkarusell_2027_lop_1_31_mai",
-    "name": "Head Energy Sommerkarusell 2027 løp 1 (31. mai)",
-    "type": "road",
-    "type_local": "Landevei",
-    "race_dates": [
-      [
-        "20270531",
-        "20270531"
-      ],
-      [
-        "20270614",
-        "20270614"
-      ],
-      [
-        "20270628",
-        "20270628"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": null,
-    "location": "Fana Stadion, Fana, Bergen, Norge",
-    "latitude": 60.29047600000001,
-    "longitude": 5.3178483,
-    "county": "Vestland",
-    "nearest_city": "Bergen",
-    "nearby_cities": [
-      "Bergen"
-    ],
-    "distances": "[\"10\"]",
-    "distance_m": [
-      10000
-    ],
-    "distance_keywords": [
-      "10 km"
-    ],
-    "distance_verbose": "10 km",
-    "organizer": null,
-    "contact": null,
-    "website": "https://www.gneist.no",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "https://www.gneist.no",
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": null,
-    "course_highlights": [],
-    "additional": null,
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.08,
-    "sources": [
-      "https://live.eqtiming.com/83933#dashboard",
-      "https://live.eqtiming.com/83934#dashboard",
-      "https://live.eqtiming.com/83932#dashboard"
-    ],
-    "consolidated_ids": [
-      "c44348f7-8d14-40d2-b1d4-fbc9bf3d5b4d"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261104",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "jentebolgen_trondheim",
@@ -26118,49 +25856,49 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Trondheim, Trøndelag, Norge",
-    "latitude": 63.4305149,
-    "longitude": 10.3950528,
+    "location": "Torget, Trondheim, Trøndelag, Norge",
+    "latitude": 63.43015250000001,
+    "longitude": 10.3939341,
     "county": "Trøndelag",
     "nearest_city": "Trondheim",
     "nearby_cities": [
       "Trondheim"
     ],
-    "distances": "[\"5\"]",
+    "distances": "[\"5\", \"3\"]",
     "distance_m": [
-      5000
+      5000,
+      3000
     ],
     "distance_keywords": [
-      "5 km"
+      "5 km",
+      "3000 meter"
     ],
-    "distance_verbose": "5 km",
-    "organizer": null,
+    "distance_verbose": "5 km, 3000 meter",
+    "organizer": "Jentebølgen Norge",
     "contact": null,
-    "website": "https://www.jentebolgen.com/",
+    "website": "https://www.jentebolgen.com/trondheim",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.jentebolgen.com/kjøp-startnummer",
+    "registration_url": null,
     "race_info_url": "https://www.jentebolgen.com/trondheim",
-    "presumed_organizer_email": "bedrift@mevent.no",
-    "website_emails_found": [
-      "bedrift@mevent.no"
-    ],
-    "description": "Jentebølgen i Trondheim er et inkluderende folkehelseløp som arrangeres 1. juni 2027 med fokus på mental helse og fellesskap. Løypa starter og slutter på Torvet og tilbyr to distanser, ca. 5 km og en kortere variant på ca. 3 km, begge tilrettelagt for alle, inkludert deltakere i rullestol. Arrangementet byr på en fargerik og stemningsfull opplevelse med Color Run, kostymer, minikonsert før start og medaljer til alle som fullfører. Jentebølgen er også en møteplass for mestring og glede, hvor deltakelse og samhold står i sentrum.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Jentebølgen kommer til Trondheim tirsdag 1. juni 2027, til Torget i Trondheim. Det er et folkehelseløp i samarbeid med Mental Helse Ungdom, der deltakerne selv velger om de vil gå, jogge eller løpe. Løpet har ikke tidtaking, og alle som deltar får medalje.",
     "course_highlights": [
-      "Løypa starter og slutter på Torvet i Trondheim",
-      "To distanser: ca. 5 km og ca. 3 km, tydelig merket i løypa",
-      "Handicapvennlig løype med mulighet for deltakelse i rullestol"
+      "Løypa starter og slutter på Torvet i Trondheim.",
+      "Den fulle runden er ca. 5 km, og en kortere variant på ca. 3 km er tydelig merket, slik at deltakerne kan velge underveis.",
+      "Løypen er handicapvennlig, og det er mulig å delta i rullestol eller med barnevogn."
     ],
-    "additional": "Startnummer kan hentes ut på arena to timer før start eller i forkant for å unngå kø. Stands åpner en time før løpsstart, og underholdning starter 30-45 minutter før start. Det er mulig å henge fra seg jakker og sekker i telt ved sekretariatet, oppbevaring skjer på eget ansvar. Ledsagere deltar gratis mot fremvisning av ledsagerbevis. Alle deltakere får medalje. Bedrifter og idrettslag kan melde på grupper med egne priser.",
+    "additional": "Før start holder unge artister en minikonsert. Under løpet blir deltakerne dusjet med farger i et Color Run, og mange bruker kostymer.\n\nStartnummer kan hentes på arena på løpsdagen fra to timer før start, men arrangøren anbefaler å hente det i forkant for å unngå kø. Sekker og jakker kan henges fra seg i teltet ved sekretariatet, på eget ansvar.\n\nLedsagere deltar gratis mot fremvisning av ledsagerbevis ved uthenting av startnummer. Jentebølgen gir 10 kr per deltaker til Mental Helse Ungdom.\n\nIdrettslag kan melde seg på sammen og får egne lagspriser.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.05,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/jenteboelgen-trondheim-2027-06-01"
     ],
@@ -26174,7 +25912,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "the_arctic_triple_lofoten_ultra_trail_r",
@@ -26192,12 +25930,12 @@
     "estimated_dates": false,
     "start_time": "12:00",
     "location": "Kirkefjorden (Reine) til Svolvær, Lofoten, Nordland, Norge",
-    "latitude": 67.9323866,
-    "longitude": 13.0887329,
+    "latitude": 68.2412926,
+    "longitude": 14.6153224,
     "county": "Nordland",
     "nearest_city": "Svolvær",
     "nearby_cities": [],
-    "distances": "[\"170\", \"163\", \"93\", \"89\", \"48\", \"24\", \"11\"]",
+    "distances": "[\"159.7\", \"87.3\", \"47.8\", \"24\", \"11.5\", \"1\"]",
     "distance_m": [
       159700,
       87300,
@@ -26215,7 +25953,7 @@
       "1 km"
     ],
     "distance_verbose": "100 miles (159,7 km), 50 miles (87,3 km), 47,8 km, 24 km, 11,5 km, 1 km",
-    "organizer": null,
+    "organizer": "The Arctic Triple",
     "contact": null,
     "website": "https://thearctictriple.no/races/lofoten-ultra-trail/",
     "fb_link": null,
@@ -26223,25 +25961,23 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://thearctictriple.no/program/#ultra",
+    "registration_url": null,
     "race_info_url": "https://thearctictriple.no/races/lofoten-ultra-trail/",
-    "presumed_organizer_email": "post@thearctictriple.no",
-    "website_emails_found": [
-      "post@thearctictriple.no"
-    ],
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
     "description": "Lofoten Ultra-Trail er terrengløpet til The Arctic Triple og går over Lofoten-øyrekken, fra Kirkefjorden i vest til Svolvær i øst. Løypa går på fjellrygger, hvite strender og klipper, ofte med havet i sikte. Arrangementet holdes i midnattssol, så hodelykt trengs vanligvis ikke på grunn av lyset. I 2027 går løpsuken 1.-6. juni. De individuelle distansene er 100 miles (159,7 km) fra Kirkefjorden med start fredag, og 50 miles (87,3 km), 47,8 km, 24 km, 11,5 km og 1 km barneøyp med start lørdag. Alle har mål på torget i Svolvær. 50 miles er NM i ultratrail i 2027. Det arrangeres også stafett på 100 og 50 miles, og et etappeløp over flere dager.",
     "course_highlights": [
       "100 miles (159,7 km) fra Kirkefjorden til Svolvær, start fredag",
       "50 miles (87,3 km) fra Leknes til Svolvær, NM i ultratrail 2027, start lørdag",
       "Kortere løyper 47,8 km, 24 km, 11,5 km og 1 km barneøyp, alle med mål i Svolvær"
     ],
-    "additional": "Registrering og startnummerutdeling skjer på RETUR i Svolvær fra tirsdag kl. 12:00 i løpet av race-uken. Løpet tilbyr støttepunkter underveis, og arrangøren sørger for all støtte for å redusere miljøpåvirkning. Løpet er åpent for parautøvere som kan kontakte arrangøren for tilrettelegging. Lofoten Ultra-Trail er en UTMB Index-løp og gir ITRA-poeng.",
+    "additional": "De individuelle løpene starter fredag kl. 12:00 med 100 miles. Lørdag starter 50 miles kl. 09:00, 47,8 km kl. 13:00, 24 km kl. 16:00 og 11,5 km kl. 17:00. Barneløpet på 1 km starter på torget i Svolvær lørdag kl. 17:05. I 2027 er 50 miles også norgesmesterskap i ultraterrengløping.\n\nLofotstafetten arrangeres på 100 miles, med lag på 4-10 deltakere og start fredag kl. 13:00, og på 50 miles, med lag på 2-10 deltakere og start lørdag kl. 09:00. I samme løpsuke går også Lofoten Stage Run over fire etapper.\n\nRegistrering og utdeling av startnummer skjer på RETUR, Torget 14 i Svolvær, fra tirsdag kl. 12:00 i løpsuken. Engelsk er løpets språk, og alle utøvere må forstå og snakke engelsk. Løpene er åpne for parautøvere, som kan avtale tilrettelegging med arrangøren før påmelding. Lofoten Ultra-Trail er et UTMB Index-løp og gir ITRA-poeng.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.05,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://itra.run/Races/RaceDetails/The.Arctic.Triple.Lofoten.Ultra.Trail®.StageRun.170km/2027/122503"
     ],
@@ -26255,7 +25991,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "sordalskarusellen_sparebank1_kanthauglopet",
@@ -26272,7 +26008,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": "19:00",
-    "location": "Birkebeineren Ski Stadium, Lillehammer, Norge",
+    "location": "Birkebeineren skistadion, Lillehammer, Norge",
     "latitude": 61.1344819,
     "longitude": 10.5076346,
     "county": "Innlandet",
@@ -26281,39 +26017,37 @@
       "Lillehammer",
       "Hamar"
     ],
-    "distances": "[\"5.75\"]",
+    "distances": "[\"5.7\"]",
     "distance_m": [
-      5750
+      5700
     ],
     "distance_keywords": [
       "5 km"
     ],
-    "distance_verbose": "5.75 km",
-    "organizer": "Litrim",
+    "distance_verbose": "5.7 km",
+    "organizer": "SpareBank1 Gudbrandsdal og Litrim",
     "contact": null,
     "website": "https://www.litrim.no/next/p/9272/kanthaugenlopet",
-    "fb_link": "https://www.facebook.com/groups/101385366614561/?locale=nb_NO",
+    "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
-    "registration_close_date": "20270602",
-    "registration_url": "https://www.litrim.no/next/p/9272/kanthaugenlopet",
+    "registration_close_date": null,
+    "registration_url": null,
     "race_info_url": "https://www.litrim.no/next/p/9272/kanthaugenlopet",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "SpareBank1 Kanthaugenløpet er det nest siste løpet i vårsesongen for Sørdalskarusellen, med start og mål på Birkebeineren skistadion i Lillehammer. Løpet har en lang tradisjon siden 1984 og byr på en variert løype på cirka 5,75 km som inkluderer asfalt, sti, gresslagte OL-løyper og noen utfordrende partier i Lyshaugen. Det arrangeres både fellestart og virtuelt løp, og løpet samler et stort felt av deltakere hvert år. Starten går vanligvis kl. 19:00 med en felles startpulje.",
+    "description": "SpareBank1 Kanthaugløpet er det femte løpet i Sørdalskarusellen 2027 og det nest siste løpet i vårsesongen. Fellesstarten er 2. juni 2027 kl. 19:00 på Birkebeineren skistadion i Lillehammer, med start og mål samme sted. Løpet er 5,7 km langt og arrangeres av SpareBank1 Gudbrandsdal i samarbeid med Litrim. Kanthaugenløpet ble første gang arrangert i 1984 og har hatt forskjellige traséer opp gjennom årene.",
     "course_highlights": [
-      "Løypa er 5,75 km lang med variert underlag: asfalt, sti og gresslagte OL-løyper",
-      "Løypa går gjennom lysløypa, over bruer og langs kanalen med utsikt mot Mesnaelva",
-      "Utfordrende partier i Lyshaugen med noe skogsdrift og terreng som krever forsiktighet"
+      "Starten følger lysløypa fra Birkebeineren skistadion."
     ],
-    "additional": "Påmelding stenger kl 18:00 samme dag som fellestarten. Startnummer hentes ved teltet ved det røde kunstverket fra kl 17:45. Det er en drikkestasjon i målområdet og toalett i Skistua. Lillehammer Røde Kors hjelpekorps er til stede i målområdet. Parkering ved skistadion med Apcoa flow betalingssystem. Det arrangeres også et virtuelt løp som starter noen dager før fellestarten. Oppført 2. juni 2027 i terminlista for Sørdalskarusellen. Påmeldingsvinduet er oppgitt til 29. mai - 1. juni. Løypetraséen kan variere fra år til år.",
+    "additional": "Løypa i 2027 blir lagt om på grunn av campingdrift på skistadion og vindfall. Start og mål er på samme sted som tidligere. Den nye traséen går blant annet over brua over kanalen og langs kanalen, før den fortsetter mot Kanten og Lyshaugen og opp på gresslagte OL-løyper.\n\nDe som ikke deltar på fellesstarten, kan løpe virtuelt fra lørdag 29. mai til tirsdag 1. juni 2027. Det virtuelle løpet og fellesstarten har separate resultatlister.\n\nSørdalskarusellen er en serie med ti mosjonsløp fra april til september og er åpen for alle, uansett alder og nivå. Løpere som fullfører minst seks løp, får deltakerpremie.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.91,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/soerdalskarusellen-sparebank1-kanthaugloepet-2027-06-02"
     ],
@@ -26327,7 +26061,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "lommedalen_lopskarusell_lop_3",
@@ -26407,7 +26141,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
+    "start_time": "17:00",
     "location": "Montana, Bergen, Norge",
     "latitude": 60.39126279999999,
     "longitude": 5.3220544,
@@ -26416,9 +26150,9 @@
     "nearby_cities": [
       "Bergen"
     ],
-    "distances": "[\"21.098\"]",
+    "distances": "[\"21.1\"]",
     "distance_m": [
-      21098
+      21100
     ],
     "distance_keywords": [
       "Halvmaraton"
@@ -26426,39 +26160,23 @@
     "distance_verbose": "Halvmaraton",
     "organizer": "TIF Viking",
     "contact": null,
-    "website": "https://www.tifviking.no/bergen-fjellmaraton/",
+    "website": "https://bergencitymarathon.no/bergen-fjellmaraton/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": "550 kr + 50 kr lisens til friidrettsforbundet",
-    "price_tiers": [
-      {
-        "distance": "Halvmaraton",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "550 kr + 50 kr lisens",
-            "deadline": null,
-            "description": "550 kr + 50 kr lisens til friidrettsforbundet"
-          }
-        ],
-        "late_fee": null
-      }
-    ],
+    "price_range": "600 kr + 50 kr lisens til friidrettsforbundet",
+    "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://www.tifviking.no/wp-content/uploads/2026/05/Deltakerinformasjon_2026.pdf",
-    "race_info_url": "https://www.tifviking.no/arrangement/loype-bergenfjell/",
-    "presumed_organizer_email": "tifviking@tifviking.no",
-    "website_emails_found": [
-      "tifviking@tifviking.no",
-      "post@bergenfjellmaraton.no"
-    ],
-    "description": "Bergen Fjellmaraton er et halvmaraton som går fra Montana til Skansemyren i Bergen. Løypen byr på en krevende start med stigning opp til Ulriken, etterfulgt av småkupert terreng over Vidden og videre til Vareggen, hvor det finnes en drikkestasjon. Derfra fortsetter løypen mot Rundemanen og ned Blåmansveien, med en avslutning via lysløypen forbi øvre Fløybanestasjon til mål på Skansemyren. Løpet kombinerer flott natur med utfordrende terreng og er tilgjengelig for nedlasting på ut.no og lommekjent-apper.",
+    "registration_url": null,
+    "race_info_url": "https://bergencitymarathon.no/bergen-fjellmaraton/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Bergen Fjellmaraton er en halvmaraton over Bergens byfjell, fra Montana til Skansemyren, som arrangeres 3. juni 2027. Deltakerne kan velge mellom turklasse og konkurranseklasse. I mål venter nygrillet hamburger til 3000 løpere, live musikk fra scenen og medalje til løperne.",
     "course_highlights": [
-      "Krevende stigning de første 3 km opp til Ulriken",
-      "Småkupert terreng over Vidden og Vareggen med drikkestasjon ved Vikinghytten",
-      "Avslutning via lysløypen forbi øvre Fløybanestasjon til mål på Skansemyren"
+      "Store deler av stigningen kommer på de første 3 kilometerne opp til Ulriken.",
+      "Småkupert terreng over Vidden til Vikinghytten på Vareggen, der det er drikkestasjon halvveis.",
+      "Fra Vareggen går løypen mot Rundemanen, øst for Store Tindevann og ned Blåmansveien, før lysløypa fører forbi øvre Fløybanestasjon til Skansemyren."
     ],
-    "additional": "Startnummer hentes i Vikinghallen 2. og 3. juni kl. 10.00 - 18.00, med mulighet for henting også på løpsdagen (uten messe). Det er obligatorisk å følge den merkede løypen. Alle deltakere får deltaker-medalje ved målgang. Det er mulig å overføre startnummer til annen deltaker frem til 28. mai. Løypen er merket med skilt, vimpler og merkebånd. Miljøhensyn og hensyn til drikkevannskilde er viktig under løpet. Startnummer hentes i Vikinghallen før eller på løpsdagen, ikke ved start på Montana. Turklassen har to startpuljer, og konkurranseklassen starter kl. 19.30. Påmeldingen for 2027 åpner i starten av desember.",
+    "additional": "Turklassen deles inn i to startpuljer etter forventet tid på 10 km, med start kl. 17:00 og kl. 18:00. Konkurranseklassen starter kl. 19:30. Det tas tid på alle i turklassen, og alle der får deltakerpremie. Bare løpere i konkurranseklassen kan vinne løpet eller sin klasse.\n\nStartnummer hentes i Vikinghallen tirsdag 1. juni og onsdag 2. juni kl. 10:00-18:00, eller i Vikinghallen på løpsdagen. Det er ikke mulig å hente startnummer ved start på Montana.\n\nStartavgiften er 600 kr, og i tillegg kommer 50 kr til lisens fra friidrettsforbundet for dem som ikke allerede har lisens. Startnummer kan selges eller overføres til og med 27. mai 2027.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -26480,7 +26198,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "neveresting_hafjell",
@@ -26490,7 +26208,7 @@
     "race_dates": [
       [
         "20270604",
-        "20270604"
+        "20270605"
       ]
     ],
     "upcoming_dates": [],
@@ -26514,32 +26232,28 @@
     "organizer": "Alpinco",
     "contact": null,
     "website": "https://www.alpinco.com/no/hafjell/neveresting",
-    "fb_link": "https://www.facebook.com/p/Neveresting-61555388003392/",
+    "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "495-1895 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
     "race_info_url": "https://www.alpinco.com/no/hafjell/neveresting",
-    "presumed_organizer_email": "hafjell@hafjell.no",
-    "website_emails_found": [
-      "hafjell@hafjell.no",
-      "kvitfjell@kvitfjell.no",
-      "oppdal@alpinco.no"
-    ],
-    "description": "Neveresting Hafjell er en unik utholdenhetsutfordring som finner sted i alpinbakken i Hafjell 4.-5. juni 2027. Deltakerne går eller løper opp bakken, tar gondolen ned igjen, og gjentar så mange ganger de klarer innen tidsrammen. En runde tilsvarer 590 høydemeter og 3,5 kilometer, og målet er å bestige så mange høydemeter som mulig, med mulighet for å nå kjente fjellmål som Galdhøpiggen, Elbrus og Mount Everest i antall runder. Arrangementet er åpent for alle aldre og nivåer, med både individuelle og lagkonkurranser som fremmer mestring og lagånd. Det er en folkefest med startnummerutdeling, matstasjoner og sosial middag for lagene.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Neveresting Hafjell finner sted i alpinbakken til Hafjell alpinsenter 4.-5. juni 2027. Du starter i bunnen, går eller løper opp bakken, tar gondolen ned igjen og gjentar så mange ganger du klarer. Målet er å bestige så mange høydemeter som mulig, og du velger mellom klassene på 36, 12 og 6 timer. Her møtes folk i alle aldre og med ulike bakgrunner, og alle deltakere får årets deltakermedalje.",
     "course_highlights": [
-      "Alpinbakke med 590 høydemeter per runde",
-      "3,5 kilometer per runde med gondolnedkjøring mellom hver runde",
-      "Mulighet for å bestige opp til 27 runder over 36 timer"
+      "Alpinbakken mellom gondolen på Skitorget og gondoltoppen",
+      "Én runde er 590 høydemeter og 3,5 kilometer",
+      "Galdhøpiggen tilsvarer 5 runder, Elbrus 10 runder og Mount Everest 15 runder"
     ],
-    "additional": "Startnummerutdeling og athletes meeting foregår kvelden før og tidlig morgen på løpsdagen. 36-timersklassen starter fredag kl 07:00 og varer til lørdag kveld. Lørdag er det også en 6-timers lagkonkurranse med start kl 10:00, hvor lag på 4 personer samarbeider om flest runder. Matstasjoner er tilgjengelige underveis, og lagene inviteres til sosial middag med utdeling av vandrepokal etter løpet. Rabatt på overnatting tilbys til deltakere. Deltakerne bestemmer selv antall runder og pauser. Det er også omtalt en bedrifts- og lagkonkurranse for lag på fire.",
+    "additional": "36 timer starter fredag kl. 07:00 og varer til lørdag kl. 19:00. På lørdag går 12 timer fra kl. 07:00 til 19:00, mens 6 timer går fra kl. 10:00 til 16:00. Du bestemmer selv antall runder og pauser. 6-timersklassen er åpen for hele familien.\n\nNeveresting Team Spirit er en bedrifts- og lagkonkurranse hvor et lag på 4 personer samarbeider om å gå flest mulig runder i alpinbakken på 6 timer.\n\nPriser til og med 28. februar 2027: 36 timer koster 1895 kr for voksne, 1795 kr for ungdom og studenter og 1595 kr for barn. 12 timer koster henholdsvis 1045 kr, 945 kr og 845 kr, og 6 timer koster 695 kr, 595 kr og 495 kr.\n\nAldersgrensen er 16 år. Barn mellom 12 og 15 år kan delta på 12 og 36 timer, og barn mellom 8 og 15 år på 6 timer, sammen med en påmeldt voksen gjennom hele arrangementet.\n\nBilletten inkluderer full tilgang til gondolen, snacks, frukt og drikke, en teltplass i basecamp samt garderober, dusj og låsbart skap. For 12 og 36 timer er også middag og premieseremoni på Skavlen lørdag kveld inkludert. Deltakerne får rabatt på overnatting på Favn og Favn Vista.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.96,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/neveresting-hafjell-2027-06-04",
       "https://live.eqtiming.com/83295#dashboard"
@@ -26554,26 +26268,26 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "rocket_run27",
     "name": "Rocket-Run27",
-    "type": "road",
-    "type_local": "Landevei",
+    "type": "track",
+    "type_local": "Løpebane",
     "race_dates": [
       [
         "20270604",
-        "20270604"
+        "20270605"
       ]
     ],
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
-    "location": "Porsgrunn, Norge",
-    "latitude": 59.1385567,
-    "longitude": 9.6555147,
+    "start_time": "17:00",
+    "location": "Kjølnes stadion, Porsgrunn, Norge",
+    "latitude": 59.1417543,
+    "longitude": 9.664583499999999,
     "county": "Telemark",
     "nearest_city": "Skien",
     "nearby_cities": [
@@ -26585,7 +26299,7 @@
     ],
     "distance_keywords": [],
     "distance_verbose": "0.4 km",
-    "organizer": null,
+    "organizer": "Eidanger IL",
     "contact": null,
     "website": "https://eidanger.no/prosjekter/rocket-man/",
     "fb_link": null,
@@ -26594,17 +26308,10 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://eidanger.no/prosjekter/",
-    "presumed_organizer_email": "goyfritid@eidanger.no",
-    "website_emails_found": [
-      "goyfritid@eidanger.no",
-      "thomas@eidanger.no",
-      "elisabeth@eidanger.no",
-      "Wenche@eidanger.no",
-      "kjetil@eidanger.no",
-      "thea@eidanger.no"
-    ],
-    "description": null,
+    "race_info_url": "https://live.eqtiming.com/84981",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Eidanger IL arrangerer Rocket-Run27 på Kjølnes stadion i Porsgrunn 4. og 5. juni 2027. Løpet starter fredag 4. juni klokken 17.00 og pågår i 24 timer til lørdag 5. juni klokken 17.00. Vi vil bidra til trygghet, mestring og tilhørighet for flest mulig.",
     "course_highlights": [],
     "additional": null,
     "images": [],
@@ -26612,7 +26319,7 @@
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.05,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/84981#dashboard"
     ],
@@ -26626,7 +26333,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "stomperudlopet",
@@ -26810,7 +26517,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Tennisbanen i Bergsalléen, Ullevål, Oslo, Norge",
+    "location": "Tennisbanen i Bergsalléen, Ullevål, Oslo",
     "latitude": 59.9462422,
     "longitude": 10.7359278,
     "county": "Oslo",
@@ -26835,100 +26542,25 @@
     "fb_link": null,
     "ig_link": null,
     "price_range": "Gratis–400 kr",
-    "price_tiers": [
-      {
-        "distance": "Engelskmila 1609 m",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "200 kr",
-            "deadline": null,
-            "description": "Deltakeravgift: 200 kr. for voksne over 20 år"
-          },
-          {
-            "label": "tier_2",
-            "price": "100 kr",
-            "deadline": null,
-            "description": "100 kr. for ungdom 13-20 år"
-          },
-          {
-            "label": "tier_3",
-            "price": "300 kr",
-            "deadline": null,
-            "description": "300 kr. for familie/husstander"
-          },
-          {
-            "label": "tier_4",
-            "price": "Gratis",
-            "deadline": null,
-            "description": "Gratis for barn under 13 år"
-          }
-        ],
-        "late_fee": null
-      },
-      {
-        "distance": "5 km hagebyen rundt",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "400 kr",
-            "deadline": null,
-            "description": "400 kr. for voksne over 20 år"
-          },
-          {
-            "label": "tier_2",
-            "price": "150 kr",
-            "deadline": null,
-            "description": "150 kr. for ungdom 11-20 år"
-          },
-          {
-            "label": "tier_3",
-            "price": "250 kr",
-            "deadline": null,
-            "description": "250 kr. for studenter"
-          },
-          {
-            "label": "tier_4",
-            "price": "300 kr",
-            "deadline": null,
-            "description": "300 kr. per deltaker på lag"
-          }
-        ],
-        "late_fee": null
-      },
-      {
-        "distance": "500 m barneløp",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "Gratis",
-            "deadline": null,
-            "description": "Barneløpet er gratis"
-          }
-        ],
-        "late_fee": null
-      }
-    ],
+    "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://hagebylopet.no/informasjon/",
-    "presumed_organizer_email": "info@hagebylopet.no",
-    "website_emails_found": [
-      "info@hagebylopet.no"
-    ],
-    "description": "Hagebyløpet er en inkluderende løpsfest i hjertet av Ullevål, Oslo, med løp for alle aldre og nivåer. Arrangementet byr på tre distanser: et 500 meter barneløp i Halsparken, Engelskmila på 1609 meter som er åpen for alle, og et 5 km løp med tidtaking for ungdom og voksne. Løypene går på gress, stier og lite trafikkerte gater, og det er en folkefest med god stemning, underholdning og aktiviteter for hele familien. Alle deltakere får medalje, og det tilbys servering og ulike aktiviteter på Damplassen.",
+    "race_info_url": "https://hagebylopet.no/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Hagebyløpet arrangeres av Ullevål Idrettslag og Hagebybladet på Ullevål i Oslo lørdag 5. juni 2027. Arrangementet har tre løp: barneløpet Halsparken rundt på 500 meter for barn mellom 3 og 7 år, Engelskmila på 1609 meter som er åpen for alle, og 5 km med tidtaking for deltakere fra 11 år. Engelskmila og 5 km starter på plassen på oversiden av tennisbanen i Bergsalléen. Alle deltakere får medalje.",
     "course_highlights": [
-      "500 m barneløp i Halsparken på gress med noen bakker",
-      "Engelskmila 1609 m på sti og lite trafikkerte gater, åpen for alle",
-      "5 km løp med tidtaking på stier og lite trafikkerte gater med fortau"
+      "Barneløpet går på gress i Halsparken, har noen bakker og ingen tidtaking. Foresatte kan løpe sammen med barna.",
+      "Engelskmila går på sti i Bergskogen og lite trafikkerte gater og fortau, med mål nederst i Halsparken i Nils Lauritssøns vei. Løpet har ikke tidtaking.",
+      "5 km går delvis på stier og delvis i lite trafikkerte gater og på fortau, med mål på Damplassen."
     ],
-    "additional": "Det vil være servering med pølse, kake, vaffel og drikke på Damplassen. Underholdning og aktiviteter inkluderer hoppeslott, ballongklovn, ansiktsmaling og skuddhastighetsmåler. Det er stands fra samarbeidspartnere. Offentlig transport: T-bane og buss 23 til Ullevål stadion, buss 25 til Eventyrveien, trikk 17 og 18 til John Colletts plass. Toaletter ved startområdet og i Seniorsenteret på Damplassen. Start og mål er ved tennisbanen i Bergsalléen. Mat og drikke kan kjøpes på Damplass, der det også blir aktiviteter og stands. 5 km har lagpåmelding for lag med minst fire deltakere.",
+    "additional": "Engelskmila kan gjennomføres ved å gå eller løpe, og det er også mulig å trille barnevogn eller rullestol.\n\nDeltakeravgiften for Engelskmila er 200 kr for voksne fra 20 år, 100 kr for ungdom 13-19 år og 300 kr for familie eller husstander. Barn under 13 år deltar gratis. Deltakeravgiften for 5 km er 400 kr for voksne fra 20 år, 150 kr for ungdom 11-19 år, 250 kr for studenter og 300 kr per deltaker på lag. Et lag må ha minst fire deltakere.\n\nDet deles også ut vinnerpremier og uttrekkspremier. På Damplassen kan man kjøpe pølse, kake, vafler og drikke. Det blir hoppeslott ved passende vær, ballongklovn, ansiktsmaling og måling av skuddhastighet, samt mulighet for å spille bandy.\n\nOffentlig transport er T-bane og buss 23 til Ullevål stadion, eller trikk 17 og 18 til John Colletts plass. Det er toaletter hos seniorsenteret på Damplassen.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.96,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/hagebyloepet-2027-06-05"
     ],
@@ -26942,7 +26574,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "festalopet_2027",
@@ -26979,28 +26611,26 @@
     "website": "https://festakraftverk.no/festalopet",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "150-690 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": "https://festakraftverk.no/festalopet",
-    "race_info_url": "https://festakraftverk.no/festalopet/praktisk-info",
-    "presumed_organizer_email": "anders@festakraftverk.no",
-    "website_emails_found": [
-      "anders@festakraftverk.no"
-    ],
-    "description": "Festaløpet 2027 er et terrengløp i Oppdal, Trøndelag, som arrangeres lørdag 5. juni. Løpet tilbyr to distanser: et krevende 17 km trailløp med 650 høydemeter gjennom fjell, skog og langs fossefall, samt en kortere 5 km løype på skogssti. Start og mål er ved det gamle Festa kraftverk, hvor det også blir servert god og næringsrik mat etter løpet. Publikum er hjertelig velkomne til å heie, og det arrangeres en felles gjennomløp tre uker før løpet for å bli kjent med løypa.",
+    "race_info_url": "https://festakraftverk.no/festalopet",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Festaløpet er et terrengløp i Oppdal som arrangeres lørdag 5. juni 2027. Løpet tilbyr to distanser: Festaløpet på ca. 17 km med ca. 650 høydemeter og Festa 5 på ca. 5 km med ca. 150 høydemeter. På 17 km løper du gjennom et kraftverk, inn i skogen, langs juv og fossefall, over snaufjellet og i mål inne i maskinhallen på gamle Festa kraftverk. Etter løpet serverer Storbuan Gård mat, og kaféen er åpen hele dagen.",
     "course_highlights": [
-      "17 km med 650 høydemeter gjennom fjellterreng, skog og grusvei",
-      "Start og mål inne i det gamle kraftverket med spurtpris etter 1 km",
-      "Drikkestasjon med energidrikk og vann før Rauhovden"
+      "17 km: ca. 50 % skog og sti, 40 % fjellterreng og 10 % grusvei, med spurtpris gjennom kraftverket etter første kilometer",
+      "17 km går over Rauhovden (958 moh), med en drikkestasjon med energidrikk og vann før toppen",
+      "5 km: hovedsakelig skogssti med noen gruspartier gjennom Ålbusgrenda, med start og mål på Festa kraftverk"
     ],
-    "additional": "Startnummer kan hentes fra kl. 10:30 på løpsdagen. Aldersgrense 16 år. Det anbefales samkjøring pga begrenset parkering. Premieutdeling kl. 15:30 med premier til topp tre i dame- og herreklassen, spurtpris til første kvinne og mann gjennom kraftverket, og uttrekkspremier til alle deltakere. Det er mulighet for camping ved kraftverket med toalett og dusj. Storbuan Gård serverer mat etter løpet, og det er dusj- og bademuligheter i elven. Publikum kan følge løperne ved kraftverket etter 1 km og ved målgang. Starten er kl. 12.00, og startnummer kan hentes fra kl. 10.30. Aldersgrensen er i utgangspunktet 16 år. Etter løpet tilbys mat og kafé, dusj og elvebad; det er også mulighet for camping ved kraftverket.",
+    "additional": "17 km starter kl. 12:00, og 5 km starter kl. 12:30. Startnummer hentes på kraftverket fra kl. 10:50, senest 30 minutter før start.\n\n17 km koster 550 kr til 28. februar, deretter 650 kr, og 690 kr fra 1. mai. 5 km koster 350 kr. Barn under 15 år løper 5 km for 150 kr uten tidtaking.\n\nDu kan løpe 17 km fra det året du fyller 15. 5 km er åpent for alle, men barn under 12 år løper sammen med en voksen.\n\nPremieutdelingen er kl. 15:30. Det deles ut premier i herre- og dameklassen, en spurtpris til første mann og første kvinne forbi kraftverket, og det trekkes ut premier blant alle deltakerne.\n\nLørdag 15. mai kl. 12:00 er det en gratis felles løpetur i løypa, uten tidtaking og påmelding, med en rask og en rolig gruppe.\n\nDu kan campe ved kraftverket, som har toalett og to dusjer, og du kan bade i elva. Adressen er Ålbusøyvegen 226, 7340 Oppdal. Det er få parkeringsplasser ved kraftverket og veien er smal, så samkjøring anbefales.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.98,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/85598#dashboard",
       "https://www.sidespor.no/terminliste/festalopet",
@@ -27016,7 +26646,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "bystrandlopet_bergen3000",
@@ -27041,43 +26671,42 @@
     "nearby_cities": [
       "Bergen"
     ],
-    "distances": "[\"3\", \"0.3\"]",
+    "distances": "[\"6\", \"3\", \"0.3\"]",
     "distance_m": [
+      6000,
       3000,
       300
     ],
     "distance_keywords": [
+      "5 km",
       "3000 meter"
     ],
-    "distance_verbose": "3000 meter, 0.3 km",
+    "distance_verbose": "6 km, 3000 meter, 0.3 km",
     "organizer": "Sædalen IL",
     "contact": null,
     "website": "https://xn--bystrandlpet-3jb.no/",
-    "fb_link": "https://www.facebook.com/Bergen3000/",
-    "ig_link": "https://www.instagram.com/bergen.3000/",
+    "fb_link": null,
+    "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://xn--bystrandlpet-3jb.no/information.html#faq",
-    "presumed_organizer_email": "kontakt@bergen3000.no",
-    "website_emails_found": [
-      "kontakt@bergen3000.no",
-      "marked@bergen3000.no"
-    ],
-    "description": "Bystrandløpet Bergen3000 er et raskt 3000 meter løp som går rundt den kommende bystranden i Bergen. Løypen følger gang- og sykkelstier rundt Store Lungegårdsvannet og passer for alle nivåer, fra barn til eliteutøvere og personer med nedsatt fysisk funksjon. Arrangementet er familievennlig med profesjonell tidtaking, medaljer til barn og premieutdeling. Løpet arrangeres av Sædalen IL og byr på en flat og rask løype som er perfekt for å teste formen eller sette personlige rekorder.",
+    "race_info_url": "https://xn--bystrandlpet-3jb.no/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Bergen3000 rundt den kommende bystranden arrangeres av Sædalen IL i Bergen 5. juni 2027. Dette er et raskt 3000 meter løp, og i 2027 er det også et eget løp på 6000 meter for deltakere fra 14 år. Løypen følger gang- og sykkelstier rundt Store Lungegårdsvannet. Løpet er for alle, både barn, voksne, eldre, eliteutøvere og personer med nedsatt fysisk funksjon, og du kan rulle, gå, jogge eller løpe.",
     "course_highlights": [
-      "Løypetrase følger gang- og sykkelsti rundt Store Lungegårdsvannet",
-      "Flat og rask løype, ideell for rekorder og mosjonsløp",
-      "AIMS-godkjent 3000 meter utenfor bane med tidtaking ved flere mellomtider"
+      "AIMS-godkjent, flat og rask 3000 meter med målgang ved enden av den røde broen ved AdO Arena",
+      "Tidtaking ved start, etter 1000 m, etter 2000 m og ved målgang",
+      "BERGEN300 for barn går 300 meter med målgang over broen mot AdO Arena"
     ],
-    "additional": "Start skjer med intervallstart hvert minutt i heat med 10-15 løpere basert på forventet tid. Barneløp, paraløp, mosjonsløp, stafett og eliteklasser med egne starttider. Resultater publiseres på nettsiden og sluttid sendes på SMS. Arrangementet inkluderer underholdning, salgsboder, kiosk og premieutdeling. Det oppfordres til å delta i løpegruppe Bystrandløpet X Torshov. Løpet er inkluderende for alle, også personer med nedsatt funksjonsevne. Det tilbys et 300-meters barneløp, BERGEN300. Tidtaking skjer med EQ Timing, og 3000-meterløperne starter i puljer basert på forventet sluttid. Barn får medalje, og det deles ut premie for pallplass.",
+    "additional": "Tidsplan 2027:\n\n10:00: Barneløp 300 m, med felles oppvarming fra kl. 10:00\n\n10:20: Paraløp 3 km\n\n11:00-12:15: Mosjonsløp 3 km, i puljer etter forventet sluttid\n\n12:20: Stafett 3 km, med 4 etapper à 750 m\n\n12:40-13:00: Elite 3 km\n\n13:10: 6000 m\n\nStarten på 3000 meter er ved Amalie Skram videregående skole, og løperne starter i heat. Oppmøte er senest 20 minutter før start, Lungegårdskaien 40. Startnummer kan hentes hos Torshov Sport Bergen Sentrum 3. og 4. juni eller i sekretariatet på løpsdagen.\n\nAlle barn får medalje og frukt. Pengepremiene er 3000 kr, 2000 kr og 1000 kr for de tre første plassene, og første premie øker til 5000 kr ved norgesrekord. Etter målgang får 3000-meterløperne frukt og vann og en SMS med sluttiden. På arrangementsområdet er det underholdning, salgsboder og kiosk.\n\nArrangøren tilbyr familiepåmelding og bedriftspåmelding med frist 31. mai 2027. Før løpet kan man trene sammen i løpegruppen Bystrandløpet X Torshov.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.94,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/bystrandloepet-bergen3000-2027-06-05",
       "https://live.eqtiming.com/83200#dashboard"
@@ -27092,7 +26721,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "sommerlopet",
@@ -27753,7 +27382,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": "11:30",
-    "location": "Sletta idrettsbane, Sætre, Asker, Norge",
+    "location": "Sletta idrettsbane, Sætre, Asker",
     "latitude": 59.6812444,
     "longitude": 10.5270245,
     "county": "Akershus",
@@ -27776,61 +27405,27 @@
     "contact": null,
     "website": "https://www.graabeinlopet.no/",
     "fb_link": null,
-    "ig_link": "https://www.instagram.com/graabeinlopet/",
+    "ig_link": null,
     "price_range": null,
-    "price_tiers": [
-      {
-        "distance": "5 km",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "300 kr",
-            "deadline": "20270605",
-            "description": "Påmelding koster kr. 300,- for både 10km og 5km."
-          }
-        ],
-        "late_fee": null
-      },
-      {
-        "distance": "10 km",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "300 kr",
-            "deadline": "20270522",
-            "description": "Påmelding koster kr. 300,- for både 10km og 5km."
-          },
-          {
-            "label": "tier_2",
-            "price": "400 kr",
-            "deadline": "20270605",
-            "description": "Prisen for 10km økes med 100,- til 400,- 14 dager før løpsdagen."
-          }
-        ],
-        "late_fee": null
-      }
-    ],
-    "registration_close_date": "20270605",
-    "registration_url": "https://www.graabeinlopet.no/lopsinformasjon",
-    "race_info_url": "https://www.graabeinlopet.no/lopsinformasjon",
-    "presumed_organizer_email": "GRAABEINLOPET@GRAABEIN.NO",
-    "website_emails_found": [
-      "GRAABEINLOPET@GRAABEIN.NO",
-      "epost@eksempel.com"
-    ],
-    "description": "Graabeinløpet er et familievennlig løp som arrangeres på Sletta idrettsbane i Sætre. Løpet tilbyr distanser på 5 km og 10 km, samt et gratis barneløp, og passer for både barn og voksne i alle aldre. Løypene er kontrollmålt og godkjent av Norges Friidrettsforbund, og går gjennom både grus- og asfaltveier med naturskjønne omgivelser. Alle deltakere får medalje, og det deles ut premier til klassevinnere og raskeste gutter og jenter under 13 år. Arrangementet har også kiosk, toaletter og medisinsk personell til stede for en trygg og hyggelig løpsopplevelse.",
+    "price_tiers": [],
+    "registration_close_date": null,
+    "registration_url": null,
+    "race_info_url": "https://www.graabeinlopet.no/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Graabeinløpet arrangeres av Sætre IF Graabein på Sletta idrettsbane i Sætre lørdag 5. juni 2027. Arrangementet tar sikte på å få med seg barn og voksne i alle aldre. Ulveløpet er 5 km og Graabeinløpet går over 10 km, og i tillegg arrangeres et gratis barneløp. Alle deltakere i barneløpet, 5 km og 10 km får medalje.",
     "course_highlights": [
-      "Løypa går på grus- og asfaltveier gjennom Sætre sentrum og fabrikkområdet Chemring Nobel",
-      "Start og mål på Sletta idrettsbane, med en runde på 5 km og dobbel runde for 10 km",
-      "Løypa er kontrollmålt og godkjent av Norges Friidrettsforbund"
+      "Løypa går på grus- og asfaltveier forbi fabrikkområdet Chemring Nobel og gjennom Sætre sentrum.",
+      "Start og mål er på Sletta. På 5 km løpes én runde, og på 10 km gjentas runden.",
+      "Løypa er kontrollmålt, sertifisert og godkjent av Norges Friidrettsforbund."
     ],
-    "additional": "Barneløpet starter kl. 11:30, 10 km starter kl. 13:00, 5 km starter kl. 13:25. Det er kiosk og innendørs toaletter på stadion. Røde Kors er til stede med medisinsk personell. Det er speaker som annonserer før start, og løypevakter langs hele løypa. Parkering finnes ca. 150 meter fra startområdet med plass til over 100 biler. Alle deltakere får medalje, og det er premiebord for klassevinnere i klasser med minst 3 deltakere. Barneløpet er gratis, og alle deltakere får medalje. arrangøren opplyser at den fastsettes etter sommeren 2026.",
+    "additional": "Barneløpet starter kl. 11:30, 10 km starter kl. 13:00 og 5 km starter kl. 13:25. En speaker annonserer når starten nærmer seg. Det er mulig å melde seg på inntil et kvarter før start.\n\nDet deles ut premier til vinnerne på 5 km og 10 km, og det er premiebord for klassevinnere i klasser med 3 eller flere deltakere. Raskeste gutt og jente født i 2010 eller senere får et utstyrsstipend, og det trekkes også uttrekkspremier.\n\nPå stadion er det kiosk og innendørs toaletter. Røde Kors er til stede med medisinsk personell, og løypevakter er plassert langs hele løypa. Parkering finnes cirka 150 meter fra startområdet, med plass til godt over 100 biler.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.95,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://terminlista.kondis.no/arrangementer/graabeinloepet-2027-06-05",
       "https://live.eqtiming.com/84675#dashboard"
@@ -27845,7 +27440,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "the_arctic_run",
@@ -27939,7 +27534,7 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": null,
+    "start_time": "09:15",
     "location": "Oanes kai, Forsand, Rogaland, Norge",
     "latitude": 58.906032,
     "longitude": 6.07479,
@@ -27959,29 +27554,26 @@
     "website": "https://www.lysefjordenxtrails.com/",
     "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "1 390 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.lysefjordenxtrails.com",
-    "presumed_organizer_email": "eli@lxt.no",
-    "website_emails_found": [
-      "eli@lxt.no",
-      "eli@lysefjordenxtrails.com"
-    ],
-    "description": "Lysefjorden Inn er et 62 kilometer langt ultraløp gjennom det dramatiske landskapet rundt Lysefjorden. Løpet starter ved Oanes kai og går via Preikestolen basecamp, Bratteli og Bakken gård til Songesand, før løypa fortsetter gjennom Daladalen og Fylljesdalen. Underveis venter krevende terreng og store høydeforskjeller, med fjord- og fjellnatur som følgesvenn. Velkommen til en lang og minneverdig utfordring i Rogaland.",
+    "race_info_url": "https://www.lysefjordenxtrails.com/",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Lysefjorden Inn er et velkjent og populært ultraløp på 62 km fra Oanes kai til Lysebotn turisthytte. Løpet starter 5. juni 2027 kl. 09:15. Løpet er noe krevende, men for den vanlige mosjonist er dette et løp som er et mål å utfordre seg på.",
     "course_highlights": [
-      "62 km fra Oanes kai til Songesand kai og videre innover i fjellterrenget",
-      "Passerer Preikestolen basecamp, Bratteli og Bakken gård",
-      "Krevende stigninger og variert underlag gjennom Daladalen og Fylljesdalen"
+      "Fra Oanes kai via Preikestolen basecamp, Brattelid og Bakken gård til Songesand kai.",
+      "Videre inn Daladalen, forbi Fylljesdalen og opp den krevende bakken til Nordrestølstjern.",
+      "Siste del går på asfaltert vei til mål ved Lysebotn turisthytte."
     ],
-    "additional": "Løpsdatoen for 2027 er 5. juni. Løypa går blant annet opp den bratte stigningen til Nordrestølstjern.",
+    "additional": "Ved Songesand kai kan du ta et kort stopp på matstasjonen og få drikke og næring.\n\nStartavgiften er 1 390 kr. Løpet er fulltegnet med 500 deltakere.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.94,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://statistik.d-u-v.org/eventdetail.php?event=139757",
       "https://terminlista.kondis.no/arrangementer/lysefjorden-inn-ultramaraton-2027-06-05"
@@ -27996,7 +27588,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "orsta_fjellmaraton",
@@ -28271,8 +27863,8 @@
     "upcoming_dates": [],
     "date_status": "confirmed",
     "estimated_dates": false,
-    "start_time": "13:00",
-    "location": "Lyngstad stadion/klubbhuset, Lyngstad, Hustadvika, Norge",
+    "start_time": null,
+    "location": "Lyngstad stadion, Lyngstad, Hustadvika",
     "latitude": 62.9614814,
     "longitude": 7.369632699999999,
     "county": "Møre og Romsdal",
@@ -28280,39 +27872,37 @@
     "nearby_cities": [
       "Molde"
     ],
-    "distances": "[\"11.2\"]",
+    "distances": "[\"10\"]",
     "distance_m": [
-      11200
+      10000
     ],
-    "distance_keywords": [],
-    "distance_verbose": "11.2 km",
-    "organizer": "Hustadvika Sportsklubb",
+    "distance_keywords": [
+      "10 km"
+    ],
+    "distance_verbose": "10 km",
+    "organizer": "Lyngstad OIL",
     "contact": null,
-    "website": "https://www.sportsidioten.no/resultater/lyngstadfjellet-rundt-2026/",
-    "fb_link": "https://www.facebook.com/events/storibakken-5-6493-hustadvika-norge/lyngstadfjellet-rundt-l%C3%B8p/1703767443923809/",
+    "website": "https://signup.eqtiming.com/EventGroup/84877/?Event=HustadvikaSportsklubb",
+    "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "200 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.sportsidioten.no/resultater/lyngstadfjellet-rundt-2026/#Om_lopet",
-    "presumed_organizer_email": "post@sportsidioten.no",
-    "website_emails_found": [
-      "post@sportsidioten.no"
-    ],
-    "description": "Lyngstadfjellet Rundt er et tradisjonsrikt løp arrangert av Hustadvika Sportsklubb som går rundt Lyngstadfjellet. Løpet er cirka 12 km langt med start og mål ved klubbhuset på Lyngstad. Det er en turklasse med tidtaking, og alle deltakere får en jubileumspin. De tre beste i dame- og herreklassen premieres.",
+    "race_info_url": "https://signup.eqtiming.com/EventGroup/84877/?Event=HustadvikaSportsklubb",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Lyngstadfjellet rundt er et terrengløp ved Lyngstad stadion i Hustadvika. Løpet arrangeres av Lyngstad OIL lørdag 5. juni 2027. Påmeldingsavgiften er 200 kr.",
     "course_highlights": [
-      "Løp rundt Lyngstadfjellet",
-      "Ca. 12 km distanse",
-      "Start og mål ved klubbhuset på Lyngstad"
+      "Terrengløp rundt Lyngstadfjellet."
     ],
-    "additional": "Jubileumspin til alle deltakere. Premiering av de tre beste damer og herrer. Løpet ble startet i 1976 og kom tilbake i 2026 etter en lang pause.",
+    "additional": null,
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.83,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/84877#dashboard"
     ],
@@ -28326,7 +27916,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "haugesunds_avis_halvmaraton_2027",
@@ -28343,7 +27933,7 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": "11:30",
-    "location": "Haugesund Friidrettsstadion, Haugesund, Norge",
+    "location": "Haugesund Friidrettsstadion, Haugesund",
     "latitude": 59.4233551,
     "longitude": 5.2842578,
     "county": "Rogaland",
@@ -28351,43 +27941,42 @@
     "nearby_cities": [
       "Leirvik"
     ],
-    "distances": "[\"21.1\"]",
+    "distances": "[\"21.1\", \"5\", \"0.7\"]",
     "distance_m": [
-      21100
+      21100,
+      5000,
+      700
     ],
     "distance_keywords": [
-      "Halvmaraton"
+      "Halvmaraton",
+      "5 km"
     ],
-    "distance_verbose": "Halvmaraton",
+    "distance_verbose": "Halvmaraton, 5 km, 0.7 km",
     "organizer": "Haugesund Idrettslag",
     "contact": null,
     "website": "https://haugesundil.no/friidrett/stevner/haugesunds-avis-halvmaraton-mosjonslop/",
-    "fb_link": "https://www.facebook.com/p/Haugesunds-Avis-Halvmaraton-100064727646425/?locale=nb_NO",
+    "fb_link": null,
     "ig_link": null,
-    "price_range": null,
+    "price_range": "100-1000 kr",
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
     "race_info_url": "https://haugesundil.no/friidrett/stevner/haugesunds-avis-halvmaraton-mosjonslop/",
-    "presumed_organizer_email": "post@haugesundil.no",
-    "website_emails_found": [
-      "post@haugesundil.no",
-      "trygve.voll@haugesundil.no",
-      "kjersti@salhusporten.no"
-    ],
-    "description": "Haugesunds Avis Halvmaraton og Mosjonsløp er et tradisjonsrikt mosjonsløp som arrangeres i Haugesund med start og mål på Haugesund Friidrettsstadion. Løpet tilbyr flere distanser, inkludert en halvmaraton, stafett, 5 km mosjonsløp og et barnemaraton for de yngste. Løypa går delvis langs fortau og inne på stadion, og gir en fin mulighet for både mosjonister og mer erfarne løpere å delta i et godt arrangert løp i naturskjønne omgivelser. Arrangementet har et inkluderende preg med tilbud til alle aldre og nivåer.",
+    "presumed_organizer_email": null,
+    "website_emails_found": [],
+    "description": "Haugesund Idrettslag arrangerer Haugesunds Avis halvmaraton og mosjonsløp på Haugesund Friidrettsstadion lørdag 5. juni 2027. Programmet består av barnemaraton for barn mellom 0 og 12 år, et mosjonsløp på 5 km, halvmaraton og stafett. Barnemaraton starter kl. 11:30, 5 km kl. 12:00, og halvmaraton og stafett kl. 13:00. Alle deltakere får medalje.",
     "course_highlights": [
-      "Halvmaraton og stafett starter fra Haugesund Friidrettsstadion",
-      "5 km mosjonsløp i en kontrollmålt runde med start og mål inne på friidrettsbanen",
-      "Barnemaraton på ca. 750 meter for barn mellom 0 og 12 år med start på stadion"
+      "Halvmaraton og stafett har fem runder på 4,160 km i området rundt Skeisvatnet og i Haraldsvang, med start og mål inne på friidrettsstadionet. Stafettvekslingene skjer på stadion.",
+      "Den kontrollmålte 5 km-løypa går én runde i samme løype som halvmaraton og justeres til riktig lengde inne på stadion.",
+      "Barnemaraton er cirka 700 meter og går fra friidrettsstadionet langs fortauet i Haakonsvegen og tilbake til stadion."
     ],
-    "additional": "Barnemaraton starter kl. 11:30, 5 km mosjonsløp starter kl. 12:00, halvmaraton og stafett starter kl. 13:00. Løypa for 5 km er en runde i samme løype som halvmaraton, justert til riktig lengde inne på stadion. Tidligere utgaver har også hatt 5 km, stafett og barneløp.",
+    "additional": "Ved påmelding innen søndag 31. januar 2027 koster halvmaraton 300 kr og 5 km 200 kr. Fra 1. februar koster halvmaraton 400 kr og 5 km 300 kr. Stafetten koster 1000 kr per lag. Ordinær påmeldingsfrist er søndag 30. mai 2027 kl. 23:59, men det er mulig å melde seg på frem til løpsdagen. Fra 31. mai øker prisen med 100 kr per deltaker for halvmaraton og 5 km, og stafetten koster 1500 kr per lag etter 30. mai. Barnemaraton koster 100 kr helt frem til start.\n\nStartnumre deles ut fra HIL-kiosken på friidrettsstadionet fredag 4. juni mellom kl. 17:00 og 19:00. På løpsdagen deles de ut i eget telt på stadionet fra kl. 10:00 til 13:00.\n\nDet er drikkestasjon med vann, saft og cola ved østre port inn til friidrettsstadionet for alle løp, og også etter målpassering.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
     "supplied_fields": [],
     "is_series": false,
-    "max_description_relevance": 0.82,
+    "max_description_relevance": 0.9,
     "sources": [
       "https://live.eqtiming.com/84908#dashboard",
       "https://terminlista.kondis.no/arrangementer/haugesunds-avis-halvmaraton-2027-06-05"
@@ -28402,7 +27991,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "sondre_nordstrandslopet",
@@ -36469,7 +36058,8 @@
     "max_description_relevance": 0.05,
     "sources": [
       "https://live.eqtiming.com/84984#dashboard",
-      "https://www.sidespor.no/terminliste/hornindal-rundt"
+      "https://www.sidespor.no/terminliste/hornindal-rundt",
+      "https://itra.run/Races/RaceDetails/Hornindal.Rundt.Hornindal.Rundt/2027/122411"
     ],
     "consolidated_ids": [
       "60fda5ee-c000-45f6-a636-132ae5319d91"
@@ -37442,78 +37032,6 @@
     ],
     "consolidated_ids": [
       "c1cdf4df-8b83-4d64-8bc0-ae3163f46560"
-    ],
-    "supplied_ids": [],
-    "supplied_at": null,
-    "created_date": "20261104",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
-  },
-  {
-    "domain_name": "hornindal_rundt_hornindal",
-    "name": "Hornindal Rundt",
-    "type": "trail",
-    "type_local": "Trail/Fjelløp",
-    "race_dates": [
-      [
-        "20270710",
-        "20270710"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "confirmed",
-    "estimated_dates": false,
-    "start_time": "07:00",
-    "location": "Honndalshallen, Hornindal, Norge",
-    "latitude": 61.9770951,
-    "longitude": 6.519276,
-    "county": "Møre og Romsdal",
-    "nearest_city": "Ålesund",
-    "nearby_cities": [],
-    "distances": "[\"75\", \"38\"]",
-    "distance_m": [
-      75000,
-      38000
-    ],
-    "distance_keywords": [
-      "50 miles"
-    ],
-    "distance_verbose": "75 km, 38 km",
-    "organizer": null,
-    "contact": null,
-    "website": "https://hornindalrundt.no/",
-    "fb_link": "https://www.facebook.com/hornindalrundt/",
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": "https://hornindalrundt.no/about/",
-    "presumed_organizer_email": "post@hornindalrundt.no",
-    "website_emails_found": [
-      "post@hornindalrundt.no"
-    ],
-    "description": "Hornindal Rundt er et krevende ultrafjelløp som går gjennom spektakulær natur i Hornindal, omgitt av noen av Nordens flotteste fjell. Løpet strekker seg over 75 kilometer med 5600 høydemeter og inkluderer 20 fjellposter. Deltakerne får oppleve en tøff og variert trase med utsikt mot Jostedalsbreen, Sunnmørsalpene og havet, og utfordres både fysisk og mentalt i et av Norges mest krevende terrengløp.",
-    "course_highlights": [
-      "75 km ultraløp med 5600 høydemeter",
-      "20 fjellposter langs ruten",
-      "Utsikt mot Jostedalsbreen, Sunnmørsalpene og havet"
-    ],
-    "additional": "Start for 75 km ultraløpet er kl 07:00 fra Honndalshallen. Det er cut-off tider underveis for å ivareta sikkerheten, med første cut-off på Horndøla Bru og andre på Holskarsætra (post 13). Deltakere på 75 km løpet må ha obligatorisk utstyr i sekken, inkludert hodelykt, klær og mobiltelefon. For 75 km-løpet er start ved Honndalshallen kl. 07:00, og obligatorisk utstyr omfattar hovudlykt, klede og mobil. Starten for 38 km er ved Horndøla Bru kl. 11:00, med mål ved Honndalshallen. Løpsinformasjonen på nettstaden gjeld 2026; dato og detaljar for 2027 er ikkje stadfesta i dei tilgjengelege kjeldene.",
-    "images": [],
-    "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
-    "is_series": false,
-    "max_description_relevance": 0.88,
-    "sources": [
-      "https://itra.run/Races/RaceDetails/Hornindal.Rundt.Hornindal.Rundt/2027/122411"
-    ],
-    "consolidated_ids": [
-      "92eef816-6e58-4f43-9290-9a1ab6fb8192"
     ],
     "supplied_ids": [],
     "supplied_at": null,
@@ -40813,12 +40331,6 @@
         "distance": "Østmarka halvmaraton",
         "tiers": [
           {
-            "label": "tier_1",
-            "price": "332,50 kr",
-            "deadline": "20270101",
-            "description": "Dagsbillett SOLO Deltakere kr 332,50 + Adm. gebyr (25 NOK + 3%) -30%"
-          },
-          {
             "label": "tier_2",
             "price": "475 kr",
             "deadline": "20270729",
@@ -40862,7 +40374,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261104"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "perselopet_5_km_10_km_halvmaraton_3",
@@ -42123,32 +41635,7 @@
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
-    "price_tiers": [
-      {
-        "distance": "Turklasse",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "250 kr",
-            "deadline": "20270101",
-            "description": "Earlybird: 250,-"
-          }
-        ],
-        "late_fee": null
-      },
-      {
-        "distance": "Paxon Elite",
-        "tiers": [
-          {
-            "label": "tier_1",
-            "price": "250 kr",
-            "deadline": "20270101",
-            "description": "Earlybird: 250,-"
-          }
-        ],
-        "late_fee": null
-      }
-    ],
+    "price_tiers": [],
     "registration_close_date": null,
     "registration_url": "https://www.pyttaneopp.no/pamelding",
     "race_info_url": "https://www.pyttaneopp.no/lopet",
@@ -42183,7 +41670,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "hylja_vertikal_600",
@@ -58351,6 +57838,12 @@
         "source": "bot_enrichment",
         "kind": "bot_enrichment_released",
         "reason": "official_url_changed"
+      },
+      {
+        "at": "2027-01-02T09:06:35.178243+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
       }
     ],
     "origin_country": null,
@@ -59473,12 +58966,6 @@
         "distance": "6-timers Backyard Ultra",
         "tiers": [
           {
-            "label": "tier_1",
-            "price": "645 kr",
-            "deadline": "20270101",
-            "description": "645 kr frem til 01.01.2027"
-          },
-          {
             "label": "tier_2",
             "price": "745 kr",
             "deadline": "20270501",
@@ -59499,12 +58986,6 @@
       {
         "distance": "12-timers Backyard Ultra",
         "tiers": [
-          {
-            "label": "tier_1",
-            "price": "645 kr",
-            "deadline": "20270101",
-            "description": "645 kr frem til 01.01.2027"
-          },
           {
             "label": "tier_2",
             "price": "745 kr",
@@ -59559,7 +59040,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "nesaksla_opp_2027",
@@ -64344,8 +63825,8 @@
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
-    "registration_url": "https://eqtiming.no/event/2026/martincrossen-trail-run",
-    "race_info_url": "https://xn--rail-gra.spond.club/martincrossen_trail_run_2026",
+    "registration_url": null,
+    "race_info_url": null,
     "presumed_organizer_email": "post@roail.no",
     "website_emails_found": [
       "post@roail.no",
@@ -64378,7 +63859,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "ledlenser_nightrun_bergen",
@@ -64870,112 +64351,6 @@
     "content_changed_at": "20261217"
   },
   {
-    "domain_name": "sogne_morothon",
-    "name": "Søgne Morothon",
-    "type": "terrain",
-    "type_local": "Terreng",
-    "race_dates": [
-      [
-        "20271106",
-        "20271106"
-      ]
-    ],
-    "upcoming_dates": [],
-    "date_status": "estimated",
-    "estimated_dates": true,
-    "start_time": null,
-    "location": "Søgne",
-    "latitude": 58.0907773,
-    "longitude": 7.785741400000001,
-    "county": "Agder",
-    "nearest_city": "Kristiansand",
-    "nearby_cities": [
-      "Kristiansand"
-    ],
-    "distances": "[\"20\", \"10\"]",
-    "distance_m": [
-      20000,
-      10000
-    ],
-    "distance_keywords": [
-      "Half Marathon",
-      "10 km"
-    ],
-    "distance_verbose": "20 km, 10 km",
-    "organizer": null,
-    "contact": null,
-    "website": "https://www.morothon.no/",
-    "fb_link": null,
-    "ig_link": null,
-    "price_range": null,
-    "price_tiers": [],
-    "registration_close_date": null,
-    "registration_url": null,
-    "race_info_url": null,
-    "presumed_organizer_email": null,
-    "website_emails_found": [],
-    "description": "I 2024 tilbyr vi Langmoro 20 km og Kortmoro 10 km + barneløp. Start og mål er på den nye stadion i Søgne, og vi benytter samme løype som de siste årene. Løypene er godt merket, og du kan se nyeste løypekart på våre FB-sider.",
-    "course_highlights": [],
-    "additional": null,
-    "images": [
-      {
-        "number": 1,
-        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fsogne_morothon%2Fsogne_morothon_1.webp?alt=media",
-        "alt_text": "Barneløp i Søgne Morothon, med start på stadion. Mål-bue med sponsor."
-      },
-      {
-        "number": 2,
-        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fsogne_morothon%2Fsogne_morothon_2.webp?alt=media",
-        "alt_text": "Løpere på sti i Søgne Morothon-løp."
-      },
-      {
-        "number": 3,
-        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fsogne_morothon%2Fsogne_morothon_3.webp?alt=media",
-        "alt_text": "Løper drikker vann i Søgne Morothon, terrengløp med startnummer 733."
-      },
-      {
-        "number": 4,
-        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fsogne_morothon%2Fsogne_morothon_4.webp?alt=media",
-        "alt_text": "Søgne Morothon Classic plakat med dato, løyper og påmeldingsinformasjon."
-      }
-    ],
-    "supplied_images": false,
-    "organizer_submitted": true,
-    "supplied_fields": [
-      "county",
-      "description",
-      "distances",
-      "latitude",
-      "location",
-      "longitude",
-      "name",
-      "race_dates",
-      "type",
-      "website"
-    ],
-    "is_series": false,
-    "max_description_relevance": 0.0,
-    "sources": [
-      "https://live.eqtiming.com/79664#dashboard",
-      "https://terminlista.kondis.no/arrangementer/soegne-morothon-3",
-      "ranking_bridge",
-      "supplied"
-    ],
-    "consolidated_ids": [
-      "43af57ee-ec4e-4b7c-ae7d-06f1229af3ac"
-    ],
-    "supplied_ids": [
-      "298cf330-ee11-5e0e-9a6f-0da291697511"
-    ],
-    "supplied_at": "20261104",
-    "created_date": "20261114",
-    "editors_uid": [],
-    "pipeline_log": [],
-    "origin_country": null,
-    "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
-  },
-  {
     "domain_name": "fagerstrand_backyard_ultra_maraton",
     "name": "Fagerstrand Backyard Ultra Maraton",
     "type": "terrain",
@@ -65014,7 +64389,7 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": "https://tikkio.com/register/organizer",
-    "race_info_url": "https://tikkio.com/events/66081-fagerstrand-backyard-ultra-marathon-2026#main",
+    "race_info_url": null,
     "presumed_organizer_email": "dagligleder@fagerstrand.no",
     "website_emails_found": [
       "dagligleder@fagerstrand.no"
@@ -65025,7 +64400,7 @@
       "«Last man standing»-format med konkurranseavgjørelse etter 12 runder dersom flere fortsatt er med",
       "Start- og arrangementssted på Myklerud, Fagerstrand"
     ],
-    "additional": "Bankett for løpere og deres følge; bankettbilletter selges separat. Begrenset antall billetter er oppgitt for 2026.",
+    "additional": "Bankett for løpere og deres følge; bankettbilletter selges separat.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -65045,7 +64420,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "fedrelandet_backyard_lillestrom",
@@ -65340,7 +64715,7 @@
     "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Ålesund Vinterkarusell består av 5 løp gjennom vinteren, med start kl. 14.00 fra BestDrive i Fremmerholen hver andre lørdag fra november til mars. Det første løpet i vinterkarusellen 2025/2026 finner sted lørdag 8. november 2025. Deltakerne kan velge mellom to distanser på 5 og 10 km, som går i kontrollmålte løyper innover Brusdalen. 5 km-distansen har også en klasse for trimmere uten tidtaking, og det er lite biltrafikk på Gamle Brusdals veg.",
+    "description": "Ålesund Vinterkarusell består av 5 løp gjennom vinteren, med start kl. 14.00 fra BestDrive i Fremmerholen hver andre lørdag fra november til mars. Deltakerne kan velge mellom to distanser på 5 og 10 km, som går i kontrollmålte løyper innover Brusdalen. 5 km-distansen har også en klasse for trimmere uten tidtaking, og det er lite biltrafikk på Gamle Brusdals veg.",
     "course_highlights": [],
     "additional": null,
     "images": [
@@ -65375,13 +64750,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -65403,7 +64775,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "jessheim_vintermaraton",
@@ -65487,13 +64859,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -65783,13 +65152,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -66064,13 +65430,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -66168,8 +65531,8 @@
     "content_changed_at": "20261217"
   },
   {
-    "domain_name": "morothon_2027",
-    "name": "Morothon 2027",
+    "domain_name": "sogne_morothon",
+    "name": "Søgne Morothon",
     "type": "terrain",
     "type_local": "Terreng",
     "race_dates": [
@@ -66182,59 +65545,104 @@
     "date_status": "confirmed",
     "estimated_dates": false,
     "start_time": null,
-    "location": "Søgne, Kristiansand, Agder, Norge",
-    "latitude": 58.09329519999999,
-    "longitude": 7.783012299999999,
+    "location": "Søgne",
+    "latitude": 58.0907773,
+    "longitude": 7.785741400000001,
     "county": "Agder",
     "nearest_city": "Kristiansand",
     "nearby_cities": [
       "Kristiansand"
     ],
-    "distances": "[\"3.1\"]",
+    "distances": "[\"20\", \"10\"]",
     "distance_m": [
-      3100
+      20000,
+      10000
     ],
-    "distance_keywords": [],
-    "distance_verbose": "3.1 km",
+    "distance_keywords": [
+      "Half Marathon",
+      "10 km"
+    ],
+    "distance_verbose": "20 km, 10 km",
     "organizer": null,
     "contact": null,
-    "website": "https://www.morothon.no",
+    "website": "https://www.morothon.no/",
     "fb_link": null,
     "ig_link": null,
     "price_range": null,
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://www.morothon.no/om-morothon/",
+    "race_info_url": "https://www.morothon.no/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Morothon er et tradisjonsrikt terrengløp som arrangeres årlig i Søgne og har blitt en viktig begivenhet for både lokale og tilreisende løpere. Løpet byr på utfordrende løyper og en inkluderende atmosfære hvor alle som fullfører blir sett på som vinnere. Med distanser som Langmoro på 20 km, Kortmoro på 10 km og et barneløp, passer Morothon både mosjonister og eliteutøvere. Arrangementet har en lang historie siden 1992 og arrangeres i samarbeid mellom Søgne Friidrett og Søgne Skiklubb. Morothon er kjent som Sørlandets tøffeste terrengløp og en feiring av fellesskap, utholdenhet og glede.",
-    "course_highlights": [
-      "Terrengløp med krevende løyper i skog og mark",
-      "Langmoro 20 km og Kortmoro 10 km distanser",
-      "Start og mål sentralt i Søgne med historisk preg"
+    "description": "Søgne Morothon er et terrengløp ved Søgne stadion. Løpet har Langmoro 20 km, Kortmoro 10 km, Juniormoro 3 km og barneløp. Hovedstarten for 10 og 20 km er kl. 10.00, og løypene er godt merket.",
+    "course_highlights": [],
+    "additional": null,
+    "images": [
+      {
+        "number": 1,
+        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fsogne_morothon%2Fsogne_morothon_1.webp?alt=media",
+        "alt_text": "Barneløp i Søgne Morothon, med start på stadion. Mål-bue med sponsor."
+      },
+      {
+        "number": 2,
+        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fsogne_morothon%2Fsogne_morothon_2.webp?alt=media",
+        "alt_text": "Løpere på sti i Søgne Morothon-løp."
+      },
+      {
+        "number": 3,
+        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fsogne_morothon%2Fsogne_morothon_3.webp?alt=media",
+        "alt_text": "Løper drikker vann i Søgne Morothon, terrengløp med startnummer 733."
+      },
+      {
+        "number": 4,
+        "firebase_url": "https://firebasestorage.googleapis.com/v0/b/aggregatory-440306.firebasestorage.app/o/race-images%2Fno%2Fsogne_morothon%2Fsogne_morothon_4.webp?alt=media",
+        "alt_text": "Søgne Morothon Classic plakat med dato, løyper og påmeldingsinformasjon."
+      }
     ],
-    "additional": "Yngste deltakere løper gratis. Tidligere var løypene umerkede og krevde kreativ navigasjon. Deltakerrekorden er rundt 400 løpere. Arrangert i samarbeid mellom Søgne Friidrett og Søgne Skiklubb.",
-    "images": [],
     "supplied_images": false,
-    "organizer_submitted": false,
-    "supplied_fields": [],
+    "organizer_submitted": true,
+    "supplied_fields": [
+      "county",
+      "description",
+      "distances",
+      "latitude",
+      "location",
+      "longitude",
+      "name",
+      "race_dates",
+      "type",
+      "website"
+    ],
     "is_series": false,
-    "max_description_relevance": 0.0,
+    "max_description_relevance": 0.9,
     "sources": [
+      "https://live.eqtiming.com/79664#dashboard",
+      "https://terminlista.kondis.no/arrangementer/soegne-morothon-3",
+      "ranking_bridge",
+      "supplied",
       "https://live.eqtiming.com/84737#dashboard"
     ],
     "consolidated_ids": [
-      "31686977-7d08-47f3-ac8b-9165816f3bbd"
+      "43af57ee-ec4e-4b7c-ae7d-06f1229af3ac"
     ],
-    "supplied_ids": [],
-    "supplied_at": null,
+    "supplied_ids": [
+      "298cf330-ee11-5e0e-9a6f-0da291697511"
+    ],
+    "supplied_at": "20261104",
     "created_date": "20261114",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-01T20:57:33.578749+00:00",
+        "source": "bot_session",
+        "kind": "manual_date_correction",
+        "reason": "Corrected underlying date from 2027-11-06 to 2027-11-13; see docs/AUTONOMOUS_DECISIONS.md"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261114"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "vinterkarusellen_romerike_2_lop_sorum",
@@ -66618,7 +66026,7 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": "11:15",
-    "location": "Fjellveien ovenfor Vareggs klubbhus, Bergen",
+    "location": "Damen (Fjellveien ovenfor Vareggs klubbhus)",
     "latitude": 60.3998271,
     "longitude": 5.3314776,
     "county": "Vestland",
@@ -66675,13 +66083,10 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -66702,7 +66107,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "vintarkarusell_eikanger_lop_2",
@@ -66776,13 +66181,10 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -66803,7 +66205,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "kristiansund_backyard_ultra",
@@ -66876,13 +66278,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -67077,13 +66476,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -67149,13 +66545,13 @@
     "race_info_url": "https://www.ostmarkatrail.no/hodelyktlopet/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Hodelyktløpet er et teknisk krevende terrengløp på ca. 12 km i Østmarka, arrangert av Østmarka Trail Challenge. Løypa går hovedsakelig på blå- og rødmerkede stier og har rundt 400 høydemeter. Løpet går på kveldstid med start kl. 19.30, så hodelykt er nødvendig. Start og mål er ved inngangen mot Østmarkaporten på Skullerud. Utgaven i 2026 gikk torsdag 19. november og var fulltegnet.",
+    "description": "Hodelyktløpet er et teknisk krevende terrengløp på ca. 12 km i Østmarka, arrangert av Østmarka Trail Challenge. Løypa går hovedsakelig på blå- og rødmerkede stier og har rundt 400 høydemeter. Løpet går på kveldstid med start kl. 19.30, så hodelykt er nødvendig. Start og mål er ved inngangen mot Østmarkaporten på Skullerud.",
     "course_highlights": [
       "Ca. 12 km og 400 høydemeter på blå- og rødmerkede stier",
       "Kveldsløp med hodelykt, start kl. 19.30",
       "Start og mål ved Østmarkaporten på Skullerud"
     ],
-    "additional": "I 2026 kostet startplassen 300 kr. Løypa er også merket med refleks, og arrangøren legger ut gpx-fil og Strava-rute. Datoen for 2027 er ikke annonsert ennå.",
+    "additional": "Løypa er også merket med refleks, og arrangøren legger ut gpx-fil og Strava-rute. Datoen for 2027 er ikke annonsert ennå.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -67175,7 +66571,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "bislett_24_hour_indoor",
@@ -67335,7 +66731,7 @@
     "race_info_url": "https://bergencidermarathon.no/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Bergen Cider Marathon er et konseptløp i Bergen inspirert av Marathon du Médoc, som samler løping, Bergen og sider. Løpet ble arrangert for første gang i 2026 av løpevenner i og rundt foreningen Spreking. Løypa starter ved Oasen og går gjennom Fyllingsdalstunnelen, verdens lengste tunnel bygget for gående og syklende, inn mot sentrum og tre runder rundt Store Lungegårdsvannet før retur. På helmaraton løper du alt to ganger og kommer gjennom tunnelen fire ganger.",
+    "description": "Bergen Cider Marathon er et konseptløp i Bergen inspirert av Marathon du Médoc, som samler løping, Bergen og sider. Løypa starter ved Oasen og går gjennom Fyllingsdalstunnelen, verdens lengste tunnel bygget for gående og syklende, inn mot sentrum og tre runder rundt Store Lungegårdsvannet før retur. På helmaraton løper du alt to ganger og kommer gjennom tunnelen fire ganger.",
     "course_highlights": [
       "Halvmaraton og helmaraton på kontrollmålt løype",
       "Gjennom Fyllingsdalstunnelen og rundt Store Lungegårdsvannet",
@@ -67368,7 +66764,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "lordagsmila",
@@ -67560,7 +66956,7 @@
       "Heat seedet etter forventet sluttid",
       "Barneløp på 600 m og 1000 m"
     ],
-    "additional": "Man kan melde seg på enkeltløp eller hele karusellen via EQ Timing. Påmelding til hele karusellen er billigst, gir deltakelse i trekningen av premier under Trønderjogg og er åpen til og med det tredje løpet. I 2026 startet første heat kl. 11:30. Hele karusellen 2026/27 kostet fra 200 kr og enkeltløp fra 100 kr.",
+    "additional": "Man kan melde seg på enkeltløp eller hele karusellen via EQ Timing. Påmelding til hele karusellen er billigst, gir deltakelse i trekningen av premier under Trønderjogg og er åpen til og med det tredje løpet. Hele karusellen 2026/27 kostet fra 200 kr og enkeltløp fra 100 kr.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -67581,7 +66977,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "i_heiane_odderoya_opp",
@@ -67778,7 +67174,7 @@
       "Start og mål ved AdO Arena i Bergen",
       "Fjerde og siste løp i Kvalømilen 2027"
     ],
-    "additional": "Kvalømilen 2027 har fire løp: 13. mars, 29. mai, 21. august og 20. november. Alle fire løp koster 599 kr ut 2026 og deretter 699 kr.",
+    "additional": "Kvalømilen 2027 har fire løp: 13. mars, 29. mai, 21. august og 20. november.",
     "images": [],
     "supplied_images": false,
     "organizer_submitted": false,
@@ -67812,7 +67208,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "5_km_sport_glexe",
@@ -67872,13 +67268,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -67969,13 +67362,10 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -68080,13 +67470,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -68253,7 +67640,14 @@
     "supplied_at": null,
     "created_date": "20261129",
     "editors_uid": [],
-    "pipeline_log": [],
+    "pipeline_log": [
+      {
+        "at": "2027-01-02T09:06:38.907128+00:00",
+        "source": "bot_enrichment",
+        "kind": "bot_enrichment_released",
+        "reason": "official_content_changed"
+      }
+    ],
     "origin_country": null,
     "nearby_foreign_cities": null,
     "content_changed_at": "20261217"
@@ -68273,7 +67667,7 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": null,
-    "location": "Geiteryggen lufthavn, Skien",
+    "location": "Geiteryggen Lufthavn",
     "latitude": 59.1843216,
     "longitude": 9.5698666,
     "county": "Telemark",
@@ -68298,10 +67692,10 @@
     "price_tiers": [],
     "registration_close_date": null,
     "registration_url": null,
-    "race_info_url": "https://telemark.bedriftsidretten.no/events/p/1000148472/geiteryggen-loepet-2026",
+    "race_info_url": null,
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Geiteryggen-løpet er et kveldsløp på Geiteryggen lufthavn i Skien med lysshow og fakler langs løypa. Løpet har fellesstart på 5 km og 10 km. Over 1500 deltakere var med i 2026, og mange stiller sammen med venner og kolleger.",
+    "description": "Geiteryggen-løpet er et kveldsløp på Geiteryggen lufthavn i Skien med lysshow og fakler langs løypa. Løpet har fellesstart på 5 km og 10 km.",
     "course_highlights": [
       "Kveldsløp på flyplassområdet på Geiteryggen",
       "Lysshow og fakler",
@@ -68335,13 +67729,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -68370,7 +67761,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "adventslopet",
@@ -68432,13 +67823,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -68675,13 +68063,10 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -68788,7 +68173,7 @@
   },
   {
     "domain_name": "perselopet_5_km_10_km_advent_2026",
-    "name": "Perseløpet 5 km, 10 km advent 2026",
+    "name": "Perseløpet 5 km, 10 km advent",
     "type": "road",
     "type_local": "Landevei",
     "race_dates": [
@@ -68858,7 +68243,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "necon_vinterkarusell_27_28_lop_3_29_nov",
@@ -69013,13 +68398,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -69041,7 +68423,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "samnanger_vinterkarusell_2_lop",
@@ -69137,9 +68519,9 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": "14:00",
-    "location": "Hareid klubbhus, Hareid",
-    "latitude": 62.3717009,
-    "longitude": 6.0287332,
+    "location": "Hareid klubbhus",
+    "latitude": 62.3537207,
+    "longitude": 6.074674700000001,
     "county": "Møre og Romsdal",
     "nearest_city": "Ålesund",
     "nearby_cities": [
@@ -69197,13 +68579,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -69225,7 +68604,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "bergen_advents_maraton",
@@ -69497,7 +68876,7 @@
     "race_info_url": "https://www.lorenskogfil.no/vinterkarusellen/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Løpet på Løvenstad er 3. løp i Vinterkarusellen på Romerike 2026-2027, den 54. utgaven av karusellen som Lørenskog Friidrettslag inviterer til. Løpet gikk klokken 14.30 og ble arrangert av Romerike Runners Team. Distansen er et motbakkeløp på 2,2 km. Karusellen består av ni løp fra oktober til mars, med premie til alle som fullfører fem løp.",
+    "description": "Løpet på Løvenstad er 3. løp i Vinterkarusellen på Romerike 2026-2027, den 54. utgaven av karusellen som Lørenskog Friidrettslag inviterer til. Distansen er et motbakkeløp på 2,2 km. Karusellen består av ni løp fra oktober til mars, med premie til alle som fullfører fem løp.",
     "course_highlights": [
       "Motbakkeløp på 2,2 km",
       "Del av Vinterkarusellen på Romerike med ni løp",
@@ -69523,7 +68902,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "borredalen_rundt_julelopet",
@@ -69568,7 +68947,7 @@
     "race_info_url": "https://www.borredalen.com",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Juleløpet er sesongavslutningen i Borredalen Rundt i Fredrikstad, en løpstradisjon som går tilbake til 1962. Borredalen Rundt har løp gjennom sesongen fra våren til oktober, og juleløpet går en lørdag i desember. I 2026 gikk juleløpet lørdag 5. desember klokken 12.00 som løp nummer 31 i sesongen. Distansen er 5,6 km, med samme startsted som de vanlige løpene i Borredalen Rundt.",
+    "description": "Juleløpet er sesongavslutningen i Borredalen Rundt i Fredrikstad, en løpstradisjon som går tilbake til 1962. Borredalen Rundt har løp gjennom sesongen fra våren til oktober, og juleløpet går en lørdag i desember. Distansen er 5,6 km, med samme startsted som de vanlige løpene i Borredalen Rundt.",
     "course_highlights": [
       "Juleløp på 5,6 km i Borredalen",
       "Tradisjon siden 1962",
@@ -69601,7 +68980,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261217"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "advenstlop_gled_en_som_gruer_seg_til_jul",
@@ -69911,13 +69290,10 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -69939,7 +69315,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "bunkersen_jule_3km",
@@ -70099,14 +69475,12 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": "13:00",
-    "location": "BestDrive, Fremmerholen, Ålesund",
-    "latitude": 62.4660459,
-    "longitude": 6.378731399999999,
-    "county": "Møre og Romsdal",
-    "nearest_city": "Ålesund",
-    "nearby_cities": [
-      "Ålesund"
-    ],
+    "location": "BestDrive i Fremmerholen",
+    "latitude": 60.47202399999999,
+    "longitude": 8.468945999999999,
+    "county": "Buskerud",
+    "nearest_city": "Drammen",
+    "nearby_cities": [],
     "distances": "[\"10\", \"5\"]",
     "distance_m": [
       10000,
@@ -70168,13 +69542,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -70203,7 +69574,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261228"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "vinterkarusellen_lop_3",
@@ -70280,13 +69651,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -70356,7 +69724,7 @@
     "race_info_url": "https://innlandet.bedriftsidretten.no/events/p/1000180889/hamarkarusellen-vinter---loep-3-av-6-(-juleloepet)",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Hamarkarusellen Vinter er vinterutgaven av Hamarkarusellen, hvor alle løp går på samme 5 kilometer løype på belyste gang- og sykkelveier i Prestrudområdet på Hamar. Arrangementet ønsker alle ambisjoner hjertelig velkommen, enten du går eller løper, med eller uten tid, og det er en ypperlig anledning til å bruke som testløp. Det er totalt 6 løp i løpet av vinteren, så ta med deg løpesko og bli med på moroa!",
+    "description": "Hamarkarusellen Vinter er en løpsserie for alle med seks løp fra oktober til mars, arrangert av Bedriftsidretten i Innlandet. Løp 3 er juleløpet, og deltakerne oppfordres til å ta på seg nisselue. Alle løpene går i den samme 5 km-løypa med start og mål ved Prestrudhallen i Hamar. Du kan løpe hele veien, jogge, gå eller kombinere.",
     "course_highlights": [
       "Juleløpet med pepperkaker og saft i mål",
       "Samme 5 km-løype hver gang",
@@ -70390,13 +69758,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -70431,7 +69796,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "adventsmila_kjolnes",
@@ -70496,13 +69861,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -70754,13 +70116,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -70857,13 +70216,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -71029,13 +70385,10 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -71226,7 +70579,7 @@
     "race_info_url": "https://ksfartogspenning.com/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Søndagsløpet i Sarpsborg er et gratis mosjonsløp i Kalnesskogen som har pågått siden 2014. I romjulen arrangeres juleløp i gul løype, som er 7,05 km og middels hard og ikke spesielt teknisk krevende. Underlaget varierer, men for det meste foregår løpene i skogsterreng, og de passer for alle uansett nivå. Juleløpet på julaften går i gul løype vanlig vei og starter kl. 11:00, mens årets siste søndagsløp søndag 27. desember går i gul løype motsatt vei og starter kl. 13:00.",
+    "description": "Søndagsløpet i Sarpsborg er et gratis mosjonsløp i Kalnesskogen som har pågått siden 2014. I romjulen arrangeres juleløp i gul løype, som er 7,05 km og middels hard og ikke spesielt teknisk krevende. Underlaget varierer, men for det meste foregår løpene i skogsterreng, og de passer for alle uansett nivå.",
     "course_highlights": [
       "Gul løype på 7,05 km i Kalnesskogen",
       "Middels hard og lite teknisk krevende løype",
@@ -71253,7 +70606,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261229"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "samnanger_romjulshalvmaraton",
@@ -71511,13 +70864,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -71563,9 +70913,9 @@
     "date_status": "estimated",
     "estimated_dates": true,
     "start_time": "10:00",
-    "location": "Löplabbet Sandvika, Kinoveien 12, Sandvika",
-    "latitude": 59.8899763,
-    "longitude": 10.5229819,
+    "location": "Sandvika",
+    "latitude": 59.8909053,
+    "longitude": 10.5277867,
     "county": "Akershus",
     "nearest_city": "Oslo",
     "nearby_cities": [
@@ -71598,7 +70948,7 @@
       "Løypa går stort sett parallelt med jernbanen",
       "Umerket løype uten drikkestasjoner"
     ],
-    "additional": "Løpet går alltid mellom Löplabbets butikker i Sandvika (Kinoveien 12) og på Ski (Ski storsenter, 3. etasje). Vi løper parallelt med jernbanen stort sett hele tiden. Løypa blir ikke merket.\n\nDet koster 150 kr å delta, og pengene går til Kirkens Bymisjon. Pengene refunderes ikke hvis du uteblir på løpsdagen.\n\nAlle kan sette fra seg en bag eller sekk i Sandvika som blir fraktet til Löplabbet Ski. Hvis du må bryte løpet, kommer du til baggen med kollektivtransport. Det finnes ingen hentetjeneste for løpere som bryter.\n\nLøperne er selv ansvarlige for å ta med næring og drikke, da det ikke er drikkestasjoner underveis. Deltakerne er ansvarlige for egen sikkerhet og må respektere trafikkreglene og vise hensyn til andre trafikanter.\n\nI 2026 gikk løpet 28. desember med fellesstart kl. 10:00. Trege løpere kunne starte kl. 09:00.",
+    "additional": "Løpet går alltid mellom Löplabbets butikker i Sandvika (Kinoveien 12) og på Ski (Ski storsenter, 3. etasje). Vi løper parallelt med jernbanen stort sett hele tiden. Løypa blir ikke merket.\n\nDet koster 150 kr å delta, og pengene går til Kirkens Bymisjon. Pengene refunderes ikke hvis du uteblir på løpsdagen.\n\nAlle kan sette fra seg en bag eller sekk i Sandvika som blir fraktet til Löplabbet Ski. Hvis du må bryte løpet, kommer du til baggen med kollektivtransport. Det finnes ingen hentetjeneste for løpere som bryter.\n\nLøperne er selv ansvarlige for å ta med næring og drikke, da det ikke er drikkestasjoner underveis. Deltakerne er ansvarlige for egen sikkerhet og må respektere trafikkreglene og vise hensyn til andre trafikanter.\n\nTrege løpere kunne starte kl. 09:00.",
     "images": [
       {
         "number": 1,
@@ -71626,13 +70976,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -71654,7 +71001,7 @@
     "pipeline_log": [],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20261230"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "nyttarslopet_i_egersund",
@@ -71973,7 +71320,7 @@
     "race_info_url": "https://www.varegg.no/nyheter/romjulslopet---jansens-jaktstart",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Romjulsløpet Jaktstart har fleksibel start i Fjellveien ved \"Damen\" tirsdag 31. desember mellom klokken 10:30 - 11:00. Start og mål er i Fjellveien ovenfor Vareggs klubbhus, hvor brikke må hentes før start. Løypen går fra Fjellveien, forbi BKK sin stasjon, over marken til Permisjonsstien, og ned til vannet øverst i Munkebotn, med mulighet for en ekstra runde opp til Stoltzen før returen til start.",
+    "description": "Romjulsløpet - Jansens Jaktstart er et terrengløp i fjellene over Bergen sentrum, arrangert av Varegg Fleridrett. Start og mål er i Fjellveien ved «Damen», like ovenfor Vareggs klubbhus. Løypa går over tre høyder, Sandviksbatteriet, Sandviksfjellet og Fløyen, med til sammen omtrent 400 høydemeter. Underlaget er variert med stier, skog og grus. Løpet arrangeres 31. desember.",
     "course_highlights": [
       "Omtrent 400 høydemeter",
       "Over Sandviksbatteriet, Sandviksfjellet og Fløyen",
@@ -72006,13 +71353,10 @@
     "organizer_submitted": true,
     "supplied_fields": [
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -72041,7 +71385,7 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   },
   {
     "domain_name": "nyttarslopet_trondheim",
@@ -72301,13 +71645,13 @@
     "race_info_url": "https://nyttarstrimmen.no/",
     "presumed_organizer_email": null,
     "website_emails_found": [],
-    "description": "Nyttårstrimmen er et mosjonsløp på 10 km som passer for alle løpere. Dette løpet har lange tradisjoner og er Norges eldste nålevende mosjonsløp, arrangert hver nyttårsaften siden 1975. I år feirer vi 50-årsjubileum for Nyttårstrimmen, som tiltrekker seg hundrevis av deltakere i Grenland. Deltakerne kan forvente en variert og morsom opplevelse, til tross for utfordringer som snø og værforhold.",
+    "description": "Nyttårstrimmen er et mosjonsløp på 10 km i Grenland med start i Porsgrunn og mål i Skien. Det passer for alle løpere og er Norges eldste nålevende mosjonsløp. Trimklassen har fri start fra kl. 12.00, og fellesstarten med tidtaking er kl. 13.00.",
     "course_highlights": [
       "Fra SpareBank 1 Sør-Norge i Storgata 117 i Porsgrunn til Arkaden i Skien sentrum",
       "Godkjent 10 km distanse med relativt liten kupering",
       "Asfalt fra start til mål, med mulighet for snø"
     ],
-    "additional": "Påmeldingen stenger 31. desember kl. 12.45. Fra 1. november koster det 310 kr for aktive, 220 kr for trimklassen og 800 kr for familie, alle priser med tillegg for lisens. Trimklassen er uten tidtaking og rangering og er åpen for alle aldersgrupper; yngste klasse med tidtaking er 13 år.\n\nStartnummer deles ut utenfor Sport 1 Skien på Arkaden tirsdag 29. desember og onsdag 30. desember fra kl. 15.00 til 20.00, og på løpsdagen fra kl. 10.00 til 13.00 i SpareBank 1 Sør-Norge, Storgata 117 i Porsgrunn.\n\nAlle som fullfører Nyttårstrimmen 2026 får deltakermedalje. De tre beste kvinnene og mennene får pengepremier og gavepremier fra Sport 1 Skien på Arkaden. Sport 1 Skien trekker også ut ti par Hoka Clifton 11, og Sprek Down Town trekker ut ti gavekort på tre måneders gratis trening.\n\nDet går gratis buss for løpere fra Landmannstorget i Skien til Porsgrunn kl. 11.15 og 12.00. Tørt tøy kan transporteres til mål i en merket plastpose eller sekk, som legges i bilen ved start. Det er toalett ved start i Porsgrunn.",
+    "additional": "Påmeldingen stenger 31. desember kl. 12.45. Fra 1. november koster det 310 kr for aktive, 220 kr for trimklassen og 800 kr for familie, alle priser med tillegg for lisens. Trimklassen er uten tidtaking og rangering og er åpen for alle aldersgrupper; yngste klasse med tidtaking er 13 år.\n\n\nDe tre beste kvinnene og mennene får pengepremier og gavepremier fra Sport 1 Skien på Arkaden. Sport 1 Skien trekker også ut ti par Hoka Clifton 11, og Sprek Down Town trekker ut ti gavekort på tre måneders gratis trening.\n\nDet går gratis buss for løpere fra Landmannstorget i Skien til Porsgrunn kl. 11.15 og 12.00. Tørt tøy kan transporteres til mål i en merket plastpose eller sekk, som legges i bilen ved start. Det er toalett ved start i Porsgrunn.",
     "images": [
       {
         "number": 1,
@@ -72330,13 +71674,10 @@
     "supplied_fields": [
       "contact",
       "county",
-      "description",
       "distances",
       "latitude",
       "location",
       "longitude",
-      "name",
-      "race_dates",
       "type",
       "website"
     ],
@@ -72367,6 +71708,6 @@
     ],
     "origin_country": null,
     "nearby_foreign_cities": null,
-    "content_changed_at": "20270101"
+    "content_changed_at": "20270102"
   }
 ]
