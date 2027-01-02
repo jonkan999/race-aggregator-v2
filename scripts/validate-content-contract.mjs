@@ -11,6 +11,7 @@ import { fileURLToPath } from 'node:url';
 import yaml from 'js-yaml';
 import { getActiveMarketCode, resolveCountriesRoot } from './lib/market-config.mjs';
 import { transliterateForSlug } from '../src/lib/slugifyShared.js';
+import { qualifiedCitiesEntriesFromParsed } from '../src/lib/qualifiedCitiesParse.js';
 
 const repoRoot = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const countriesDir = resolveCountriesRoot(repoRoot);
@@ -111,9 +112,10 @@ function validateBeQualifiedCities(countryDir) {
   const filePath = path.join(countryDir, 'qualified_cities.yaml');
   if (!fs.existsSync(filePath)) return [];
 
-  const entries = yaml.load(fs.readFileSync(filePath, 'utf8'));
-  if (!Array.isArray(entries)) {
-    return [`be: qualified_cities.yaml must be an array`];
+  const parsed = yaml.load(fs.readFileSync(filePath, 'utf8'));
+  const entries = qualifiedCitiesEntriesFromParsed(parsed);
+  if (entries.length === 0) {
+    return [`be: qualified_cities.yaml must contain a cities array`];
   }
 
   const problems = [];

@@ -14,11 +14,21 @@ const outPath = path.join(repoRoot, 'config', 'redirects', 'en-unpaired-category
 const countriesDir = path.join(repoRoot, 'data', 'countries');
 
 function listMarketCodes() {
+  const requested = String(process.env.MARKET_CODE ?? '').trim().toLowerCase();
+  if (requested) return [requested];
   return fs
     .readdirSync(countriesDir, { withFileTypes: true })
     .filter((entry) => entry.isDirectory() && entry.name !== 'int')
     .map((entry) => entry.name)
     .sort();
+}
+
+function mergeMarketRedirects(existingRedirects, nextRedirects, market) {
+  if (!market) return nextRedirects;
+  const kept = (Array.isArray(existingRedirects) ? existingRedirects : []).filter(
+    (redirect) => String(redirect.market ?? '').toLowerCase() !== market,
+  );
+  return [...kept, ...nextRedirects];
 }
 
 export async function buildEnUnpairedCategoryRedirectConfig(markets = listMarketCodes()) {
@@ -43,7 +53,12 @@ export async function buildEnUnpairedCategoryRedirectConfig(markets = listMarket
 }
 
 async function main() {
+  const market = String(process.env.MARKET_CODE ?? '').trim().toLowerCase();
   const config = await buildEnUnpairedCategoryRedirectConfig();
+  if (market && fs.existsSync(outPath)) {
+    const existing = JSON.parse(fs.readFileSync(outPath, 'utf8'));
+    config.redirects = mergeMarketRedirects(existing.redirects, config.redirects, market);
+  }
   const next = `${JSON.stringify(config, null, 2)}\n`;
   fs.writeFileSync(outPath, next, 'utf8');
   console.log(

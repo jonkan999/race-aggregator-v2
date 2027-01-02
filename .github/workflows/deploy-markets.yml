@@ -152,6 +152,10 @@ jobs:
         if: ${{ matrix.configured }}
         run: vercel pull --yes --environment=production --token="$VERCEL_TOKEN"
 
+      - name: Refresh generated calendar redirects
+        if: ${{ matrix.configured }}
+        run: npm run sync:generated-redirects
+
       - name: Merge durable Vercel redirects
         if: ${{ matrix.configured }}
         run: node ./scripts/merge-vercel-redirects.mjs

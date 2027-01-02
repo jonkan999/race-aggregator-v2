@@ -14,11 +14,21 @@ const outPath = path.join(repoRoot, 'config', 'redirects', 'region-city-overlap.
 const countriesDir = path.join(repoRoot, 'data', 'countries');
 
 function listMarketCodes() {
+  const requested = String(process.env.MARKET_CODE ?? '').trim().toLowerCase();
+  if (requested) return [requested];
   return fs
     .readdirSync(countriesDir, { withFileTypes: true })
     .filter((entry) => entry.isDirectory() && entry.name !== 'int')
     .map((entry) => entry.name)
     .sort();
+}
+
+function mergeMarketRedirects(existingRedirects, nextRedirects, market) {
+  if (!market) return nextRedirects;
+  const kept = (Array.isArray(existingRedirects) ? existingRedirects : []).filter(
+    (redirect) => String(redirect.market ?? '').toLowerCase() !== market,
+  );
+  return [...kept, ...nextRedirects];
 }
 
 async function redirectsForMarket(market) {
@@ -51,7 +61,12 @@ export async function buildRegionCityOverlapConfig(markets = listMarketCodes()) 
 }
 
 async function main() {
+  const market = String(process.env.MARKET_CODE ?? '').trim().toLowerCase();
   const config = await buildRegionCityOverlapConfig();
+  if (market && fs.existsSync(outPath)) {
+    const existing = JSON.parse(fs.readFileSync(outPath, 'utf8'));
+    config.redirects = mergeMarketRedirects(existing.redirects, config.redirects, market);
+  }
   const next = `${JSON.stringify(config, null, 2)}\n`;
   const existing = fs.existsSync(outPath) ? fs.readFileSync(outPath, 'utf8') : null;
   if (existing !== next) {

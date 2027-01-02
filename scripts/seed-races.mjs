@@ -10,6 +10,7 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { getNativeLocaleForCountry, resolveCountriesRoot, resolveCountryArg } from './lib/market-config.mjs';
 import { raceColumns, raceTranslations } from './lib/race-rows.mjs';
+import { slimPagePayload } from '../src/lib/raceListRpcContract.js';
 import { loadSeedState, planSeed, saveSeedState, SEED_STATE_VERSION, seedStatePath } from './lib/seed-plan.mjs';
 import { loadUnpublishedSlugs } from './lib/unpublished-slugs.mjs';
 
@@ -24,7 +25,8 @@ const country = resolveCountryArg(positional[0]);
 const nativeLocale = getNativeLocaleForCountry(root, country);
 const replaceExisting = flags.has('--replace');
 const forceAll = flags.has('--force') || replaceExisting;
-const BATCH_SIZE = 100;
+const BATCH_SIZE = 25;
+const UPSERT_RETRY_LIMIT = 4;
 const showHelp = flags.has('--help') || flags.has('-h');
 
 if (showHelp) {
@@ -66,7 +68,7 @@ function racePayload(race) {
   return {
     country_code: country,
     ...raceColumns(race),
-    payload: race,
+    payload: slimPagePayload(race),
     published: !unpublishedSlugs.has(race.domain_name),
     updated_at: new Date().toISOString(),
   };
@@ -92,11 +94,41 @@ async function loadDbPublishedByDomain() {
   return byDomain;
 }
 
+function isRetryableSeedError(error) {
+  const message = String(error?.message ?? error ?? '').toLowerCase();
+  const code = String(error?.code ?? '');
+  return (
+    code === '57014' ||
+    message.includes('statement timeout') ||
+    message.includes('canceling statement') ||
+    message.includes('timeout') ||
+    message.includes('fetch failed')
+  );
+}
+
+async function withSeedRetry(label, operation) {
+  let lastError;
+  for (let attempt = 1; attempt <= UPSERT_RETRY_LIMIT; attempt += 1) {
+    try {
+      return await operation();
+    } catch (error) {
+      lastError = error;
+      if (!isRetryableSeedError(error) || attempt === UPSERT_RETRY_LIMIT) throw error;
+      const waitMs = 1000 * 2 ** (attempt - 1);
+      console.warn(`${label} failed (${error.message ?? error}); retry ${attempt}/${UPSERT_RETRY_LIMIT} in ${waitMs}ms`);
+      await new Promise((resolve) => setTimeout(resolve, waitMs));
+    }
+  }
+  throw lastError;
+}
+
 async function writeBatch(batch, intByDomain) {
-  const { data: upserted, error: upErr } = await sb
-    .from('races')
-    .upsert(batch.map(racePayload), { onConflict: 'country_code,domain_name' })
-    .select('id, domain_name');
+  const { data: upserted, error: upErr } = await withSeedRetry('race upsert', () =>
+    sb
+      .from('races')
+      .upsert(batch.map(racePayload), { onConflict: 'country_code,domain_name' })
+      .select('id, domain_name'),
+  );
   if (upErr) throw upErr;
   const idByDomain = new Map((upserted ?? []).map((row) => [row.domain_name, row.id]));
   const missing = batch.filter((race) => !idByDomain.has(race.domain_name));
@@ -111,7 +143,9 @@ async function writeBatch(batch, intByDomain) {
     if (en) enRows.push({ race_id: raceId, ...en });
   }
 
-  const { error: svErr } = await sb.from('race_translations').upsert(nativeRows, { onConflict: 'race_id,locale' });
+  const { error: svErr } = await withSeedRetry('native translation upsert', () =>
+    sb.from('race_translations').upsert(nativeRows, { onConflict: 'race_id,locale' }),
+  );
   if (svErr) throw svErr;
 
   if (nativeLocale !== 'sv') {
@@ -124,7 +158,9 @@ async function writeBatch(batch, intByDomain) {
   }
 
   if (enRows.length > 0) {
-    const { error: enErr } = await sb.from('race_translations').upsert(enRows, { onConflict: 'race_id,locale' });
+    const { error: enErr } = await withSeedRetry('english translation upsert', () =>
+      sb.from('race_translations').upsert(enRows, { onConflict: 'race_id,locale' }),
+    );
     if (enErr) throw enErr;
   }
 }
