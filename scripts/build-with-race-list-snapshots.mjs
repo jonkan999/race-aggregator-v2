@@ -46,6 +46,22 @@ function hideEnglishMirrorPagesForBuild(marketCode) {
   };
 }
 
+function runNpmScript(scriptName, extraEnv = {}) {
+  return new Promise((resolve, reject) => {
+    const child = spawn('npm', ['run', scriptName], {
+      cwd: root,
+      stdio: 'inherit',
+      env: { ...process.env, ...extraEnv },
+    });
+
+    child.on('exit', (code) => {
+      if (code === 0) resolve();
+      else reject(new Error(`npm run ${scriptName} exited with code ${code ?? 1}`));
+    });
+    child.on('error', reject);
+  });
+}
+
 function runAstroBuild(extraEnv = {}) {
   return new Promise((resolve, reject) => {
     const child = spawn(process.execPath, ['./node_modules/astro/astro.js', 'build'], {
@@ -74,6 +90,17 @@ async function main() {
   try {
     await runNodeScript('./scripts/export-race-list-snapshots.mjs', process.argv.slice(2), {
       RACE_LIST_BUILD_SNAPSHOT_DIR: snapshotDir,
+    });
+
+    // Calendar redirects depend on which city/county pages the snapshot makes
+    // indexable. Generating them from committed JSON before this export left
+    // new same-slug city calendars without the 308s the post-build check requires.
+    await runNpmScript('sync:generated-redirects', {
+      RACE_LIST_BUILD_SNAPSHOT_DIR: snapshotDir,
+      MARKET_CODE: activeMarketCode,
+    });
+    await runNodeScript('./scripts/merge-vercel-redirects.mjs', [], {
+      MARKET_CODE: activeMarketCode,
     });
 
     await runNodeScript('./scripts/build-browse-seo-cache.mjs', process.argv.slice(2), {

@@ -78,18 +78,21 @@ async function loadDbPublishedByDomain() {
   const byDomain = new Map();
   let lastId = null;
   for (;;) {
-    let query = sb
-      .from('races')
-      .select('id, domain_name, published')
-      .eq('country_code', country)
-      .order('id', { ascending: true })
-      .limit(1000);
-    if (lastId) query = query.gt('id', lastId);
-    const { data, error } = await query;
-    if (error) throw error;
-    if (!data || data.length === 0) break;
-    for (const row of data) byDomain.set(row.domain_name, row.published === true);
-    lastId = data[data.length - 1].id;
+    const page = await withSeedRetry('published race lookup', async () => {
+      let query = sb
+        .from('races')
+        .select('id, domain_name, published')
+        .eq('country_code', country)
+        .order('id', { ascending: true })
+        .limit(1000);
+      if (lastId) query = query.gt('id', lastId);
+      const { data, error } = await query;
+      if (error) throw error;
+      return data ?? [];
+    });
+    if (page.length === 0) break;
+    for (const row of page) byDomain.set(row.domain_name, row.published === true);
+    lastId = page[page.length - 1].id;
   }
   return byDomain;
 }
@@ -149,11 +152,13 @@ async function writeBatch(batch, intByDomain) {
   if (svErr) throw svErr;
 
   if (nativeLocale !== 'sv') {
-    const { error: cleanupErr } = await sb
-      .from('race_translations')
-      .delete()
-      .in('race_id', [...idByDomain.values()])
-      .eq('locale', 'sv');
+    const { error: cleanupErr } = await withSeedRetry('swedish translation cleanup', () =>
+      sb
+        .from('race_translations')
+        .delete()
+        .in('race_id', [...idByDomain.values()])
+        .eq('locale', 'sv'),
+    );
     if (cleanupErr) throw cleanupErr;
   }
 
@@ -249,13 +254,15 @@ async function main() {
     }
     const stale = [...merged];
     for (let i = 0; i < stale.length; i += 200) {
-      const { data: gone, error: pruneErr } = await sb
-        .from('races')
-        .update({ published: false })
-        .eq('country_code', country)
-        .eq('published', true)
-        .in('domain_name', stale.slice(i, i + 200))
-        .select('domain_name');
+      const { data: gone, error: pruneErr } = await withSeedRetry('merged duplicate unpublish', () =>
+        sb
+          .from('races')
+          .update({ published: false })
+          .eq('country_code', country)
+          .eq('published', true)
+          .in('domain_name', stale.slice(i, i + 200))
+          .select('domain_name'),
+      );
       if (pruneErr) throw pruneErr;
       if (gone?.length) console.warn(`Unpublished ${gone.length} merged duplicate rows for ${country}.`);
     }
@@ -265,13 +272,15 @@ async function main() {
   // whatever flag they had; rows still published get published=false here. Never deleted.
   const retired = [...unpublishedSlugs];
   for (let i = 0; i < retired.length; i += 200) {
-    const { data: gone, error: retireErr } = await sb
-      .from('races')
-      .update({ published: false })
-      .eq('country_code', country)
-      .eq('published', true)
-      .in('domain_name', retired.slice(i, i + 200))
-      .select('domain_name');
+    const { data: gone, error: retireErr } = await withSeedRetry('retired race unpublish', () =>
+      sb
+        .from('races')
+        .update({ published: false })
+        .eq('country_code', country)
+        .eq('published', true)
+        .in('domain_name', retired.slice(i, i + 200))
+        .select('domain_name'),
+    );
     if (retireErr) throw retireErr;
     if (gone?.length) {
       console.warn(
